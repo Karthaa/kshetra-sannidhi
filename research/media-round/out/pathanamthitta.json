@@ -1,0 +1,1300 @@
+{
+ "round": "media-2026-11",
+ "district": "Pathanamthitta",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "PTA-S1",
+   "source_code": null,
+   "title": "Lord Ayyappa | Sabarimala Temple | Kerala (About Sabarimala)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/sabarimala/about-sabarimala",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism microsite for the Sabarimala pilgrimage.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Sabarimala",
+   "usage_restrictions": "not stated",
+   "notes": "Same publisher as KS-SRC-0203. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "PTA-S2",
+   "source_code": null,
+   "title": "History of Sabarimala",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/sabarimala/history",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism microsite; it mixes history and tradition, which are kept apart here.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Sabarimala",
+   "usage_restrictions": "not stated",
+   "notes": "Says the shrine became a major centre in the 'late 20th century', while the About page says '20th century'. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "PTA-S3",
+   "source_code": null,
+   "title": "Sabarimala through the ages: How a small hill shrine became a popular pilgrimage site",
+   "publisher": "The News Minute; author Gita Aravamudan; 22 October 2018",
+   "url": "https://www.thenewsminute.com/amp/story/kerala/sabarimala-through-ages-how-small-hill-shrine-became-popular-pilgrimage-site-90373",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "Named-author article in an established digital newspaper, written during the 2018 entry dispute.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Sabarimala",
+   "usage_restrictions": "not stated",
+   "notes": "Gives 45 to 50 million pilgrims a year, against Kerala Tourism's 10 to 15 million. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "PTA-S4",
+   "source_code": null,
+   "title": "Thiruvabharanam, Divine Ornaments of Lord Ayyappa | Pandalam Palace to Sabarimala | Makara Vilakku (video page)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/video-gallery/thiruvabharanam-procession-pandalam-palace/1754/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism page; only its written description is used.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Sabarimala",
+   "usage_restrictions": "not stated",
+   "notes": null
+  },
+  {
+   "ref": "PTA-S5",
+   "source_code": null,
+   "title": "The legend of Aranmula and a grand feast",
+   "publisher": "Onmanorama (Malayala Manorama); author M K Vinod Kumar; 6 September 2022",
+   "url": "https://www.onmanorama.com/food/features/2022/09/06/aranmula-valla-sadya-legend-and-tradition.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "Named-author feature in an established newspaper; mixes history and legend, kept apart here.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Aranmula Parthasarathy Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The page lists five Pandava temples but then says 'all these three temples'. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "PTA-S6",
+   "source_code": null,
+   "title": "Aranmula Boat Race | CBL | Uthrittathi Boat Race",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/onam/boat-races/aranmula-uthrattathi-boatrace",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism page; it notes that opinions differ on the race's age.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Aranmula Parthasarathy Temple",
+   "usage_restrictions": "not stated",
+   "notes": null
+  },
+  {
+   "ref": "PTA-S7",
+   "source_code": null,
+   "title": "Kaviyoor Rock Cut Cave Temple | DTPC Pathanamthitta | Must-visit places in Kerala",
+   "publisher": "District Tourism Promotion Council, Pathanamthitta",
+   "url": "https://dtpcpathanamthitta.com/destination/kaviyoor-rock-cut-cave-temple",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "District tourism council page; official but unsourced.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thrikkakkudi (Kaviyoor) rock-cut cave temple",
+   "usage_restrictions": "not stated",
+   "notes": "States that the temple was declared a protected monument in 1965 without naming the authority. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "PTA-S8",
+   "source_code": null,
+   "title": "Kaviyoor Rock Cut Temple, Pathanamthitta (photo gallery)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/photo-gallery/kaviyoor-rock-cut-temple-pathanamthitta/2587",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism page.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thrikkakkudi (Kaviyoor) rock-cut cave temple",
+   "usage_restrictions": "not stated",
+   "notes": "Same publisher as KS-SRC-0186."
+  },
+  {
+   "ref": "PTA-S9",
+   "source_code": null,
+   "title": "Belief and history entwine at Thrikkakkudi cave temple (headline as in the address; not captured)",
+   "publisher": "Onmanorama (Malayala Manorama)",
+   "url": "https://www.onmanorama.com/travel/kerala/2022/05/06/belief-and-history-entwines-at-thrikkakkudi-cave-temple-in-patha.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "Established newspaper site; a different article from KS-SRC-0209.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thrikkakkudi (Kaviyoor) rock-cut cave temple",
+   "usage_restrictions": "not stated",
+   "notes": "Author and date line not captured; the address contains 2022/05/06. Gives the linga as 3.6 ft, where C06 has about three feet. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "PTA-S10",
+   "source_code": null,
+   "title": "Chilanthi Temple",
+   "publisher": "Parakkode Block Panchayat (lsgkerala.gov.in)",
+   "url": "https://parakkodeblockpanchayat.lsgkerala.gov.in/en/node/27",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "A local-government page; accountable, though the site says it is under development and the text tells a legend.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kodumon Chilanthiyambalam",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "PTA-S11",
+   "source_code": null,
+   "title": "'എത്ര കൊടിയ വിഷവും ഇവിടെയെത്തിയാൽ ഇല്ലാതാകും'; ആയിരങ്ങൾ രോഗശാന്തിക്കെത്തുന്ന 'ചിലന്തി അമ്പലം'",
+   "publisher": "Kerala Kaumudi (Web Desk); 13 July 2026",
+   "url": "https://keralakaumudi.com/spiritual/temple/chilanthi-ambalam-in-kerala-1778482",
+   "bibliographic_reference": null,
+   "language": "ml",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "An established Malayalam newspaper's devotional section; unsigned.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kodumon Chilanthiyambalam",
+   "usage_restrictions": "not stated",
+   "notes": "Malayalam text read through the fetch tool's digest; names should be checked by a Malayalam reader."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "sabarimala-ayyappa-temple-sabarimala",
+   "searched": [
+    "Kerala Tourism Sabarimala microsite: history and about pages",
+    "managing body",
+    "pilgrimage customs",
+    "Kerala Tourism YouTube and video gallery",
+    "news history of the shrine"
+   ],
+   "new_claims": [
+    {
+     "type": "administration",
+     "statement": "Kerala Tourism states that the temple is administered by the Travancore Devaswom Board, an autonomous body that oversees more than 1,200 temples in the state.",
+     "statement_ml": "ആയിരത്തിഇരുനൂറിലധികം ക്ഷേത്രങ്ങളുടെ ഭരണം നിർവഹിക്കുന്ന സ്വയംഭരണ സ്ഥാപനമായ തിരുവിതാംകൂർ ദേവസ്വം ബോർഡാണ് ക്ഷേത്രം ഭരിക്കുന്നതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Managing body: no fetched page states who administers the temple (the Travancore Devaswom Board's About page shows Sabarimala only in menu labels and names no temple)",
+     "evidence": [
+      {
+       "source": "PTA-S1",
+       "locator": "About page",
+       "summary": "Names the Travancore Devaswom Board, an autonomous body overseeing over 1,200 temples.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "Pilgrims may climb the eighteen sacred steps (Pathinettampadi) only when carrying the irumudi kettu, a two-part bundle of offerings.",
+     "statement_ml": "ഇരുമുടിക്കെട്ട് (രണ്ടറകളുള്ള വഴിപാടുകെട്ട്) ചുമന്നുകൊണ്ടു മാത്രമേ ഭക്തർക്ക് പതിനെട്ടാംപടി കയറാനാവൂ.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "fills_gap": "Pilgrimage customs (the vow period, the irumudi, entry rules), which were looked for but are not described on the fetched pages",
+     "evidence": [
+      {
+       "source": "PTA-S1",
+       "locator": "About page",
+       "summary": "Devotees climb the 18 steps only carrying the Irumudi kettu, a two-part bundle of offerings.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "PTA-S3",
+       "locator": "Body",
+       "summary": "Describes the irumudi kettu carried by pilgrims.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "Kerala Tourism records that the temple was rebuilt after an arson attack in 1950, when the present panchaloha image was installed, and that the eighteen steps were covered in panchaloha in 1985.",
+     "statement_ml": "1950-ലെ തീവയ്പ്പിനു ശേഷം ക്ഷേത്രം പുനർനിർമ്മിച്ചുവെന്നും അപ്പോഴാണ് ഇപ്പോഴത്തെ പഞ്ചലോഹ വിഗ്രഹം പ്രതിഷ്ഠിച്ചതെന്നും 1985-ൽ പതിനെട്ടാംപടി പഞ്ചലോഹം കൊണ്ടു പൊതിഞ്ഞുവെന്നും കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "History of the shrine beyond the 1969 flagstaff",
+     "evidence": [
+      {
+       "source": "PTA-S2",
+       "locator": "History page",
+       "summary": "Rebuilt after an arson attack in 1950, with the present panchaloha idol installed; in 1985 the 18 steps were covered in panchaloha.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "Kerala Tourism says the shrine is referred to in inscriptions of the Pandalam dynasty of the 12th century, and that there are no references to it from earlier periods.",
+     "statement_ml": "പന്തളം രാജവംശത്തിന്റെ 12-ാം നൂറ്റാണ്ടിലെ ലിഖിതങ്ങളിൽ ക്ഷേത്രത്തെക്കുറിച്ചു പരാമർശമുണ്ടെന്നും അതിനു മുൻപുള്ള പരാമർശങ്ങളില്ലെന്നും കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "The inscriptions themselves are not identified; a scholarly source is needed.",
+     "fills_gap": "History of the shrine beyond the 1969 flagstaff",
+     "evidence": [
+      {
+       "source": "PTA-S1",
+       "locator": "About page",
+       "summary": "References in Pandalam dynasty inscriptions of the 12th century; no references from the ancient period.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "A News Minute history of the shrine says access to it remained difficult and restricted for centuries, and that pilgrim numbers grew sharply by the 1980s.",
+     "statement_ml": "നൂറ്റാണ്ടുകളോളം ഇവിടേക്കുള്ള യാത്ര ദുഷ്കരവും പരിമിതവുമായിരുന്നുവെന്നും 1980-കളോടെ തീർത്ഥാടകരുടെ എണ്ണം കുത്തനെ വർധിച്ചുവെന്നും ദ ന്യൂസ് മിനിറ്റ് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PTA-S3",
+       "locator": "Body",
+       "summary": "Access was restricted for centuries and grew by the 1980s, with pilgrims from Tamil Nadu and Karnataka.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to tradition, Ayyappa was born to end the threat of the demoness Mahishi, and an arrow he shot fell on the hill of Sabari, where the temple stands.",
+     "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, മഹിഷി എന്ന അസുരിയുടെ ഭീഷണി അവസാനിപ്പിക്കാനാണ് അയ്യപ്പൻ ജനിച്ചത്; അദ്ദേഹം എയ്ത അമ്പ് പതിച്ച ശബരിമലയിലാണ് ക്ഷേത്രം.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PTA-S2",
+       "locator": "History page",
+       "summary": "Ayyappa born to end the threat of Mahishi; his arrow fell on the mount of Sabari.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "A representative of the Pandalam royal family takes part in the Thiruvabharanam procession, and members of the family are exempt from carrying the irumudi when climbing the eighteen steps.",
+     "statement_ml": "തിരുവാഭരണ ഘോഷയാത്രയിൽ പന്തളം രാജകുടുംബത്തിന്റെ പ്രതിനിധി പങ്കെടുക്കുന്നു; പതിനെട്ടാംപടി കയറാൻ രാജകുടുംബാംഗങ്ങൾക്ക് ഇരുമുടിക്കെട്ട് ആവശ്യമില്ല.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PTA-S2",
+       "locator": "Pandalam Palace section",
+       "summary": "The royal family is exempt from the irumudi on the Pathinettampadi, and a representative joins the Thiruvabharana ghoshayaatra.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C07",
+     "source": "PTA-S4",
+     "locator": "Video page description",
+     "summary": "Describes the Thiruvabharanam ornaments carried in procession from Pandalam Palace to Sabarimala for Makaravilakku.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C04",
+     "source": "PTA-S2",
+     "locator": "History page",
+     "summary": "Ayyappa as an avatar of Sastha, son of Shiva and Vishnu as Mohini.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=Zd8sB2n3vTo",
+     "provider": "youtube",
+     "provider_ref": "Zd8sB2n3vTo",
+     "title": "Sabarimala Experience: Journey through Kerala's Sacred Temples and Traditions",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": "2025-02-05",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general",
+      "ritual"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's film of the pilgrim route from Pampa to the Sannidhanam and the associated shrines.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28",
+     "also_relevant_to": [
+      "achankovil-sastha-temple-achankovil"
+     ]
+    },
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-gallery/thiruvabharanam-procession-pandalam-palace/1754/",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Thiruvabharanam, Divine Ornaments of Lord Ayyappa | Pandalam Palace to Sabarimala | Makara Vilakku",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival",
+      "ritual"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "Shows the procession of the sacred ornaments from Pandalam Palace for Makaravilakku.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "article",
+     "url": "https://www.thenewsminute.com/amp/story/kerala/sabarimala-through-ages-how-small-hill-shrine-became-popular-pilgrimage-site-90373",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Sabarimala through the ages: How a small hill shrine became a popular pilgrimage site",
+     "title_language": "en",
+     "creator_name": "Gita Aravamudan",
+     "creator_url": null,
+     "publisher_name": "The News Minute",
+     "publisher_type": "news_media",
+     "published_on": "2018-10-22",
+     "published_precision": "day",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "history"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A readable history of how the shrine grew into a mass pilgrimage.",
+     "claims_to_check": [
+      "An estimated 45-50 million devotees a year"
+     ],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": "Written during, and discusses, the dispute over the entry of women aged 10 to 50, a living dispute. An editor should decide whether and how to present it.",
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Shabarimala.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Shabarimala.JPG",
+     "title": "File:Shabarimala.JPG",
+     "title_language": "en",
+     "creator_name": "AnjanaMenon at Malayalam Wikipedia",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2008-01-03",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the shrine.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "The vow period (vratham) and its rules from an accountable source",
+    "Malayalam-script name from a fetched source",
+    "The official Sabarimala website",
+    "Identification of the 12th-century Pandalam inscriptions"
+   ],
+   "notes": "Entry rules for women are a living dispute that has been before the Supreme Court; no statement on them is recorded here, and an editor should handle it. Live streams of Makaravilakku by unknown uploaders were not recorded. Pilgrim numbers differ widely between sources (10 to 15 million versus 45 to 50 million a year)."
+  },
+  {
+   "slug": "aranmula-parthasarathy-temple-aranmula",
+   "searched": [
+    "history and legend",
+    "boat race date",
+    "Vallasadya",
+    "Kerala Tourism YouTube and video gallery",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "history",
+     "statement": "The temple is referred to in the hymns of Nammalvar, the 8th-century Tamil poet and one of the twelve Alvars.",
+     "statement_ml": "എട്ടാം നൂറ്റാണ്ടിലെ തമിഴ് കവിയും പന്ത്രണ്ട് ആഴ്വാർമാരിൽ ഒരാളുമായ നമ്മാഴ്വാർ ഈ ക്ഷേത്രത്തെ പരാമർശിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "History, founding period and origin legend of the temple (none on the fetched pages)",
+     "evidence": [
+      {
+       "source": "PTA-S5",
+       "locator": "History section",
+       "summary": "Nammalvar, the 8th-century Tamil poet and one of the 12 Alvars, referred to the temple.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "The area was under the Thekkumkoor kingdom until 1751 (Kollavarsham 926), when Travancore took it over.",
+     "statement_ml": "കൊല്ലവർഷം 926 (1751) വരെ ഈ പ്രദേശം തെക്കുംകൂർ രാജ്യത്തിന്റെ കീഴിലായിരുന്നു; അക്കൊല്ലം തിരുവിതാംകൂർ ഏറ്റെടുത്തു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "History, founding period and origin legend of the temple (none on the fetched pages)",
+     "evidence": [
+      {
+       "source": "PTA-S5",
+       "locator": "History section",
+       "summary": "Under Thekkumkoor until Kollavarsha 926 (1751), when Travancore took the land.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The image of Parthasarathy is about six feet tall and has four arms.",
+     "statement_ml": "പാർത്ഥസാരഥിയുടെ വിഗ്രഹത്തിന് ഏകദേശം ആറടി ഉയരവും നാലു കൈകളുമുണ്ട്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PTA-S5",
+       "locator": "Deity",
+       "summary": "The idol is six feet tall with four hands, and survived a fire in the 18th century.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to tradition, the image was brought from Nilakkal on a raft of six bamboos, which gave the place its name: aaru (six) and mula (bamboo).",
+     "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, നിലയ്ക്കലിൽ നിന്ന് ആറു മുളകൾ കെട്ടിയ ചങ്ങാടത്തിലാണ് വിഗ്രഹം കൊണ്ടുവന്നത്; അതിൽ നിന്നാണ് ആറന്മുള എന്ന പേരു വന്നത്.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "fills_gap": "History, founding period and origin legend of the temple (none on the fetched pages)",
+     "evidence": [
+      {
+       "source": "PTA-S5",
+       "locator": "Name section",
+       "summary": "Aranmula from aaru (six) and mula (bamboo): Krishna arrived on a six-bamboo raft near Nilakkal.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "PTA-S6",
+       "locator": "Legend",
+       "summary": "The idol was brought from Nilakkal, where Arjuna first dedicated it.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to tradition, the image was first consecrated by Arjuna, and the temple is one of a group of shrines in the region linked with the Pandavas.",
+     "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, അർജുനനാണ് വിഗ്രഹം ആദ്യം പ്രതിഷ്ഠിച്ചത്; പാണ്ഡവരുമായി ബന്ധപ്പെട്ട ഒരു കൂട്ടം ക്ഷേത്രങ്ങളിലൊന്നാണിത്.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PTA-S5",
+       "locator": "Legend",
+       "summary": "Links Arjuna to Thiruvaranmula and lists other Pandava temples.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "PTA-S6",
+       "locator": "Legend",
+       "summary": "Arjuna first dedicated the idol at Nilakkal.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The Aranmula boat race is held each year on the Uthrittathi star of the Malayalam month of Chingam, the anniversary of the installation of the image.",
+     "statement_ml": "ചിങ്ങമാസത്തിലെ ഉത്രട്ടാതി നാളിലാണ് ആറന്മുള വള്ളംകളി; വിഗ്രഹപ്രതിഷ്ഠയുടെ വാർഷികമാണ് അന്ന്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "The exact day of the boat race in the Malayalam calendar",
+     "evidence": [
+      {
+       "source": "PTA-S6",
+       "locator": "Body",
+       "summary": "Held annually on Uthrittathi in Chingam, the anniversary of the idol's dedication; closely tied to the temple's rituals.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "According to tradition, the snake boats began as an escort for the Thiruvonathoni, the boat carrying the Onam offerings of the Bhattathiri of Kattoor Mangattu Illam, after it was attacked on the river.",
+     "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, കാട്ടൂർ മങ്ങാട്ട് ഇല്ലത്തെ ഭട്ടതിരിയുടെ ഓണവിഭവങ്ങളുമായി വന്ന തിരുവോണത്തോണി ആക്രമിക്കപ്പെട്ടതോടെ അതിന് അകമ്പടിയായാണ് പള്ളിയോടങ്ങൾ ആരംഭിച്ചത്.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "fills_gap": "The annual temple festival and other observances",
+     "evidence": [
+      {
+       "source": "PTA-S6",
+       "locator": "Legend",
+       "summary": "Krishna in a dream asked the Bhattathiri of Kattoor Mangadu Illam for a Thiruvonam feast; bandits attacked; boats began accompanying the Thiruvonathoni.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "PTA-S5",
+       "locator": "Palliyodam section",
+       "summary": "Tells the palliyodam legend of the Bhattathiri of Kattoor.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "The Vallasadya is offered on Ashtami Rohini, celebrated as the deity's birthday.",
+     "statement_ml": "ഭഗവാന്റെ ജന്മദിനമായി കൊണ്ടാടുന്ന അഷ്ടമിരോഹിണിയിൽ വള്ളസദ്യ നടത്തുന്നു.",
+     "status": "single_source",
+     "conflict_note": "C05 says the Vallasadya is served daily from mid-August to early October; this source singles out Ashtami Rohini. Both can be true; an editor should check.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PTA-S5",
+       "locator": "Valla sadya section",
+       "summary": "Valla sadya on Ashtami Rohini, the Lord's birthday, with 64 dishes.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C05",
+     "source": "PTA-S5",
+     "locator": "Valla sadya section",
+     "summary": "Describes the valla sadya of 64 vegetarian dishes.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C06",
+     "source": "PTA-S6",
+     "locator": "Body",
+     "summary": "The boat race is closely tied to the temple's rituals.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=_SE498PH54Q",
+     "provider": "youtube",
+     "provider_ref": "_SE498PH54Q",
+     "title": "Aranmula Boat Race: Where Devotion Meets the Thrill of the Oars | Kerala",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's film of the Aranmula boat race.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=Y0Z85e8BcCg",
+     "provider": "youtube",
+     "provider_ref": "Y0Z85e8BcCg",
+     "title": "Aranmula Vallasadya: A Feast of Tradition and Vallapattu | Aranmula Parthasarathy Temple",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "ritual",
+      "art_form"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's film of the Vallasadya feast and the boat songs sung at it.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-gallery/exploring-aranmula-heritage-craft-and-culture/1779/",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Exploring Aranmula: Heritage, Craft, and Culture | Pathanamthitta | Kerala Tourism",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general",
+      "art_form"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "An official overview of Aranmula: the mirror craft, the temple, the feast and the boat race.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=r_HbUbrZqpc",
+     "provider": "youtube",
+     "provider_ref": "r_HbUbrZqpc",
+     "title": "Aranmula Vallasadya 2023 ആറന്മുള വള്ളസദ്യയുടെ വിശ്വാസവും ഇവിടത്തെ ചടങ്ങുകളും",
+     "title_language": "ml",
+     "creator_name": "NikkisCafe - Entertainments & Media Production",
+     "creator_url": "https://www.youtube.com/@NikkisCafe",
+     "publisher_name": null,
+     "publisher_type": "commercial",
+     "published_on": "2023-08-02",
+     "published_precision": "day",
+     "language_codes": [
+      "ml"
+     ],
+     "duration_seconds": 1192,
+     "nature": "unclassified",
+     "topics": [
+      "ritual",
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A Malayalam explanation of the beliefs and ceremonies of the Vallasadya, filmed in 2023.",
+     "claims_to_check": [
+      "'Around 1 lakh people attend' each year",
+      "Wall paintings dated to the early 18th century"
+     ],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "article",
+     "url": "https://www.onmanorama.com/food/features/2022/09/06/aranmula-valla-sadya-legend-and-tradition.html",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "The legend of Aranmula and a grand feast",
+     "title_language": "en",
+     "creator_name": "M K Vinod Kumar",
+     "creator_url": null,
+     "publisher_name": "Onmanorama",
+     "publisher_type": "news_media",
+     "published_on": "2022-09-06",
+     "published_precision": "day",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "history",
+      "legend",
+      "ritual"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A long newspaper feature on the temple's history, legends and feast.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Aranmula_Parthasarathi_Temple.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Aranmula Parthasarathi Temple.JPG",
+     "title": "File:Aranmula Parthasarathi Temple.JPG",
+     "title_language": "en",
+     "creator_name": "Pradeep717 at Malayalam Wikipedia",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2010-12-06",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A photograph of the temple released into the public domain by its author.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "Public domain",
+     "rights_note": "Licence as stated on the Commons file page: Public domain. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body",
+    "Malayalam-script name from a fetched source",
+    "The temple's own festival (utsavam) dates"
+   ],
+   "notes": "The duration of r_HbUbrZqpc (19:52) was read from the player timer text and is weaker evidence than a provider field. Video xLQsq-OuYp4 was excluded: oEmbed refused it and its description makes unsourced Pandava-founder claims."
+  },
+  {
+   "slug": "thrikkakkudi-rock-cut-cave-temple-kaviyoor",
+   "searched": [
+    "protection status",
+    "who manages worship",
+    "DTPC Pathanamthitta page",
+    "Kerala Tourism photo gallery and monument page",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "heritage_status",
+     "statement": "The district tourism council states that the cave temple was declared a protected monument in 1965; it does not name the declaring authority.",
+     "statement_ml": "1965-ൽ ഗുഹാക്ഷേത്രം സംരക്ഷിത സ്മാരകമായി പ്രഖ്യാപിച്ചുവെന്ന് ജില്ലാ ടൂറിസം പ്രമോഷൻ കൗൺസിൽ പറയുന്നു; പ്രഖ്യാപിച്ച സ്ഥാപനം ഏതെന്ന് പറയുന്നില്ല.",
+     "status": "single_source",
+     "conflict_note": "Still not from the Archaeology Department itself.",
+     "fills_gap": "Confirmation of protected-monument status from the Archaeology Department itself (its website is unreachable)",
+     "evidence": [
+      {
+       "source": "PTA-S7",
+       "locator": "Body",
+       "summary": "Says 'In 1965, it was declared as a protected monument.'",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "administration",
+     "statement": "The shrine is under the Travancore Devaswom Board.",
+     "statement_ml": "ഈ ക്ഷേത്രം തിരുവിതാംകൂർ ദേവസ്വം ബോർഡിന്റെ കീഴിലാണ്.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "fills_gap": "Who conducts or manages worship at the shrine",
+     "evidence": [
+      {
+       "source": "PTA-S8",
+       "locator": "Description",
+       "summary": "Under the Travancore Devaswom Board.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "PTA-S9",
+       "locator": "Body",
+       "summary": "Under the Travancore Devaswom Board, while the Department of Archaeology preserves the sculptures.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "The cave faces west and measures about 19 feet 8 inches wide and 8 feet 6 inches high, with the Sivalinga shrine, an ardhamandapa and a pillared facade.",
+     "statement_ml": "പടിഞ്ഞാറോട്ടു ദർശനമായ ഗുഹയ്ക്ക് ഏകദേശം 19 അടി 8 ഇഞ്ച് വീതിയും 8 അടി 6 ഇഞ്ച് ഉയരവുമുണ്ട്; ശിവലിംഗ ശ്രീകോവിലും അർധമണ്ഡപവും തൂണുകളുള്ള മുഖപ്പുമുണ്ട്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PTA-S7",
+       "locator": "Body",
+       "summary": "Cave 19 ft 8 in wide, 8 ft 6 in high, west-facing, with a central Sivalinga shrine, ardhamandapa and pillared facade.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "The cave temple is about 1.5 km north of the Thrikkaviyoor Mahadeva temple.",
+     "statement_ml": "തൃക്കവിയൂർ മഹാദേവക്ഷേത്രത്തിന് ഏകദേശം 1.5 കിലോമീറ്റർ വടക്കാണ് ഗുഹാക്ഷേത്രം.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PTA-S9",
+       "locator": "Body",
+       "summary": "1.5 km north of the Thrikaviyoor Mahadeva temple.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to tradition, the Pandavas began cutting the cave during their exile and left it unfinished when Hanuman warned Bhima that the Kauravas were approaching.",
+     "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, വനവാസകാലത്ത് പാണ്ഡവർ ഗുഹ കൊത്താൻ തുടങ്ങിയെന്നും കൗരവർ അടുത്തെത്തിയെന്ന് ഹനുമാൻ ഭീമനെ അറിയിച്ചതോടെ പണി പൂർത്തിയാക്കാതെ പോയെന്നുമാണ് വിശ്വാസം.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "fills_gap": "Festivals and legends (none on the fetched pages)",
+     "evidence": [
+      {
+       "source": "PTA-S9",
+       "locator": "Legend",
+       "summary": "Built during the Pandavas' exile; Hanuman warned Bhima; the cave is said to be incomplete.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C03",
+     "source": "PTA-S7",
+     "locator": "Body",
+     "summary": "Origin in the latter half of the 8th century.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C04",
+     "source": "PTA-S9",
+     "locator": "Body",
+     "summary": "Single-rock Pallava ratha style.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C07",
+     "source": "PTA-S9",
+     "locator": "Body",
+     "summary": "The Department of Archaeology preserves the sculptures.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C07",
+     "source": "PTA-S7",
+     "locator": "Body",
+     "summary": "Declared a protected monument in 1965.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://www.keralatourism.org/photo-gallery/kaviyoor-rock-cut-temple-pathanamthitta/2587",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Kaviyoor Rock Cut Temple, Pathanamthitta",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": null,
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "architecture"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's photo gallery of the cave temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Rock_cut_temple_Kaviyoor_02.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Rock cut temple Kaviyoor 02.jpg",
+     "title": "File:Rock cut temple Kaviyoor 02.jpg",
+     "title_language": "en",
+     "creator_name": "Tonynirappathu",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2025-09-27",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "architecture"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A photograph of the cave temple released under CC0.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC0",
+     "rights_note": "Licence as stated on the Commons file page: CC0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "The protecting authority and notification for the 1965 declaration",
+    "Malayalam-script name from a fetched source",
+    "Festivals",
+    "Coordinates",
+    "A scholarly source for the dating (the academia.edu paper found, R.K.K. Rajarajan's 'Pallava Vestiges in South Peṇṇāṟu Basin', does not discuss Kaviyoor)",
+    "No video search beyond general queries; none recorded"
+   ],
+   "notes": "Linga height: about three feet in KS-SRC-0209, 3.6 ft in PTA-S9; left for an editor."
+  },
+  {
+   "slug": "kodumon-chilanthiyambalam-palliyara-bhagavathy-temple",
+   "searched": [
+    "origin legend of the spider association",
+    "local-government page",
+    "rituals for cures",
+    "Malayalam news"
+   ],
+   "new_claims": [
+    {
+     "type": "legend",
+     "statement": "According to tradition, a woman of the Sakthibhadra family, of the Chenneerkara Swaroopam, attained liberation while in meditation as divine spiders wove webs around her, and this is why the shrine is called the spider temple.",
+     "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, ചെന്നീർക്കര സ്വരൂപത്തിലെ ശക്തിഭദ്ര കുടുംബത്തിലെ ഒരു അന്തർജനം ധ്യാനത്തിലിരിക്കെ ദിവ്യചിലന്തികൾ അവർക്കു ചുറ്റും വല നെയ്തു; അങ്ങനെ അവർ മോക്ഷം പ്രാപിച്ചു; അതിനാലാണ് ചിലന്തിയമ്പലം എന്ന പേര്.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "fills_gap": "The origin legend of the spider association (looked for; neither page tells it)",
+     "evidence": [
+      {
+       "source": "PTA-S10",
+       "locator": "Body",
+       "summary": "A woman of the Sakthibhadra family attained liberation after divine spiders wove webs around her in meditation; the Chenneerkara Swaroopam controlled the temple.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "PTA-S11",
+       "locator": "Body",
+       "summary": "Tells the story of two antarjanams of the Sakthibhadra line, one of whom did tapas and attained samadhi in a web woven by divine spiders.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "offering",
+     "statement": "The main offering is the Chilanthi Vishahara puja, after which theertham and prasadam are given; for serious complaints devotees bathe in the temple pond and special rites are done.",
+     "statement_ml": "ചിലന്തി വിഷഹര പൂജയാണ് പ്രധാന വഴിപാട്; തുടർന്ന് തീർത്ഥവും പ്രസാദവും നൽകുന്നു; ഗുരുതരമായ അസുഖങ്ങൾക്ക് ക്ഷേത്രക്കുളത്തിൽ കുളിച്ച് പ്രത്യേക ചടങ്ങുകൾ നടത്തുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Rituals and offerings made for cures",
+     "evidence": [
+      {
+       "source": "PTA-S11",
+       "locator": "Body",
+       "summary": "Chilanthi Vishahara puja with theertham and prasadam; bathing in the temple pond and special rites for serious illness.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "The temple is about 1.5 km east of Kodumon Junction, on the Ezhamkulam to Kaipattoor road, in Kodumon panchayat.",
+     "statement_ml": "കൊടുമൺ ജംഗ്ഷനിൽ നിന്ന് ഏകദേശം 1.5 കിലോമീറ്റർ കിഴക്ക്, ഏഴംകുളം-കൈപ്പട്ടൂർ റോഡിൽ, കൊടുമൺ പഞ്ചായത്തിലാണ് ക്ഷേത്രം.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PTA-S10",
+       "locator": "Body",
+       "summary": "About 1.5 km east of Kodumon Junction on the Ezhamkulam-Kaipattoor Road, Kodumon Panchayat.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C06",
+     "source": "PTA-S10",
+     "locator": "Body",
+     "summary": "Devotees seek relief from spider bites.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C06",
+     "source": "PTA-S11",
+     "locator": "Body",
+     "summary": "Spider-bite and venom cures are believed.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C08",
+     "source": "PTA-S10",
+     "locator": "Body",
+     "summary": "Links the temple to Sakthibhadra, author of Ascharyachoodamani.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "article",
+     "url": "https://keralakaumudi.com/spiritual/temple/chilanthi-ambalam-in-kerala-1778482",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "'എത്ര കൊടിയ വിഷവും ഇവിടെയെത്തിയാൽ ഇല്ലാതാകും'; ആയിരങ്ങൾ രോഗശാന്തിക്കെത്തുന്ന 'ചിലന്തി അമ്പലം'",
+     "title_language": "ml",
+     "creator_name": "Kerala Kaumudi (Web Desk)",
+     "creator_url": null,
+     "publisher_name": "Kerala Kaumudi",
+     "publisher_type": "news_media",
+     "published_on": "2026-07-13",
+     "published_precision": "day",
+     "language_codes": [
+      "ml"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "legend",
+      "ritual"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A Malayalam newspaper article on the shrine's legend and healing offerings.",
+     "claims_to_check": [
+      "Called the only spider temple in the world",
+      "Any poison is removed on reaching the temple (headline)"
+     ],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body",
+    "Malayalam-script name of the temple from an accountable source (the article uses ചിലന്തി അമ്പലം)",
+    "History or age of the shrine",
+    "Coordinates",
+    "No video was searched for in depth; none recorded",
+    "No Commons file clearly of this temple was found"
+   ],
+   "notes": "Both sources call it the world's only spider temple; recorded as a claim to check, not as a fact. Healing claims are recorded as belief only."
+  }
+ ],
+ "excluded": [
+  {
+   "url": "https://www.youtube.com/watch?v=xLQsq-OuYp4",
+   "title": "Aranmula Valla Sadya history and myth |കൗതുകമുണർത്തുന്ന ആറന്മുള വള്ളസദ്യ",
+   "slug": "aranmula-parthasarathy-temple-aranmula",
+   "reason": "oEmbed refused (embedding may be disabled); independent travel channel making unsourced claims that each Pandava built a temple."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-_YolBsizLI",
+   "title": "ആറന്‍മുള വള്ള സദ്യയുടെ ഓണ്‍ലൈന്‍ ബുക്കിങ്ങിനെ ചൊല്ലി തര്‍ക്കം| Aranmula vallasadya 2025",
+   "slug": "aranmula-parthasarathy-temple-aranmula",
+   "reason": "News of a booking dispute; not about the temple's heritage. Not opened."
+  },
+  {
+   "url": "https://m.youtube.com/watch?v=rAn0QM137Mo",
+   "title": "Sabarimala Makaravilakku 2025 LIVE: Makara Jyothi In ...",
+   "slug": "sabarimala-ayyappa-temple-sabarimala",
+   "reason": "Live stream by an uploader not identified; not opened."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bQZn0sYXqKk",
+   "title": "1500 വർഷം പഴക്കമുള്ള പരശുരാമൻ സ്ഥാപിച്ച ക്ഷേത്രം I Ayyappan kovil I Anjuruli I Idukki I വേരുകൾ",
+   "slug": "sabarimala-ayyappa-temple-sabarimala",
+   "reason": "About a different temple (Ayyappan Kovil, Idukki) with an unsupported age claim."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Kodumon_Temple_1.jpg",
+   "title": "File:Kodumon Temple 1.jpg",
+   "slug": "kodumon-chilanthiyambalam-palliyara-bhagavathy-temple",
+   "reason": "Caption says only 'Kodumon Temple'; cannot tell that it shows the Chilanthiyambalam."
+  }
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://www.youtube.com/watch?v=_SE498PH54Q",
+   "reason": "client error on watch page (oEmbed succeeded)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Y0Z85e8BcCg",
+   "reason": "client error on watch page (oEmbed succeeded)"
+  },
+  {
+   "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DxLQsq-OuYp4&format=json",
+   "reason": "client error"
+  }
+ ],
+ "worker_notes": "All four Pathanamthitta records researched. Kerala Tourism's Sabarimala microsite gave the managing body and post-1950 history; a district tourism page gives a 1965 protection date for the Kaviyoor cave temple, still without the authority's own notification. A local-government page and a Malayalam newspaper gave the spider-temple legend. No video was watched. The Sabarimala entry dispute is flagged, not described."
+}

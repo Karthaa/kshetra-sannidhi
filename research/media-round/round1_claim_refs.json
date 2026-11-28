@@ -1,0 +1,543 @@
+{
+ "note": "The statement each reference (C01, C02 ...) pointed at in the per-record files given to the media-round researchers (first 80 characters). scripts/build_research_import.py stops if a reference no longer matches, so evidence can never be attached to the wrong statement.",
+ "refs": {
+  "achankovil-sastha-temple-achankovil": {
+   "C01": "Achankovil is a temple of Sastha (Ayyappa) in Kollam district.",
+   "C02": "The temple stands deep inside forest; Kerala Tourism notes that the way to it pa",
+   "C03": "According to tradition, the temple was consecrated by Parasurama, who is regarde",
+   "C04": "According to a belief repeated on the district website, the Sastha idol was inst",
+   "C05": "Kerala Tourism counts Achankovil among a group of Sastha temples together with K",
+   "C06": "Local belief credits the temple with healing power, especially for the bites of ",
+   "C07": "The district website names two important festivals: Mandala Pooja in December-Ja",
+   "C08": "The Therotam (chariot festival) and the Pushpabhishekam (ritual offering of flow"
+  },
+  "amaramkavu-devi-temple-kolani-thodupuzha-idukki": {
+   "C01": "The temple is at Kolani in Thodupuzha municipality, Idukki district, about 900 m",
+   "C02": "The main deity is Vana Durga, Durga of the forest. The fact sheet refers to the ",
+   "C03": "The annual festival is the Meena Poora Mahotsavam, held over four days in the Ma",
+   "C04": "The festival is observed as the birthday of the goddess Amaramkavilamma.",
+   "C05": "The festival opens with a flag-hoisting ceremony. Its observances include Kappuk",
+   "C06": "The fact sheet gives Kottayam as the nearest railway station, 54 km away, and Co"
+  },
+  "ambalappuzha-sree-krishna-swamy-temple": {
+   "C01": "The temple stands at Ambalappuzha in Alappuzha district; Kerala Tourism places i",
+   "C02": "The presiding deity is Krishna, represented as Parthasarathy (the charioteer of ",
+   "C03": "The temple is believed to have been built between the 15th and 17th centuries by",
+   "C04": "During Tipu Sultan's raids of 1789 the Krishna idol of the Guruvayur temple was ",
+   "C05": "The temple is known for Ambalappuzha Palpayasam, a sweet porridge of rice, milk ",
+   "C06": "According to tradition, Guruvayurappan comes to Ambalappuzha every day at the ti",
+   "C07": "It is traditionally held that the Malayalam poet Kunchan Nambiar devised Ottanth",
+   "C08": "The temple is built in the Kerala style of architecture, and Kerala Tourism note",
+   "C09": "The annual ten-day festival begins with flag hoisting on the Atham day of the Ma",
+   "C10": "The Travancore Devaswom Board publishes a page for the temple among the temples "
+  },
+  "ananthapura-lake-temple-kasaragod": {
+   "C01": "The temple is in Kasaragod district, about 30 km from Bekal; the nearest railway",
+   "C02": "The presiding deity is Ananthapadmanabha Swamy.",
+   "C03": "Kerala Tourism describes it as the only lake temple in Kerala.",
+   "C04": "Kerala Tourism dates the building of the temple to the 9th century.",
+   "C05": "According to traditional belief, Ananthapura is the moolasthanam (original seat)",
+   "C06": "Kerala Tourism's Malayalam page speaks of a crocodile named Babiya, described as",
+   "C07": "Kerala Tourism lists darshan hours of 5:30 am to 12:30 pm and 5:30 pm to 7:30 pm"
+  },
+  "aranmula-parthasarathy-temple-aranmula": {
+   "C01": "The temple stands on the banks of the river Pamba at Aranmula in Pathanamthitta ",
+   "C02": "The temple is dedicated to Krishna; Kerala Tourism lists it among Vishnu temples",
+   "C03": "The temple is built in the traditional Kerala style; its roof and some of its pi",
+   "C04": "Kerala Tourism says the shrine has wall paintings dating from the early 18th cen",
+   "C05": "The Vallasadya is a ritual feast of up to 64 dishes, served daily from mid-Augus",
+   "C06": "A snake boat event, the Aranmula Vallamkali, is held during the Onam festival; K",
+   "C07": "The district website describes Aranmula as a small temple town that is also know",
+   "C08": "According to tradition recorded on the district website, the origin of the Aranm"
+  },
+  "arattupuzha-sree-sastha-temple-arattupuzha": {
+   "C01": "The temple is at Arattupuzha village in Thrissur district.",
+   "C02": "The deity of the temple is Sastha, identified with Ayyappa: the Cochin Devaswom ",
+   "C03": "Kerala Tourism's temple page states that the temple is dedicated to the sage Vas",
+   "C04": "The temple is traditionally believed to be about 3,000 years old; Kerala Tourism",
+   "C05": "The Arattupuzha Pooram is held in the Malayalam month of Meenam (March-April), a",
+   "C06": "Kerala Tourism describes a seven-day festival whose main events include the Sast",
+   "C07": "Devotees believe that all the gods and goddesses assemble at Arattupuzha during ",
+   "C08": "The temple is listed among the temples under the management of the Cochin Devasw"
+  },
+  "attukal-bhagavathy-temple-thiruvananthapuram": {
+   "C01": "The temple is at Attukal in the city of Thiruvananthapuram.",
+   "C02": "The presiding deity is the goddess Bhadrakali, worshipped here as Attukal Bhagav",
+   "C03": "According to tradition, Attukal Bhagavathy is a manifestation of Kannaki, the he",
+   "C04": "Kerala Tourism describes the temple as combining Kerala and Tamil building style",
+   "C05": "The annual festival runs for ten days in the Malayalam month of Kumbham (Februar",
+   "C06": "For the Pongala, women cook an offering of rice, jaggery and coconut in pots ove",
+   "C07": "Attukal Pongala is listed in Guinness World Records as the largest gathering of ",
+   "C08": "News On AIR gives the year of the Guinness entry as 2009, for the largest religi",
+   "C09": "The temple is popularly called the 'women's Sabarimala'."
+  },
+  "bathery-jain-temple-sulthan-bathery": {
+   "C01": "The Jain temple stands within the town limits of Sulthan Bathery in Wayanad dist",
+   "C02": "The temple is believed to have been built in the 13th century and is described a",
+   "C03": "The temple is built of large granite blocks in a plain, sturdy manner with littl",
+   "C04": "It is believed that Tipu Sultan used the temple premises as an ammunition store ",
+   "C05": "Kerala Tourism states that the temple is a protected monument under the Archaeol",
+   "C06": "Regular worship is not conducted in the temple. On Mahavir Jayanti the image of ",
+   "C07": "Kerala Tourism gives the visiting hours as 8 am to 12 noon and 2 pm to 6 pm."
+  },
+  "chettikulangara-bhagavathy-temple-mavelikkara": {
+   "C01": "The temple is at Chettikulangara in Mavelikkara taluk of Alappuzha district; Ker",
+   "C02": "The temple is dedicated to the goddess Bhagavathy; Kerala Tourism identifies the",
+   "C03": "According to Kerala Tourism, the temple is believed to be more than 1,200 years ",
+   "C04": "One tradition, reported in Kerala Tourism's festival directory, holds that Paras",
+   "C05": "A second tradition in the same document holds that Padmapadacharya, a leading di",
+   "C06": "According to a popular origin story, village elders who had been ridiculed at th",
+   "C07": "The main festival is the Kumbha Bharani, held on the day of the Bharani star in ",
+   "C08": "Kettukazhcha, the festival's best-known spectacle, is a display of very large de",
+   "C09": "Kuthiyottam is a ritual dance offered to the goddess by boys of about eight to f"
+  },
+  "chottanikkara-bhagavathy-temple-chottanikkara": {
+   "C01": "Kerala Tourism places the temple in the suburbs of Kochi, in Ernakulam district.",
+   "C02": "The presiding deity is the goddess Rajarajeswari, worshipped as Saraswathy in th",
+   "C03": "According to the temple's website, an idol of Mahavishnu shares the goddess's pe",
+   "C04": "Kerala Tourism states that the temple dates back to the 10th century CE. The tem",
+   "C05": "The temple's own account describes the main idol as self-manifested (swayambhu) ",
+   "C06": "According to the temple's tradition, the goddess appeared in full adornment to V",
+   "C07": "Makam Thozhal, observed on the Makam asterism in the Malayalam month of Kumbham ",
+   "C08": "Guruthy is offered at the Kizhukkavu shrine, which stands on the eastern side of",
+   "C09": "Devotees traditionally believe that worship here, especially attending the Gurut",
+   "C10": "The temple is administered by the Cochin Devaswom Board, and Chottanikkara is on"
+  },
+  "ettumanoor-mahadeva-temple-kottayam": {
+   "C01": "The temple is at Ettumanoor in Kottayam district; Kerala Tourism places it about",
+   "C02": "The temple is dedicated to Shiva (Mahadeva). The district website calls it an an",
+   "C03": "Kerala Tourism says the temple complex dates back to 1542 CE. The district websi",
+   "C04": "According to legend, reported by both the district website and Kerala Tourism, t",
+   "C05": "The temple is known for its old mural paintings; Kerala Tourism singles out the ",
+   "C06": "The Ezhara Ponnana, 'seven and a half golden elephants', are eight figures: seve",
+   "C07": "According to legend as told by Kerala Tourism, the golden elephants were offered",
+   "C08": "The annual festival runs for ten days in the Malayalam month of Kumbham (Februar"
+  },
+  "guruvayur-sree-krishna-temple-guruvayur": {
+   "C01": "Guruvayoor is in Thrissur district, 29 km from the district headquarters; the to",
+   "C02": "The temple is dedicated to Krishna, called Guruvayoorappan; the main image faces",
+   "C03": "Kerala Tourism's Malayalam page says the sanctum is believed to have been rebuil",
+   "C04": "The temple is in the Kerala style: a rectangular sanctum with three chambers, ga",
+   "C05": "By traditional belief the temple's theertham has healing power, which Kerala Tou",
+   "C06": "The annual ten-day festival falls in the Malayalam month of Kumbham (February-Ma",
+   "C07": "In the Aanayottam the elephants race from Manjulal, east of the temple, to the t",
+   "C08": "Kerala Tourism describes thulabharam, in which a devotee is weighed against bana",
+   "C09": "Kerala Tourism gives darshan hours of 3:00 am to 12:30 pm and 4:30 pm to 9:15 pm"
+  },
+  "iringole-kavu-perumbavoor": {
+   "C01": "Iringole Kavu lies about 2 to 3 km from Perumbavoor town in Ernakulam district.",
+   "C02": "The shrine stands inside a forested sacred grove of about 50 acres, which the mu",
+   "C03": "The presiding deity is the goddess Durga, worshipped here as Bhagavathy.",
+   "C04": "The municipality's account says the goddess is regarded as taking three forms in",
+   "C05": "According to tradition, this is one of the 108 Durga temples said to have been c",
+   "C06": "The annual Poora Maholsavam is held in the Malayalam month of Meenam (March-Apri",
+   "C07": "The municipality notes that the grove shelters many tree species, medicinal plan"
+  },
+  "jainimedu-jain-temple-palakkad": {
+   "C01": "The Jain temple is at Jainmedu in the western suburbs of Palakkad, about 3 km fr",
+   "C02": "The district website describes it as a historic granite temple 32 feet long and ",
+   "C03": "The temple houses images of the Jain Tirthankaras and Yakshinis.",
+   "C04": "According to the district website, Jainmedu is one of the few places in Kerala w",
+   "C05": "The district website records that the poet Kumaranasan wrote his poem Veenapoovu",
+   "C06": "The district website gives the temple's hours as 7:00 to 10:30 am and 5:00 to 7:"
+  },
+  "kadampuzha-bhagavathy-temple": {
+   "C01": "The temple is at Kadampuzha in Malappuram district; Kerala Tourism gives Tirur, ",
+   "C02": "The presiding deity is the Goddess (Bhagavathy), identified as Parvathy in her f",
+   "C03": "The temple's own account says the Goddess is worshipped in three aspects in the ",
+   "C04": "There is no idol in the sanctum: worship is offered to a hole in the floor of th",
+   "C05": "The temple's own account links its origin to the Mahabharata episode in which Sh",
+   "C06": "According to tradition, Adi Sankaracharya perceived a divine radiance here which",
+   "C07": "The temple's official site identifies the Karthika day in the Malayalam month of",
+   "C08": "The best-known offerings are Poomoodal, in which thechi (ixora) flowers are offe",
+   "C09": "The temple is a public religious institution. The HR&CE Department framed a sche",
+   "C10": "The Devaswom's published customs say that only Hindus may enter the temple, that"
+  },
+  "kallil-bhagavathy-cave-temple-methala": {
+   "C01": "The temple is at Methala in Asamannoor village, Kunnathunadu taluk, Ernakulam di",
+   "C02": "The shrine is a cave beneath a single huge boulder that forms its roof, measured",
+   "C03": "The cave is of Jain origin and still holds Jain images, while today it functions",
+   "C04": "The images at the site include the Jain tirthankaras Parshvanatha and Vardhamana",
+   "C05": "A Bonn University art-history project dates the rock-cut cave to about the 8th t",
+   "C06": "Onmanorama and the CPREEC sacred-sites database report a belief that the temple ",
+   "C07": "Onmanorama reports that the annual festival falls on Karthika in the Malayalam m",
+   "C08": "According to local legend, travellers saw a woman playing with stones in the for",
+   "C09": "The CPREEC entry describes the rock as standing in about 28 acres of jungle."
+  },
+  "kalpathy-viswanatha-swamy-temple-palakkad": {
+   "C01": "The temple stands in the Kalpathy agraharam on the bank of the Kalpathy river at",
+   "C02": "The temple is dedicated to Siva. The district website names the deity Viswanatha",
+   "C03": "Both government sources say the temple is modelled on, or closely resembles, the",
+   "C04": "The Palakkad district website dates the temple to 1425 AD.",
+   "C05": "Kerala Tourism's account says the Brahmin settlers of Kalpathy left Thanjavur in",
+   "C06": "The Kalpathy Ratholsavam, a chariot festival held in November, is the temple's p",
+   "C07": "Both sources remark on the temple's unusually tall flagstaff (kodimaram). The te",
+   "C08": "The district website gives the temple's hours as 5:00 to 11:00 am and 5:00 to 7:"
+  },
+  "kammadam-kavu-bheemanadi-kasaragod": {
+   "C01": "Kammadam Kavu is a kavu (sacred grove) that spreads across Bheemanadi village in",
+   "C02": "The district website describes it as an evergreen forest of about 50 to 60 acres",
+   "C03": "Kerala Tourism calls it the largest kavu in Kerala.",
+   "C04": "Streams run through the grove: Kerala Tourism speaks of five brooks, and the dis",
+   "C05": "The district website describes the grove as a centre of worship connected with t",
+   "C06": "Kerala Tourism describes the grove as home to rare birds, butterflies, insects a"
+  },
+  "karikkode-bhagavathy-temple-thodupuzha-idukki": {
+   "C01": "The temple is in the village of Karikkode, near Thodupuzha in Idukki district.",
+   "C02": "The presiding deity is the goddess Bhadrakali, also called Bhagavathy. Shiva and",
+   "C03": "Kerala Tourism describes the main idol as a 'Shilakannadi Prathishta', which it ",
+   "C04": "Kerala Tourism says the temple has a history of more than 460 years. The page na",
+   "C05": "The temple follows Kerala's traditional architectural style and has a temple tan",
+   "C06": "The main festival is Kumbha Bharani, held in the Malayalam month of Kumbham on t",
+   "C07": "Three poojas are performed each day, following a tantric tradition that the page"
+  },
+  "kodumon-chilanthiyambalam-palliyara-bhagavathy-temple": {
+   "C01": "The shrine is in Kodumon village in Pathanamthitta district; Kerala Tourism plac",
+   "C02": "Kerala Tourism gives the distance as 11 km from Pathanamthitta and 10 km from Ad",
+   "C03": "The district website gives the distance from Pathanamthitta town as 15 km.",
+   "C04": "Kerala Tourism names the shrine the Palliyara Sree Bhagavathy Temple, popularly ",
+   "C05": "The district website speaks of the goddess here as Mahalakshmi and says she is w",
+   "C06": "According to local belief, worship here cures spider poisoning, and the well on ",
+   "C07": "The annual festival falls on the day of the Karthika asterism in the Malayalam m",
+   "C08": "Kodumon is regarded as the birthplace of Sakthibhadra, author of the Sanskrit pl"
+  },
+  "koodalmanikyam-temple-irinjalakuda": {
+   "C01": "The temple is at Irinjalakuda in Thrissur district. The temple's own site places",
+   "C02": "Kerala Tourism says the temple is dedicated to Bharata, brother of Rama, and cal",
+   "C03": "The temple's site says the earliest reference to the temple is a stone inscripti",
+   "C04": "According to a folk tradition told on the temple's site, the idol's forehead onc",
+   "C05": "The sanctum is circular, roofed with copper plates and topped by a six-foot fini",
+   "C06": "Kerala Tourism states that the temple's eastern gateway is a protected monument ",
+   "C07": "The annual festival lasts 11 days in April-May, beginning the day after the Thri",
+   "C08": "On the Thiruvonam day of Thulam (October-November) the temple holds Thriputhari,",
+   "C09": "The temple's site says it is managed by a committee appointed by the Government "
+  },
+  "kottarakkara-sree-mahaganapathi-temple-kottarakkara": {
+   "C01": "The temple is in Kottarakkara town in Kollam district; Kerala Tourism places it ",
+   "C02": "The main deity is Shiva, and Kerala Tourism lists the temple among Shiva temples",
+   "C03": "Although Shiva is the main deity, the temple is best known for its sub-shrine of",
+   "C04": "The temple is famous for its Unniyappam, a sweet snack of rice and banana fried ",
+   "C05": "Kerala Tourism describes the temple as centuries old, but its page gives no date"
+  },
+  "kottiyoor-mahadeva-temple-akkare-ikkare-kottiyoor": {
+   "C01": "Kottiyoor has two shrines facing each other across the Bavali river, Akkare Kott",
+   "C02": "Both shrines are dedicated to Shiva, worshipped in the form of a swayambhu (self",
+   "C03": "Akkare Kottiyoor is open for worship only during the annual Vaisakha festival, w",
+   "C04": "The Vaisakha Mahotsavam lasts 28 days in May and June. It begins with the Neyyat",
+   "C05": "The festival opens with a sword brought from Muthireri Kavu in Wayanad. In the B",
+   "C06": "In the Ilaneer Vaippu, devotees from across Malabar lay tender coconuts before t",
+   "C07": "In the Rohini Aradhana the priest embraces the swayambhu linga; the Devaswom des",
+   "C08": "Kerala Tourism states that Akkare Kottiyoor has no formal temple structure: the ",
+   "C09": "The Devaswom describes Ikkare Kottiyoor as a temple complex built in the naluket",
+   "C10": "According to tradition, Kottiyoor is the place where Daksha's yaga was held and ",
+   "C11": "The Devaswom's account says the present-day rituals are believed to have been la",
+   "C12": "The temples are run by the Sree Thricherumanna alias Kottiyoor Devaswom, which p"
+  },
+  "kottukal-rock-cut-cave-temple-ittiva": {
+   "C01": "The cave temple is at Kottukal (also spelt Kottukkal) in Ittiva panchayat, Kolla",
+   "C02": "It is a rock-cut shrine with two chambers hewn into the rock and a figure of Gan",
+   "C03": "Kerala Tourism presents the site as a rock-cut temple of Shiva, with a Sivalinga",
+   "C04": "The Kollam District Tourism Promotion Council describes the Ganapathy sculpture ",
+   "C05": "According to the district tourism council, the shrine is cut from a single massi",
+   "C06": "The district tourism council says historians date the temple to about the sevent",
+   "C07": "The district tourism council states that the Travancore Devaswom Board administe",
+   "C08": "The district tourism council explains the name Kottukkal as 'Kothiya Kallu', mea"
+  },
+  "lokanarkavu-temple-memunda-vadakara": {
+   "C01": "Lokanarkavu is in the village of Memunda, near Vadakara (Vatakara) in Kozhikode ",
+   "C02": "The principal shrine is dedicated to the Goddess Durga; the complex also has shr",
+   "C03": "The temple is closely associated with Kalaripayattu, the martial art of Kerala, ",
+   "C04": "The temple is built in the traditional Kerala style and has wood carvings, mural",
+   "C05": "Kerala Tourism records the Lokanarkavu Utsavam in November-December and March-Ap"
+  },
+  "madavoorpara-rock-cut-shiva-temple-thiruvananthapuram": {
+   "C01": "Madavoorpara is a hilltop site about 300 feet above sea level, roughly 20 km fro",
+   "C02": "The site has a rock-cut temple dedicated to Shiva.",
+   "C03": "Kerala Tourism dates the rock-cut temple to the 9th century CE.",
+   "C04": "The temple has a pillar bearing an inscription in the Vattezhuthu script.",
+   "C05": "The temple is under the protection of the Department of Archaeology.",
+   "C06": "In 2010 Kerala Tourism reported that the state Department of Archaeology had cho"
+  },
+  "madhur-madanantheswara-siddhivinayaka-temple-kasaragod": {
+   "C01": "The temple stands at Madhur in Kasaragod district, on the bank of the Madhuvahin",
+   "C02": "It is a Shiva temple whose presiding deity is Madanantheswara (Anantheswara), bu",
+   "C03": "The temple is noted for wood carvings showing scenes from the Ramayana; the dist",
+   "C04": "The panchayat's page describes the sanctum (sreekovil) as three-storeyed and bui",
+   "C05": "According to tradition, the temple's Shiva linga was found by a woman of a margi",
+   "C06": "It is traditionally told, on both the district website and the panchayat's page,",
+   "C07": "Moodappa Seva is a special festival in which the large Maha Ganapathi figure is ",
+   "C08": "The panchayat's page names 'Madhur Appam', a prasadam of rice, ghee and jaggery "
+  },
+  "manapullikavu-temple-east-yakkara-palakkad": {
+   "C01": "Manapullikaavu Temple is at East Yakkara in Palakkad.",
+   "C02": "The district website counts it as one of the two major temples of Palakkad town,",
+   "C03": "According to the account on the district website, the original idol is swayambhu",
+   "C04": "The temple's Vela festival is held in February or March.",
+   "C05": "The district website gives the temple's hours as 6:00 to 10:30 am and 5:00 to 7:"
+  },
+  "mangala-devi-kannagi-temple-periyar-idukki": {
+   "C01": "The temple stands at a spot named Vannathiparai, surrounded by forest, at about ",
+   "C02": "Kerala Tourism places the temple in Idukki district, Kerala, and lists it as the",
+   "C03": "The Theni district website describes the temple as located in Theni district bor",
+   "C04": "The temple is dedicated to Kannagi (also spelled Kannaki), the heroine of the Ta",
+   "C05": "Tradition, repeated on all three pages opened, holds that Cheran Chenguttuvan, w",
+   "C06": "Kerala Tourism's temple page and the Theni district website both say the temple ",
+   "C07": "Kerala Tourism's page on the Chitra Pournami festival describes the temple as ab",
+   "C08": "Kerala Tourism describes a granite temple in the Pandyan style, now dilapidated,",
+   "C09": "The temple is closed throughout the year except for the Chitra Pournami festival"
+  },
+  "mannarasala-sree-nagaraja-temple-haripad": {
+   "C01": "The temple is at Mannarasala, near Haripad in Alappuzha district, and its precin",
+   "C02": "The presiding deity is Nagaraja, the king of serpents, worshipped together with ",
+   "C03": "According to the temple's own account, Parasurama, having raised Kerala from the",
+   "C04": "According to tradition, a childless Brahmin couple who served the shrine nursed ",
+   "C05": "The chief priestess is a woman, known as the Mannarasala Amma or Valia Amma: the",
+   "C06": "The principal festival is the Ayilyam (Aayilyam) of the Malayalam month of Thula",
+   "C07": "The temple's site also lists Ayilyam observances in the months of Kanni and Kumb",
+   "C08": "Noorum Palum is a principal offering to the serpent deities here and forms part ",
+   "C09": "Kerala Tourism names Uruli Kamazhthal as another major ritual at the temple and ",
+   "C10": "The temple's own account says the Thulam Ayilyam gained its prominence after a v"
+  },
+  "mridanga-saileswari-temple-muzhakkunnu": {
+   "C01": "The temple is at Muzhakkunnu in Kannur district.",
+   "C02": "The presiding deity is the goddess Durga, who is believed to be present here in ",
+   "C03": "Kerala Tourism describes the temple as the family shrine of the royal house of K",
+   "C04": "According to Kerala Tourism, Kottayathu Thampuran composed his Kathakali plays B",
+   "C05": "According to popular lore, a mridangam (drum) fell from the heavens at this spot"
+  },
+  "oachira-parabrahma-temple-oachira": {
+   "C01": "The temple is at Oachira in Kollam district. Kerala Tourism places it about 11 k",
+   "C02": "The temple is dedicated to Parabrahmam, also called Omkaram, which Kerala Touris",
+   "C03": "Unlike most temples, Oachira has no covered temple structure; devotees worship u",
+   "C04": "According to a belief recorded by Kerala Tourism, the name Oachira comes from 'U",
+   "C05": "Kerala Tourism lists an annual Oachira Vrischikam Festival, which the page says ",
+   "C06": "Oachirakkali, a mock fight, is held in June; the district website gives the days",
+   "C07": "According to the account given on the district website, Oachirakkali commemorate",
+   "C08": "Irupathattam Onam is celebrated 28 days after Onam. Huge bull effigies of cloth "
+  },
+  "panachikkadu-saraswathi-temple-dakshina-mookambika-kottayam": {
+   "C01": "The temple is in Panachikkadu (Panachikkad) village in Kottayam district.",
+   "C02": "The temple is dedicated to Saraswati, the goddess of learning and the arts, and ",
+   "C03": "The Saraswati shrine has no conventional sanctum. Kerala Tourism describes the o",
+   "C04": "A Vishnu temple stands at the entrance to the precincts, and a cave-like structu",
+   "C05": "According to legend, Parasurama consecrated the temple after ploughing the rocky",
+   "C06": "Another traditional account, which Kerala Tourism attributes to Kottarathil Sank",
+   "C07": "Kerala Tourism says the rituals have since been performed by three Brahmin famil",
+   "C08": "The annual Saraswathi Pooja falls in October/November, and the temple holds Vidy"
+  },
+  "parassinikadavu-muthappan-madappura-kannur": {
+   "C01": "The shrine stands on the bank of the Valapattanam river at Parassinikadavu in Ka",
+   "C02": "The presiding deity is Sri Muthappan, a folk deity. Both tourism sources describ",
+   "C03": "Theyyam is performed here every day and is the main form of worship, which does ",
+   "C04": "Incredible India describes two forms of the daily rite: Vellattam, a simpler off",
+   "C05": "According to Kerala Tourism, the Theyyam is performed by members of the Vannan c",
+   "C06": "Tea and boiled pulses (called black beans by one source and black gram by the ot",
+   "C07": "Kerala Tourism records that fish and toddy are offered to the deity and then sha",
+   "C08": "Dogs are regarded as sacred at the shrine, because Muthappan is believed to be a",
+   "C09": "The shrine admits people of every caste and religion.",
+   "C10": "Puthari Thiruvappana, the annual harvest festival at which newly harvested rice ",
+   "C11": "Sources describe the building differently. Kerala Tourism calls it a three-stori",
+   "C12": "According to the folklore retold by Kerala Tourism, Muthappan as a boy had a lik"
+  },
+  "pisharikavu-temple-kollam-koyilandy": {
+   "C01": "Pisharikavu is in the village of Kollam, near Koyilandy, in Kozhikode district.",
+   "C02": "The temple is dedicated to the Goddess Bhadrakali (Bhagavathy). It has two sreek",
+   "C03": "The Ravari community is described as ancestrally connected with the temple and i",
+   "C04": "According to tradition, the Goddess in her form as Porkali appeared in a dream t",
+   "C05": "The annual festival in the Malayalam month of Meenam lasts eight days. On the se",
+   "C06": "Navarathri is celebrated for nine days, and in the month of Makaram the temple o",
+   "C07": "The temple has traditional wood carvings and old murals, and is surrounded by sa"
+  },
+  "rajarajeswara-temple-taliparamba": {
+   "C01": "The temple is in Taliparamba in Kannur district.",
+   "C02": "The temple is dedicated to Shiva. Kerala Tourism's festival directory lists Sada",
+   "C03": "Kerala Tourism describes a two-tiered, rectangular sanctum roofed with copper sh",
+   "C04": "Kerala Tourism records the custom that women devotees enter only late in the eve",
+   "C05": "Shivarathri Mahotsavam is observed over two days in Kumbham (February to March).",
+   "C06": "Kerala Tourism's festival directory notes that the temple has no kodimaram (flag",
+   "C07": "According to tradition, the deity was consecrated by the sage Agastya. The Keral",
+   "C08": "Onmanorama reports that Taliparamba was historically known as Perunchellur and L",
+   "C09": "Onmanorama reports that after the decline of the Kolathiri dynasty there were di",
+   "C10": "An October 2026 Onmanorama report presents TTK Devaswom as the body responsible ",
+   "C11": "Onmanorama reported in October 2026 that a laterite foundation, believed by the ",
+   "C12": "An unattributed web text says the temple was attacked by Tipu Sultan's army, whi"
+  },
+  "sabarimala-ayyappa-temple-sabarimala": {
+   "C01": "Sabarimala lies in dense forest in the Western Ghats, in Pathanamthitta district",
+   "C02": "Kerala Tourism places the temple inside the Periyar Tiger Reserve, on a hilltop ",
+   "C03": "The temple is dedicated to Ayyappa.",
+   "C04": "According to tradition, Ayyappa is the son of Shiva and Mohini, the female form ",
+   "C05": "Kerala Tourism describes a sanctum with a gold-plated roof topped by four golden",
+   "C06": "The district website names Vishu Vilakku in April, Mandalapooja in November-Dece",
+   "C07": "Three days before Makaravilakku, the sacred ornaments of Ayyappa are carried in ",
+   "C08": "The district website gives the distance as 72 km from Pathanamthitta town and de"
+  },
+  "sarkara-devi-temple-chirayinkeezhu": {
+   "C01": "The temple is in Chirayinkeezhu taluk of Thiruvananthapuram district, about 1 km",
+   "C02": "The presiding deity is the goddess Bhadrakali.",
+   "C03": "Kerala Tourism says the temple grew in popularity after Anizham Thirunal Marthan",
+   "C04": "The sanctum is a two-storeyed rectangular structure, and its upper storey carrie",
+   "C05": "The Kaliyoottu festival is held in February to March. Produce of the first harve",
+   "C06": "The Meenabharani festival is celebrated for ten days in March to April."
+  },
+  "sree-kurumba-bhagavathy-temple-kodungallur": {
+   "C01": "The temple stands at the centre of Kodungalloor town in Thrissur district, about",
+   "C02": "The presiding deity is the goddess Bhadrakali (Kali), worshipped here as Sree Ku",
+   "C03": "The Devaswom Board's diary notes a Shiva shrine in the temple and a separate shr",
+   "C04": "According to local belief recorded on the temple's site, this was once a Shiva s",
+   "C05": "Traditions about the temple's founding differ: Kerala Tourism reports a legend t",
+   "C06": "The Bharani festival runs from the Bharani asterism in the month of Kumbham to s",
+   "C07": "The temple's site says its priests are Namboodiris and Adikas, who have the righ",
+   "C08": "The Thalappoli festival lasts four days, starting on the evening of Makara Sankr",
+   "C09": "The temple appears in the Cochin Devaswom Board's list of temples under its mana"
+  },
+  "sree-padmanabhaswamy-temple-thiruvananthapuram": {
+   "C01": "The temple stands inside the East Fort area in the heart of Thiruvananthapuram, ",
+   "C02": "The presiding deity is Vishnu as Padmanabha, shown reclining on the serpent Anan",
+   "C03": "The main image is about 18 feet long and is described as made with 12,008 salagr",
+   "C04": "Kerala Tourism states that the temple's history goes back to the 8th century.",
+   "C05": "Onmanorama reports that there is no clear historical record of when or by whom t",
+   "C06": "The temple's palm-leaf archive, known as the Mathilakam records, reaches back to",
+   "C07": "The temple was rebuilt in its present form under Marthanda Varma, ruler of Trava",
+   "C08": "Onmanorama dates this rebuilding to 1729, with the main renovation complete by 1",
+   "C09": "In 1750 Marthanda Varma dedicated the kingdom of Travancore to the deity, an act",
+   "C10": "Kerala Tourism describes the architecture as a blend of Kerala and Dravidian sty",
+   "C11": "The Ottakkal Mandapam in front of the sanctum is made from a single block of gra",
+   "C12": "Two ten-day festivals are held each year: the Alpashi festival in the Malayalam ",
+   "C13": "The Murajapam, a recitation of the Vedas, is held once every six years. Kerala T",
+   "C14": "The temple is run through a trust of the former royal family of Travancore, whos",
+   "C15": "Onmanorama reported that the Supreme Court set aside a Kerala High Court ruling ",
+   "C16": "Onmanorama records that the Temple Entry Proclamation of 12 November 1936 opened",
+   "C17": "Entry is restricted to Hindus and a dress code applies: men wear a mundu or dhot",
+   "C18": "The temple is counted among the 108 Divya Desams, the Vishnu shrines praised in "
+  },
+  "tali-shiva-temple-kozhikode": {
+   "C01": "The Tali temple stands in the heart of Kozhikode city.",
+   "C02": "The temple is dedicated primarily to Shiva, whose sanctum holds a lingam and an ",
+   "C03": "According to tradition the temple goes back to the Dwapara Yuga and was establis",
+   "C04": "Kerala Tourism states that the present structure was built in the 14th century, ",
+   "C05": "The temple is in the Kerala style, with a two-storeyed sanctum described as char",
+   "C06": "Revathi Pattathanam, an annual seven-day assembly of scholars held at the temple",
+   "C07": "The temple holds an eight-day festival in April, which begins with the hoisting ",
+   "C08": "Visitors are expected to follow the traditional dress code; men wear a mundu (ve"
+  },
+  "thirumandhamkunnu-bhagavathy-temple-angadipuram": {
+   "C01": "The temple stands on a hillock at Angadipuram village in Malappuram district.",
+   "C02": "Kerala Tourism describes the temple as famous for the worship of the Goddess as ",
+   "C03": "Kerala Tourism reports that the temple's poojas are said to go back to the 16th ",
+   "C04": "The annual Pooram festival lasts eleven days. Kerala Tourism describes an openin",
+   "C05": "The temple is known for Mangalya Puja, an offering made by devotees who believe ",
+   "C06": "The temple is built in the traditional Kerala style of temple architecture."
+  },
+  "thirunakkara-mahadeva-temple-kottayam": {
+   "C01": "The temple stands in the heart of Kottayam city.",
+   "C02": "It is a temple of Shiva.",
+   "C03": "Both the district website and Kerala Tourism put the temple's age at about 500 y",
+   "C04": "According to a common belief reported on the district website, the Shiva idol wa",
+   "C05": "The district website counts Thirunakkara among the 108 revered Shiva temples (Sh",
+   "C06": "Built in the traditional Kerala style, the temple has a koothambalam (temple the",
+   "C07": "The temple has mural paintings of Hindu deities. Kerala Tourism says they show s",
+   "C08": "The Festival Inventory of Kerala, hosted by Kerala Tourism, lists a festival cal"
+  },
+  "thirunavaya-navamukunda-temple": {
+   "C01": "The temple stands on the bank of the Bharathapuzha river at Thirunavaya in Malap",
+   "C02": "The temple is dedicated to Vishnu, who is worshipped here as Navamukunda (Mukund",
+   "C03": "Kerala Tourism states that the present structure was renovated by the Vettath Ra",
+   "C04": "According to tradition the temple is of very great antiquity: tourism publicatio",
+   "C05": "According to tradition, the nine sons of a king of Ayodhya, known as the Navayog",
+   "C06": "Thirunavaya was the venue of Mamankam, a medieval assembly and festival held onc",
+   "C07": "On Karkidaka Vavu, the new-moon day of the Malayalam month of Karkidakam (July-A",
+   "C08": "Kerala Tourism's festival record lists ghee lamps (ney vilakku), lotus garlands ",
+   "C09": "Kerala Tourism notes that the temple has sculptures, including depictions of the"
+  },
+  "thirunelli-temple-wayanad": {
+   "C01": "The temple lies among forests in the Brahmagiri hills of the Western Ghats, in T",
+   "C02": "The presiding deity is Vishnu, represented in four-armed (Chaturbhuja) form hold",
+   "C03": "According to legend, Brahma built the temple and installed the image of Vishnu b",
+   "C04": "Kerala Tourism says the temple is believed to be over a thousand years old; it c",
+   "C05": "The temple is built in the traditional Kerala style, with granite pillars, carvi",
+   "C06": "On Karkidaka Vavu, the new-moon day of the Malayalam month of Karkidakam (July-A",
+   "C07": "The rite begins with prayer at the temple; participants then go in batches to th",
+   "C08": "According to tradition, Rama and Lakshmana performed the funeral rites of their "
+  },
+  "thiruvairanikulam-mahadeva-temple": {
+   "C01": "The temple, in Ernakulam district, is dedicated to Shiva and the goddess Parvath",
+   "C02": "The sanctum of the goddess is opened for only twelve days a year. Kerala Tourism",
+   "C03": "Kerala Tourism notes wood carvings of a vyali (a dragon-like figure) on the sanc"
+  },
+  "thodeekulam-shiva-temple-kannavam": {
+   "C01": "The temple is about 2 km from Kannavam, near Thalassery, in Kannur district.",
+   "C02": "The presiding deity is Shiva.",
+   "C03": "The temple is known for its mural paintings: Kerala Tourism counts about 150 pai",
+   "C04": "Kerala Tourism reports a belief that the temple was built some 2,000 years ago; "
+  },
+  "thrikkakara-vamanamoorthy-temple-thrikkakara": {
+   "C01": "The temple stands at Thrikkakara in Kochi, on the Edappally-Pukkattupady road, i",
+   "C02": "The presiding deity is Vamana, the fifth incarnation of Vishnu, in an east-facin",
+   "C03": "Kerala Tourism states that the temple has inscriptions dating from the 10th to t",
+   "C04": "According to tradition, the place was originally called Thrikalkkara, a name tie",
+   "C05": "Kerala Tourism's account of Onam relates that a Chera Perumal ruler held an annu",
+   "C06": "Kerala Tourism records that Sreemoolam Thirunal had the temple refurbished in 19",
+   "C07": "The temple's Onam festival, the Thiruvonamahotsavam, is marked by special rites ",
+   "C08": "Kerala Tourism notes engravings on the walls of the sanctum, which it associates"
+  },
+  "thrikkakkudi-rock-cut-cave-temple-kaviyoor": {
+   "C01": "The cave temple is at Kaviyoor near Thiruvalla in Pathanamthitta district. Keral",
+   "C02": "The shrine is dedicated to Shiva, worshipped in the form of a Shivalinga.",
+   "C03": "The cave temple is dated to the 8th century CE; Onmanorama attributes this datin",
+   "C04": "Its architecture is described as being in the Pallava style, which Kerala Touris",
+   "C05": "Near the main deity are carved figures of Ganapathy, a sage (Maharshi) and dwara",
+   "C06": "Onmanorama describes the Sivalinga as about three feet high, carved out of the r",
+   "C07": "Onmanorama reports that the temple is preserved as a monument by the Archaeologi"
+  },
+  "vadakkanthara-bhagavathy-temple-palakkad": {
+   "C01": "The Vadakkanthara shrine is in Palakkad town, near Chunnambuthara on the way to ",
+   "C02": "The presiding deity is Vadakkanthara Bhagavathy.",
+   "C03": "According to tradition, the goddess here is a reincarnation of Kannagi, the hero",
+   "C04": "Fireworks are set off in the temple compound at exactly 6 pm, a custom the distr",
+   "C05": "The Valiya Vela is celebrated once every three years, together with 15 other tem",
+   "C06": "The district website gives the temple's hours as 5:00 to 11:30 am and 4:30 to 7:"
+  },
+  "vadakkumnathan-temple-thrissur": {
+   "C01": "The temple stands in the heart of Thrissur town, inside a walled enclosure of ab",
+   "C02": "Kerala Tourism files the temple among the Shiva temples of Kerala; its page does",
+   "C03": "Kerala Tourism describes it as one of the oldest temples in Kerala, without givi",
+   "C04": "The temple is built of wood and stone and is noted for its murals and intricatel",
+   "C05": "Kerala Tourism records that the temple received the Award of Excellence in the U",
+   "C06": "Kerala Tourism names Thrissur Pooram, which it calls the 'festival of festivals'",
+   "C07": "The Cochin Devaswom Board lists the temple among its major temples and links the"
+  },
+  "vaikom-mahadeva-temple-kottayam": {
+   "C01": "The temple is at Vaikom in Kottayam district, on the banks of Vembanad Lake.",
+   "C02": "The temple is dedicated to Shiva (Mahadeva), who is worshipped here in the form ",
+   "C03": "According to traditional belief, the Shiva Linga here dates from the Treta Yuga,",
+   "C04": "According to the legend told by Kerala Tourism, the sage Vyaghrapada prayed to S",
+   "C05": "Kerala Tourism describes Vaikom as one of the oldest temples in Kerala, revered ",
+   "C06": "The sreekovil (sanctum) looks circular from outside, but Kerala Tourism describe",
+   "C07": "Vaikathashtami is held every year in the Malayalam month of Vrischikam (November",
+   "C08": "During the festival lamps are lit across the temple grounds for the Ashtami Vila"
+  },
+  "valliyoorkavu-bhagavathy-temple-mananthavady": {
+   "C01": "The temple is at Valliyoorkavu on the Mananthavady bypass road, within Mananthav",
+   "C02": "The presiding deity is the Goddess Durga, who is held to be present in three for",
+   "C03": "Kerala Tourism's festival record dates the origin of the temple to the 14th cent",
+   "C04": "According to tradition, an oracle of the Kodungallur temple lost the Goddess's s",
+   "C05": "The annual Aarattu Mahotsavam lasts fourteen days in March-April. The temple's s",
+   "C06": "The temple is a prominent place of worship for the tribal communities of Wayanad",
+   "C07": "Rituals and events during the festival include Kalamezhuthum Pattum, Eedum Kooru"
+  },
+  "vilwadrinatha-temple-thiruvilwamala": {
+   "C01": "The temple stands on a hill at Thiruvilwamala in Thrissur district; the Devaswom",
+   "C02": "The presiding deities are Rama and Lakshmana, housed in two separate shrines.",
+   "C03": "Kerala Tourism describes two double-storeyed, square sanctums and two anakkottil",
+   "C04": "The temple's own account says the image at the eastern nada was one worshipped b",
+   "C05": "Devotees crawl through the Punarjani cave near the temple in a rite called Punar",
+   "C06": "According to the temple's own account, the cave was made by Viswakarma at Parasu",
+   "C07": "The temple's site places the Punarjani cave in the hill called Boothathan Mala, ",
+   "C08": "The Cochin Devaswom Board's diary places the Punarjani cave about 3 km east of t",
+   "C09": "The Devaswom Board's diary calls Ekadasi the temple's most important annual fest",
+   "C10": "The temple is listed among the temples under the management of the Cochin Devasw"
+  }
+ },
+ "round": "media-2026-11"
+}

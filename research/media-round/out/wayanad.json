@@ -1,0 +1,457 @@
+{
+ "round": "media-2026-11",
+ "district": "Wayanad",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "WYD-S1",
+   "source_code": null,
+   "title": "Thirunelli Mahavishnu Temple ('Temples of Kerala' section)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://keralatourism.org/temples/wayanad/thirunelli",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; no author, date or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thirunelli Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The page embeds a YouTube video (id 9zfEXEr53Nw)."
+  },
+  {
+   "ref": "WYD-S2",
+   "source_code": null,
+   "title": "Valliyoorkkavu Bhagavathy Temple ('Temples of Kerala' section)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://keralatourism.org/temples/wayanad/valliyoorkkavu",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; no author, date or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Valliyoorkavu Bhagavathy Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The page embeds a YouTube video (id 4_SP-Wu9Pwc)."
+  },
+  {
+   "ref": "WYD-S3",
+   "source_code": null,
+   "title": "Column | A look at Kerala's almost forgotten Jain heritage",
+   "publisher": "Onmanorama (Keralaspora column); author Ajay Kamalakaran; 26 July 2021",
+   "url": "https://www.onmanorama.com/lifestyle/keralaspora/2021/07/26/kerala-jain-heritage-temples-palakkad-wayanad.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "low",
+   "reliability_reason": "A signed opinion column, not a report; no references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Bathery Jain Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. Also used as PKD-S3 in palakkad.json."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "thirunelli-temple-wayanad",
+   "searched": [
+    "Kerala Tourism temple page",
+    "Kerala Tourism video",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "location",
+     "statement": "Kerala Tourism gives the temple's coordinates as latitude 11.911714, longitude 75.995842.",
+     "statement_ml": "കേരള ടൂറിസം ക്ഷേത്രത്തിന്റെ സ്ഥാനം അക്ഷാംശം 11.911714, രേഖാംശം 75.995842 എന്നു നൽകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Coordinates",
+     "evidence": [
+      {
+       "source": "WYD-S1",
+       "locator": "Location box",
+       "summary": "Lattitude 11.911714, Longitude 75.995842.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Kerala Tourism says a stone aqueduct carries mountain water to the temple, and that a Shiva cave temple called Gunnika is nearby.",
+     "statement_ml": "മലവെള്ളം ക്ഷേത്രത്തിലെത്തിക്കുന്ന ഒരു കൽച്ചാലുണ്ടെന്നും സമീപത്ത് ഗുണ്ണിക എന്ന ശിവ ഗുഹാക്ഷേത്രമുണ്ടെന്നും കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Inscriptions, copper plates or scholarly dating; the stone aqueduct, Panchatheertham and Gundika cave shrine mentioned in lead sources (aqueduct and cave shrine only)",
+     "evidence": [
+      {
+       "source": "WYD-S1",
+       "locator": "Body",
+       "summary": "A stone aqueduct carries mountain water; a Shiva cave temple, Gunnika, is nearby.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "founding",
+     "statement": "According to popular belief reported by Kerala Tourism, the Chera king Kulasekharan built the temple.",
+     "statement_ml": "ചേരരാജാവായ കുലശേഖരനാണ് ക്ഷേത്രം നിർമ്മിച്ചതെന്നാണ് കേരള ടൂറിസം രേഖപ്പെടുത്തുന്ന ജനവിശ്വാസം.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "WYD-S1",
+       "locator": "Body",
+       "summary": "Kulasekharan, a Chera king, is 'popularly considered to be the builder'.",
+       "supports": true,
+       "quote": "popularly considered to be the builder",
+       "quote_lang": "en"
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C07",
+     "source": "WYD-S1",
+     "locator": "Body",
+     "summary": "Ancestral rites on the banks of the Papanasini.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C01",
+     "source": "WYD-S1",
+     "locator": "Body",
+     "summary": "Near the Brahmagiri hills; also called 'Sahyamala Kshetram' and 'Kashi of the South'.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=9zfEXEr53Nw",
+     "provider": "youtube",
+     "provider_ref": "9zfEXEr53Nw",
+     "title": "Thirunelli Mahavishnu Temple | Wayanad | Kerala Temples",
+     "title_language": null,
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own short film on the temple, embedded on its temple page.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Wayanad_-_Thirunelli_Temple_Relief.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Wayanad - Thirunelli Temple Relief.jpg",
+     "title": "File:Wayanad - Thirunelli Temple Relief.jpg",
+     "title_language": "en",
+     "creator_name": "Ingo Mehling",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2023-01-22",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "architecture"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of a carved relief at the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body",
+    "Annual utsavam",
+    "Scholarly dating",
+    "Panchatheertham"
+   ],
+   "notes": "Kerala Tourism's video-gallery page 643 has only a title and was not recorded as a resource."
+  },
+  {
+   "slug": "valliyoorkavu-bhagavathy-temple-mananthavady",
+   "searched": [
+    "Kerala Tourism temple page",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "location",
+     "statement": "Kerala Tourism gives the temple's coordinates as latitude 11.804459, longitude 76.030037.",
+     "statement_ml": "കേരള ടൂറിസം ക്ഷേത്രത്തിന്റെ സ്ഥാനം അക്ഷാംശം 11.804459, രേഖാംശം 76.030037 എന്നു നൽകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Coordinates",
+     "evidence": [
+      {
+       "source": "WYD-S2",
+       "locator": "Location box",
+       "summary": "Lattitude 11.804459, Longitude 76.030037.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "Kerala Tourism's temple page puts the ten-day festival in January-February, with kalamezhuthu, Eedum Koorum and Sopana Nritham.",
+     "statement_ml": "പത്തു ദിവസത്തെ ഉത്സവം ജനുവരി-ഫെബ്രുവരിയിലാണെന്ന് കേരള ടൂറിസത്തിന്റെ ക്ഷേത്രപേജ് പറയുന്നു.",
+     "status": "disputed",
+     "conflict_note": "Conflicts with the record's C05 (Kerala Tourism's festival record: fourteen days in March-April). Both are Kerala Tourism pages; the Devaswom's own notice is needed.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "WYD-S2",
+       "locator": "Festival",
+       "summary": "A ten-day festival 'in January/February', with kalamezhuthu, Eedum koorum and Sopana nritham.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C02",
+     "source": "WYD-S2",
+     "locator": "Body",
+     "summary": "Worshipped as Vana Durga, Bhadrakali and Jala Durga.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C01",
+     "source": "WYD-S2",
+     "locator": "Body",
+     "summary": "About 3 km from Mananthavady.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=4_SP-Wu9Pwc",
+     "provider": "youtube",
+     "provider_ref": "4_SP-Wu9Pwc",
+     "title": "Valliyoorkkavu Bhagavathy Temple | Wayanad | Kerala Temples",
+     "title_language": null,
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own short film on the temple, embedded on its temple page.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Valliyoorkavu_Temple_-_mananthavadi_-_Wayanad.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Valliyoorkavu Temple - mananthavadi - Wayanad.jpg",
+     "title": "File:Valliyoorkavu Temple - mananthavadi - Wayanad.jpg",
+     "title_language": "en",
+     "creator_name": "Mullookkaaran",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2013-01-25",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Malayalam month and star of the festival (now also a conflict over its length and season)",
+    "Managing body",
+    "Basis for the 14th-century date"
+   ],
+   "notes": "Tribal communities' roles in the festival are described in the record; any video of tribal participants should be reviewed for consent and framing."
+  },
+  {
+   "slug": "bathery-jain-temple-sulthan-bathery",
+   "searched": [
+    "newspaper column",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "history",
+     "statement": "An Onmanorama column says the temple was built in the Vijayanagara style in the 13th century, was occupied by Tipu Sultan's army in the 18th century, and is now a protected heritage monument in the care of the Archaeological Survey of India.",
+     "statement_ml": "പതിമൂന്നാം നൂറ്റാണ്ടിൽ വിജയനഗര ശൈലിയിൽ നിർമ്മിച്ച ക്ഷേത്രം പതിനെട്ടാം നൂറ്റാണ്ടിൽ ടിപ്പു സുൽത്താന്റെ സൈന്യം കൈവശപ്പെടുത്തിയെന്നും ഇപ്പോൾ ആർക്കിയോളജിക്കൽ സർവേ ഓഫ് ഇന്ത്യയുടെ സംരക്ഷണയിലുള്ള പൈതൃക സ്മാരകമാണെന്നും ഒരു ഓൺമനോരമ കോളം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "An opinion column; it agrees with Kerala Tourism (C05) but is not the ASI's own list, which is still needed.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "WYD-S3",
+       "locator": "Body",
+       "summary": "'Built in the Vijayanagara style in the 13th century'; occupied by Tipu Sultan's army; 'now a protected heritage monument that is under the care of the Archaeological Survey of India (ASI)'.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C05",
+     "source": "WYD-S3",
+     "locator": "Body",
+     "summary": "Under the care of the ASI as a protected heritage monument.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C02",
+     "source": "WYD-S3",
+     "locator": "Body",
+     "summary": "13th century.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Sultan_Bathery_-_Jain_Temple_Front.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Sultan Bathery - Jain Temple Front.jpg",
+     "title": "File:Sultan Bathery - Jain Temple Front.jpg",
+     "title_language": "en",
+     "creator_name": "Ingo Mehling",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2023-01-20",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple front.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Sultan_Bathery_-_Jain_Temple_-_Mandapa_-_1.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Sultan Bathery - Jain Temple - Mandapa - 1.jpg",
+     "title": "File:Sultan Bathery - Jain Temple - Mandapa - 1.jpg",
+     "title_language": "en",
+     "creator_name": "Ingo Mehling",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2023-01-20",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "architecture"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the pillared mandapa.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "The Tirthankara",
+    "ASI's own listing",
+    "Malayalam-script name",
+    "Coordinates"
+   ],
+   "notes": null
+  }
+ ],
+ "excluded": [],
+ "fetch_failures": [],
+ "worker_notes": "Three records researched. No video was watched."
+}

@@ -1,0 +1,828 @@
+{
+ "round": "media-2026-11",
+ "district": "Kottayam",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "KTM-S1",
+   "source_code": null,
+   "title": "Ezhara Ponnana, Kottayam (Kerala Tourism newsletter, issue 354, February 2023)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/kerala-article/2023/ezhara-ponnana-ettumanoor-temple/1271",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism newsletter article.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Ettumanoor Mahadeva Temple",
+   "usage_restrictions": "All rights reserved © Kerala Tourism",
+   "notes": "Same publisher as KS-SRC-0189 and KS-SRC-0199. Links a YouTube video 2VbOZ7S2kZ0, not checked this round."
+  },
+  {
+   "ref": "KTM-S2",
+   "source_code": null,
+   "title": "Centuries-old murals at Ettumanoor Mahadeva Temple restored to their old glory",
+   "publisher": "Onmanorama (Our Correspondent); 10 February 2026",
+   "url": "https://www.onmanorama.com/news/kerala/2026/02/10/ettumanoor-mahadeva-temple-murals-restored.amp.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "A news report in an established newspaper, independent of Kerala Tourism.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Ettumanoor Mahadeva Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KTM-S3",
+   "source_code": null,
+   "title": "Vaikom Municipality: History",
+   "publisher": "Vaikom Municipality (site maintained by Information Kerala Mission)",
+   "url": "https://vaikommunicipality.lsgkerala.gov.in/index.php/en/history",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "A local-government history page; accountable, though brief and unsourced.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Vaikom Mahadeva Temple and the Vaikom Satyagraha",
+   "usage_restrictions": "not stated",
+   "notes": "Page shows 'Last reviewed and updated on 01-Oct-2026'. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KTM-S4",
+   "source_code": null,
+   "title": "Thirunakkara Arattu at Thirunakkara Mahadeva Temple, Kottayam, Kerala",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/event/thirunakkara-arattu/17",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism festival page; it marks its dates as approximate.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thirunakkara Mahadeva Temple",
+   "usage_restrictions": "not stated",
+   "notes": "Related to, but not the same page as, KS-SRC-0179. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KTM-S5",
+   "source_code": null,
+   "title": "Thirunakkara Festival, Pakal Pooram, Kottayam, Kerala (video page)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/video-gallery/thirunakkara-festival/181",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism page; only its written description is used.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thirunakkara Mahadeva Temple",
+   "usage_restrictions": "not stated",
+   "notes": null
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "ettumanoor-mahadeva-temple-kottayam",
+   "searched": [
+    "murals and their conservation",
+    "festival days",
+    "Kerala Tourism newsletter",
+    "YouTube, Malayalam",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "heritage_status",
+     "statement": "After a conservation effort of about a year, the gopuram murals were restored and rededicated in February 2026. The work was led by Kadammanitta Sreekuttan of the Vasthuvidya Gurukulam and supervised by Dr Velayudhan Nair, former director of the National Research Laboratory for Conservation of Cultural Property. The report says the murals are believed to date from the 16th century.",
+     "statement_ml": "ഏകദേശം ഒരു വർഷം നീണ്ട സംരക്ഷണ പ്രവർത്തനത്തിനു ശേഷം 2026 ഫെബ്രുവരിയിൽ ഗോപുരത്തിലെ ചുമർചിത്രങ്ങൾ പുനരുദ്ധരിച്ചു. വാസ്തുവിദ്യാ ഗുരുകുലത്തിലെ കടമ്മനിട്ട ശ്രീകുട്ടന്റെ നേതൃത്വത്തിലായിരുന്നു പണി; ദേശീയ സാംസ്കാരിക സ്വത്ത് സംരക്ഷണ ഗവേഷണശാലയുടെ മുൻ ഡയറക്ടർ ഡോ. വേലായുധൻ നായർ മേൽനോട്ടം വഹിച്ചു. ചിത്രങ്ങൾ 16-ാം നൂറ്റാണ്ടിലേതാണെന്നു കരുതപ്പെടുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Protected-monument status of the murals",
+     "evidence": [
+      {
+       "source": "KTM-S2",
+       "locator": "Body",
+       "summary": "Describes the year-long restoration, the conservators named, the paintings restored (Ananthasayanam, Aghoramurthi, Pradosha Nritham and others) and the belief that they date from the 16th century.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The ten-day festival ends with the Arattu on the tenth day, on the Thiruvathira star.",
+     "statement_ml": "പത്തു ദിവസത്തെ ഉത്സവം പത്താം ദിവസം തിരുവാതിര നാളിലെ ആറാട്ടോടെ സമാപിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KTM-S1",
+       "locator": "Body",
+       "summary": "The Arattu is on the tenth day, on the Thiruvathira asterism; the Ezhara Ponnana procession is at night on the eighth day.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C05",
+     "source": "KTM-S2",
+     "locator": "Body",
+     "summary": "The murals are on the gopuram walls; restored paintings include Ananthasayanam and Pradosha Nritham.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C08",
+     "source": "KTM-S2",
+     "locator": "Festival dates",
+     "summary": "For 2026: flag hoisting 18 February, Ezharaponnana darshan on the night of 25 February, Pallivetta 26 February, Arattu 27 February.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=fO96NdUwbHA",
+     "provider": "youtube",
+     "provider_ref": "fO96NdUwbHA",
+     "title": "Ezhara Ponnana at Ettumanoor Mahadeva Temple",
+     "title_language": "en",
+     "creator_name": "Manorama Online",
+     "creator_url": "https://www.youtube.com/@manoramaonline",
+     "publisher_name": "Malayala Manorama",
+     "publisher_type": "news_media",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "news",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A newspaper group's video of the Ezhara Ponnana display.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=mRDn1t_zgfw",
+     "provider": "youtube",
+     "provider_ref": "mRDn1t_zgfw",
+     "title": "ഏറ്റുമാനൂർ മഹാദേവ ക്ഷേത്രം ചരിത്രവും ഐതിഹ്യവും | ETTUMANOOR MAHADEVA TEMPLE | FOLKLORE",
+     "title_language": "ml",
+     "creator_name": "Dipu Viswanathan Vaikom",
+     "creator_url": "https://www.youtube.com/@Dipuviswanathan",
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "unclassified",
+     "topics": [
+      "history",
+      "legend"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A Malayalam talk on the temple's history and legends; only its title and channel could be read.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "article",
+     "url": "https://www.onmanorama.com/news/kerala/2026/02/10/ettumanoor-mahadeva-temple-murals-restored.amp.html",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Centuries-old murals at Ettumanoor Mahadeva Temple restored to their old glory",
+     "title_language": "en",
+     "creator_name": "Onmanorama",
+     "creator_url": null,
+     "publisher_name": "Malayala Manorama",
+     "publisher_type": "news_media",
+     "published_on": "2026-02-10",
+     "published_precision": "day",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "conservation",
+      "architecture"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A report on the 2026 restoration of the gopuram murals, naming the conservators.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "official",
+     "url": "https://www.keralatourism.org/kerala-article/2023/ezhara-ponnana-ettumanoor-temple/1271",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Ezhara Ponnana, Kottayam",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": null,
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": "2023-02",
+     "published_precision": "month",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "festival",
+      "legend"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "An official newsletter article on the Ezhara Ponnana festival.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "All rights reserved © Kerala Tourism",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Ettumanoor_Mahadeva_Temple.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Ettumanoor Mahadeva Temple.jpg",
+     "title": "File:Ettumanoor Mahadeva Temple.jpg",
+     "title_language": "en",
+     "creator_name": "Hari vaikom(harish)",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2021-12-26",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body stated explicitly (the mural report names the Travancore Devaswom Board president only as presiding at the event; a Commons photograph is titled 'Bhandaram of TDB', a lead only)",
+    "Date of the Ezhara Ponnana offering and who gave it, from a record",
+    "Any inscription behind the 1542 CE date",
+    "Origin legend of the temple",
+    "Temple's own website"
+   ],
+   "notes": "The Ezhara Ponnana are carried out in procession; footage showing the golden elephants is public at the festival. The 1992 film 'Ezhara Ponnana' and carnatic tutorials of that name were not considered."
+  },
+  {
+   "slug": "vaikom-mahadeva-temple-kottayam",
+   "searched": [
+    "Vaikom Satyagraha and the temple",
+    "Vaikathashtami",
+    "news videos for the Satyagraha centenary",
+    "Commons historical images"
+   ],
+   "new_claims": [
+    {
+     "type": "history",
+     "statement": "The Vaikom Satyagraha of 1924 to 1925 was a protest against caste restrictions on the use of the public roads around the temple. The municipality names T. K. Madhavan, K. Kelappan, George Joseph, Mahatma Gandhi and E. V. Ramasamy (Periyar) among those involved, and says its success influenced the later Temple Entry reforms in Travancore.",
+     "statement_ml": "1924-25-ലെ വൈക്കം സത്യാഗ്രഹം ക്ഷേത്രത്തിനു ചുറ്റുമുള്ള പൊതുവഴികളിലെ ജാതി നിയന്ത്രണങ്ങൾക്കെതിരായ സമരമായിരുന്നു. ടി. കെ. മാധവൻ, കെ. കേളപ്പൻ, ജോർജ് ജോസഫ്, മഹാത്മാഗാന്ധി, ഇ. വി. രാമസ്വാമി (പെരിയാർ) എന്നിവരെ നഗരസഭ പരാമർശിക്കുന്നു; ഇതിന്റെ വിജയം പിൽക്കാലത്തെ തിരുവിതാംകൂർ ക്ഷേത്രപ്രവേശന പരിഷ്കാരങ്ങളെ സ്വാധീനിച്ചുവെന്നും പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "Single local-government page. Newspaper and broadcaster videos (below) are resources, not evidence; a written second source (The Hindu or News On AIR) was found but could not be opened this round.",
+     "fills_gap": "The Vaikom Satyagraha and the temple's place in it (not mentioned on the pages opened)",
+     "evidence": [
+      {
+       "source": "KTM-S3",
+       "locator": "History",
+       "summary": "Names the 1924-1925 Satyagraha against caste-based restrictions on roads around the temple, the leaders listed, and its influence on later Temple Entry reforms.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=LZRDlkAwJGk",
+     "provider": "youtube",
+     "provider_ref": "LZRDlkAwJGk",
+     "title": "Hundred years on, remembering the Vaikom Satyagraha | The Hindu",
+     "title_language": "en",
+     "creator_name": "The Hindu",
+     "creator_url": "https://www.youtube.com/@TheHinduOfficial",
+     "publisher_name": "The Hindu",
+     "publisher_type": "news_media",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "news",
+     "topics": [
+      "history"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A national newspaper's video on the centenary of the Vaikom Satyagraha, the road-entry protest at the temple.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": "Concerns caste discrimination and temple access; an editor should check the framing, though the history itself is not in dispute.",
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=F1dol08HYqQ",
+     "provider": "youtube",
+     "provider_ref": "F1dol08HYqQ",
+     "title": "മഹാത്മാ ഗാന്ധിയുടെ വൈക്കം സന്ദർശനത്തിന് 100 വർഷം | vaikom satyagraha | mahatma gandhi",
+     "title_language": "ml",
+     "creator_name": "Kairali News",
+     "creator_url": "https://www.youtube.com/@kairalinews",
+     "publisher_name": "Malayalam Communications Ltd (as stated in the description)",
+     "publisher_type": "news_media",
+     "published_on": "2025-03-10",
+     "published_precision": "day",
+     "language_codes": [
+      "ml"
+     ],
+     "duration_seconds": null,
+     "nature": "news",
+     "topics": [
+      "history"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A Malayalam news report marking 100 years since Gandhi's visit to Vaikom during the Satyagraha.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=o2wZgH2shVM",
+     "provider": "youtube",
+     "provider_ref": "o2wZgH2shVM",
+     "title": "Vaikathashtami 2021 | വൈക്കത്തഷ്ടമി കാഴ്ചകള്‍ 2021",
+     "title_language": "en",
+     "creator_name": "Spot Tracker",
+     "creator_url": "https://www.youtube.com/@SpotTrackerr",
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2021-11-30",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "unclassified",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "An independent recording of the 2021 Vaikathashtami.",
+     "claims_to_check": [
+      "Vaikathashtami falls on Krishna Ashtami in Vrischikam",
+      "The festival runs 12 days"
+     ],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "archive",
+     "url": "https://commons.wikimedia.org/wiki/File:Stamp_of_Travancore_-_1937_-_Colnect_583693_-_1_-_Mahadeva_Temple_in_Vaikom.jpeg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Stamp of Travancore - 1937 - Colnect 583693 - 1 - Mahadeva Temple in Vaikom.jpeg",
+     "title": "File:Stamp of Travancore - 1937 - Colnect 583693 - 1 - Mahadeva Temple in Vaikom.jpeg",
+     "title_language": "en",
+     "creator_name": "Post of Travancore",
+     "creator_url": null,
+     "publisher_name": "Travancore postal service (as stated on Commons)",
+     "publisher_type": "government",
+     "published_on": "1937",
+     "published_precision": "year",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "history"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A 1937 Travancore postage stamp showing the temple; a period image of how the state presented it.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "Public domain",
+     "rights_note": "Licence as stated on the Commons file page: Public domain. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Vaikom_Temple.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Vaikom Temple.JPG",
+     "title": "File:Vaikom Temple.JPG",
+     "title_language": "en",
+     "creator_name": "Georgekutty",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2009-07-15",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A photograph of the temple released into the public domain.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "Public domain",
+     "rights_note": "Licence as stated on the Commons file page: Public domain. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Malayalam-script name",
+    "Managing body",
+    "Whether Vaikathashtami falls on the Ashtami of the dark fortnight (only a video description says Krishna Ashtami of Vrischikam)",
+    "An independent written second source for the Satyagraha (Onmanorama's 2018 'Vaikom temple: the myth and the history' and News On AIR's centenary page were found but not opened: fetch limit)",
+    "Dated history or inscriptions"
+   ],
+   "notes": "Indian Culture Portal's Vaikom Satyagraha page is a JavaScript application the fetch tool could not read."
+  },
+  {
+   "slug": "thirunakkara-mahadeva-temple-kottayam",
+   "searched": [
+    "Thirunakkara Arattu month and length",
+    "sub-shrines",
+    "Kerala Tourism video",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "festival",
+     "statement": "The Thirunakkara Arattu festival begins on the first day of the Malayalam month of Meenam (March to April) and lasts ten days, ending with the Arattu (ritual bath of the deity) at the temple tank.",
+     "statement_ml": "തിരുനക്കര ആറാട്ട് ഉത്സവം മീനമാസം ഒന്നാം തീയതി ആരംഭിച്ച് പത്തു ദിവസം നീണ്ടുനിൽക്കുന്നു; ക്ഷേത്രക്കുളത്തിലെ ആറാട്ടോടെ സമാപിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Month, star and length of the Thirunakkara Arattu and any other festival",
+     "evidence": [
+      {
+       "source": "KTM-S4",
+       "locator": "Body",
+       "summary": "Held from the first day of Meenam (March-April) for ten days, ending with the Arattu at the temple tank.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "Kathakali is performed through the night on the third and fourth days, and the ninth day is a daytime pooram (pakal pooram) with the Kudamattom, the exchange of decorated parasols between two lines of elephants.",
+     "statement_ml": "മൂന്നും നാലും ദിവസങ്ങളിൽ രാത്രി മുഴുവൻ കഥകളി; ഒൻപതാം ദിവസം പകൽപ്പൂരവും ആനകളുടെ രണ്ടു നിരകൾ തമ്മിലുള്ള കുടമാറ്റവും.",
+     "status": "multi_source",
+     "conflict_note": "Both pages are Kerala Tourism, so 'multi_source' here means two pages, not two publishers; an editor may prefer single_source.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KTM-S4",
+       "locator": "Body",
+       "summary": "Kathakali through the night on the third and fourth days; Mayilattom and Velakali are performed.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "KTM-S5",
+       "locator": "Video page description",
+       "summary": "The ninth day, pakal pooram, with Panchari and Pandi melam, fireworks and Kudamattom.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "Besides Shiva, the temple has shrines of Subrahmanya, Ganesha, a panchaloha image of the Goddess, and Ayyappa.",
+     "statement_ml": "ശിവനു പുറമേ സുബ്രഹ്മണ്യൻ, ഗണപതി, പഞ്ചലോഹത്തിലുള്ള ദേവീവിഗ്രഹം, അയ്യപ്പൻ എന്നിവരുടെ പ്രതിഷ്ഠകളുമുണ്ട്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KTM-S4",
+       "locator": "Body",
+       "summary": "Also enshrines Subramanya, Ganesa, a Panchaloha Goddess idol and Ayyappa.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to tradition, a Shiva linga was found on the hill, known as Nakkara Kunnu, and the Thekkumkoor kings built the temple to house it.",
+     "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, നക്കരക്കുന്നിൽ കണ്ടെത്തിയ ശിവലിംഗം പ്രതിഷ്ഠിക്കാനായി തെക്കുംകൂർ രാജാക്കന്മാർ ക്ഷേത്രം പണിതു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KTM-S4",
+       "locator": "Origin",
+       "summary": "Thekkumkoor kings built the temple to house a Shiva Linga found on the site, on Thirunakkara Hill (Nakkara Kunnu).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C03",
+     "source": "KTM-S4",
+     "locator": "Origin",
+     "summary": "Attributes the temple to the Thekkumkoor kings.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C08",
+     "source": "KTM-S4",
+     "locator": "Body",
+     "summary": "Describes the Thirunakkara Arattu in detail.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-gallery/thirunakkara-festival/181",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Thirunakkara Festival, Pakal Pooram, Kottayam, Kerala",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's recording of the ninth-day pakal pooram, with the melam and Kudamattom.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Thirunakkara_Mahadeva_temple.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Thirunakkara Mahadeva temple.jpg",
+     "title": "File:Thirunakkara Mahadeva temple.jpg",
+     "title_language": "en",
+     "creator_name": "Vis M",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2023-09-21",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Malayalam-script name",
+    "Managing body",
+    "Rituals and offerings",
+    "Any record behind the 500-year age",
+    "Protected status of the murals or koothambalam"
+   ],
+   "notes": "Kerala Tourism's Kumarakom page on the temple was found but could not be opened (fetch limit)."
+  },
+  {
+   "slug": "panachikkadu-saraswathi-temple-dakshina-mookambika-kottayam",
+   "searched": [
+    "Commons photographs",
+    "general searches only"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Dakshina_Mookambika.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Dakshina Mookambika.JPG",
+     "title": "File:Dakshina Mookambika.JPG",
+     "title_language": "en",
+     "creator_name": "Vinay at Malayalam Wikipedia",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2008-08-17",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A photograph of the temple released into the public domain; its Commons caption gives the Malayalam name പനച്ചിക്കാട് ദക്ഷിണ മൂകാമ്പിക ക്ഷേത്രം (a lead, not a source).",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "Public domain",
+     "rights_note": "Licence as stated on the Commons file page: Public domain. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Panachikkad_Vishnu_shrine_-_west_side.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Panachikkad Vishnu shrine - west side.jpg",
+     "title": "File:Panachikkad Vishnu shrine - west side.jpg",
+     "title_language": "en",
+     "creator_name": "Vis M",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2024-02-20",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "architecture"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the Vishnu shrine at the entrance of the precincts.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Not researched in depth this round: the shared fetch limit was reached before any page for this temple was opened. All known gaps remain: Malayalam-script name, coordinates, managing body, standing of the Vishnu shrine, Navaratri dates, dated history, distance from Kottayam."
+   ],
+   "notes": "Only Commons was searched. Vidyarambham footage would show young children and should be flagged if recorded later."
+  }
+ ],
+ "excluded": [
+  {
+   "url": "https://www.youtube.com/watch?v=-1jtHKyo5ys",
+   "title": "ചരിത്ര പ്രസിദ്ധമായ വൈക്കം സത്യാഗ്രഹം വിജയം നേടിയതിൻ്റെ നൂറാം വാര്ഷികം ഇന്ന് | #Vaikom Satyagraha",
+   "slug": "vaikom-mahadeva-temple-kottayam",
+   "reason": "A short news item duplicating the two centenary videos kept; description is mostly hashtags."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Ettumanoor_Temple_Ucha_Pooja.JPG",
+   "title": "File:Ettumanoor Temple Ucha Pooja.JPG",
+   "slug": "ettumanoor-mahadeva-temple-kottayam",
+   "reason": "Titled as a photograph of the midday pooja; may show a restricted rite. Left for an editor."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ugCj95Vzv9k",
+   "title": "Ezhara Ponnana Malayalam Full Movie",
+   "slug": "ettumanoor-mahadeva-temple-kottayam",
+   "reason": "A feature film of the same name, not about the temple."
+  }
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://www.youtube.com/watch?v=mRDn1t_zgfw",
+   "reason": "client error"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=LZRDlkAwJGk",
+   "reason": "client error"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=fO96NdUwbHA",
+   "reason": "rate limit"
+  },
+  {
+   "url": "https://keralatourism.org/kumarakom/thirunakkara-mahadeva-temple-kottayam.php",
+   "reason": "fetch budget exhausted (403)"
+  },
+  {
+   "url": "https://onmanorama.com/travel/kerala/2018/05/31/vaikom-temple-the-myth-and-the-history.html",
+   "reason": "fetch budget exhausted (403)"
+  },
+  {
+   "url": "https://newsonair.gov.in/today-marks-100th-year-of-viakom-satyagraha",
+   "reason": "fetch budget exhausted (403)"
+  },
+  {
+   "url": "https://indianculture.gov.in/digital-district-repository/district-repository/vaikom-satyagraha",
+   "reason": "JavaScript application; no content"
+  }
+ ],
+ "worker_notes": "Three of four Kottayam records researched; Panachikkadu was reached only through Commons because the hourly fetch limit ran out. The Vaikom Satyagraha gap is now filled from a local-government page, with news videos as resources. The 2026 Ettumanoor mural restoration is new. No video was watched."
+}

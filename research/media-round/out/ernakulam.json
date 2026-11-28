@@ -1,0 +1,718 @@
+{
+ "round": "media-2026-11",
+ "district": "Ernakulam",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "EKM-S1",
+   "source_code": null,
+   "title": "Thrikkakara Vamanamoorthy Temple in Ernakulam (destination page)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/destination/vamanamoorthy-temple-ernakulam/204",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official state tourism page; promotional in tone and states traditions as fact, with no references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thrikkakara Vamanamoorthy Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. No author or date shown."
+  },
+  {
+   "ref": "EKM-S2",
+   "source_code": null,
+   "title": "Sree Kallil Bhagavathi Temple - Methala",
+   "publisher": "Kallil Pishaarathu Devaswam (the temple's own website)",
+   "url": "http://kallilcavetemple.com/?p=12",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "official_temple",
+   "reliability": "high",
+   "reliability_reason": "The temple's own site; authoritative for its administration and festival calendar, not for dating.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kallil Bhagavathy Cave Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. Footer '(c) 2012 - 2026'. A Malayalam festival brochure (PDF) linked from the page was not opened. A temple-office phone number on the page is not recorded."
+  },
+  {
+   "ref": "EKM-S3",
+   "source_code": null,
+   "title": "Divine trip to Thiruvairanikulam Mahadeva temple",
+   "publisher": "The Asian Age; author Abin K I (lecturer in Tourism, School of Tourism Studies, Mahatma Gandhi University); 21 January 2017",
+   "url": "https://www.asianage.com/life/travel/210117/divine-trip-to-thiruvairanikulam-mahadeva-temple.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "A named-author newspaper travel feature; no references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thiruvairanikulam Mahadeva Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "EKM-S4",
+   "source_code": "KS-SRC-0110",
+   "title": "History of Thrikkakara (Onam microsite), reread",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/onam/history/thrikkakara-charitham",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; reports traditions and 'claims' without references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thrikkakara Vamanamoorthy Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "chottanikkara-bhagavathy-temple-chottanikkara",
+   "searched": [
+    "Kerala Tourism temple page reopened",
+    "news videos of Makam Thozhal, Malayalam",
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=BmYamBRGQSU",
+     "provider": "youtube",
+     "provider_ref": "BmYamBRGQSU",
+     "title": "ചോറ്റാനിക്കര ദേവിക്ഷേത്രത്തിൽ ചരിത്രപ്രസിദ്ധമായ മകം തൊഴൽ | Chottanikkara Makam Thozhal 2025",
+     "title_language": "ml",
+     "creator_name": "News18 Kerala",
+     "creator_url": "https://www.youtube.com/@News18Kerala",
+     "publisher_name": null,
+     "publisher_type": "news_media",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "news",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A Malayalam news channel's report of the 2025 Makam Thozhal, the temple's chief festival.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=x8fF77uuv_c",
+     "provider": "youtube",
+     "provider_ref": "x8fF77uuv_c",
+     "title": "മകം തൊഴലിനായി നട തുറന്നു; ചോറ്റാനിക്കരയമ്മയ്ക്കുമുന്നിൽ ദർശന പുണ്യം തേടി ആയിരങ്ങൾ | Makam Thozhal",
+     "title_language": "ml",
+     "creator_name": "Mathrubhumi News",
+     "creator_url": "https://www.youtube.com/@TVMathrubhumi",
+     "publisher_name": null,
+     "publisher_type": "news_media",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "news",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A second Malayalam news report of Makam Thozhal, from a different newspaper group.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Chottanikkara_Temple_2024.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Chottanikkara Temple 2024.jpg",
+     "title": "File:Chottanikkara Temple 2024.jpg",
+     "title_language": "en",
+     "creator_name": "Vis M",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2024-04-08",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A recent freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "All earlier gaps remain: Malayalam-script name from an accountable page, a basis for the 10th-century date, the architecture of the Melkavu and Kizhukkavu, the Kannappan legend, protected status"
+   ],
+   "notes": "The Kerala Tourism page adds nothing beyond KS-SRC-0116. Videos about the Guruthy or the healing of 'mental afflictions' were deliberately not added; if an editor adds one it needs a sensitivity flag."
+  },
+  {
+   "slug": "thrikkakara-vamanamoorthy-temple-thrikkakara",
+   "searched": [
+    "Kerala Tourism destination and Onam pages",
+    "Kerala Tourism video gallery",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "history",
+     "statement": "Kerala Tourism's Onam history page says that the Onam celebration at Thrikkakara declined rapidly in the 12th century because of disputes between kings.",
+     "statement_ml": "രാജാക്കന്മാർ തമ്മിലുള്ള തർക്കങ്ങൾ മൂലം പന്ത്രണ്ടാം നൂറ്റാണ്ടിൽ തൃക്കാക്കരയിലെ ഓണാഘോഷം വേഗത്തിൽ ക്ഷയിച്ചുവെന്ന് കേരള ടൂറിസത്തിന്റെ ഓണചരിത്ര പേജ് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "Stated without a reference; needs a historical source.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "EKM-S4",
+       "locator": "Body",
+       "summary": "'In the 12th century, the celebration declined rapidly due to the disputes between the kings.'",
+       "supports": true,
+       "quote": "In the 12th century, the celebration declined rapidly due to the disputes between the kings.",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "Kerala Tourism reports claims that the Samoothiris (Zamorins) conducted the Athachamayam celebration until AD 1756.",
+     "statement_ml": "1756 വരെ സാമൂതിരിമാരാണ് അത്തച്ചമയം നടത്തിയിരുന്നതെന്ന അവകാശവാദം കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+     "status": "single_source",
+     "conflict_note": "The page itself frames this as a claim; Athachamayam is today associated with Thrippunithura, and the page does not explain the link to this temple.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "EKM-S4",
+       "locator": "Body",
+       "summary": "Reports 'claims' that the Samoothiris conducted the Athachamayam celebration up until AD 1756.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Kerala Tourism's destination page says that two temples stand in the 10-acre compound, one of Vamanamoorthy and one of Shiva, and that a statue of Mahabali is also housed there.",
+     "statement_ml": "പത്തേക്കർ വിസ്തൃതിയുള്ള വളപ്പിൽ വാമനമൂർത്തിക്കും ശിവനുമായി രണ്ടു ക്ഷേത്രങ്ങളുണ്ടെന്നും മഹാബലിയുടെ ഒരു പ്രതിമയും അവിടെയുണ്ടെന്നും കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "EKM-S1",
+       "locator": "Body",
+       "summary": "Two temples on 10 acres, for Vamanamoorthy and for Shiva; Mahabali's statue is also housed there.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C02",
+     "source": "EKM-S1",
+     "locator": "Body",
+     "summary": "Vamana, the fifth incarnation of Vishnu; a separate Shiva temple in the compound.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "EKM-S1",
+     "locator": "Body",
+     "summary": "Cheraman Perumal held annual meetings of feudal kings here (month-long; the Onam page says 30 days).",
+     "supports": true
+    },
+    {
+     "claim_ref": "C04",
+     "source": "EKM-S1",
+     "locator": "Body",
+     "summary": "Repeats the Mahabali legend and the Kapila Maharshi story.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C08",
+     "source": "EKM-S1",
+     "locator": "Body",
+     "summary": "Says the sanctum walls have engravings depicting Onam celebrations, which it dates to nearly 2,500 years ago.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-gallery/thiruvonamahotsavam/762/",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Thiruvonamahotsavam of Thrikkakara Temple",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own video of the temple's Onam festival.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Thrikkakara_Temple_3.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Thrikkakara Temple 3.jpg",
+     "title": "File:Thrikkakara Temple 3.jpg",
+     "title_language": "en",
+     "creator_name": "Ganesh Mohan T",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2023-11-02",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body (still not stated on an accountable page)",
+    "Malayalam-script name",
+    "An epigraphic citation for the inscriptions",
+    "Festival calendar",
+    "Protected status",
+    "Any basis for Kerala Tourism's 'nearly 2,500 years' for the engravings, which this round treats as a promotional claim and does not record as a statement"
+   ],
+   "notes": "Kerala Tourism's claim that the 'only temple in Kerala dedicated to Lord Vamana' and that the engravings are 'nearly 2500 years' old were not turned into statements: both are unreferenced superlatives."
+  },
+  {
+   "slug": "iringole-kavu-perumbavoor",
+   "searched": [
+    "Kerala Biodiversity Board PDF and a journal abstract on the grove (both failed)",
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Iringole_Bhagavathy_Temple,_Perumbavoor_(27).jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Iringole Bhagavathy Temple, Perumbavoor (27).jpg",
+     "title": "File:Iringole Bhagavathy Temple, Perumbavoor (27).jpg",
+     "title_language": "en",
+     "creator_name": "Vinayaraj",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2023-05-27",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple and the sacred grove.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": "Shows a sacred grove; an editor should check that the image shows nothing restricted.",
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "All earlier gaps remain. Two leads failed to open: the Kerala State Biodiversity Board's Iringole Kavu PDF and a Biosciences Biotechnology Research Asia paper on the grove's floristic diversity; both should be tried again as ecological documentation"
+   ],
+   "notes": "No news or documentary video clearly about this grove was found from an accountable channel."
+  },
+  {
+   "slug": "kallil-bhagavathy-cave-temple-methala",
+   "searched": [
+    "the temple's own website",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "administration",
+     "statement": "The temple's own website gives its managing body as the Kallil Pishaarathu Devaswam, Methala.",
+     "statement_ml": "മേതലയിലെ കല്ലിൽ പിഷാരത്ത് ദേവസ്വമാണ് ഭരണസമിതിയെന്ന് ക്ഷേത്രത്തിന്റെ സ്വന്തം വെബ്സൈറ്റ് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Managing body or ownership",
+     "evidence": [
+      {
+       "source": "EKM-S2",
+       "locator": "Footer and contact",
+       "summary": "'Kallil Pishaarathu Devaswam', Methala P.O., Ernakulam 683545.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The temple's website gives the 2026 Thrikarthika Mahotsavam as 1202 Vrischikam 8 to 15 (24 November to 1 December 2026), with the kodiyettu on 24 November, Valiyavilakku on 30 November and Aarattu on 1 December.",
+     "statement_ml": "2026-ലെ തൃക്കാർത്തിക മഹോത്സവം 1202 വൃശ്ചികം 8 മുതൽ 15 വരെ (2026 നവംബർ 24 മുതൽ ഡിസംബർ 1 വരെ) ആണെന്നും നവംബർ 24-ന് കൊടിയേറ്റ്, നവംബർ 30-ന് വലിയവിളക്ക്, ഡിസംബർ 1-ന് ആറാട്ട് എന്നും ക്ഷേത്ര വെബ്സൈറ്റ് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "Dated visitor information for 2026 only; read on 28 November 2026 while the festival was under way. Must be refreshed each year.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "EKM-S2",
+       "locator": "Festival notice",
+       "summary": "'1202 Vrischikam 08 to 15 · 24 November to 1 December 2026'; Kodiyettu Tue 24 Nov, Utsava Bali Sun 29 Nov, Valiyavilakku Mon 30 Nov, Aarattu Tue 1 Dec.",
+       "supports": true,
+       "quote": "1202 Vrischikam 08 to 15 · 24 November to 1 December 2026",
+       "quote_lang": "en"
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C02",
+     "source": "EKM-S2",
+     "locator": "Body",
+     "summary": "Gives the roof boulder as 75 feet long, 45 feet wide and 25 feet high.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C09",
+     "source": "EKM-S2",
+     "locator": "Body",
+     "summary": "Describes a jungle 'as wide as 28 acres'.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C08",
+     "source": "EKM-S2",
+     "locator": "Body",
+     "summary": "Tells the legend of the lady playing with stones, one becoming her seat and one the roof.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Kallil_Temple_DSC_1650_30.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Kallil Temple DSC 1650 30.jpg",
+     "title": "File:Kallil Temple DSC 1650 30.jpg",
+     "title_language": "en",
+     "creator_name": "Ranjithsiji",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2016-09-28",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the cave temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Protected status: the Commons photographs are captioned 'This is a photo of ASI monument number', which is a lead, not evidence; the Archaeological Survey of India or State Archaeology list should be checked",
+    "Malayalam-script name",
+    "Coordinates",
+    "Inscription or archaeological report for either dating"
+   ],
+   "notes": "The temple's own site gives no founding date. The office phone number is on the page but is not recorded."
+  },
+  {
+   "slug": "thiruvairanikulam-mahadeva-temple",
+   "searched": [
+    "newspaper feature",
+    "news videos",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "location",
+     "statement": "The Asian Age places the temple on the banks of the Periyar at Sreemoolanagaram, near Aluva.",
+     "statement_ml": "ആലുവയ്ക്കടുത്ത് ശ്രീമൂലനഗരത്തിൽ പെരിയാറിന്റെ തീരത്താണ് ക്ഷേത്രമെന്ന് ദ ഏഷ്യൻ ഏജ് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Locality (village and taluk) from a fetched source",
+     "evidence": [
+      {
+       "source": "EKM-S3",
+       "locator": "Body",
+       "summary": "On the banks of the Periyar in Sreemoolanagaram near Aluva.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "administration",
+     "statement": "The Asian Age reported in 2017 that the temple is managed by the Thiruvairanikulam Mahadeva Trust.",
+     "statement_ml": "2017-ൽ ദ ഏഷ്യൻ ഏജ് റിപ്പോർട്ട് പ്രകാരം തിരുവൈരാണിക്കുളം മഹാദേവ ട്രസ്റ്റാണ് ക്ഷേത്രം ഭരിക്കുന്നത്.",
+     "status": "single_source",
+     "conflict_note": "A 2017 news feature; should be confirmed from the trust's own page or a Devaswom record.",
+     "fills_gap": "Managing body or trust",
+     "evidence": [
+      {
+       "source": "EKM-S3",
+       "locator": "Body",
+       "summary": "Managed by the Thiruvairanikulam Mahadeva Trust.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to tradition, Parvathi cooked for Shiva in the temple kitchen (thidappally), where no one was allowed; when a curious Brahmin entered she left, and after his apology and worship she agreed to be present in the sanctum for twelve days a year.",
+     "statement_ml": "ഐതിഹ്യമനുസരിച്ച്, ആർക്കും പ്രവേശനമില്ലാത്ത തിടപ്പള്ളിയിൽ പാർവതി ശിവനു വേണ്ടി പാചകം ചെയ്തിരുന്നു; ഒരു ബ്രാഹ്മണൻ അവിടെ കടന്നപ്പോൾ ദേവി മറഞ്ഞു; അദ്ദേഹം മാപ്പപേക്ഷിച്ച് പൂജ ചെയ്തപ്പോൾ വർഷത്തിൽ പന്ത്രണ്ടു ദിവസം ശ്രീകോവിലിൽ സാന്നിധ്യമുണ്ടാകാമെന്ന് ദേവി സമ്മതിച്ചു.",
+     "status": "traditional_account",
+     "conflict_note": "Told by a newspaper, not by the temple itself.",
+     "fills_gap": "Origin legend as told by the temple",
+     "evidence": [
+      {
+       "source": "EKM-S3",
+       "locator": "Legend",
+       "summary": "Parvathi in the 'Thidappilli'; an inquisitive Brahmin entered; after his apology she agreed to be present for 12 days a year.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The Asian Age says the Nadathurappu begins with a procession from Akavoor Mana, includes Thiruvathirakkali, and ends with an arattu in the Periyar; Ashtamirohini, Prathishta Dinam and Navarathri are also celebrated.",
+     "statement_ml": "നടതുറപ്പ് അകവൂർ മനയിൽ നിന്നുള്ള ഘോഷയാത്രയോടെ ആരംഭിക്കുന്നുവെന്നും തിരുവാതിരക്കളി ഉണ്ടെന്നും പെരിയാറിലെ ആറാട്ടോടെ സമാപിക്കുന്നുവെന്നും അഷ്ടമിരോഹിണി, പ്രതിഷ്ഠാദിനം, നവരാത്രി എന്നിവയും ആഘോഷിക്കുന്നുവെന്നും ദ ഏഷ്യൻ ഏജ് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "EKM-S3",
+       "locator": "Festival",
+       "summary": "Procession from Akavoor Mana; Thiruvathirakkali; Arattu in the Periyar; other festivals Ashtamirohini, Prathishta Dinam, Navarathri.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "Shrines of Nandi, Ayyappa, Ganapathy, Vishnu and Durga stand in the temple; the Shiva image faces east and the Parvathi image west.",
+     "statement_ml": "നന്ദി, അയ്യപ്പൻ, ഗണപതി, വിഷ്ണു, ദുർഗ എന്നിവരുടെ ഉപപ്രതിഷ്ഠകളുണ്ട്; ശിവൻ കിഴക്കോട്ടും പാർവതി പടിഞ്ഞാറോട്ടും ദർശനമായാണ്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "EKM-S3",
+       "locator": "Body",
+       "summary": "Shrines of Nandi, Ayyappa, Ganapathy, Vishnu and Durga; Siva faces east, Parvathi west.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C02",
+     "source": "EKM-S3",
+     "locator": "Body",
+     "summary": "The Parvathi shrine is open for 12 days a year; the Nadathurappu Mahothsavam is on Thiruvathira of Dhanu (11 January in 2017).",
+     "supports": true
+    },
+    {
+     "claim_ref": "C01",
+     "source": "EKM-S3",
+     "locator": "Body",
+     "summary": "A Shiva temple with a Parvathi shrine.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "article",
+     "url": "https://www.asianage.com/life/travel/210117/divine-trip-to-thiruvairanikulam-mahadeva-temple.html",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Divine trip to Thiruvairanikulam Mahadeva temple",
+     "title_language": "en",
+     "creator_name": "Abin K I",
+     "creator_url": null,
+     "publisher_name": "The Asian Age",
+     "publisher_type": "news_media",
+     "published_on": "2017-01-21",
+     "published_precision": "day",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "history",
+      "festival",
+      "legend"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A signed newspaper feature on the temple's twelve-day opening and its legend.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Thiruvairanikulam_Mahadeva_Temple_(10).jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Thiruvairanikulam Mahadeva Temple (10).jpg",
+     "title": "File:Thiruvairanikulam Mahadeva Temple (10).jpg",
+     "title_language": "en",
+     "creator_name": "Vinayaraj",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2023-04-21",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Malayalam-script name from an accountable page",
+    "Confirmation of the trust from its own page",
+    "Architecture beyond the carvings",
+    "No news video specifically about the Nadathurappu was confirmed in this round"
+   ],
+   "notes": null
+  }
+ ],
+ "excluded": [
+  {
+   "url": "https://www.youtube.com/watch?v=tttmaSxLctQ",
+   "title": "ദർശന പുണ്യമായി ചോറ്റാനിക്കര ദേവി ക്ഷേത്രത്തിലെ പ്രസിദ്ധമായ മകം തൊഴൽ | Chottanikkara Temple (News Malayalam 24x7)",
+   "slug": "chottanikkara-bhagavathy-temple-chottanikkara",
+   "reason": "A third news report of the same Makam Thozhal; two are enough."
+  }
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://www.keralabiodiversity.org/images/2019/IRINGOLE_KAVU_opt.pdf",
+   "reason": "client error"
+  },
+  {
+   "url": "https://www.biotech-asia.org/vol13no1/a-study-on-the-floristic-diversity-of-iringole-kavu-a-sacred-grove-in-ernakulam-district-kerala/",
+   "reason": "client error"
+  },
+  {
+   "url": "https://www.keralatourism.org/1000festivals/files/1507797326-0.pdf",
+   "reason": "client error (a Kerala Tourism festival PDF naming the Thiruvairanikkulam Mahadeva Trust)"
+  }
+ ],
+ "worker_notes": "Five records researched. New statements for Thrikkakara, Kallil and Thiruvairanikulam; Chottanikkara and Iringole got resources only. No video was watched."
+}

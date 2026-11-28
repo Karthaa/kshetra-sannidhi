@@ -1,0 +1,610 @@
+{
+ "round": "media-2026-11",
+ "district": "Kannur",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "KNR-S1",
+   "source_code": null,
+   "title": "Parassinikadavu Sri Muthappan temple ('Temples of Kerala' section)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/kannur/parassinikadavu-muthappan",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; no author, date or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Parassinikadavu Muthappan",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The page embeds a YouTube video (id QbBMNWtZU3s)."
+  },
+  {
+   "ref": "KNR-S2",
+   "source_code": null,
+   "title": "Kottiyoor Vaishaka Maholsavam - A Festival of Nature (Newsletter Issue No. 299, July 2018)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://keralatourism.org/kerala-article/kottiyoor-vaishaka-maholsavam/823",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism newsletter; no author. Its festival dates are for 2019 and stale.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kottiyoor Mahadeva Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KNR-S3",
+   "source_code": null,
+   "title": "Thodeekulam Shiva Temple ('Temples of Kerala' section)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/kannur/thodeekulam",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; no author, date or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thodeekulam Shiva Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The page embeds a YouTube video (id vocib4LsTlw)."
+  },
+  {
+   "ref": "KNR-S4",
+   "source_code": null,
+   "title": "Sree Mridanga Saileswari Temple ('Temples of Kerala' section)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/kannur/mridanga-saileswari",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; no author, date or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Mridanga Saileswari Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The page embeds a YouTube video (id Rit8pJy2J6E)."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "parassinikadavu-muthappan-madappura-kannur",
+   "searched": [
+    "Kerala Tourism temple page and video page",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "location",
+     "statement": "Kerala Tourism gives the temple's coordinates as latitude 11.9824702, longitude 75.3999203.",
+     "statement_ml": "കേരള ടൂറിസം ക്ഷേത്രത്തിന്റെ സ്ഥാനം അക്ഷാംശം 11.9824702, രേഖാംശം 75.3999203 എന്നു നൽകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Coordinates",
+     "evidence": [
+      {
+       "source": "KNR-S1",
+       "locator": "Location box",
+       "summary": "Lattitude 11.9824702, Longitude 75.3999203.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C10",
+     "source": "KNR-S1",
+     "locator": "Body",
+     "summary": "Best time to visit is 'the first week of December', for the Puthari Thiruvappana.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C08",
+     "source": "KNR-S1",
+     "locator": "Body",
+     "summary": "Dogs are considered sacred.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C03",
+     "source": "KNR-S1",
+     "locator": "Body",
+     "summary": "Theyyam is performed daily.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C11",
+     "source": "KNR-S1",
+     "locator": "Body",
+     "summary": "The video page calls it 'a three-storied white structure'.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=QbBMNWtZU3s",
+     "provider": "youtube",
+     "provider_ref": "QbBMNWtZU3s",
+     "title": "Parassinikadavu Muthappan Temple | Kerala Temple with a difference",
+     "title_language": null,
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own short film on the temple, embedded on its temple page.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://keralatourism.org/video-gallery/parassinikadavu-muthappan-temple-kannur-daily-theyyam-rituals/1765",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Parassinikadavu Muthappan Temple – Unique Rituals & Inclusive Traditions",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "ritual"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's video page on the daily Theyyam and offerings.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": "Shows a living ritual performed by a hereditary community; an editor should check framing before display.",
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Parassini_Madappura_Sree_Muthappan_Parassinikadavu_2026_0224_072159.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Parassini Madappura Sree Muthappan Parassinikadavu 2026 0224 072159.jpg",
+     "title": "File:Parassini Madappura Sree Muthappan Parassinikadavu 2026 0224 072159.jpg",
+     "title_language": "en",
+     "creator_name": "Manojk",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A recent freely licensed photograph of the madappura (date not captured; the file name suggests February 2026).",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body",
+    "Dated history",
+    "The shrine's own account and timings"
+   ],
+   "notes": null
+  },
+  {
+   "slug": "kottiyoor-mahadeva-temple-akkare-ikkare-kottiyoor",
+   "searched": [
+    "Kerala Tourism newsletter",
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [
+    {
+     "claim_ref": "C04",
+     "source": "KNR-S2",
+     "locator": "Body",
+     "summary": "Open from the Chothi asterism of Edavam to the Chithira asterism of Midhunam; normally May-June; starts with Neyyattam and ends with Thrikkalashattu.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "KNR-S2",
+     "locator": "Body",
+     "summary": "Begins with a sword brought from Muthirerikavu in Wayanad.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C08",
+     "source": "KNR-S2",
+     "locator": "Body",
+     "summary": "The swayambhu linga rests on a river-stone platform called 'manithara'.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-gallery/kottiyoor-temple/1203/",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Kottiyoor Temple",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's video of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Kottiyoor_temple_festival.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Kottiyoor temple festival.jpg",
+     "title": "File:Kottiyoor temple festival.jpg",
+     "title_language": "en",
+     "creator_name": "Vinay",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2005",
+     "published_precision": "year",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A public-domain photograph of devotees at the festival.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "Public domain",
+     "rights_note": "Licence as stated on the Commons file page: Public domain. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "All earlier gaps remain"
+   ],
+   "notes": "The Commons author field for the 2005 photograph also carries an email address; only the name is recorded here."
+  },
+  {
+   "slug": "thodeekulam-shiva-temple-kannavam",
+   "searched": [
+    "Kerala Tourism temple page",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "location",
+     "statement": "Kerala Tourism gives the temple's coordinates as latitude 11.853486, longitude 75.655278.",
+     "statement_ml": "കേരള ടൂറിസം ക്ഷേത്രത്തിന്റെ സ്ഥാനം അക്ഷാംശം 11.853486, രേഖാംശം 75.655278 എന്നു നൽകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Coordinates",
+     "evidence": [
+      {
+       "source": "KNR-S3",
+       "locator": "Location box",
+       "summary": "Lattitude 11.853486, Longitude 75.655278.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C03",
+     "source": "KNR-S3",
+     "locator": "Body",
+     "summary": "About 150 murals on 40 panels covering 700 sq ft, on Shiva and Vishnu legends.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C04",
+     "source": "KNR-S3",
+     "locator": "Body",
+     "summary": "'Believed to have been constructed some 2000 years ago'.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=vocib4LsTlw",
+     "provider": "youtube",
+     "provider_ref": "vocib4LsTlw",
+     "title": "Thodeekulam Temple @ Kannur | Kerala Temples Series #12",
+     "title_language": null,
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own short film on the temple, embedded on its temple page.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Thodeekalam_Siva_Temple_and_surroundings_(18).jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Thodeekalam Siva Temple and surroundings (18).jpg",
+     "title": "File:Thodeekalam Siva Temple and surroundings (18).jpg",
+     "title_language": "en",
+     "creator_name": "Vinayaraj",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2016-01-31",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Protected status",
+    "Scholarly dating of the murals",
+    "Managing body and festivals"
+   ],
+   "notes": null
+  },
+  {
+   "slug": "mridanga-saileswari-temple-muzhakkunnu",
+   "searched": [
+    "Kerala Tourism temple page",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "location",
+     "statement": "Kerala Tourism gives the temple's coordinates as latitude 11.921721, longitude 75.691205.",
+     "statement_ml": "കേരള ടൂറിസം ക്ഷേത്രത്തിന്റെ സ്ഥാനം അക്ഷാംശം 11.921721, രേഖാംശം 75.691205 എന്നു നൽകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Coordinates",
+     "evidence": [
+      {
+       "source": "KNR-S4",
+       "locator": "Location box",
+       "summary": "Lattitude 11.921721, Longitude 75.691205.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C03",
+     "source": "KNR-S4",
+     "locator": "Body",
+     "summary": "Family deity of the Kottayam royal dynasty and family temple of Pazhassi Raja.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C04",
+     "source": "KNR-S4",
+     "locator": "Body",
+     "summary": "Kottayathu Thampuran wrote Kathakali plays there.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "KNR-S4",
+     "locator": "Body",
+     "summary": "A mridanga fell on the site, hence the name.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=Rit8pJy2J6E",
+     "provider": "youtube",
+     "provider_ref": "Rit8pJy2J6E",
+     "title": "Mridanga Saileswari Temple in Kannur | Kerala Temples Series #11",
+     "title_language": null,
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own short film on the temple, embedded on its temple page.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Mridanga_Saileswari_Kshethram,_Muzhakkunnu_10.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Mridanga Saileswari Kshethram, Muzhakkunnu 10.jpg",
+     "title": "File:Mridanga Saileswari Kshethram, Muzhakkunnu 10.jpg",
+     "title_language": "en",
+     "creator_name": "Vinayaraj",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2019-10-15",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "The temple's own site (mridangasaileswaritemple.org) not yet opened",
+    "Managing body, festivals and offerings"
+   ],
+   "notes": null
+  },
+  {
+   "slug": "rajarajeswara-temple-taliparamba",
+   "searched": [
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Rajarajeswara_temple.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Rajarajeswara temple.jpg",
+     "title": "File:Rajarajeswara temple.jpg",
+     "title_language": "en",
+     "creator_name": "Santhoshveliyannoor at Malayalam Wikipedia",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A public-domain photograph of the temple (date not given on Commons beyond the 2011 upload).",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "Public domain",
+     "rights_note": "Licence as stated on the Commons file page: Public domain. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "All earlier gaps remain"
+   ],
+   "notes": "No new page could be read for this temple in this round."
+  }
+ ],
+ "excluded": [],
+ "fetch_failures": [],
+ "worker_notes": "Five records researched; Kerala Tourism pages give coordinates for three. No video was watched."
+}

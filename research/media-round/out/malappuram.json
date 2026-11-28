@@ -1,0 +1,357 @@
+{
+ "round": "media-2026-11",
+ "district": "Malappuram",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "MLP-S1",
+   "source_code": null,
+   "title": "Thirunavaya Navamukunda Temple ('Temples of Kerala' section)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/malappuram/thirunavaya-navamukunda",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; no author, date or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thirunavaya Navamukunda Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The page embeds a YouTube video (id y3x0mojCczg)."
+  },
+  {
+   "ref": "MLP-S2",
+   "source_code": null,
+   "title": "Thirumandhamkunnu Pooram (1000 Festivals of Kerala information sheet)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism); organiser named as Sree Thirumandhamkunnu Bhagavathy Devaswom",
+   "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1515486794-0.pdf",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "An official festival sheet whose details appear to come from the organiser; undated.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thirumandhamkunnu Bhagavathy Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. Phone and fax numbers on the sheet are not recorded."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "thirunavaya-navamukunda-temple",
+   "searched": [
+    "Kerala Tourism temple page",
+    "Kerala Tourism 2023 article (not reached)",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "location",
+     "statement": "Kerala Tourism gives the temple's coordinates as latitude 10.863728, longitude 75.981760.",
+     "statement_ml": "കേരള ടൂറിസം ക്ഷേത്രത്തിന്റെ സ്ഥാനം അക്ഷാംശം 10.863728, രേഖാംശം 75.981760 എന്നു നൽകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "MLP-S1",
+       "locator": "Location box",
+       "summary": "Lattitude 10.863728, Longitude 75.981760.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Kerala Tourism notes a Pazhukka mandapam in the south-east corner of the temple.",
+     "statement_ml": "ക്ഷേത്രത്തിന്റെ തെക്കുകിഴക്കേ മൂലയിൽ ഒരു പഴുക്കാ മണ്ഡപമുണ്ടെന്ന് കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "MLP-S1",
+       "locator": "Body",
+       "summary": "A Pazhukka mandapam is in the south-east corner.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C03",
+     "source": "MLP-S1",
+     "locator": "Body",
+     "summary": "The structure 'was renovated by Vettath Raja around 1300 years ago'.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C06",
+     "source": "MLP-S1",
+     "locator": "Body",
+     "summary": "Famed for the Mamankam festival, once every twelve years.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C01",
+     "source": "MLP-S1",
+     "locator": "Body",
+     "summary": "On the banks of the Bharathapuzha near Tirur.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=y3x0mojCczg",
+     "provider": "youtube",
+     "provider_ref": "y3x0mojCczg",
+     "title": "Thirunavaya Navamukunda Temple | Malappuram | Kerala Temples",
+     "title_language": null,
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own short film on the temple, embedded on its temple page.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Thirunavaya_Navamukunda_Temple.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Thirunavaya Navamukunda Temple.JPG",
+     "title": "File:Thirunavaya Navamukunda Temple.JPG",
+     "title_language": "en",
+     "creator_name": "RajeshUnuppally at Malayalam Wikipedia",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2011-06-03",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Current managing body",
+    "Annual utsavam",
+    "Epigraphic dating; Kerala Tourism's 'around 1300 years ago' for the Vettath Raja renovation needs checking against C03",
+    "Divya Desam status from an accountable source"
+   ],
+   "notes": "Kerala Tourism's 2023 article on Thirunavaya was not reached (fetch limit)."
+  },
+  {
+   "slug": "kadampuzha-bhagavathy-temple",
+   "searched": [
+    "Kerala Tourism temple page (not reached)",
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Kadampuzha_Temple.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Kadampuzha Temple.jpg",
+     "title": "File:Kadampuzha Temple.jpg",
+     "title_language": "en",
+     "creator_name": "Prof tpms",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2016-01-13",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "All earlier gaps remain; the Devaswom's own Architecture and Upa Devas pages are the obvious next sources"
+   ],
+   "notes": "Nothing new could be read in this round."
+  },
+  {
+   "slug": "thirumandhamkunnu-bhagavathy-temple-angadipuram",
+   "searched": [
+    "Kerala Tourism festival sheet",
+    "Kerala Tourism temple page (not reached)",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "festival",
+     "statement": "Kerala Tourism's festival sheet says the eleven-day Pooram begins on the Makayiram star in the Malayalam month of Meenam (March-April) and ends with Navadhanyam on the eleventh day.",
+     "statement_ml": "പതിനൊന്നു ദിവസത്തെ പൂരം മീനമാസത്തിലെ മകയിരം നക്ഷത്രത്തിൽ ആരംഭിക്കുന്നുവെന്നും പതിനൊന്നാം ദിവസം നവധാന്യത്തോടെ സമാപിക്കുന്നുവെന്നും കേരള ടൂറിസത്തിന്റെ ഉത്സവവിവരപത്രം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Month and star of the Pooram",
+     "evidence": [
+      {
+       "source": "MLP-S2",
+       "locator": "Festival details",
+       "summary": "'lasts for 11 days from Makayiram star in Meenam'; 'March – April (Meenam)'; Navadhanyam on the 11th day.",
+       "supports": true,
+       "quote": "lasts for 11 days from Makayiram star in Meenam",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "administration",
+     "statement": "The same sheet names the Sree Thirumandhamkunnu Bhagavathy Devaswom, Angadippuram, as the organiser of the Pooram.",
+     "statement_ml": "പൂരത്തിന്റെ സംഘാടകരായി ശ്രീ തിരുമാന്ധാംകുന്ന് ഭഗവതി ദേവസ്വം, അങ്ങാടിപ്പുറം എന്നാണ് വിവരപത്രം പറയുന്നത്.",
+     "status": "single_source",
+     "conflict_note": "Names the festival's organiser; whether this Devaswom sits under the Malabar Devaswom Board is not stated.",
+     "fills_gap": "Managing body (Devaswom / trustee) from an accountable source",
+     "evidence": [
+      {
+       "source": "MLP-S2",
+       "locator": "Contact",
+       "summary": "Organiser: 'Sree Thirumandhamkunnu Bhagavathy Devaswom', Angadippuram - 679321.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "The sheet links the festival to the Valluvakonathiri and to the Mamankam rights.",
+     "statement_ml": "ഉത്സവത്തെ വള്ളുവക്കോനാതിരിയുമായും മാമാങ്ക അവകാശങ്ങളുമായും വിവരപത്രം ബന്ധിപ്പിക്കുന്നു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "MLP-S2",
+       "locator": "Background",
+       "summary": "Ties the festival to the Valluvakonathiri and the Mamankam rights.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C04",
+     "source": "MLP-S2",
+     "locator": "Festival details",
+     "summary": "Eleven days; elephant procession and fireworks.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Sree_Thirumandhamkunnu_Bhagavathi_Temple_(19928).jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Sree Thirumandhamkunnu Bhagavathi Temple (19928).jpg",
+     "title": "File:Sree Thirumandhamkunnu Bhagavathi Temple (19928).jpg",
+     "title_language": "en",
+     "creator_name": "Manukrishnan80",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2026-06-13",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A recent freely licensed photograph of the temple (date from Exif data).",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Malayalam-script name",
+    "Origin tradition as the temple tells it",
+    "A second independent source"
+   ],
+   "notes": null
+  }
+ ],
+ "excluded": [],
+ "fetch_failures": [
+  {
+   "url": "https://www.keralatourism.org/kerala-article/2023/thirunavaya-malappuram/1260",
+   "reason": "fetch budget exhausted (403)"
+  },
+  {
+   "url": "https://www.keralatourism.org/temples/malappuram/kadampuzha",
+   "reason": "fetch budget exhausted (403)"
+  },
+  {
+   "url": "https://www.keralatourism.org/temples/malappuram/thirumandhamkunnu",
+   "reason": "fetch budget exhausted (403)"
+  }
+ ],
+ "worker_notes": "Three records researched. No video was watched; the Kerala Tourism page's embedded video id is recorded only if its provider data could be read."
+}

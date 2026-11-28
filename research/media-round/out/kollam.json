@@ -1,0 +1,1091 @@
+{
+ "round": "media-2026-11",
+ "district": "Kollam",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "KLM-S1",
+   "source_code": null,
+   "title": "Oachira Parabrahma Temple | DTPC Kollam | Must-visit places in Kerala",
+   "publisher": "District Tourism Promotion Council, Kollam (DTPC Kollam)",
+   "url": "https://www.dtpckollam.com/destination/oachira-parabrahma-temple",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "District tourism council page; official but promotional and unsourced.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Oachira Parabrahma Temple",
+   "usage_restrictions": "All rights reserved © District Tourism Promotion Council, Kollam",
+   "notes": "The first round listed this page as not opened. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KLM-S2",
+   "source_code": null,
+   "title": "Ochira Kalakettu – A Spectacle to Behold (Kerala Tourism newsletter, issue 301, September 2018)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/kerala-article/2018/ochira-kalakettu/842",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism newsletter article with a stated issue and date.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Oachira Parabrahma Temple",
+   "usage_restrictions": "All rights reserved © Kerala Tourism",
+   "notes": "Same publisher as KS-SRC-0128."
+  },
+  {
+   "ref": "KLM-S3",
+   "source_code": null,
+   "title": "Ochira Sree Parabrahma Temple, Monsoon festival",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/monsoon-festivals/festival.php?id=37",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism festival calendar; it marks its dates as approximate.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Oachira Parabrahma Temple",
+   "usage_restrictions": "All rights reserved © Kerala Tourism 2026",
+   "notes": "Lists a YouTube video B9yCkyh80Q0 that was not checked this round."
+  },
+  {
+   "ref": "KLM-S4",
+   "source_code": null,
+   "title": "Achankovil Sree Dharmasastha Temple | DTPC Kollam | Must-visit places in Kerala",
+   "publisher": "District Tourism Promotion Council, Kollam (DTPC Kollam)",
+   "url": "https://www.dtpckollam.com/destination/achankovil-sree-dharmasastha-temple",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "District tourism council page; official but promotional and unsourced.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Achankovil Sastha Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The first round listed this page as not opened. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KLM-S5",
+   "source_code": null,
+   "title": "Kottarakkara Ganapathy Temple | DTPC Kollam",
+   "publisher": "District Tourism Promotion Council, Kollam (DTPC Kollam)",
+   "url": "https://www.dtpckollam.com/destination/-kottarakkara-ganapathy-temple",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "District tourism council page; official but promotional and unsourced.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kottarakkara Sree Mahaganapathi Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The first round could not open this page. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KLM-S6",
+   "source_code": null,
+   "title": "Kottarakkara Sree Maha Ganapathy Temple | Kottarakara | Kerala | India",
+   "publisher": "kottarakaraganapathi.org (as named in the site footer, © 2010)",
+   "url": "https://www.kottarakaratemple.org/ktrSMGT_KG.php",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "official_temple",
+   "reliability": "unassessed",
+   "reliability_reason": "Appears to be a temple website, but the page does not say who runs it, so its standing as the official site is not confirmed.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kottarakkara Sree Mahaganapathi Temple",
+   "usage_restrictions": "© 2010 kottarakaraganapathi.org, all rights reserved",
+   "notes": "Has a menu item 'Temple Advisery Board' whose content was not shown. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KLM-S7",
+   "source_code": null,
+   "title": "Kottarakkara Ganapathy Temple - famous Lord Ganesh temple in Kollam",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/destination/kottarakkara-ganapathy-temple/579/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism page.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kottarakkara Sree Mahaganapathi Temple",
+   "usage_restrictions": "not stated",
+   "notes": "Same publisher as KS-SRC-0197. Its legend (a sculptor told to carve Vishnu carved Ganesha) differs from the Perumthachan account. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KLM-S8",
+   "source_code": null,
+   "title": "Cave Temple, Chadayamangalam, Kollam",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/destination/cave-temple-kollam/337/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism page.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kottukal Rock-cut Cave Temple",
+   "usage_restrictions": "not stated",
+   "notes": "Same publisher as KS-SRC-0127."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "oachira-parabrahma-temple-oachira",
+   "searched": [
+    "DTPC Kollam page (not opened in round one)",
+    "Kerala Tourism newsletter and festival calendar",
+    "YouTube: Oachira Kalakettu, Oachirakkali, Malayalam and English",
+    "Commons photographs"
+   ],
+   "new_claims": [
+    {
+     "type": "festival",
+     "statement": "The Panthrandu Vilakku is a twelve-day festival held each year in mid-November, in the Malayalam month of Vrischikam, during which devotees stay in huts at the temple ground.",
+     "statement_ml": "പന്ത്രണ്ടു വിളക്ക് വൃശ്ചികമാസത്തിൽ നവംബർ മധ്യത്തോടെ നടക്കുന്ന പന്ത്രണ്ടു ദിവസത്തെ ഉത്സവമാണ്; ഈ ദിവസങ്ങളിൽ ഭക്തർ ക്ഷേത്രമൈതാനത്ത് കുടിലുകളിൽ താമസിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": "C05 (Kerala Tourism) says the Vrischikam festival is celebrated in December and January; the district council says mid-November. Vrischikam runs from mid-November to mid-December.",
+     "fills_gap": "The Malayalam-calendar timing of the Vrischikam festival (for example a twelve-day lamp festival), which was looked for but is not on the fetched pages",
+     "evidence": [
+      {
+       "source": "KLM-S1",
+       "locator": "Festivals",
+       "summary": "Panthrandu Vilakku is a 12-day festival in mid-November, in Vrischikam, with devotees staying in huts.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Worship takes place under trees in an open compound of about 36 acres, with no sanctum building.",
+     "statement_ml": "ശ്രീകോവിലില്ലാതെ, ഏകദേശം 36 ഏക്കർ വിസ്തൃതിയുള്ള തുറന്ന പറമ്പിൽ മരങ്ങൾക്കു കീഴിലാണ് ആരാധന.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KLM-S1",
+       "locator": "Description",
+       "summary": "Parabrahma is worshipped under trees in a 36-acre compound with no sanctum sanctorum.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The Kalakettu on Irupathattam Onam, the 28th day after Onam, brings pairs of giant bull effigies (kettukaala) in procession from the 52 karas of the Onattukara region, to the beat of drums.",
+     "statement_ml": "ഓണം കഴിഞ്ഞ് ഇരുപത്തെട്ടാം നാളായ ഇരുപത്തെട്ടാം ഓണത്തിലെ കാളകെട്ടിൽ ഓണാട്ടുകരയിലെ 52 കരകളിൽ നിന്ന് കൂറ്റൻ കെട്ടുകാളകളെ ചെണ്ടമേളത്തോടെ എഴുന്നള്ളിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KLM-S2",
+       "locator": "Article body",
+       "summary": "Bull effigies in pairs (Kettu Kaalakal) are brought in procession by people of the 52 karas of Onattukara, on the 28th day of Onam (21 September 2018 in that year).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "Kerala Tourism calls the temple 'Dakshina Kashi'.",
+     "statement_ml": "കേരള ടൂറിസം ഈ ക്ഷേത്രത്തെ 'ദക്ഷിണ കാശി' എന്നു വിശേഷിപ്പിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KLM-S2",
+       "locator": "Opening",
+       "summary": "Refers to the temple as 'Dakshina Kashi'.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C06",
+     "source": "KLM-S1",
+     "locator": "Festivals",
+     "summary": "Oachirakkali is performed in June, with men feigning combat in muddy water.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C06",
+     "source": "KLM-S3",
+     "locator": "Festival calendar entry",
+     "summary": "Oachira Kali is held on the first and second of Mithunam; 15 and 16 June 2026 given as approximate.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C08",
+     "source": "KLM-S1",
+     "locator": "Festivals",
+     "summary": "Irupathattam Onam, 28 days after Onam, with bull effigies called Eduppu Kala made of hay and cloth.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C03",
+     "source": "KLM-S1",
+     "locator": "Description",
+     "summary": "No sanctum; worship under trees.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C02",
+     "source": "KLM-S1",
+     "locator": "Description",
+     "summary": "Worship without an idol.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=XTyLO7HMpoI",
+     "provider": "youtube",
+     "provider_ref": "XTyLO7HMpoI",
+     "title": "Ochira Kalakettu – A Spectacle to Behold | Kerala Festivals",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": "2018-10-04",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival",
+      "ritual"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own film of the Kalakettu bull-effigy procession on the 28th day of Onam.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=VYYZozTRpHw",
+     "provider": "youtube",
+     "provider_ref": "VYYZozTRpHw",
+     "title": "Oachira Kala 2019 | 28 Onam Celebration full Video | Asia's Highest Nandikeshan | Kalabhairavan",
+     "title_language": "en",
+     "creator_name": "Travelbox by Sarath Babu",
+     "creator_url": "https://www.youtube.com/@TravelboxbySarathBabu",
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2019-10-18",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "unclassified",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A full-length independent recording of the 2019 Kalakettu, useful for the scale of the effigies.",
+     "claims_to_check": [
+      "'Asia's Highest Nandikeshan' (not explained on the page)",
+      "Each effigy comes from one of the 52 karas of Onattukara"
+     ],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=lrzScMX4Y6E",
+     "provider": "youtube",
+     "provider_ref": "lrzScMX4Y6E",
+     "title": "പ്രതിഷ്ഠയും ശ്രീകോവിലും പുജയും ഇല്ലാത്ത ക്ഷേത്രം ||Oachira Temple|| Parabrahma temple Ochira",
+     "title_language": "ml",
+     "creator_name": "ക്ഷേത്ര പുരാണം",
+     "creator_url": "https://www.youtube.com/@kshethrapuranam",
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2020-05-03",
+     "published_precision": "day",
+     "language_codes": [
+      "ml"
+     ],
+     "duration_seconds": null,
+     "nature": "unclassified",
+     "topics": [
+      "history",
+      "festival",
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A Malayalam explainer on the temple without a sanctum and its festivals; its description cites the early 19th-century Ward and Conner survey.",
+     "claims_to_check": [
+      "The compound covers 36 acres",
+      "About 108 kalaris existed in 52 karas until the early 20th century",
+      "Ward and Conner recorded a reservoir called Kallukettuchira",
+      "The description calls the buffalo the main deity"
+     ],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "official",
+     "url": "https://www.keralatourism.org/kerala-article/2018/ochira-kalakettu/842",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Ochira Kalakettu – A Spectacle to Behold",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": null,
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": "2018-09",
+     "published_precision": "month",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "An official newsletter article on the Kalakettu.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "All rights reserved © Kerala Tourism",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Oachira_temple.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Oachira temple.JPG",
+     "title": "File:Oachira temple.JPG",
+     "title_language": "en",
+     "creator_name": "Fotokannan",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2012-06-15",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the open temple ground (Commons caption: ഓച്ചിറ പരബ്രഹ്മക്ഷേത്രം).",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Oachirakkala_2022_June.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Oachirakkala 2022 June.jpg",
+     "title": "File:Oachirakkala 2022 June.jpg",
+     "title_language": "en",
+     "creator_name": "Akhilan",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2022-06-14",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A photograph of an Oachira bull effigy (caption ഓച്ചിറക്കാള).",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body of the temple",
+    "History or dated references to the site from an accountable source (the Ward and Conner survey is cited only in a video description; the survey itself was not opened)",
+    "The temple's own website, if any",
+    "Malayalam-script name from an accountable written source (it appears on Commons and in video descriptions only)"
+   ],
+   "notes": "A YouTube channel named 'Oachira Parabrahma Temple Live Streaming' exists, but its page does not say who runs it, so it is not treated as official. Kerala Tourism's festival calendar lists YouTube video B9yCkyh80Q0, not checked this round. The Ward and Conner Memoir of the Survey of Travancore and Cochin is a good lead for the next researcher."
+  },
+  {
+   "slug": "kottukal-rock-cut-cave-temple-ittiva",
+   "searched": [
+    "protection status",
+    "Kerala Tourism destination page 337",
+    "DTPC page fields",
+    "YouTube",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "deity",
+     "statement": "Kerala Tourism's destination page describes the two chambers as holding a sanctum for Ganapathy together with a Shiva linga, Hanuman and Nandikeswara.",
+     "statement_ml": "കേരള ടൂറിസത്തിന്റെ ഒരു താൾ രണ്ടു അറകളിലായി ഗണപതി, ശിവലിംഗം, ഹനുമാൻ, നന്ദികേശ്വരൻ എന്നിവയുള്ളതായി വിവരിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": "Bears on the disputed C03 and C04: this second Kerala Tourism page agrees with the district council (C04) rather than with Kerala Tourism's temples page (C03). Same publisher as C03's source.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KLM-S8",
+       "locator": "Description",
+       "summary": "Two square chambers hold a sanctum for Ganapathy, with Shiva as a Shiva Lingam, Hanuman and Nandikeswara.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C05",
+     "source": "KLM-S8",
+     "locator": "Description",
+     "summary": "Carved from a massive rock rising from paddy fields, with a perennial well in the grounds.",
+     "supports": true
+    }
+   ],
+   "corrections": [
+    {
+     "claim_ref": "C06",
+     "problem": "The district council page that C06 rests on also says the deities date to 'the Pallava dynasty (8th century BC)', which contradicts its own 7th century CE dating; the page is internally inconsistent and should not be the only basis for the date.",
+     "source": "KLM-S8"
+    }
+   ],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Kottukal_cave_templeDSC_0025.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Kottukal cave templeDSC 0025.JPG",
+     "title": "File:Kottukal cave templeDSC 0025.JPG",
+     "title_language": "en",
+     "creator_name": "Fotokannan",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2011-12-31",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "architecture"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the cave temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Kottukal_cave_temple_notice.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Kottukal cave temple notice.JPG",
+     "title": "File:Kottukal cave temple notice.JPG",
+     "title_language": "en",
+     "creator_name": "Fotokannan",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2011-12-31",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "conservation"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A photograph of the notice board at the site, which may show the protecting authority; an editor should read it, and it is a lead only.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Protected-monument status and the protecting department (no fetched page states it)",
+    "Festivals and their timing",
+    "An archaeological or scholarly source for the date and patron",
+    "Malayalam-script name (only 'Kaltrikkovil' in Roman letters)",
+    "No video clearly about the site was found"
+   ],
+   "notes": "The correction above cites KLM-S8 only for context; the inconsistency itself is on KS-SRC-0166, reread this round."
+  },
+  {
+   "slug": "achankovil-sastha-temple-achankovil",
+   "searched": [
+    "DTPC Kollam page (not opened in round one)",
+    "YouTube, Malayalam and English",
+    "Kerala Forest Department",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "deity",
+     "statement": "The deity is worshipped as a householder with two consorts, Pushkala and Purna.",
+     "statement_ml": "പുഷ്കല, പൂർണ എന്നീ രണ്ടു പത്നിമാരോടു കൂടിയ ഗൃഹസ്ഥനായാണ് ഇവിടെ ശാസ്താവിനെ ആരാധിക്കുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Details of the idol and of how the snake-bite healing tradition is practised (looked for; not on the fetched pages)",
+     "evidence": [
+      {
+       "source": "KLM-S4",
+       "locator": "Description",
+       "summary": "The deity is shown as a family man with two wives, Pushkala and Purna.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "Pilgrims seeking cure from snake bites are given theertham (holy water) and chandanam (sandal paste) from the idol.",
+     "statement_ml": "പാമ്പുകടിയേറ്റവർക്ക് വിഗ്രഹത്തിൽ നിന്നുള്ള തീർത്ഥവും ചന്ദനവും നൽകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Details of the idol and of how the snake-bite healing tradition is practised (looked for; not on the fetched pages)",
+     "evidence": [
+      {
+       "source": "KLM-S4",
+       "locator": "Description",
+       "summary": "People come to be healed of snake bites using theertha and chandanam from the idol.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "The temple stands beside the Achankovil river, in forest, about 950 metres above sea level.",
+     "statement_ml": "അച്ചൻകോവിൽ ആറിന്റെ തീരത്ത്, വനത്തിനുള്ളിൽ, സമുദ്രനിരപ്പിൽ നിന്ന് ഏകദേശം 950 മീറ്റർ ഉയരത്തിലാണ് ക്ഷേത്രം.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Distances, nearest towns and the river or forest range",
+     "evidence": [
+      {
+       "source": "KLM-S4",
+       "locator": "Description",
+       "summary": "By the Achankovil River, in forest, about 950 m above sea level.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The annual festival lasts ten days in the Malayalam month of Dhanu (December to January).",
+     "statement_ml": "വാർഷിക ഉത്സവം ധനുമാസത്തിൽ (ഡിസംബർ-ജനുവരി) പത്തു ദിവസം നീണ്ടുനിൽക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Malayalam-calendar timing of the festivals",
+     "evidence": [
+      {
+       "source": "KLM-S4",
+       "locator": "Description",
+       "summary": "The annual festival lasts 10 days in Dhanu (December-January).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "visitor_info",
+     "statement": "As stated on the district tourism council's page on 28 November 2026, women and girls above ten years of age may enter the temple and climb its eighteen steps.",
+     "statement_ml": "2026 നവംബർ 28-ന് ജില്ലാ ടൂറിസം പ്രമോഷൻ കൗൺസിലിന്റെ താളിൽ രേഖപ്പെടുത്തിയതനുസരിച്ച്, പത്തു വയസ്സിനു മുകളിലുള്ള സ്ത്രീകൾക്കും ക്ഷേത്രത്തിൽ പ്രവേശിച്ച് പതിനെട്ടു പടികൾ കയറാം.",
+     "status": "single_source",
+     "conflict_note": "Visitor rule from a district tourism page, not the temple's own; dated to the day it was read.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KLM-S4",
+       "locator": "Description",
+       "summary": "Females over 10 may enter and climb the 18 sacred steps.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C05",
+     "source": "KLM-S4",
+     "locator": "Description",
+     "summary": "Lists Achankovil as one of five Ayyappa temples with Kulathupuzha, Aryankavu, Sabarimala and Kanthamala.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C06",
+     "source": "KLM-S4",
+     "locator": "Description",
+     "summary": "Pilgrims come to be healed of snake bites.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=pMX-g9KRN9Y",
+     "provider": "youtube",
+     "provider_ref": "pMX-g9KRN9Y",
+     "title": "അച്ചൻകോവിൽ ശ്രീ ധർമ്മശാസ്താ ക്ഷേത്രം || Achankovil Sree Dharma Sastha Temple",
+     "title_language": "ml",
+     "creator_name": "Kerala Forest Department",
+     "creator_url": "https://www.youtube.com/@keralaforestdep",
+     "publisher_name": "Kerala Forest Department",
+     "publisher_type": "government",
+     "published_on": "2025-12-22",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general",
+      "legend"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A short film by the Kerala Forest Department on the forest temple and its setting.",
+     "claims_to_check": [
+      "Consecrated by Parasurama",
+      "Healing of snake bites"
+     ],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Achankovil_Sri_Dharmasastha_Temple_(22739).jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Achankovil Sri Dharmasastha Temple (22739).jpg",
+     "title": "File:Achankovil Sri Dharmasastha Temple (22739).jpg",
+     "title_language": "en",
+     "creator_name": "Manukrishnan80",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2026-06-21",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple entrance in the forest.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body (the district page does not state it)",
+    "Coordinates",
+    "The Revathi festival and Therotam from a second source"
+   ],
+   "notes": "The Forest Department's video description repeats Kerala Tourism's wording almost word for word, so it adds no independent evidence; it is recorded only as a resource."
+  },
+  {
+   "slug": "kottarakkara-sree-mahaganapathi-temple-kottarakkara",
+   "searched": [
+    "DTPC Kollam page (blocked in round one)",
+    "temple website",
+    "Kerala Tourism destination 579",
+    "YouTube, Malayalam",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "history",
+     "statement": "The temple was formerly known as the Kizhakkekara Siva temple; Shiva, facing east, is the main deity and Ganapathy was installed as a subsidiary deity.",
+     "statement_ml": "ഈ ക്ഷേത്രം മുൻപ് കിഴക്കേക്കര ശിവക്ഷേത്രം എന്നാണ് അറിയപ്പെട്ടിരുന്നത്; കിഴക്കോട്ടു ദർശനമായ ശിവനാണ് മുഖ്യ പ്രതിഷ്ഠ, ഗണപതി ഉപദേവനാണ്.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "fills_gap": "History, period and the origin legend of the Ganapathy image (looked for; not on the fetched page)",
+     "evidence": [
+      {
+       "source": "KLM-S5",
+       "locator": "Description",
+       "summary": "Formerly the Kizhakkekara Siva Kshetram; Shiva is the main deity.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "KLM-S6",
+       "locator": "About the temple",
+       "summary": "Originally Kizhakkekara Siva Temple, with Siva facing east as main deity and Ganapathy as a minor deity.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to tradition, the master carpenter Perumthachan carved the Ganapathy image from jackfruit wood; when the priest of the Padinjattinkara Siva temple refused it, it was installed at the Kizhakkekara temple, and Perumthachan offered it unniyappam.",
+     "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, പെരുന്തച്ചൻ പ്ലാവിൻതടിയിൽ ഗണപതിവിഗ്രഹം കൊത്തി; പടിഞ്ഞാറ്റിൻകര ശിവക്ഷേത്രത്തിലെ തന്ത്രി അതു സ്വീകരിക്കാതിരുന്നപ്പോൾ കിഴക്കേക്കര ക്ഷേത്രത്തിൽ പ്രതിഷ്ഠിച്ചു; പെരുന്തച്ചൻ ഉണ്ണിയപ്പം നിവേദിച്ചു.",
+     "status": "traditional_account",
+     "conflict_note": "Kerala Tourism's page 579 tells a different version, in which a sculptor asked to carve Vishnu carved Ganesha instead.",
+     "fills_gap": "History, period and the origin legend of the Ganapathy image (looked for; not on the fetched page)",
+     "evidence": [
+      {
+       "source": "KLM-S6",
+       "locator": "About the temple",
+       "summary": "Tells the Perumthachan story, the refusal at Padinjattinkara, installation at Kizhakkekara and the first unniyappam offering.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "KLM-S5",
+       "locator": "Description",
+       "summary": "Credits the Ganesha image to the carpenter Perumthachan.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "Besides Shiva and Ganapathy, the temple has shrines of Parvati, Murugan, Ayyappa and Nagaraja.",
+     "statement_ml": "ശിവനും ഗണപതിക്കും പുറമേ പാർവതി, മുരുകൻ, അയ്യപ്പൻ, നാഗരാജാവ് എന്നിവരുടെ പ്രതിഷ്ഠകളുമുണ്ട്.",
+     "status": "single_source",
+     "conflict_note": "Kerala Tourism omits Murugan, so Murugan rests on one source.",
+     "fills_gap": "Other subsidiary deities and the layout of the shrines",
+     "evidence": [
+      {
+       "source": "KLM-S5",
+       "locator": "Description",
+       "summary": "Parvati, Muruga, Nagaraja and Ayyappan are also consecrated.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "KLM-S7",
+       "locator": "Description",
+       "summary": "Lists shrines to Shiva, Parvati, Ayyappa and Nagaraja (Murugan not listed).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "Festivals include Vinayaka Chathurthi, on the Chathurthi day of the Malayalam month of Chingam, as well as Navaratri, Sivaratri and Thiruvathira.",
+     "statement_ml": "ചിങ്ങമാസത്തിലെ ചതുർത്ഥിയിലെ വിനായക ചതുർത്ഥി, നവരാത്രി, ശിവരാത്രി, തിരുവാതിര എന്നിവ പ്രധാന ഉത്സവങ്ങളാണ്.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "fills_gap": "Festivals and their timing",
+     "evidence": [
+      {
+       "source": "KLM-S5",
+       "locator": "Festivals",
+       "summary": "Vinayaka Chathurthi on the Chathurthi of Chingam, Meda Thiruvathira, Mandalachirappu, Shivratri and Navratri.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "KLM-S7",
+       "locator": "Festivals",
+       "summary": "Vinayaka Chaturthi, Thiruvathira, Navaratri, Deepavali and Sivarathri.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "The district tourism council and Kerala Tourism both connect the temple with the early history of Kathakali: Kerala Tourism says Ramanattam, the basis of Kathakali, was created by the Kottarakkara Thampuran.",
+     "statement_ml": "കഥകളിയുടെ ആദ്യകാല ചരിത്രവുമായി ക്ഷേത്രത്തെ ബന്ധിപ്പിക്കുന്നു; കഥകളിയുടെ അടിസ്ഥാനമായ രാമനാട്ടം കൊട്ടാരക്കര തമ്പുരാൻ രചിച്ചതാണെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "The two pages make related but different claims; the 'debut at this temple' claim needs a scholarly source.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KLM-S5",
+       "locator": "Description",
+       "summary": "Says the temple is where Kathakali debuted.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "KLM-S7",
+       "locator": "Description",
+       "summary": "Says Ramanattam, the basis of Kathakali, was created by Kottarakkara Thampuran.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C04",
+     "source": "KLM-S5",
+     "locator": "Offerings",
+     "summary": "Unniyappam made from rice flour, coconut, ghee, sugar and kadali banana.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C04",
+     "source": "KLM-S6",
+     "locator": "About the temple",
+     "summary": "Unniyappam, first offered by Perumthachan.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C03",
+     "source": "KLM-S5",
+     "locator": "Description",
+     "summary": "Shiva is the main deity and Ganesha draws the people.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C02",
+     "source": "KLM-S6",
+     "locator": "About the temple",
+     "summary": "Siva facing east is the main deity.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=spa2quLcY8M",
+     "provider": "youtube",
+     "provider_ref": "spa2quLcY8M",
+     "title": "KOTTARAKKARA SREE MAHAGANAPATHY TEMPLE - VIJAYADASHAMI FESTIVAL -VIDHYARAMBHAM - NAVARATHRI FESTIVAL",
+     "title_language": "en",
+     "creator_name": "Kottarakkara Media | Malayalam News",
+     "creator_url": "https://www.youtube.com/@KOTTARAKKARAMEDIA",
+     "publisher_name": null,
+     "publisher_type": "news_media",
+     "published_on": "2023-10-23",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "news",
+     "topics": [
+      "festival",
+      "ritual"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A local news channel's recording of the Vidyarambham on Vijayadashami at the temple.",
+     "claims_to_check": [
+      "The temple was formerly the Kizhakkekara Siva Kshetram"
+     ],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": "Vidyarambham shows young children as its subject; an editor should check that the footage is suitable.",
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "official",
+     "url": "https://www.kottarakaratemple.org/ktrSMGT_KG.php",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Kottarakkara Sree Maha Ganapathy Temple | Kottarakara | Kerala | India",
+     "title_language": "en",
+     "creator_name": "kottarakaraganapathi.org",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "unknown",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "history",
+      "legend"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The temple website's own account of the Kizhakkekara temple and the Perumthachan story.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "© 2010 kottarakaraganapathi.org, all rights reserved",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Kottarakkara_Ganapathi_temple_a_lateral_view.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Kottarakkara Ganapathi temple a lateral view.jpg",
+     "title": "File:Kottarakkara Ganapathi temple a lateral view.jpg",
+     "title_language": "en",
+     "creator_name": "Vinayaraj",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2008-05-16",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple, 2008.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body (the temple website has an 'advisory board' menu item whose content was not shown)",
+    "Period or date of the temple from an accountable source",
+    "Malayalam-script name from an accountable written source"
+   ],
+   "notes": "kottarakaramahaganapathi.org still shows a bot-verification page. A second temple-looking site, kottarakaratemple.org, could be read; who runs it is not stated. Independent video BIvmAlvyTsM (Harinath Vinu) gives detailed claims (3-foot idol, 1008-coconut homam) without sources; excluded."
+  }
+ ],
+ "excluded": [
+  {
+   "url": "https://www.youtube.com/watch?v=jcHQCXxXouc",
+   "title": "പോർവിളി മുഴക്കി ഓച്ചിറക്കളി 2024 | Oachira Kali | Oachira kali 2024 | Ochira Temple Kerala",
+   "slug": "oachira-parabrahma-temple-oachira",
+   "reason": "Independent channel whose description is mostly promotional keywords; the official Kerala Tourism film covers the temple, and oEmbed failed so embedding could not be checked."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BIvmAlvyTsM",
+   "title": "Kottarakkara Sri Maha Ganapathy Temple ❤️ | Kollam, Kerala",
+   "slug": "kottarakkara-sree-mahaganapathi-temple-kottarakkara",
+   "reason": "Independent personal channel; its many specific claims are unsourced."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Wb4sJSicOUU",
+   "title": "Most Famous Temple in Kerala |2700 Years Old Temple",
+   "slug": "achankovil-sastha-temple-achankovil",
+   "reason": "Unsupported age claim in the title, and the page does not show which temple it is; not opened."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JSlt5268H_c",
+   "title": "Achankovil Sri Dharmasastha Temple History in Tamil |அச்சன்கோவில் ஐயப்பன் வரலாறு|அச்சன்கோவில் கேரளா",
+   "slug": "achankovil-sastha-temple-achankovil",
+   "reason": "Not opened; the official Forest Department film was preferred. A Tamil-language lead for a later round."
+  }
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://kottarakaramahaganapathi.org/aboutTemple.php",
+   "reason": "bot-verification page"
+  },
+  {
+   "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DjcHQCXxXouc&format=json",
+   "reason": "client error"
+  }
+ ],
+ "worker_notes": "All four Kollam records researched. The district tourism council pages that round one could not open were read, which filled several gaps (festival months, subsidiary shrines, the Perumthachan tradition). Kerala Tourism and the Kerala Forest Department have their own YouTube channels; their videos are official but promotional. No video was watched. Protection status of the Kottukal cave temple is still unevidenced."
+}

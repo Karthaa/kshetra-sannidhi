@@ -1,0 +1,282 @@
+{
+ "round": "media-2026-11",
+ "district": "Kasaragod",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "KSD-S1",
+   "source_code": null,
+   "title": "Babia successor (title not captured in the fetched text; URL path 2023/11/12)",
+   "publisher": "Onmanorama (publisher inferred from the domain)",
+   "url": "https://www.onmanorama.com/travel/kerala/2023/11/12/babia-vegetarian-crocodile-kasaragod-temple-successor.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "An established newspaper's report quoting a temple official.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Ananthapura Lake Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KSD-S2",
+   "source_code": null,
+   "title": "Madhur Anantheshwara Vinayaka Temple, Kasaragod ('Temples of Kerala' section)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/kasaragod/madhur-anantheshwara-vinayaka-temple-kasaragod",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; no author, date or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Madhur temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The page embeds a YouTube video (id 3l-v4a-bcMM)."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "ananthapura-lake-temple-kasaragod",
+   "searched": [
+    "news on the temple crocodile",
+    "Kerala Tourism video",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "tradition",
+     "statement": "Onmanorama reported that the temple crocodile Babia was found dead on 9 October 2022, and that a young crocodile was spotted in a cave by the lake on 8 November 2023; a temple official said it would be the fourth.",
+     "statement_ml": "ക്ഷേത്രത്തിലെ മുതല ബബിയയെ 2022 ഒക്ടോബർ 9-ന് ചത്ത നിലയിൽ കണ്ടെത്തിയെന്നും 2023 നവംബർ 8-ന് തടാകത്തിനരികിലെ ഗുഹയിൽ ഒരു കുഞ്ഞുമുതലയെ കണ്ടുവെന്നും അത് നാലാമത്തേതായിരിക്കുമെന്ന് ഒരു ക്ഷേത്രഭാരവാഹി പറഞ്ഞുവെന്നും ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്തു.",
+     "status": "single_source",
+     "conflict_note": "The year of the sighting is taken from the article's 2023 URL; the 'vegetarian' description is a popular belief and is not repeated here.",
+     "fills_gap": "Current status of the temple crocodile",
+     "evidence": [
+      {
+       "source": "KSD-S1",
+       "locator": "Body",
+       "summary": "Babia 'was found dead on October 9, 2022'; a new young crocodile was spotted on November 8 in a cave by the lake; an official said it 'would be the fourth'.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C05",
+     "source": "KSD-S1",
+     "locator": "Body",
+     "summary": "Calls it the 'moolasthanam' of the Thiruvananthapuram temple.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-gallery/ananthapura-lake-temple/744/",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Ananthapura Lake Temple",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's video of the lake temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Ananthapura-Temple-01.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Ananthapura-Temple-01.jpg",
+     "title": "File:Ananthapura-Temple-01.jpg",
+     "title_language": "en",
+     "creator_name": "Pavanaja",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2018-12-21",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the lake temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Coordinates",
+    "Managing body",
+    "Festivals"
+   ],
+   "notes": "Many videos about the crocodile use sensational framing; none was added."
+  },
+  {
+   "slug": "madhur-madanantheswara-siddhivinayaka-temple-kasaragod",
+   "searched": [
+    "Kerala Tourism temple page",
+    "panchayat page reread",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "location",
+     "statement": "Kerala Tourism gives the temple's coordinates as latitude 12.553500, longitude 75.010196.",
+     "statement_ml": "കേരള ടൂറിസം ക്ഷേത്രത്തിന്റെ സ്ഥാനം അക്ഷാംശം 12.553500, രേഖാംശം 75.010196 എന്നു നൽകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Coordinates",
+     "evidence": [
+      {
+       "source": "KSD-S2",
+       "locator": "Location box",
+       "summary": "Lattitude 12.553500, Longitude 75.010196.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C02",
+     "source": "KSD-S2",
+     "locator": "Body",
+     "summary": "The presiding deity is Shiva, but the temple is famous for Ganapathy.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C01",
+     "source": "KSD-S2",
+     "locator": "Body",
+     "summary": "On the banks of the Madhuvahini River.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=3l-v4a-bcMM",
+     "provider": "youtube",
+     "provider_ref": "3l-v4a-bcMM",
+     "title": "Madhur Anantheshwara Vinayaka Temple or Madhur Temple | Kerala Temples",
+     "title_language": null,
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own short film on the temple, embedded on its temple page.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Madhur_temple.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Madhur temple.jpg",
+     "title": "File:Madhur temple.jpg",
+     "title_language": "en",
+     "creator_name": "Shantham11",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2024-12-30",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A recent freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body",
+    "Construction dates",
+    "Month of the annual festival",
+    "Whether Moodappa Seva has been held since 1992"
+   ],
+   "notes": "The Madhur panchayat page (already KS-SRC in round one) was reread; it repeats the record and was not added again."
+  },
+  {
+   "slug": "kammadam-kavu-bheemanadi-kasaragod",
+   "searched": [
+    "Kerala Tourism e-brochure (body did not load)",
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [],
+   "gaps_remaining": [
+    "All earlier gaps remain"
+   ],
+   "notes": "The e-brochure page loaded only its meta description, which repeats C01 and C03. No Commons image was found."
+  }
+ ],
+ "excluded": [],
+ "fetch_failures": [],
+ "worker_notes": "Three records researched. No video was watched."
+}

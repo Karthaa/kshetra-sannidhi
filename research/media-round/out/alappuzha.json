@@ -1,0 +1,751 @@
+{
+ "round": "media-2026-11",
+ "district": "Alappuzha",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "ALP-S1",
+   "source_code": null,
+   "title": "Piety & penance behind Ambalappuzha palpayasam",
+   "publisher": "The New Indian Express (Kannur edition); author Biju E Paul; 17 June 2025 (read through Magzter)",
+   "url": "https://www.magzter.com/en/stories/newspaper/The-New-Indian-Express-Kannur/PIETY-PENANCE-BEHIND-AMBALAPPUZHA-PALPAYASAM",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "A named-author report in an established newspaper that quotes the temple's koima sthani; only the free excerpt could be read.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Ambalappuzha Sree Krishna Swamy Temple",
+   "usage_restrictions": "Paywalled; excerpt only",
+   "notes": "The excerpt ends before the legend is complete. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "ALP-S2",
+   "source_code": null,
+   "title": "The Legend Behind Payasam",
+   "publisher": "Amar Chitra Katha Media (illustration by Ritoparna Hazrah); 14 August 2020",
+   "url": "https://www.amarchitrakatha.com/history_details/the-legend-behind-payasam/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "community",
+   "reliability": "low",
+   "reliability_reason": "A popular retelling by a children's comics publisher, with no sources; used only to show that the chess legend is told this way.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Ambalappuzha Sree Krishna Swamy Temple",
+   "usage_restrictions": "© 2022 Amar Chitra Katha Media",
+   "notes": null
+  },
+  {
+   "ref": "ALP-S3",
+   "source_code": null,
+   "title": "Mannarasala Ayilyam, the major festival of Mannarasala Nagaraja temple",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/event/mannarasala-ayilyam/68/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official state tourism festival page.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Mannarasala Sree Nagaraja Temple",
+   "usage_restrictions": "not stated",
+   "notes": "Same publisher as KS-SRC-0039 and KS-SRC-0081."
+  },
+  {
+   "ref": "ALP-S4",
+   "source_code": null,
+   "title": "Praying to the Nagas: Serpent Worship in Kerala",
+   "publisher": "Sahapedia; author Devika B",
+   "url": "https://www.sahapedia.org/praying-nagas-serpent-worship-kerala",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "cultural_institution",
+   "reliability": "medium",
+   "reliability_reason": "A named-author article from a non-profit cultural encyclopedia; no publication date shown.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Serpent worship in Kerala, including Mannarasala",
+   "usage_restrictions": "Footer: CC BY-NC-SA 4.0 unless otherwise specified",
+   "notes": "Sahapedia's terms are registered as KS-SRC-0165. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "ALP-S5",
+   "source_code": null,
+   "title": "Serpent shrine of Kerala (headline from the address; not captured)",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/features/serpent-shrine-of-kerala-163844.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "low",
+   "reliability_reason": "An established newspaper's feature, but the fetched text shows no headline, author or date.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Mannarasala Sree Nagaraja Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "ALP-S6",
+   "source_code": null,
+   "title": "Kumbhabharani at Chettikulangara temple and the UNESCO list (headline from the address; not captured)",
+   "publisher": "Onmanorama (Malayala Manorama)",
+   "url": "https://www.onmanorama.com/travel/kerala/2018/06/30/kumbhabarani-chettikulangara-temple-unesco-list.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "An established newspaper site; no author shown.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Chettikulangara Bhagavathy Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The address contains 2018/06/30; the text refers to '3rd March this year'. The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "ambalappuzha-sree-krishna-swamy-temple",
+   "searched": [
+    "palpayasam legend",
+    "Chambakulam Moolam boat race date",
+    "subsidiary deities",
+    "YouTube, Malayalam",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "legend",
+     "statement": "According to a widely told tradition, Krishna came as a sage and challenged the king to a game of chess for rice that doubled on each square; when the king lost and could not pay, Krishna asked instead that payasam be served at the temple to pilgrims. A version told by the temple's koima sthani to The New Indian Express links the story to a chess game at a kalari in Thalavady and a loan of paddy seed.",
+     "statement_ml": "പ്രചാരത്തിലുള്ള ഒരു പാരമ്പര്യമനുസരിച്ച്, ഒരു സന്യാസിയുടെ വേഷത്തിൽ വന്ന ശ്രീകൃഷ്ണൻ ചതുരംഗത്തിലെ ഓരോ കളത്തിലും ഇരട്ടിക്കുന്ന നെല്ലിനായി രാജാവിനെ വെല്ലുവിളിച്ചു; തോറ്റ രാജാവിനോട് ക്ഷേത്രത്തിൽ ഭക്തർക്ക് പായസം നൽകാൻ ആവശ്യപ്പെട്ടു. തലവടിയിലെ ഒരു കളരിയിലെ ചതുരംഗക്കളിയുമായും വിത്തുനെല്ല് കടം വാങ്ങിയതുമായും ബന്ധപ്പെട്ട മറ്റൊരു രൂപവും ഉണ്ട്.",
+     "status": "traditional_account",
+     "conflict_note": "The two versions differ, and the newspaper's version could not be read in full.",
+     "fills_gap": "The well-known legend of how the palpayasam offering began (the sources opened only allude to it)",
+     "evidence": [
+      {
+       "source": "ALP-S2",
+       "locator": "Story",
+       "summary": "Krishna as an old sage plays the king at chess for rice doubling on each square; the king loses; Krishna asks that payasam be served to every pilgrim.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "ALP-S1",
+       "locator": "Opening (excerpt)",
+       "summary": "The koima sthani links the legend to the Chembakassery ruler, a chess game with a Brahmin landlord at a Thalavady kalari, and a request for 5,000 para of paddy seed; the excerpt ends there.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=n_cmIwn08eQ",
+     "provider": "youtube",
+     "provider_ref": "n_cmIwn08eQ",
+     "title": "അമ്പലപ്പുഴ ശ്രീകൃഷ്ണസ്വാമി ക്ഷേത്ര ഐതീഹ്യവും ചരിത്രവും. | Ambalapuzha Sree Krishna Temple",
+     "title_language": "ml",
+     "creator_name": "NEWS INDIA MALAYALAM",
+     "creator_url": "https://www.youtube.com/@NEWSINDIAMALAYALAM",
+     "publisher_name": null,
+     "publisher_type": "unknown",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "unclassified",
+     "topics": [
+      "legend",
+      "history"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A Malayalam video on the temple's legends and history; only its title and channel could be read.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Ambalappuzha_Sree_Krishna_Temple_01.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Ambalappuzha Sree Krishna Temple 01.jpg",
+     "title": "File:Ambalappuzha Sree Krishna Temple 01.jpg",
+     "title_language": "en",
+     "creator_name": "Vijayanrajapuram",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2020-11-21",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Ambalappuzha_Sree_Krishna_Temple_Kunchan_nambiar_Mizhave.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Ambalappuzha Sree Krishna Temple Kunchan nambiar Mizhave.jpg",
+     "title": "File:Ambalappuzha Sree Krishna Temple Kunchan nambiar Mizhave.jpg",
+     "title_language": "en",
+     "creator_name": "Vijayanrajapuram",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2020-11-21",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "art_form"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A photograph at the temple titled for Kunchan Nambiar's mizhavu, connected with the Ottanthullal tradition (C07); the caption should be checked before use.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "The administering Devaswom group within the Travancore Devaswom Board",
+    "Protected-monument status",
+    "The month and star of the Chambakulam Moolam boat race from a written source (only a video description gives Moolam of Mithunam)",
+    "Subsidiary deities",
+    "The full text of the New Indian Express article"
+   ],
+   "notes": "Video 7zXGPMTHhJI (Travel diaries) was excluded: its description repeats encyclopedia text, including Kunchan Nambiar's dates, without sources."
+  },
+  {
+   "slug": "mannarasala-sree-nagaraja-temple-haripad",
+   "searched": [
+    "number of serpent images",
+    "Uruli Kamazhthal",
+    "managing body",
+    "Sahapedia",
+    "YouTube, Malayalam",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "other",
+     "statement": "Kerala Tourism says the temple has more than 30,000 serpent images along its paths and among the trees.",
+     "statement_ml": "ക്ഷേത്രത്തിലെ വഴികളിലും മരങ്ങൾക്കിടയിലുമായി മുപ്പതിനായിരത്തിലധികം നാഗപ്രതിമകളുണ്ടെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "The often-quoted number of serpent images in the grove (not given in any page opened)",
+     "evidence": [
+      {
+       "source": "ALP-S3",
+       "locator": "Description",
+       "summary": "Over 30,000 snake images along the paths and trees.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "In the Uruli Kamazhthal, couples praying for a child turn a bronze vessel (uruli) upside down before the sanctum.",
+     "statement_ml": "സന്താനലബ്ധിക്കായി ദമ്പതികൾ ശ്രീകോവിലിനു മുന്നിൽ ഓട്ടുരുളി കമിഴ്ത്തിവയ്ക്കുന്ന വഴിപാടാണ് ഉരുളി കമിഴ്ത്തൽ.",
+     "status": "single_source",
+     "conflict_note": "Only Sahapedia describes the act; the Deccan Herald piece names it without describing it. The 'praying for a child' purpose should be checked on the Sahapedia page.",
+     "fills_gap": "A description of what Uruli Kamazhthal involves",
+     "evidence": [
+      {
+       "source": "ALP-S4",
+       "locator": "Mannarasala section",
+       "summary": "Uruli kamazhathu, in which couples turn an uruli upside down before the sanctum.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "ALP-S5",
+       "locator": "Body",
+       "summary": "Calls Uruli kamazhthal the most famous offering.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "The Deccan Herald reports that many of the serpent images in the grove were brought by families who could no longer maintain their own sacred groves.",
+     "statement_ml": "സ്വന്തം സർപ്പക്കാവുകൾ സംരക്ഷിക്കാൻ കഴിയാതെ വന്ന കുടുംബങ്ങൾ കൊണ്ടുവന്നവയാണ് ഇവിടുത്തെ പല നാഗപ്രതിമകളുമെന്ന് ഡെക്കാൻ ഹെറാൾഡ് റിപ്പോർട്ട് ചെയ്യുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "ALP-S5",
+       "locator": "Body",
+       "summary": "Many images were brought by families who could no longer keep sacred groves.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "administration",
+     "statement": "The Deccan Herald describes the temple as in the custody of an old Brahmin family, with a trust that also runs an upper primary school.",
+     "statement_ml": "ഒരു പഴയ ബ്രാഹ്മണ കുടുംബത്തിന്റെ കൈവശമാണ് ക്ഷേത്രമെന്നും ഒരു ട്രസ്റ്റ് ഒരു യുപി സ്കൂളും നടത്തുന്നുണ്ടെന്നും ഡെക്കാൻ ഹെറാൾഡ് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "Low-reliability copy with no date; the trust's name is not given.",
+     "fills_gap": "An explicit statement of the managing body (the Kerala Tourism festival sheet's address line reads 'Mannarasala Dewaswom', and the temple's site names no governing body)",
+     "evidence": [
+      {
+       "source": "ALP-S5",
+       "locator": "Body",
+       "summary": "The custodian is an ancient Brahmin family; a trust runs an upper primary school.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "Sahapedia names Mannarasala and Vettikode as the two principal centres of serpent worship in Kerala.",
+     "statement_ml": "കേരളത്തിലെ സർപ്പാരാധനയുടെ രണ്ടു പ്രധാന കേന്ദ്രങ്ങളായി മണ്ണാറശാലയെയും വെട്ടിക്കോടിനെയും സഹപീഡിയ പരാമർശിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "ALP-S4",
+       "locator": "Body",
+       "summary": "Mannarasala and Vetticode are the two main serpent-worship centres, both believed consecrated by Parasurama.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C06",
+     "source": "ALP-S3",
+     "locator": "Description",
+     "summary": "The main festival is on Ayilyam in Thulam, with the Ezhunnallathu taking the serpent idols to the Illam, led by the priestess.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C06",
+     "source": "ALP-S4",
+     "locator": "Mannarasala section",
+     "summary": "The Ayilyam of Thulam is celebrated with great pomp at Mannarasala.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C08",
+     "source": "ALP-S4",
+     "locator": "Body",
+     "summary": "Describes the Noorum Palum offering.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "ALP-S5",
+     "locator": "Body",
+     "summary": "Rites are headed by a priestess called Amma.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C03",
+     "source": "ALP-S4",
+     "locator": "Body",
+     "summary": "Believed consecrated by Parasurama.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "article",
+     "url": "https://www.sahapedia.org/praying-nagas-serpent-worship-kerala",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Praying to the Nagas: Serpent Worship in Kerala",
+     "title_language": "en",
+     "creator_name": "Devika B",
+     "creator_url": null,
+     "publisher_name": "Sahapedia",
+     "publisher_type": "cultural_institution",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "ritual",
+      "general"
+     ],
+     "relevance": "covers_in_part",
+     "why_useful": "A cultural encyclopedia's essay on serpent worship in Kerala, placing Mannarasala in that tradition.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "CC BY-NC-SA 4.0 unless otherwise specified (footer)",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=q2huJ5nkQKQ",
+     "provider": "youtube",
+     "provider_ref": "q2huJ5nkQKQ",
+     "title": "Mannarasala Snake temple, Alappuzha",
+     "title_language": "en",
+     "creator_name": "bizhat1",
+     "creator_url": "https://www.youtube.com/@bizhat1",
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2011-10-25",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "unclassified",
+     "topics": [
+      "festival",
+      "ritual"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A recording of the 2011 Thulam Ayilyam, including the procession led by the priestess.",
+     "claims_to_check": [
+      "Ezhunnallathu at 2.30 pm on Ayilyam day"
+     ],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Mannarasala_Temple.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Mannarasala Temple.jpg",
+     "title": "File:Mannarasala Temple.jpg",
+     "title_language": "en",
+     "creator_name": "Fotokannan",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2021-03-07",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "A Malayalam-script name from an accountable source",
+    "A dated historical record or inscription",
+    "The trust's name and constitution from the temple itself"
+   ],
+   "notes": "Devotional song albums for the Ayilyam (zYNuXY_UY0c, JJR_IzLXbzY, by Sargam Musics) were excluded: they are music products, not about the temple's heritage. The serpent grove is public, but any footage inside the sanctum or of the Amma's private rites should be flagged."
+  },
+  {
+   "slug": "chettikulangara-bhagavathy-temple-mavelikkara",
+   "searched": [
+    "number of karas",
+    "UNESCO listing",
+    "Kerala Tourism video",
+    "YouTube, Malayalam",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "festival",
+     "statement": "The Kettukazhcha structures are built by the 13 karas (localities) around the temple; the tallest, the kuthira and theru, are reported to be about 90 to 100 feet high.",
+     "statement_ml": "ക്ഷേത്രത്തിനു ചുറ്റുമുള്ള 13 കരകളാണ് കെട്ടുകാഴ്ചകൾ ഒരുക്കുന്നത്; കുതിരയും തേരും 90 മുതൽ 100 അടി വരെ ഉയരമുള്ളവയാണെന്ന് റിപ്പോർട്ട്.",
+     "status": "single_source",
+     "conflict_note": "Gives the number of karas but not their names.",
+     "fills_gap": "The number and names of the karas (localities) that build the Kettukazhcha structures",
+     "evidence": [
+      {
+       "source": "ALP-S6",
+       "locator": "Body",
+       "summary": "Kettukazhchas are made for the 13 karas; the Kuthira and Theru are about 90 to 100 ft tall and cost about Rs 7 lakh.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "heritage_status",
+     "statement": "In 2018 Onmanorama reported that UNESCO was considering the festival for its Intangible Cultural Heritage list. This round did not check UNESCO's own lists, and no page opened says it has been inscribed.",
+     "statement_ml": "2018-ൽ യുനെസ്കോ ഈ ഉത്സവത്തെ അദൃശ്യ സാംസ്കാരിക പൈതൃക പട്ടികയിൽ ഉൾപ്പെടുത്താൻ പരിഗണിക്കുന്നതായി ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്തു; പട്ടികയിൽ ഉൾപ്പെടുത്തിയതായി തുറന്ന ഒരു താളും പറയുന്നില്ല.",
+     "status": "single_source",
+     "conflict_note": "Under consideration only. A UNESCO video page that came up in searches (ich.unesco.org/en/video/4262) is about Mudiyettu, not Chettikulangara.",
+     "fills_gap": "Any UNESCO or other heritage listing for Kettukazhcha or the temple",
+     "evidence": [
+      {
+       "source": "ALP-S6",
+       "locator": "Body",
+       "summary": "Says UNESCO is considering including the festival in the Intangible Cultural Heritage list.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C08",
+     "source": "ALP-S6",
+     "locator": "Body",
+     "summary": "Three categories: Theru, Kuthira, and effigies of Bhima, Hanuman and Panchali.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C07",
+     "source": "ALP-S6",
+     "locator": "Body",
+     "summary": "Held on the Bharani day of Kumbham.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-gallery/chettikulangara-kettukazhcha/157/",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Chettikulangara Kettukazhcha, Festival, Mavelikkara, Alappuzha, Kerala, Video, India",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's recording of the Kettukazhcha procession.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=hxp8cU5kQ6I",
+     "provider": "youtube",
+     "provider_ref": "hxp8cU5kQ6I",
+     "title": "Chettikulangara Bharani",
+     "title_language": "en",
+     "creator_name": "KeralaCulture",
+     "creator_url": "https://www.youtube.com/@KeralaCulture",
+     "publisher_name": null,
+     "publisher_type": "unknown",
+     "published_on": "2015-03-18",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "unclassified",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A recording of the Kettukazhcha structures converging on the temple during the Bharani festival.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Chettikulangara_Kettukazhcha.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Chettikulangara Kettukazhcha.JPG",
+     "title": "File:Chettikulangara Kettukazhcha.JPG",
+     "title_language": "en",
+     "creator_name": "Noblevmy at Malayalam Wikipedia",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2009-03-03",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the Kettukazhcha at the 2009 Bharani.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:CHETTIKULANGARA_TEMPLE.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:CHETTIKULANGARA TEMPLE.jpg",
+     "title": "File:CHETTIKULANGARA TEMPLE.jpg",
+     "title_language": "en",
+     "creator_name": "RajeshUnuppally",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2014-02-09",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "The managing body",
+    "Names of the 13 karas",
+    "A Malayalam-script name from an accountable source",
+    "The temple's own website (chettikulangara.org) was not tried again",
+    "Architecture and protected-monument status",
+    "UNESCO's own list was not checked"
+   ],
+   "notes": "Kerala Tourism's video page carries the heading 'Unlisted Video'. Kuthiyottam involves boys as its subject, so Kuthiyottam videos (for example VofybqzE-00) were not recorded and should be flagged if added later."
+  }
+ ],
+ "excluded": [
+  {
+   "url": "https://www.youtube.com/watch?v=7zXGPMTHhJI",
+   "title": "ambalappuzha sri krishna temple (അമ്പലപ്പുഴ ശ്രീകൃഷ്ണ ക്ഷേത്രം) | Alappuzha | Kerala tourism *HD*",
+   "slug": "ambalappuzha-sree-krishna-swamy-temple",
+   "reason": "Independent travel channel; description repeats encyclopedia text without sources, and the title's 'Kerala tourism' is not the official body."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zYNuXY_UY0c",
+   "title": "മണ്ണാറശാല ആയില്യം | Sarppa Pattukal | മണ്ണാറശാല ആയില്യം സ്പെഷ്യൽ ഗാനങ്ങൾ | Mannarasala Ayilyam",
+   "slug": "mannarasala-sree-nagaraja-temple-haripad",
+   "reason": "Devotional song compilation, a music product rather than material about the temple."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JJR_IzLXbzY",
+   "title": "മണ്ണാറശാല മാഹാത്മ്യം | Mannarasala Ayilyam Special Song 2022 | Mannarasala Mahatmyam",
+   "slug": "mannarasala-sree-nagaraja-temple-haripad",
+   "reason": "Devotional song from a music label's album; not about the temple's heritage."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=eHbNmf5g4Rg",
+   "title": "Chettikulanagara Kumbha Bharani 2022 | ചെട്ടികുളങ്ങര കുംഭഭരണി | കെട്ടുകാഴ്ച | Chettikulangara Temple",
+   "slug": "chettikulangara-bhagavathy-temple-mavelikkara",
+   "reason": "Personal vlog; oEmbed refused, so embedding is likely disabled."
+  },
+  {
+   "url": "https://youtube.com/watch?v=VofybqzE-00",
+   "title": "Chettikulangara Kuthiyottam 2017",
+   "slug": "chettikulangara-bhagavathy-temple-mavelikkara",
+   "reason": "Kuthiyottam has boys as its subject; left for an editor's decision rather than recorded. Not opened."
+  },
+  {
+   "url": "https://ich.unesco.org/en/video/4262",
+   "title": "Video: Mudiyettu, ritual theatre and dance drama of Kerala",
+   "slug": "chettikulangara-bhagavathy-temple-mavelikkara",
+   "reason": "Turned up in a search for Chettikulangara but is about Mudiyettu, not this temple."
+  }
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://www.youtube.com/watch?v=n_cmIwn08eQ",
+   "reason": "client error on watch page (oEmbed succeeded)"
+  },
+  {
+   "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DeHbNmf5g4Rg&format=json",
+   "reason": "client error"
+  }
+ ],
+ "worker_notes": "All three Alappuzha records researched. Sahapedia could be read through the fetch tool this round and gave the Uruli Kamazhthal. The palpayasam chess legend is recorded as tradition in two differing versions; the newspaper version was behind a paywall. No video was watched."
+}

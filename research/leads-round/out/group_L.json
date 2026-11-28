@@ -1,0 +1,2694 @@
+{
+  "group": "L",
+  "researcher": "ai-research-agent",
+  "researched_on": "2026-11-28",
+  "districts": [
+    "Thrissur",
+    "Ernakulam",
+    "Idukki"
+  ],
+  "sources": [
+    {
+      "ref": "L-S1",
+      "title": "Paramekkavu Bhagavathi Temple | Temples of Thrissur | Kerala Temples",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/thrissur/paramekkavu-bhagavathi",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Paramekkavu Bhagavathi Temple, Thrissur",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "L-S2",
+      "title": "Paramekkavu Temple - one of the participating temples in Thrissur Pooram",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/destination/paramekkavu-temple/577",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Paramekkavu Bhagavathy Temple, Thrissur",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Same publisher as L-S1; counted as one source with it."
+    },
+    {
+      "ref": "L-S3",
+      "title": "Navarathri, Paramekkavu Devaswom (festival information sheet, PDF; no title)",
+      "publisher": "Festival Information System (Festival Inventory of Kerala), hosted on the Kerala Tourism site",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507750086-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "festival_publication",
+      "reliability": "medium",
+      "reliability_reason": "Festival inventory published on the state tourism site; same publisher family as Kerala Tourism, so not independent of it.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Paramekkavu temple, Thrissur",
+      "usage_restrictions": "not stated",
+      "notes": "Header names Paramekkavu Devaswom with an address in Thrissur; probably supplied by the Devaswom."
+    },
+    {
+      "ref": "L-S4",
+      "title": "Mammiyoor Temple, Guruvayoor | Temples in Thrissur | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/thrissur/mammiyoor",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Mammiyur Mahadeva Temple, Guruvayoor",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "L-S5",
+      "title": "Thrikkayil Balarama Swamy Temple | Temples of Thrissur | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/thrissur/trikkayil-balarama",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thrikkayyil Balarama Swamy Temple, Nandipulam",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "L-S6",
+      "title": "Thayankavu Sastha Temple | Temples in Thrissur | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/thrissur/thayankavu-sastha",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thayankavu Sastha Temple, Choondal",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "L-S7",
+      "title": "CDB Diary (Cochin Devaswom Board diary, 2023 calendar)",
+      "publisher": "Cochin Devaswom Board",
+      "url": "https://www.cochindevaswomboard.org/assets/images/misc/CDB-Diary.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "devaswom_board",
+      "reliability": "high",
+      "reliability_reason": "Diary published by the Devaswom Board that manages the temples it lists.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Temples under the Cochin Devaswom Board, Thrissur and Ernakulam districts",
+      "usage_restrictions": "No copyright notice found; credit 'Designing & Type setting: CDB Press, Thrissur'.",
+      "notes": "Registered in round 1 as KS-SRC-0070; reopened this session. Calendar covers January-February 2023; the extracted text stopped mid-entry near the end, so later pages were not read. Dates it gives are for 2023 only."
+    },
+    {
+      "ref": "L-S8",
+      "title": "PM Modi visits Triprayar Sree Ramaswamy Temple: What makes the pilgrimage site special?",
+      "publisher": "Onmanorama (Malayala Manorama group)",
+      "url": "https://onmanorama.com/travel/kerala/2024/01/17/triprayar-sree-ramaswamy-temple-prime-minister-narendra-modi-visit-specialty-tourism-pilgrimage.html",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "news_media",
+      "reliability": "medium",
+      "reliability_reason": "Established Kerala news publisher; travel feature.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Triprayar Sree Ramaswamy Temple",
+      "usage_restrictions": "not stated in the fetched text",
+      "notes": "No byline or date in the extracted text; date from the URL (2024-01-17). Only statements about the temple were used."
+    },
+    {
+      "ref": "L-S9",
+      "title": "Triprayar Pooram Purappadu & Uthram Vilakku | Kerala 365 | Kerala Tourism",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://keralatourism.org/campaigns/kerala365/triprayar-pooram-purappadu-uthram-vilakku",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Triprayar Sree Rama Temple",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Video campaign page; its distance labels are misprinted (airport given as railway station)."
+    },
+    {
+      "ref": "L-S10",
+      "title": "Medamkulangara Sastha Temple | Temples of Thrissur | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/thrissur/medamkulangaras-sastha",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Medamkulangara Sastha Temple, Kodakara",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "L-S11",
+      "title": "Chakkamkulangara Sree Dharmasastha Temple | Temples of Ernakulam | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/thrissur/chakkamkulangara-sastha",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Chakkamkulangara Sree Dharmasastha Temple, Thalore",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Page title says 'Temples of Ernakulam' but the body places the temple at Thalore in Thrissur district and the URL is under /thrissur/."
+    },
+    {
+      "ref": "L-S12",
+      "title": "Chengamanad Mahadeva Temple | Temples in Ernakulam | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/ernakulam/chengamanad-mahadeva",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Chengamanad Mahadeva Temple, Aluva",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "L-S13",
+      "title": "Chelamattom Sreekrishnaswamy Temple | Temples in Ernakulam | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/ernakulam/chelamattom-sreekrishnaswamy",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Chelamattom Sreekrishnaswamy Temple",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "L-S14",
+      "title": "Ernakulathappan Temple | Temples in Ernakulam | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/ernakulam/ernakulathappan",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Ernakulathappan Temple, Ernakulam",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "L-S15",
+      "title": "Sree Poornathrayeesa Temple | Temples in Ernakulam | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/ernakulam/poornathrayeesa",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Poornathrayeesa Temple, Tripunithura",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "L-S16",
+      "title": "Vrischikam Festival at Sree Poornathrayeesa Temple | Kerala 365",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/campaigns/kerala365/vrischikam-festival-poornathrayeesa-temple",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Poornathrayeesa Temple, Tripunithura",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Same publisher as L-S15."
+    },
+    {
+      "ref": "L-S17",
+      "title": "Uliyannoor Sree Mahadeva Temple | Temples in Ernakulam | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/ernakulam/uliyannoor-mahadeva",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Uliyannoor Sree Mahadeva Temple, Aluva",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "L-S18",
+      "title": "Thiruutsavam and Pongala, Peruvanthanam Valliyankavu Devi Temple (festival information sheet, PDF; no heading)",
+      "publisher": "Festival Information System (Festival Inventory of Kerala), hosted on the Kerala Tourism site",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507581108-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "festival_publication",
+      "reliability": "medium",
+      "reliability_reason": "Festival inventory published on the state tourism site; same publisher family as Kerala Tourism, so not independent of it.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Valliyamkavu Devi temple, Peruvanthanam Grama Panchayat, Idukki",
+      "usage_restrictions": "not stated",
+      "notes": "Read through the fetch tool."
+    },
+    {
+      "ref": "L-S19",
+      "title": "Thiruvonam Arattu, Sree Krishna Swamy Temple, Thodupuzha (festival information sheet, PDF)",
+      "publisher": "Festival Information System (Festival Inventory of Kerala), hosted on the Kerala Tourism site",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507581718-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "festival_publication",
+      "reliability": "medium",
+      "reliability_reason": "Festival inventory published on the state tourism site; same publisher family as Kerala Tourism, so not independent of it.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Krishna Swamy Temple, Thodupuzha, Idukki",
+      "usage_restrictions": "not stated",
+      "notes": "Read through the fetch tool."
+    },
+    {
+      "ref": "L-S20",
+      "title": "Makara Mahotsavam, Uravapara Sree Subrahmanya Swamy Temple (festival information sheet, PDF)",
+      "publisher": "Festival Information System (Festival Inventory of Kerala), hosted on the Kerala Tourism site",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507774552-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "festival_publication",
+      "reliability": "medium",
+      "reliability_reason": "Festival inventory published on the state tourism site; same publisher family as Kerala Tourism, so not independent of it.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Uravapara Sree Subrahmanya Swamy Temple, Olamattom, Thodupuzha",
+      "usage_restrictions": "not stated",
+      "notes": "Read through the fetch tool."
+    }
+  ],
+  "sites": [
+    {
+      "lead_slug": "paramekkavu-bhagavathi-temple-thrissur",
+      "slug_hint": "paramekkavu-bhagavathi-temple-thrissur",
+      "site_type": "temple",
+      "district": "Thrissur",
+      "locality": "Thrissur town, near the Vadakkunnathan temple",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Paramekkavu Bhagavathi Temple",
+          "kind": "primary",
+          "source": "L-S1",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Paramekkavu Bhagavathy Temple",
+          "kind": "alternate",
+          "source": "L-S2",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Paramekkavu Devaswom",
+        "source": "L-S3"
+      },
+      "location": {
+        "lat": 10.524606,
+        "lng": 76.2156082,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S1"
+      },
+      "deities": [
+        {
+          "name_en": "Bhagavathi (Vaishnavi, a form of Durga)",
+          "local_name_en": "Devi Vaishnavy",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S1"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Thrissur Pooram",
+          "name_ml": null,
+          "timing": "April or May",
+          "source": "L-S2"
+        },
+        {
+          "name_en": "Navarathri",
+          "name_ml": null,
+          "timing": "Kanni (September-October); nine days",
+          "source": "L-S3"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "Paramekkavu, close to the Vadakkunnathan temple in Thrissur, is one of the largest Bhagavathi temples in Kerala. The presiding goddess is described as Devi Vaishnavi, a form of Durga.",
+          "statement_ml": "തൃശ്ശൂരിൽ വടക്കുന്നാഥക്ഷേത്രത്തിനടുത്തുള്ള പാറമേക്കാവ് കേരളത്തിലെ ഏറ്റവും വലിയ ഭഗവതിക്ഷേത്രങ്ങളിലൊന്നാണ്. ദുർഗയുടെ രൂപമായ വൈഷ്ണവീദേവിയാണ് പ്രധാന പ്രതിഷ്ഠയെന്ന് വിവരിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S1",
+              "locator": "Body text",
+              "summary": "Places it close to the Vadakkunnathan temple, calls it one of the largest Bhagavathy temples in Kerala, and names Devi Vaishnavy, an incarnation of Durga.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "L-S2",
+              "locator": "Body text",
+              "summary": "Places it near Vadakkumnathan Temple and says the sanctum houses the idol of Goddess Bhagavathy.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Paramekkavu is one of the two main participants in Thrissur Pooram, held in April or May, together with the Thiruvambady temple; its procession of fifteen caparisoned elephants goes to the Vadakkunnathan temple.",
+          "statement_ml": "ഏപ്രിൽ-മേയ് മാസങ്ങളിൽ നടക്കുന്ന തൃശ്ശൂർ പൂരത്തിൽ തിരുവമ്പാടിയോടൊപ്പം പ്രധാന പങ്കാളിയാണ് പാറമേക്കാവ്; പതിനഞ്ച് ആനകളോടെയുള്ള എഴുന്നള്ളത്ത് വടക്കുന്നാഥക്ഷേത്രത്തിലേക്ക് പോകുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S1",
+              "locator": "Festival",
+              "summary": "Says the temple participates in Thrissur Pooram with a procession of fifteen caparisoned elephants to Vadakkunnathan.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "L-S2",
+              "locator": "Festival",
+              "summary": "Says Thrissur Pooram is held annually in April or May, with Paramekkavu and Thiruvambady taking part.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to the temple's tradition, the goddess came to Thrissur in the palm-leaf umbrella of a family elder and was first installed beneath a 'paro' tree, from which the name Paramekkavu is said to come; her original seat is held to be the Ilanji tree at the Vadakkunnathan temple.",
+          "statement_ml": "ക്ഷേത്രത്തിന്റെ ഐതിഹ്യമനുസരിച്ച്, ഒരു തറവാട്ടു കാരണവരുടെ ഓലക്കുടയിൽ ദേവി തൃശ്ശൂരിലെത്തി ആദ്യം ഒരു 'പാറ' മരച്ചുവട്ടിൽ പ്രതിഷ്ഠിക്കപ്പെട്ടു; അതിൽ നിന്നാണ് പാറമേക്കാവ് എന്ന പേര്. വടക്കുന്നാഥക്ഷേത്രത്തിലെ ഇലഞ്ഞിമരമാണ് ദേവിയുടെ ആദിസ്ഥാനമെന്നും വിശ്വസിക്കുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S3",
+              "locator": "Legend/History/Myth",
+              "summary": "Gives the umbrella legend, consecration below a Paro tree later altered to Paramekkavu, and the Ilanji tree at Vadakkunnathan as the original seat.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The festival sheet says the temple is so old that its early history cannot be traced. The first lamp lit each day is shown towards the Ilanji tree, and the Ilanjithara Melam at Thrissur Pooram is held in reverence of the goddess.",
+          "statement_ml": "ക്ഷേത്രം അത്രയും പഴക്കമുള്ളതിനാൽ ആദ്യകാല ചരിത്രം കണ്ടെത്താനാവില്ലെന്ന് ഉത്സവവിവരരേഖ പറയുന്നു. ദിവസവും ആദ്യം തെളിക്കുന്ന ദീപം ഇലഞ്ഞിമരത്തിന്റെ ദിശയിലേക്ക് കാണിക്കുന്നു; തൃശ്ശൂർ പൂരത്തിലെ ഇലഞ്ഞിത്തറമേളം ദേവിയോടുള്ള ആദരവിലാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S3",
+              "locator": "Description",
+              "summary": "Says the early history is not traceable; the first lamp is shown towards the Illanhi tree daily; the Illanhi Thara Melam is held in reverence of the Goddess.",
+              "supports": true,
+              "quote": "The early history of the temple is not traceable as the temple is so ancient.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Navarathri is celebrated for nine days in Kanni (September-October), with Saraswathi Pooja and Pooja Vaippu on Durgashtami and Ezhuthiniruthu (initiation into letters) on Vijayadashami.",
+          "statement_ml": "കന്നിമാസത്തിൽ (സെപ്റ്റംബർ-ഒക്ടോബർ) ഒമ്പതു ദിവസം നവരാത്രി ആഘോഷിക്കുന്നു; ദുർഗാഷ്ടമിക്ക് സരസ്വതീപൂജയും പൂജവയ്പും, വിജയദശമിക്ക് എഴുത്തിനിരുത്തുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S3",
+              "locator": "Festival sheet",
+              "summary": "Gives Navarathri in Kanni (September-October), nine days, with Saraswathi Pooja and Pooja Vayppu on Durgashtami and Ezhuthiniruthu on Vijayadashami.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The temple is managed by the Paramekkavu Devaswom.",
+          "statement_ml": "പാറമേക്കാവ് ദേവസ്വമാണ് ക്ഷേത്രഭരണം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S3",
+              "locator": "Header",
+              "summary": "The festival sheet is issued under the name Paramekkavu Devaswom, Thrissur.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Paramekkavu Bhagavathi Temple, beside the Vadakkunnathan temple in Thrissur, is one of Kerala's largest Bhagavathi temples and one of the two main participants in Thrissur Pooram. According to its tradition, the goddess came to Thrissur in a family elder's umbrella and was installed beneath a 'paro' tree. It is managed by the Paramekkavu Devaswom and keeps Navarathri in Kanni.",
+      "summary_ml": "തൃശ്ശൂരിൽ വടക്കുന്നാഥക്ഷേത്രത്തിനടുത്തുള്ള പാറമേക്കാവ് ഭഗവതിക്ഷേത്രം കേരളത്തിലെ ഏറ്റവും വലിയ ഭഗവതിക്ഷേത്രങ്ങളിലൊന്നും തൃശ്ശൂർ പൂരത്തിലെ രണ്ട് പ്രധാന പങ്കാളികളിലൊന്നുമാണ്. ഐതിഹ്യമനുസരിച്ച് ദേവി ഒരു കാരണവരുടെ കുടയിൽ തൃശ്ശൂരിലെത്തി 'പാറ' മരച്ചുവട്ടിൽ പ്രതിഷ്ഠിക്കപ്പെട്ടു. പാറമേക്കാവ് ദേവസ്വമാണ് ഭരണം; കന്നിയിൽ നവരാത്രി ആഘോഷിക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Architecture",
+        "Independent (non-Kerala Tourism) source",
+        "Melekkavu shrine details beyond the festival sheet"
+      ],
+      "research_notes": "All three sources are on Kerala Tourism hosts, so nothing is multi_source. The festival sheet's Melekkavu guruthi story (revived after a 1960 devaprasnam, shrine built 1997) was left out pending a second source. The family name in the umbrella legend is not recorded. The existing record vadakkumnathan-temple-thrissur should be linked."
+    },
+    {
+      "lead_slug": "mammiyur-mahadeva-temple-guruvayoor-thrissur",
+      "slug_hint": "mammiyur-mahadeva-temple-guruvayur-thrissur",
+      "site_type": "temple",
+      "district": "Thrissur",
+      "locality": "Mammiyur, Guruvayur",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Mammiyur Mahadeva Temple, Guruvayoor",
+          "kind": "primary",
+          "source": "L-S4",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.599083,
+        "lng": 76.036151,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S4"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Uma Maheshwara",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S4"
+        },
+        {
+          "name_en": "Parvathi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S4"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple, near the Guruvayur temple, is dedicated to Shiva as Uma Maheshwara, with Parvathi seated to his left.",
+          "statement_ml": "ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുള്ള ഈ ക്ഷേത്രം ഉമാമഹേശ്വരനായ ശിവന് സമർപ്പിച്ചതാണ്; ഇടതുവശത്ത് പാർവതി ഇരിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S4",
+              "locator": "Body text",
+              "summary": "Places it near the Guruvayoor Temple; names Shiva as Uma Maheshwara with Parvathy seated to his left.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is known for mural paintings of episodes from Hindu mythology.",
+          "statement_ml": "പുരാണകഥകളിലെ രംഗങ്ങൾ ചിത്രീകരിക്കുന്ന ചുമർചിത്രങ്ങൾക്ക് ക്ഷേത്രം പ്രസിദ്ധമാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S4",
+              "locator": "Body text",
+              "summary": "Says the temple is known for its mural paintings depicting episodes from Hindu mythology.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Mammiyur Mahadeva Temple, near the Guruvayur temple in Thrissur district, is dedicated to Shiva as Uma Maheshwara with Parvathi, and is known for its mural paintings.",
+      "summary_ml": "തൃശ്ശൂർ ജില്ലയിൽ ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുള്ള മമ്മിയൂർ മഹാദേവക്ഷേത്രം പാർവതീസമേതനായ ഉമാമഹേശ്വരന് സമർപ്പിച്ചതാണ്; ചുമർചിത്രങ്ങൾക്ക് പ്രസിദ്ധം.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Festivals",
+        "History",
+        "Managing body",
+        "Second accountable source"
+      ],
+      "research_notes": "Thin, Kerala Tourism only. Should be linked to the existing guruvayur-sree-krishna-temple-guruvayur record."
+    },
+    {
+      "lead_slug": "thrikkayyil-balarama-swamy-temple-nandipulam-thrissur",
+      "slug_hint": "thrikkayyil-balarama-swamy-temple-nandipulam-thrissur",
+      "site_type": "temple",
+      "district": "Thrissur",
+      "locality": "Nandipulam, near Varandarappilly",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thrikkayyil Balarama Swamy Temple, Nandipulam",
+          "kind": "primary",
+          "source": "L-S5",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thrikkayil Balarama Swamy Temple",
+          "kind": "alternate",
+          "source": "L-S5",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.3945236,
+        "lng": 76.3176227,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S5"
+      },
+      "deities": [
+        {
+          "name_en": "Balarama",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S5"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple at Nandipulam near Varandarappilly in Thrissur district is dedicated to Balarama, regarded as an incarnation of Vishnu, and is described as one of the rare Balarama temples in Kerala.",
+          "statement_ml": "തൃശ്ശൂർ ജില്ലയിൽ വരന്തരപ്പിള്ളിക്കടുത്ത് നന്തിപുലത്തുള്ള ഈ ക്ഷേത്രം വിഷ്ണുവിന്റെ അവതാരമായി കരുതപ്പെടുന്ന ബലരാമന് സമർപ്പിച്ചതാണ്; കേരളത്തിലെ അപൂർവം ബലരാമക്ഷേത്രങ്ങളിലൊന്നാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S5",
+              "locator": "Body text",
+              "summary": "Places it at Nandipulam near Varantharappilly and says it is dedicated to Balarama, an incarnation of Vishnu, one of the rare Balarama temples in Kerala.",
+              "supports": true,
+              "quote": "is one of the rare Balarama temples in Kerala",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple has typical wood carving and wooden gabled windows.",
+          "statement_ml": "പരമ്പരാഗത മരക്കൊത്തുപണികളും മരംകൊണ്ടുള്ള മുഖപ്പുജനാലകളുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S5",
+              "locator": "Body text",
+              "summary": "Mentions typical wood carvings and wooden gabled windows.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Thrikkayyil Balarama Swamy Temple at Nandipulam in Thrissur district is one of the rare temples in Kerala dedicated to Balarama, and has wood carving and wooden gabled windows.",
+      "summary_ml": "തൃശ്ശൂർ ജില്ലയിലെ നന്തിപുലത്തുള്ള തൃക്കയ്യിൽ ബലരാമസ്വാമി ക്ഷേത്രം ബലരാമന് സമർപ്പിച്ച കേരളത്തിലെ അപൂർവം ക്ഷേത്രങ്ങളിലൊന്നാണ്; മരക്കൊത്തുപണികളും മുഖപ്പുജനാലകളുമുണ്ട്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Festivals",
+        "History",
+        "Managing body",
+        "Second accountable source"
+      ],
+      "research_notes": "Thin, but adds a rare deity. Kerala Tourism spells it both 'Thrikkayyil' and 'Thrikkayil'."
+    },
+    {
+      "lead_slug": "thayankavu-sastha-temple-thrissur",
+      "slug_hint": "thayankavu-sastha-temple-choondal-thrissur",
+      "site_type": "temple",
+      "district": "Thrissur",
+      "locality": "Choondal",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thayankavu Sastha Temple",
+          "kind": "primary",
+          "source": "L-S6",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thayamkavu Sastha",
+          "kind": "alternate",
+          "source": "L-S7",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Cochin Devaswom Board",
+        "source": "L-S7"
+      },
+      "location": {
+        "lat": 10.616088,
+        "lng": 76.0956806,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S6"
+      },
+      "deities": [
+        {
+          "name_en": "Ayyappa (Sastha) with consort and son",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S6"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Thiruvonam Oottu (feast)",
+          "name_ml": null,
+          "timing": "Thulam (mid-October to mid-November)",
+          "source": "L-S6"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple at Choondal in Thrissur district is one of few temples where Ayyappa is shown seated with his wife and son.",
+          "statement_ml": "തൃശ്ശൂർ ജില്ലയിലെ ചൂണ്ടലിലുള്ള ഈ ക്ഷേത്രം ഭാര്യയോടും പുത്രനോടുമൊപ്പം ഇരിക്കുന്ന അയ്യപ്പനെ ആരാധിക്കുന്ന ചുരുക്കം ക്ഷേത്രങ്ങളിലൊന്നാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S6",
+              "locator": "Body text",
+              "summary": "Says it is one of the few temples where Lord Ayyappa is seated along with his wife and son, at Choondal.",
+              "supports": true,
+              "quote": "is one of the few temples where Lord Ayyappa is seated along with his wife and son",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "The temple's oracle (komaram) does not wear the anklet (chilambu) or waist bells (aramani) but holds silk (pattu) and a knife (churika).",
+          "statement_ml": "ക്ഷേത്രത്തിലെ കോമരം ചിലമ്പോ അരമണിയോ ധരിക്കാതെ പട്ടും ചുരികയും പിടിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S6",
+              "locator": "Body text",
+              "summary": "Says the komaram never wears the Chilambu or the Aramani but holds Pattu and Churika.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The Thiruvonam Oottu, a feast, is held in Thulam (mid-October to mid-November).",
+          "statement_ml": "തുലാമാസത്തിൽ (ഒക്ടോബർ പകുതി - നവംബർ പകുതി) തിരുവോണം ഊട്ട് നടക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S6",
+              "locator": "Festival",
+              "summary": "Names the Thiruvonam Oottu (feast) in Thulam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The Cochin Devaswom Board lists a Thayamkavu Sastha temple at Choondal under its Thayamkavu Devaswom, Thrissur Group.",
+          "statement_ml": "കൊച്ചിൻ ദേവസ്വം ബോർഡ് ചൂണ്ടലിലെ തായങ്കാവ് ശാസ്താക്ഷേത്രത്തെ തൃശ്ശൂർ ഗ്രൂപ്പിലെ തായങ്കാവ് ദേവസ്വത്തിനു കീഴിൽ പട്ടികപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Temples under the management of the Board",
+              "summary": "Lists 'Thayamkavu Sastha Choondal Thalappilly Thrissur' under K. Thayamkavu Devaswom, Thrissur Group.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Thayankavu Sastha Temple at Choondal in Thrissur district is one of few temples where Ayyappa is shown seated with his wife and son. Its oracle carries silk and a knife instead of anklets and bells, and a Thiruvonam feast is held in Thulam. The Cochin Devaswom Board lists it under its Thrissur Group.",
+      "summary_ml": "തൃശ്ശൂർ ജില്ലയിലെ ചൂണ്ടലിലുള്ള തായങ്കാവ് ശാസ്താക്ഷേത്രം ഭാര്യയോടും പുത്രനോടുമൊപ്പം ഇരിക്കുന്ന അയ്യപ്പനെ ആരാധിക്കുന്ന ചുരുക്കം ക്ഷേത്രങ്ങളിലൊന്നാണ്. ഇവിടത്തെ കോമരം ചിലമ്പിനും അരമണിക്കും പകരം പട്ടും ചുരികയുമേന്തുന്നു; തുലാമാസത്തിൽ തിരുവോണം ഊട്ടുമുണ്ട്. കൊച്ചിൻ ദേവസ്വം ബോർഡിന്റെ തൃശ്ശൂർ ഗ്രൂപ്പിലാണ് ക്ഷേത്രം.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "History",
+        "Names of the consort and son as used locally",
+        "Second source for the iconography"
+      ],
+      "research_notes": "The diary spells it 'Thayamkavu'; the spelling 'Thayankavu' follows Kerala Tourism and the lead. Despite the '-kavu' name, the sources describe a temple, not a grove."
+    },
+    {
+      "lead_slug": "triprayar-sree-rama-temple-thrissur",
+      "slug_hint": "triprayar-sree-rama-temple-thrissur",
+      "site_type": "temple",
+      "district": "Thrissur",
+      "locality": "Triprayar (Valapad PO)",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Triprayar Sree Ramaswamy Temple",
+          "kind": "primary",
+          "source": "L-S8",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thriprayar Sree Rama Temple",
+          "kind": "alternate",
+          "source": "L-S9",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Rama Temple, Thriprayar",
+          "kind": "alternate",
+          "source": "L-S7",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Cochin Devaswom Board",
+        "source": "L-S7"
+      },
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Rama (four-armed image)",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S7"
+        },
+        {
+          "name_en": "Dakshinamurti",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S8"
+        },
+        {
+          "name_en": "Sastha",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S7"
+        },
+        {
+          "name_en": "Krishna",
+          "local_name_en": "Gosala Krishna",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S7"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Ekadasi (Vrischika Ekadasi, Triprayar Ekadasi)",
+          "name_ml": null,
+          "timing": "Vrischikam",
+          "source": "L-S9"
+        },
+        {
+          "name_en": "Pooram Purappadu and Uthram Vilakku, and the deity's departure for Arattupuzha Pooram",
+          "name_ml": null,
+          "timing": "Meenam (from Makayiram to Uthram)",
+          "source": "L-S8"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Triprayar in Thrissur district, about 22 km from Thrissur city; it is listed under the Thriprayar Devaswom in Chavakkad taluk.",
+          "statement_ml": "തൃശ്ശൂർ നഗരത്തിൽ നിന്ന് ഏകദേശം 22 കിലോമീറ്റർ അകലെ തൃശ്ശൂർ ജില്ലയിലെ തൃപ്രയാറിലാണ് ക്ഷേത്രം; ചാവക്കാട് താലൂക്കിലെ തൃപ്രയാർ ദേവസ്വത്തിനു കീഴിൽ പട്ടികപ്പെടുത്തിയിരിക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S8",
+              "locator": "Getting there",
+              "summary": "Gives about 22 km from Thrissur city.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "L-S7",
+              "locator": "Temples under the management of the Board",
+              "summary": "Lists 'Thriprayar Raman Thriprayar Chawakadu Thrissur' under O. Thriprayar Devaswom.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "L-S9",
+              "locator": "Contact",
+              "summary": "Gives Temple Road, Valapad PO, Thrissur District.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The four-armed image holds conch and discus in the left hands and bow and garland in the right. Most devotees regard it as Rama after the slaying of the demon Khara; some have held it to be Brahma. Shastha and Krishna have separate shrines, and Dakshinamurti faces south in the sanctum.",
+          "statement_ml": "നാലു കൈകളുള്ള വിഗ്രഹം ഇടതുകൈകളിൽ ശംഖും ചക്രവും വലതുകൈകളിൽ വില്ലും മാലയും ധരിക്കുന്നു. ഖരനെ വധിച്ചശേഷമുള്ള ശ്രീരാമനായാണ് മിക്ക ഭക്തരും കരുതുന്നത്; ബ്രഹ്മാവാണെന്ന് ചിലർ കരുതിയിട്ടുണ്ട്. ശാസ്താവിനും കൃഷ്ണനും പ്രത്യേക ശ്രീകോവിലുകളുണ്ട്; ശ്രീകോവിലിൽ ദക്ഷിണാമൂർത്തി തെക്കോട്ട് ദർശനമായിരിക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Sree Rama Temple, Thriprayar",
+              "summary": "Describes the four-armed image with conch and chakra in the left hands and bow and garland in the right; most people believe it is Rama after killing Khara; some considered it Brahma; separate shrines for Sastha and Gosala Krishna.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "L-S8",
+              "locator": "Deities",
+              "summary": "Describes the four-armed Sri Rama, Dakshinamurti facing south in the sanctum, and idols of Ganesha, Shastha and Gopalakrishnan outside.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the image was worshipped by Krishna at Dwaraka, sank into the sea, and was recovered by fishermen of Chettuva, after which a local ruler built the temple.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, ദ്വാരകയിൽ ശ്രീകൃഷ്ണൻ ആരാധിച്ചിരുന്ന വിഗ്രഹം കടലിൽ മുങ്ങി; ചേറ്റുവയിലെ മത്സ്യത്തൊഴിലാളികൾ അത് കണ്ടെടുത്തു; തുടർന്ന് ഒരു നാടുവാഴി ക്ഷേത്രം നിർമ്മിച്ചു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Sree Rama Temple, Thriprayar",
+              "summary": "Says the idol was originally worshipped by Sree Krishna in Dwapara Yuga and later retrieved by fishermen from the sea.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "L-S8",
+              "locator": "Legend",
+              "summary": "Gives, as legend, the idol sinking at Dwaraka, recovery by Chettuva fishermen and the temple built by the local ruler.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "Triprayar is one of few Vaishnava temples where fireworks (barrel crackers) are allowed as an offering.",
+          "statement_ml": "വെടിവഴിപാട് അനുവദിക്കുന്ന ചുരുക്കം വൈഷ്ണവക്ഷേത്രങ്ങളിലൊന്നാണ് തൃപ്രയാർ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S8",
+              "locator": "Offerings",
+              "summary": "Says fireworks, barrel crackers, are one of the main offerings.",
+              "supports": true,
+              "quote": "Triprayar is one of the few Vaishnava temples where fireworks are allowed as an offering to the god.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The sanctum is circular with a copper-covered conical roof, and the temple has Ramayana sculpture, murals, wood carving and a copper-plated namaskara mandapam.",
+          "statement_ml": "ചെമ്പുമേഞ്ഞ കോണാകൃതിയിലുള്ള മേൽക്കൂരയോടു കൂടിയ വട്ടശ്രീകോവിലാണ്; രാമായണ ശില്പങ്ങൾ, ചുമർചിത്രങ്ങൾ, മരക്കൊത്തുപണികൾ, ചെമ്പുമേഞ്ഞ നമസ്കാരമണ്ഡപം എന്നിവയുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S8",
+              "locator": "Architecture",
+              "summary": "Describes a circular sreekovil with copper-covered conical roof, Ramayana sculpture, murals, wood carvings and a copper-plated namaskara mandapa.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The main festivals are the Ekadasi in Vrischikam and the Pooram season in Meenam: the festival, held without flag hoisting, begins with the Pooram Purappadu, and on the seventh day the deity (Triprayar Thevar) leaves for the Arattupuzha Pooram; the rituals run from Makayiram star to the Uthram Vilakku.",
+          "statement_ml": "വൃശ്ചികത്തിലെ ഏകാദശിയും മീനത്തിലെ പൂരക്കാലവുമാണ് പ്രധാന ഉത്സവങ്ങൾ: കൊടിയേറ്റമില്ലാത്ത ഉത്സവം പൂരപ്പുറപ്പാടോടെ തുടങ്ങുന്നു; ഏഴാം ദിവസം തൃപ്രയാർ തേവർ ആറാട്ടുപുഴ പൂരത്തിന് പുറപ്പെടുന്നു; മകയിരം മുതൽ ഉത്രം വിളക്കു വരെ ചടങ്ങുകൾ.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Sree Rama Temple, Thriprayar",
+              "summary": "Names Ekadasi and the Arattupuzha Pooram as the main festivals.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "L-S9",
+              "locator": "Body text",
+              "summary": "Names Pooram Purappadu and Uthram Vilakku and Vrischika Ekadasi; on the seventh day the deity leaves for Arattupuzha Pooram.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "L-S8",
+              "locator": "Festival",
+              "summary": "Says the festival is held without flag-hoisting and rituals run from Makayira star in Meenam to Uthram.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The temple is under the Cochin Devaswom Board (Thriprayar Devaswom).",
+          "statement_ml": "കൊച്ചിൻ ദേവസ്വം ബോർഡിന്റെ (തൃപ്രയാർ ദേവസ്വം) കീഴിലാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Temples under the management of the Board",
+              "summary": "Lists the temple under the Thriprayar Devaswom.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Triprayar Sree Rama Temple, about 22 km from Thrissur, is under the Cochin Devaswom Board. Its four-armed image is regarded by most devotees as Rama; according to tradition it was worshipped by Krishna at Dwaraka and recovered from the sea by fishermen. The temple has a circular, copper-roofed sanctum, allows fireworks as an offering, and is known for its Ekadasi and for the deity's journey to Arattupuzha Pooram.",
+      "summary_ml": "തൃശ്ശൂരിൽ നിന്ന് ഏകദേശം 22 കിലോമീറ്റർ അകലെയുള്ള തൃപ്രയാർ ശ്രീരാമക്ഷേത്രം കൊച്ചിൻ ദേവസ്വം ബോർഡിനു കീഴിലാണ്. നാലു കൈകളുള്ള വിഗ്രഹം ശ്രീരാമനാണെന്നാണ് മിക്ക ഭക്തരുടെയും വിശ്വാസം; പാരമ്പര്യമനുസരിച്ച് ദ്വാരകയിൽ കൃഷ്ണൻ ആരാധിച്ച വിഗ്രഹം മത്സ്യത്തൊഴിലാളികൾ കടലിൽ നിന്ന് കണ്ടെടുത്തതാണ്. ചെമ്പുമേഞ്ഞ വട്ടശ്രീകോവിലും വെടിവഴിപാടും ഇവിടത്തെ പ്രത്യേകതകളാണ്; ഏകാദശിക്കും ആറാട്ടുപുഴ പൂരത്തിനുള്ള തേവരുടെ യാത്രയ്ക്കും പ്രസിദ്ധം.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Coordinates from an accountable source",
+        "Date of construction",
+        "Nalambalam pilgrimage context from a reopened source"
+      ],
+      "research_notes": "The Onmanorama article was occasioned by a political visit; only statements about the temple were used. The Tipu Sultan fireworks legend was left out. The temple's own website (triprayarsreeramaswamytemple.org, named by the Board in round 1) was not opened. The existing record arattupuzha-sree-sastha-temple-arattupuzha should be linked."
+    },
+    {
+      "lead_slug": "thiruvanchikulam-sivan-thiruvanchikulam-mahadeva-temple-thrissur",
+      "slug_hint": "thiruvanchikulam-mahadeva-temple-kodungallur-thrissur",
+      "site_type": "temple",
+      "district": "Thrissur",
+      "locality": "Thiruvanchikulam, Kodungallur",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thiruvanchikkulam Mahadeva Temple",
+          "kind": "primary",
+          "source": "L-S7",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thiruvanchikulam Sivan",
+          "kind": "alternate",
+          "source": "L-S7",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Cochin Devaswom Board",
+        "source": "L-S7"
+      },
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Shiva (swayambhu linga)",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S7"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Ten-day festival",
+          "name_ml": null,
+          "timing": "Sivarathri season (in 2023: flag hoisting 12 February, Sivarathri 18 February)",
+          "source": "L-S7"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Thiruvanchikulam in Kodungallur taluk, Thrissur district, near the Kodungallur-Ernakulam road, and faces west.",
+          "statement_ml": "തൃശ്ശൂർ ജില്ലയിലെ കൊടുങ്ങല്ലൂർ താലൂക്കിൽ, കൊടുങ്ങല്ലൂർ-എറണാകുളം റോഡിനടുത്ത് തിരുവഞ്ചിക്കുളത്താണ് ക്ഷേത്രം; പടിഞ്ഞാറോട്ട് ദർശനം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Thiruvanchikkulam Mahadeva Temple; Board's temple list",
+              "summary": "Says the temple is near the Kodungallur-Ernakulam road facing west; lists it at Thiruvanchikulam, Kodungallur taluk, Thrissur district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The main deity is Shiva as a self-manifested (swayambhu) linga, with 28 subsidiary deities.",
+          "statement_ml": "സ്വയംഭൂലിംഗരൂപത്തിലുള്ള ശിവനാണ് പ്രധാന പ്രതിഷ്ഠ; 28 ഉപദേവതകളുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Thiruvanchikkulam Mahadeva Temple",
+              "summary": "Says Siva in swayambhoo linga form is the main deity, with 28 other subsidiary deities.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "The temple has images of the Shaiva saints Cheraman Perumal Nayanar and Sundaramoorthy Nayanar, which the Board's diary dates to the 9th century.",
+          "statement_ml": "ശൈവസന്യാസിമാരായ ചേരമാൻ പെരുമാൾ നായനാരുടെയും സുന്ദരമൂർത്തി നായനാരുടെയും വിഗ്രഹങ്ങൾ ക്ഷേത്രത്തിലുണ്ട്; ദേവസ്വം ഡയറി ഇവ 9-ാം നൂറ്റാണ്ടിലേതാണെന്ന് പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Thiruvanchikkulam Mahadeva Temple",
+              "summary": "Mentions images of Cheraman Perumal Nayanar and Sundara Moorthy Nayanar of the 9th century.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "The temple has a palliyara (sleeping chamber) to which Shiva and Parvathi are taken at night; full-moon nights are considered the most auspicious for palliyara worship.",
+          "statement_ml": "രാത്രിയിൽ ശിവനെയും പാർവതിയെയും എഴുന്നള്ളിക്കുന്ന പള്ളിയറ ക്ഷേത്രത്തിലുണ്ട്; പൗർണ്ണമി രാത്രികളാണ് പള്ളിയറ പൂജയ്ക്ക് ഏറ്റവും ശുഭകരമായി കരുതപ്പെടുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Thiruvanchikkulam Mahadeva Temple",
+              "summary": "Describes the palliyara where Siva and Parvathy are taken at night, with full-moon nights most auspicious for palliyara worship.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The ten-day festival is held in the Sivarathri season; in 2023 the flag was hoisted on 12 February and Sivarathri fell on 18 February.",
+          "statement_ml": "പത്തു ദിവസത്തെ ഉത്സവം ശിവരാത്രിക്കാലത്താണ്; 2023-ൽ ഫെബ്രുവരി 12-ന് കൊടിയേറി, ഫെബ്രുവരി 18-ന് ശിവരാത്രി.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Narrative and calendar",
+              "summary": "Says the ten-day festival is in the Sivarathry season; calendar gives Ulsavam Kodiyettam on 12-2-2023 and Sivarathri on 18-2-2023.",
+              "supports": true,
+              "quote": "The ten day festival of this temple is being celebrated during Sivarathry season.",
+              "quote_lang": "en"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Thiruvanchikulam Mahadeva Temple, near Kodungallur in Thrissur district, is a west-facing Shiva temple under the Cochin Devaswom Board, with a self-manifested linga and 28 subsidiary deities. It holds images of the Shaiva saints Cheraman Perumal Nayanar and Sundaramoorthy Nayanar, keeps a palliyara for night worship, and holds a ten-day festival in the Sivarathri season.",
+      "summary_ml": "തൃശ്ശൂർ ജില്ലയിൽ കൊടുങ്ങല്ലൂരിനടുത്തുള്ള തിരുവഞ്ചിക്കുളം മഹാദേവക്ഷേത്രം കൊച്ചിൻ ദേവസ്വം ബോർഡിനു കീഴിലുള്ള, പടിഞ്ഞാറോട്ട് ദർശനമുള്ള ശിവക്ഷേത്രമാണ്; സ്വയംഭൂലിംഗവും 28 ഉപദേവതകളുമുണ്ട്. ചേരമാൻ പെരുമാൾ നായനാരുടെയും സുന്ദരമൂർത്തി നായനാരുടെയും വിഗ്രഹങ്ങളും രാത്രിപൂജയ്ക്കുള്ള പള്ളിയറയുമുണ്ട്; ശിവരാത്രിക്കാലത്ത് പത്തു ദിവസത്തെ ഉത്സവം.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Independent source",
+        "Coordinates",
+        "Heritage or protected status"
+      ],
+      "research_notes": "Single source (the Board's own diary). The temple website named by the Board in round 1 was not opened. The 9th-century date for the Nayanar images is the diary's and should be checked against a historical source. The existing record sree-kurumba-bhagavathy-temple-kodungallur is nearby."
+    },
+    {
+      "lead_slug": "peruvanam-erattayappan-peruvanam-mahadeva-temple-cherpu-thrissur",
+      "slug_hint": "peruvanam-mahadeva-temple-cherpu-thrissur",
+      "site_type": "temple",
+      "district": "Thrissur",
+      "locality": "Peruvanam, Cherpu",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Mahadeva Temple, Peruvanam",
+          "kind": "primary",
+          "source": "L-S7",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Peruvanam Erattayappan",
+          "kind": "alternate",
+          "source": "L-S7",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Cochin Devaswom Board",
+        "source": "L-S7"
+      },
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Shiva (dual linga, Erattayappan)",
+          "local_name_en": "Erattayappan",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S7"
+        },
+        {
+          "name_en": "Madathilappan",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S7"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Sivarathri",
+          "name_ml": null,
+          "timing": "Kumbham (18 February in 2023)",
+          "source": "L-S7"
+        },
+        {
+          "name_en": "Peruvanam Pooram",
+          "name_ml": null,
+          "timing": "30 March in 2023",
+          "source": "L-S7"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple at Peruvanam near Cherpu, Thrissur district, has Shiva in a dual linga form called Erattayappan ('the twin lord'), which the Board's diary describes as a Shiva-Vaishnava form.",
+          "statement_ml": "തൃശ്ശൂർ ജില്ലയിൽ ചേർപ്പിനടുത്ത് പെരുവനത്തുള്ള ഈ ക്ഷേത്രത്തിൽ ഇരട്ടയപ്പൻ എന്നറിയപ്പെടുന്ന ഇരട്ടലിംഗരൂപത്തിലാണ് ശിവൻ; ശൈവ-വൈഷ്ണവ രൂപമെന്ന് ദേവസ്വം ഡയറി വിവരിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Mahadeva Temple, Peruvanam, Cherpu",
+              "summary": "Describes Siva in dual linga form called Erattayappan, denoting duality, a Siva-Vaishnava form; lists it at Peruvanam, Thrissur.",
+              "supports": true,
+              "quote": "Lord is called Erattayappan which denotes the duality.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple has a shrine of Madathilappan whose sanctum the diary calls the tallest in South India.",
+          "statement_ml": "മാടത്തിലപ്പന്റെ ഒരു ശ്രീകോവിൽ ഇവിടെയുണ്ട്; ദക്ഷിണേന്ത്യയിലെ ഏറ്റവും ഉയരമുള്ള ശ്രീകോവിലായി ഡയറി ഇതിനെ വിശേഷിപ്പിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Mahadeva Temple, Peruvanam",
+              "summary": "Mentions the shrine of Madathilappan, considered the tallest sreekovil in South India.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the temple was founded by the sage Pooru in the Treta Yuga.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, ത്രേതായുഗത്തിൽ പൂരു മഹർഷിയാണ് ക്ഷേത്രം സ്ഥാപിച്ചത്.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Mahadeva Temple, Peruvanam",
+              "summary": "Says it is believed to have been established by Pooru Maharshi in the Thretha Yuga.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Sivarathri is the main festival; the temple also gives its name to the Peruvanam Pooram, which fell on 30 March in 2023.",
+          "statement_ml": "ശിവരാത്രിയാണ് പ്രധാന ഉത്സവം; 2023-ൽ മാർച്ച് 30-ന് നടന്ന പെരുവനം പൂരവും ഈ ക്ഷേത്രത്തിന്റെ പേരിലാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Narrative and calendar",
+              "summary": "Names Sivarathry as the main festival and the Peruvanam Pooram on 30.3.2023; calendar also lists Makarasamkramam (14-1-2023) and Sivarathri (18-2-2023).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Peruvanam Mahadeva Temple near Cherpu in Thrissur district, under the Cochin Devaswom Board, has Shiva in a dual linga form called Erattayappan and a Madathilappan shrine said to have the tallest sanctum in South India. According to tradition it was founded by the sage Pooru. Sivarathri is its main festival, and it gives its name to the Peruvanam Pooram.",
+      "summary_ml": "തൃശ്ശൂർ ജില്ലയിൽ ചേർപ്പിനടുത്ത് കൊച്ചിൻ ദേവസ്വം ബോർഡിനു കീഴിലുള്ള പെരുവനം മഹാദേവക്ഷേത്രത്തിൽ ഇരട്ടയപ്പൻ എന്ന ഇരട്ടലിംഗരൂപത്തിൽ ശിവനും ദക്ഷിണേന്ത്യയിലെ ഏറ്റവും ഉയരമുള്ള ശ്രീകോവിലെന്ന് പറയപ്പെടുന്ന മാടത്തിലപ്പന്റെ ശ്രീകോവിലുമുണ്ട്. പാരമ്പര്യമനുസരിച്ച് പൂരു മഹർഷി സ്ഥാപിച്ചതാണ്. ശിവരാത്രിയാണ് പ്രധാന ഉത്സവം; പെരുവനം പൂരം ഈ ക്ഷേത്രത്തിന്റെ പേരിലാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Independent source",
+        "Coordinates",
+        "Architecture beyond the Madathilappan shrine"
+      ],
+      "research_notes": "Single source (the Board's diary). The 'tallest sreekovil in South India' claim is the diary's and should be checked. Cherpu Bhagavathy temple (a separate lead) could not be researched because its Kerala Tourism page is gone."
+    },
+    {
+      "lead_slug": "medamkulangara-sastha-temple-thrissur",
+      "slug_hint": "medamkulangara-sastha-temple-kodakara-thrissur",
+      "site_type": "temple",
+      "district": "Thrissur",
+      "locality": "Kodakara",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Medamkulangara Sastha Temple",
+          "kind": "primary",
+          "source": "L-S10",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.437388,
+        "lng": 76.29403,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S10"
+      },
+      "deities": [
+        {
+          "name_en": "Dharma Sastha",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S10"
+        },
+        {
+          "name_en": "Vishnu",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S10"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Arattupuzha Pooram",
+          "name_ml": null,
+          "timing": null,
+          "source": "L-S10"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple at Kodakara in Thrissur district is dedicated to Dharma Sastha; a Vishnu temple was added later.",
+          "statement_ml": "തൃശ്ശൂർ ജില്ലയിലെ കൊടകരയിലുള്ള ഈ ക്ഷേത്രം ധർമ്മശാസ്താവിന് സമർപ്പിച്ചതാണ്; പിന്നീട് ഒരു വിഷ്ണുക്ഷേത്രവും നിർമ്മിച്ചു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S10",
+              "locator": "Body text",
+              "summary": "Places it at Kodakara; names Lord Dharma Sastha as presiding deity; says a temple to Lord Vishnu was also constructed in the course of time.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, an image of Sastha was found here long ago and the temple was built around it.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, വളരെ മുമ്പ് ഇവിടെ ഒരു ശാസ്താവിഗ്രഹം കണ്ടെത്തി; അതിനു ചുറ്റും ക്ഷേത്രം പണിതു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S10",
+              "locator": "Body text",
+              "summary": "Says according to legends an idol of Sastha was found here and later a temple was built around it.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The temple's main festival is its part in the Arattupuzha Pooram.",
+          "statement_ml": "ആറാട്ടുപുഴ പൂരത്തിലെ പങ്കാളിത്തമാണ് ക്ഷേത്രത്തിന്റെ പ്രധാന ഉത്സവം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S10",
+              "locator": "Festival",
+              "summary": "Says the main festival is the Arattupuzha Pooram and calls it a participating temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Medamkulangara Sastha Temple at Kodakara in Thrissur district is dedicated to Dharma Sastha; according to tradition, it was built around an image of Sastha found on the spot. It takes part in the Arattupuzha Pooram.",
+      "summary_ml": "തൃശ്ശൂർ ജില്ലയിലെ കൊടകരയിലുള്ള മേടംകുളങ്ങര ശാസ്താക്ഷേത്രം ധർമ്മശാസ്താവിന് സമർപ്പിച്ചതാണ്; പാരമ്പര്യമനുസരിച്ച് ഇവിടെ കണ്ടെത്തിയ ശാസ്താവിഗ്രഹത്തിനു ചുറ്റുമാണ് ക്ഷേത്രം പണിതത്. ആറാട്ടുപുഴ പൂരത്തിൽ ക്ഷേത്രം പങ്കെടുക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Managing body",
+        "Second accountable source"
+      ],
+      "research_notes": "Kerala Tourism only."
+    },
+    {
+      "lead_slug": "chakkamkulangara-sree-dharmasastha-temple-thrissur",
+      "slug_hint": "chakkamkulangara-dharmasastha-temple-thalore-thrissur",
+      "site_type": "temple",
+      "district": "Thrissur",
+      "locality": "Thalore",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Chakkamkulangara Sree Dharmasastha Temple",
+          "kind": "primary",
+          "source": "L-S11",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.4510526,
+        "lng": 76.251064,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S11"
+      },
+      "deities": [
+        {
+          "name_en": "Dharma Sastha",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S11"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Annual festival",
+          "name_ml": null,
+          "timing": "Punartham asterism in Meenam, linked to the Arattupuzha-Peruvanam Pooram",
+          "source": "L-S11"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Thalore in Thrissur district.",
+          "statement_ml": "തൃശ്ശൂർ ജില്ലയിലെ തലോറിലാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": "The page title says 'Temples of Ernakulam'; its body and URL say Thrissur. Thrissur is used.",
+          "evidence": [
+            {
+              "source": "L-S11",
+              "locator": "Body text",
+              "summary": "Places the temple at Thalore in Thrissur district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "It is widely believed to have been consecrated nearly 2,000 years ago.",
+          "statement_ml": "ഏകദേശം 2,000 വർഷം മുമ്പ് പ്രതിഷ്ഠിച്ചതാണെന്ന് പരക്കെ വിശ്വസിക്കപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S11",
+              "locator": "Body text",
+              "summary": "Says it is widely believed to have been consecrated nearly 2000 years ago.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "Devotees come seeking relief from eye ailments; the main offering is images of eyes in gold or silver.",
+          "statement_ml": "നേത്രരോഗശമനം തേടി ഭക്തർ എത്തുന്നു; സ്വർണ്ണത്തിലോ വെള്ളിയിലോ ഉള്ള കണ്ണുകളാണ് പ്രധാന വഴിപാട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S11",
+              "locator": "Offerings",
+              "summary": "Says devotees come for eye-related problems and that offering gold and silver eyes is the major offering.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is built so that the evening sun falls on the face of the image.",
+          "statement_ml": "വൈകുന്നേരത്തെ സൂര്യരശ്മികൾ വിഗ്രഹത്തിന്റെ മുഖത്ത് പതിക്കുന്ന വിധമാണ് ക്ഷേത്രനിർമ്മാണം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S11",
+              "locator": "Body text",
+              "summary": "Says the temple is constructed so that the evening sun rays fall on the face of the idol.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual festival falls on Punartham asterism in Meenam and is linked with the Arattupuzha-Peruvanam Pooram.",
+          "statement_ml": "വാർഷിക ഉത്സവം മീനമാസത്തിലെ പുണർതം നക്ഷത്രത്തിലാണ്; ആറാട്ടുപുഴ-പെരുവനം പൂരവുമായി ബന്ധപ്പെട്ടതാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S11",
+              "locator": "Festival",
+              "summary": "Gives the annual festival on Punartham in Meenam, related to Arattupuzha-Peruvanam Pooram.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Chakkamkulangara Sree Dharmasastha Temple at Thalore in Thrissur district is widely believed to have been consecrated nearly 2,000 years ago. Devotees seeking relief from eye ailments offer eyes of gold or silver, and the temple is built so that the evening sun falls on the image. Its festival on Punartham in Meenam is linked with the Arattupuzha-Peruvanam Pooram.",
+      "summary_ml": "തൃശ്ശൂർ ജില്ലയിലെ തലോറിലുള്ള ചക്കംകുളങ്ങര ശ്രീ ധർമ്മശാസ്താക്ഷേത്രം ഏകദേശം 2,000 വർഷം മുമ്പ് പ്രതിഷ്ഠിച്ചതാണെന്ന് പരക്കെ വിശ്വസിക്കപ്പെടുന്നു. നേത്രരോഗശമനം തേടുന്ന ഭക്തർ സ്വർണ്ണ-വെള്ളി കണ്ണുകൾ സമർപ്പിക്കുന്നു; വൈകുന്നേരത്തെ സൂര്യരശ്മി വിഗ്രഹത്തിൽ പതിക്കുന്ന വിധമാണ് നിർമ്മാണം. മീനത്തിലെ പുണർതത്തിലുള്ള ഉത്സവം ആറാട്ടുപുഴ-പെരുവനം പൂരവുമായി ബന്ധപ്പെട്ടതാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Managing body",
+        "Second accountable source"
+      ],
+      "research_notes": "Kerala Tourism states the temple is 'famous for eye diseases' as fact; reworded as what devotees seek, without any claim of cure."
+    },
+    {
+      "lead_slug": "chengamanad-mahadeva-temple-aluva-ernakulam",
+      "slug_hint": "chengamanad-mahadeva-temple-aluva-ernakulam",
+      "site_type": "temple",
+      "district": "Ernakulam",
+      "locality": "Chengamanad, on the Mala-Aluva road",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Chengamanad Mahadeva Temple, Aluva",
+          "kind": "primary",
+          "source": "L-S12",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.157682,
+        "lng": 76.341852,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S12"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Kirathamoorthy",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S12"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Annual festival",
+          "name_ml": null,
+          "timing": "Ten days, ending with the arattu on Thiruvathira in Dhanu (December-January)",
+          "source": "L-S12"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is in Chengamanad village on the Mala-Aluva road, about 3 km from Cochin International Airport.",
+          "statement_ml": "മാള-ആലുവ റോഡിൽ ചെങ്ങമനാട് ഗ്രാമത്തിൽ, കൊച്ചി അന്താരാഷ്ട്ര വിമാനത്താവളത്തിൽ നിന്ന് ഏകദേശം 3 കിലോമീറ്റർ അകലെയാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S12",
+              "locator": "Body text",
+              "summary": "Places it in Chengamanad village on Mala-Aluva Road, 3 km from Cochin International Airport.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "Shiva is worshipped here as Kirathamoorthy, the hunter; the main sanctum is circular.",
+          "statement_ml": "കിരാതമൂർത്തിയായാണ് ഇവിടെ ശിവനെ ആരാധിക്കുന്നത്; പ്രധാന ശ്രീകോവിൽ വൃത്താകൃതിയിലാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S12",
+              "locator": "Body text",
+              "summary": "Names Lord Shiva worshipped as Kirathamoorthy and says the main sanctum is circular.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "Sarkara (jaggery) nedyam is the most important offering.",
+          "statement_ml": "ശർക്കര നിവേദ്യമാണ് പ്രധാന വഴിപാട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S12",
+              "locator": "Offerings",
+              "summary": "Says Sarkara Nedyam is the most important offering.",
+              "supports": true,
+              "quote": "Sarkara (jaggery) Nedyam is the most important offering here.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The ten-day annual festival ends with the arattu on Thiruvathira asterism in Dhanu (December-January).",
+          "statement_ml": "പത്തു ദിവസത്തെ വാർഷിക ഉത്സവം ധനുമാസത്തിലെ തിരുവാതിരയിൽ ആറാട്ടോടെ സമാപിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S12",
+              "locator": "Festival",
+              "summary": "Gives a 10-day annual festival with arattu on Thiruvathira in Dhanu.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Chengamanad Mahadeva Temple, near Aluva and close to Cochin airport, worships Shiva as Kirathamoorthy in a circular sanctum. Its chief offering is sarkara nedyam, and its ten-day festival ends with the arattu on Thiruvathira in Dhanu.",
+      "summary_ml": "ആലുവയ്ക്കടുത്ത്, കൊച്ചി വിമാനത്താവളത്തിനു സമീപമുള്ള ചെങ്ങമനാട് മഹാദേവക്ഷേത്രത്തിൽ വട്ടശ്രീകോവിലിൽ കിരാതമൂർത്തിയായി ശിവനെ ആരാധിക്കുന്നു. ശർക്കര നിവേദ്യമാണ് പ്രധാന വഴിപാട്; പത്തു ദിവസത്തെ ഉത്സവം ധനുവിലെ തിരുവാതിരയിൽ ആറാട്ടോടെ സമാപിക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "History",
+        "Managing body",
+        "Second accountable source"
+      ],
+      "research_notes": "Kerala Tourism only; not found in the Cochin Devaswom Board diary text that was read."
+    },
+    {
+      "lead_slug": "chelamattom-sreekrishnaswamy-temple-ernakulam",
+      "slug_hint": "chelamattom-sreekrishnaswamy-temple-ernakulam",
+      "site_type": "temple",
+      "district": "Ernakulam",
+      "locality": "Chelamattom, between Kalady and Perumbavoor",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Chelamattom Sreekrishnaswamy Temple",
+          "kind": "primary",
+          "source": "L-S13",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.138133,
+        "lng": 76.454184,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S13"
+      },
+      "deities": [
+        {
+          "name_en": "Krishna",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S13"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "This Krishna temple is in Chelamattom village, Ernakulam district, half-way between Kalady and Perumbavoor on the Main Central Road.",
+          "statement_ml": "എറണാകുളം ജില്ലയിലെ ചേലാമറ്റം ഗ്രാമത്തിൽ, എം.സി. റോഡിൽ കാലടിക്കും പെരുമ്പാവൂരിനും ഇടയിലാണ് ഈ ശ്രീകൃഷ്ണക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S13",
+              "locator": "Body text",
+              "summary": "Describes a Sri Krishna temple in Chelamattom village, half-way between Kalady and Perumbavoor on the Main Central Road.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple has stone carving and two bronze lamp pillars (deepasthambhams).",
+          "statement_ml": "കല്ലിൽ കൊത്തുപണികളും രണ്ട് ഓട്ടുദീപസ്തംഭങ്ങളുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S13",
+              "locator": "Body text",
+              "summary": "Mentions stone carvings and two bronze deepastambhams.",
+              "supports": true,
+              "quote": "two beautiful bronze deepastambhams",
+              "quote_lang": "en"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Chelamattom Sreekrishnaswamy Temple, between Kalady and Perumbavoor in Ernakulam district, is a Krishna temple with stone carving and two bronze lamp pillars.",
+      "summary_ml": "എറണാകുളം ജില്ലയിൽ കാലടിക്കും പെരുമ്പാവൂരിനും ഇടയിലുള്ള ചേലാമറ്റം ശ്രീകൃഷ്ണസ്വാമി ക്ഷേത്രത്തിൽ കല്ലിലെ കൊത്തുപണികളും രണ്ട് ഓട്ടുദീപസ്തംഭങ്ങളുമുണ്ട്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Festivals",
+        "History",
+        "Managing body",
+        "Second accountable source"
+      ],
+      "research_notes": "Very thin; an editor may prefer to keep it hidden until more is found."
+    },
+    {
+      "lead_slug": "ernakulathappan-temple-ernakulam",
+      "slug_hint": "ernakulathappan-shiva-temple-ernakulam",
+      "site_type": "temple",
+      "district": "Ernakulam",
+      "locality": "Ernakulam town",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Ernakulathappan Temple",
+          "kind": "primary",
+          "source": "L-S14",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Siva Temple, Ernakulam",
+          "kind": "alternate",
+          "source": "L-S7",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Cochin Devaswom Board",
+        "source": "L-S7"
+      },
+      "location": {
+        "lat": 9.968531,
+        "lng": 76.282266,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S14"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Ernakulathappan",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S14"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Eight-day utsavam",
+          "name_ml": null,
+          "timing": "Makaram (in 2023: 26 January to arattu on 2 February)",
+          "source": "L-S7"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "Ernakulathappan ('the lord of Ernakulam') is Shiva, worshipped in a temple in the heart of Ernakulam town.",
+          "statement_ml": "എറണാകുളം പട്ടണത്തിന്റെ ഹൃദയഭാഗത്തുള്ള ക്ഷേത്രത്തിൽ ആരാധിക്കപ്പെടുന്ന ശിവനാണ് എറണാകുളത്തപ്പൻ.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S14",
+              "locator": "Body text",
+              "summary": "Names Lord Shiva as presiding deity, popularly known as Ernakulathappan, in the heart of Ernakulam town.",
+              "supports": true,
+              "quote": "The presiding deity here is Lord Shiva.",
+              "quote_lang": "en"
+            },
+            {
+              "source": "L-S7",
+              "locator": "Siva Temple, Ernakulam",
+              "summary": "Lists 'Ernakulam Sivan' under the Ernakulam Devaswom and describes the Sivalinga of the Ernakulathappan.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the linga was worshipped by Arjuna after his defeat by Shiva as the hunter (Kiratha), was later brought here by a sage, and the temple was built by a local ruler.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, കിരാതനായ ശിവനോട് തോറ്റശേഷം അർജ്ജുനൻ ആരാധിച്ച ലിംഗം പിന്നീട് ഒരു മഹർഷി ഇവിടെ പ്രതിഷ്ഠിച്ചു; ഒരു നാടുവാഴിയാണ് ക്ഷേത്രം പണിതത്.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Siva Temple, Ernakulam",
+              "summary": "Says the linga is believed to have been worshipped by Arjuna after his defeat by Kiratha, then placed here by a Nagarshi, and that a local ruler built the temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is in traditional Kerala style; the sanctum walls carry sculpture and the ceiling carvings are of copper tiles.",
+          "statement_ml": "പരമ്പരാഗത കേരളീയ ശൈലിയിലാണ് ക്ഷേത്രം; ശ്രീകോവിൽ ചുമരുകളിൽ ശില്പങ്ങളും ചെമ്പോടിലുള്ള മച്ചിൻകൊത്തുപണികളുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S14",
+              "locator": "Architecture",
+              "summary": "Describes traditional Kerala style, sculptures on the sanctum walls and ceiling carvings of copper tiles.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The eight-day utsavam is held in the Makaram season; in 2023 it began on 26 January and ended with the arattu on 2 February. Sivarathri is also observed.",
+          "statement_ml": "എട്ടു ദിവസത്തെ ഉത്സവം മകരക്കാലത്താണ്; 2023-ൽ ജനുവരി 26-ന് തുടങ്ങി ഫെബ്രുവരി 2-ന് ആറാട്ടോടെ സമാപിച്ചു. ശിവരാത്രിയും ആഘോഷിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": "Only 2023 dates are stated; 'Makaram season' is inferred from those dates and is not a source phrase. An editor may prefer to show only the 2023 dates.",
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Narrative and calendar",
+              "summary": "Says the eight-day utsavam starts on 26.01.2023; calendar gives Kodiyettam 26-1-2023, Arattu 02-2-2023 and Sivarathri 18-2-2023.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The temple is under the Cochin Devaswom Board (Ernakulam Devaswom, Thripunithura Group).",
+          "statement_ml": "കൊച്ചിൻ ദേവസ്വം ബോർഡിന്റെ (എറണാകുളം ദേവസ്വം, തൃപ്പൂണിത്തുറ ഗ്രൂപ്പ്) കീഴിലാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Temples under the management of the Board",
+              "summary": "Lists the temple under C. Ernakulam Devaswom, Thripunithura Group.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Ernakulathappan Temple in the heart of Ernakulam town is a Shiva temple under the Cochin Devaswom Board. According to tradition, its linga was worshipped by Arjuna after his encounter with Shiva as the hunter. The temple is in Kerala style with copper-tiled ceiling carvings, and holds an eight-day utsavam.",
+      "summary_ml": "എറണാകുളം പട്ടണത്തിന്റെ ഹൃദയഭാഗത്തുള്ള എറണാകുളത്തപ്പൻ ക്ഷേത്രം കൊച്ചിൻ ദേവസ്വം ബോർഡിനു കീഴിലുള്ള ശിവക്ഷേത്രമാണ്. പാരമ്പര്യമനുസരിച്ച് കിരാതനായ ശിവനെ നേരിട്ടശേഷം അർജ്ജുനൻ ആരാധിച്ചതാണ് ഇവിടത്തെ ലിംഗം. ചെമ്പോടിലുള്ള മച്ചിൻകൊത്തുപണികളോടു കൂടിയ കേരളീയ ശൈലിയിലുള്ള ക്ഷേത്രത്തിൽ എട്ടു ദിവസത്തെ ഉത്സവമുണ്ട്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Date of construction"
+      ],
+      "research_notes": "The diary names the local ruler who built the temple; left out as unverified detail. The temple's own website (named on L-S14) was not opened."
+    },
+    {
+      "lead_slug": "sree-poornathrayeesa-temple-ernakulam",
+      "slug_hint": "sree-poornathrayeesa-temple-tripunithura-ernakulam",
+      "site_type": "temple",
+      "district": "Ernakulam",
+      "locality": "Tripunithura",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Poornathrayeesa Temple",
+          "kind": "primary",
+          "source": "L-S15",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Cochin Devaswom Board",
+        "source": "L-S7"
+      },
+      "location": {
+        "lat": 9.945198,
+        "lng": 76.342088,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S15"
+      },
+      "deities": [
+        {
+          "name_en": "Vishnu",
+          "local_name_en": "Santhana Gopala Moorthy",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S15"
+        },
+        {
+          "name_en": "Bhoomi Devi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S7"
+        },
+        {
+          "name_en": "Lakshmi Devi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S7"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Chingam festival",
+          "name_ml": null,
+          "timing": "Chingam (August-September); eight days, Chothi to Thiruvonam",
+          "source": "L-S7"
+        },
+        {
+          "name_en": "Vrischikam festival",
+          "name_ml": null,
+          "timing": "Vrischikam (November-December); eight days",
+          "source": "L-S7"
+        },
+        {
+          "name_en": "Kumbham festival (Para Ulsavam)",
+          "name_ml": null,
+          "timing": "Kumbham (February-March); eight days",
+          "source": "L-S7"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple at Tripunithura, former capital of the Kingdom of Cochin, is dedicated to Vishnu seated on the serpent Anantha, worshipped as Santhana Gopala Moorthy, the protector of infants.",
+          "statement_ml": "കൊച്ചി രാജ്യത്തിന്റെ മുൻ തലസ്ഥാനമായ തൃപ്പൂണിത്തുറയിലുള്ള ഈ ക്ഷേത്രം അനന്തന്റെ മേൽ ഇരിക്കുന്ന വിഷ്ണുവിന് സമർപ്പിച്ചതാണ്; ശിശുക്കളുടെ രക്ഷകനായ സന്താനഗോപാലമൂർത്തിയായി ആരാധിക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S15",
+              "locator": "Body text",
+              "summary": "Places it in Tripunithura, capital of the former Kingdom of Cochin, and names Vishnu seated on Ananthan, worshipped as Santhaana Gopaala Moorthy (Saviour of infants).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "L-S7",
+              "locator": "Poornathrayeesa Temple, Tripunithura",
+              "summary": "Names Mahavishnu known as Santanagopala Moorthy, with Bhoomi Devi and Lakshmi Devi and Ananta overhead.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to the temple's account, which the Board itself calls mythical, Krishna and Arjuna installed the image in the Dwapara age.",
+          "statement_ml": "ദേവസ്വം ബോർഡ് തന്നെ ഐതിഹ്യമെന്ന് വിളിക്കുന്ന ക്ഷേത്രവിവരണമനുസരിച്ച്, ദ്വാപരയുഗത്തിൽ ശ്രീകൃഷ്ണനും അർജ്ജുനനും ചേർന്നാണ് വിഗ്രഹം പ്രതിഷ്ഠിച്ചത്.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Poornathrayeesa Temple, Tripunithura",
+              "summary": "Says Sree Krishna and Arjuna installed the idol of Mahavishnu in the Dwapara Age, calling it a mythical narrative.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is in traditional Kerala style with copper plating, wooden panels and granite; the sanctum walls are clad in brass sheets, the roof in copper, and the entrances in gold sheet. It has a two-storeyed gopuram with a mandapam on eight wooden pillars.",
+          "statement_ml": "ചെമ്പുതകിടുകൾ, മരപ്പലകകൾ, കരിങ്കൽ എന്നിവയോടെ പരമ്പരാഗത കേരളീയ ശൈലിയിലാണ് ക്ഷേത്രം; ശ്രീകോവിൽ ചുമരുകൾ പിച്ചളത്തകിടും മേൽക്കൂര ചെമ്പും പ്രവേശനകവാടങ്ങൾ സ്വർണ്ണത്തകിടും പൊതിഞ്ഞതാണ്. എട്ട് മരത്തൂണുകളിലുള്ള മണ്ഡപത്തോടു കൂടിയ രണ്ടുനില ഗോപുരമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S15",
+              "locator": "Architecture",
+              "summary": "Describes copper plates, wooden panels, granite, brass sheets on the sanctum walls, copper roof, gold-sheeted entrances and a two-storeyed gopuram with a mandapam on eight wooden pillars.",
+              "supports": true,
+              "quote": "The entrances are majestically covered with gold sheets.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The temple holds three eight-day festivals: in Chingam (from Chothi to Thiruvonam), in Vrischikam, and in Kumbham. The Vrischikam festival is known for its procession of the deity with fifteen caparisoned elephants and Pancharimelam.",
+          "statement_ml": "ക്ഷേത്രത്തിൽ എട്ടു ദിവസം വീതമുള്ള മൂന്ന് ഉത്സവങ്ങളുണ്ട്: ചിങ്ങത്തിൽ (ചോതി മുതൽ തിരുവോണം വരെ), വൃശ്ചികത്തിൽ, കുംഭത്തിൽ. പതിനഞ്ച് ആനകളും പഞ്ചാരിമേളവുമുള്ള എഴുന്നള്ളിപ്പിന് വൃശ്ചികോത്സവം പ്രസിദ്ധമാണ്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Poornathrayeesa Temple, Tripunithura",
+              "summary": "Gives eight-day festivals in Chingam (printed as Swathy to Thiruvonam; Chothi is the Malayalam name of Swathi), Vrischikam (Nov-Dec) and Kumbham (Feb-Mar).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "L-S16",
+              "locator": "Body text",
+              "summary": "Calls the Vrischikam Festival an eight-day annual festival, with an Ezhunnallippu of fifteen bejewelled elephants and Pancharimelam.",
+              "supports": true,
+              "quote": "Vrischikam Festival is an eight-day-long annual festival of this temple.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The temple is under the Cochin Devaswom Board (Thripunithura Devaswom).",
+          "statement_ml": "കൊച്ചിൻ ദേവസ്വം ബോർഡിന്റെ (തൃപ്പൂണിത്തുറ ദേവസ്വം) കീഴിലാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S7",
+              "locator": "Temples under the management of the Board",
+              "summary": "Lists 'Thripunithura Poornathrayeesan' under A. Thripunithura Devaswom, Thripunithura Group.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Sree Poornathrayeesa Temple at Tripunithura, the former capital of the Kingdom of Cochin, is dedicated to Vishnu seated on Anantha, worshipped as Santhana Gopala Moorthy, protector of infants. It is under the Cochin Devaswom Board, its sanctum and entrances are clad in brass, copper and gold sheet, and it holds three eight-day festivals, the Vrischikam festival being known for its fifteen-elephant procession.",
+      "summary_ml": "കൊച്ചി രാജ്യത്തിന്റെ മുൻ തലസ്ഥാനമായ തൃപ്പൂണിത്തുറയിലുള്ള ശ്രീ പൂർണ്ണത്രയീശ ക്ഷേത്രം അനന്തന്റെ മേൽ ഇരിക്കുന്ന, ശിശുക്കളുടെ രക്ഷകനായ സന്താനഗോപാലമൂർത്തിയായ വിഷ്ണുവിന് സമർപ്പിച്ചതാണ്. കൊച്ചിൻ ദേവസ്വം ബോർഡിനു കീഴിലുള്ള ക്ഷേത്രത്തിന്റെ ശ്രീകോവിലും കവാടങ്ങളും പിച്ചള, ചെമ്പ്, സ്വർണ്ണ തകിടുകളാൽ പൊതിഞ്ഞതാണ്; എട്ടു ദിവസം വീതമുള്ള മൂന്ന് ഉത്സവങ്ങളുണ്ട്, പതിനഞ്ച് ആനകളുടെ എഴുന്നള്ളിപ്പിന് വൃശ്ചികോത്സവം പ്രസിദ്ധം.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Date of construction"
+      ],
+      "research_notes": "Kerala Tourism (L-S15, L-S16) counts as one source line; the Board's diary is independent of it."
+    },
+    {
+      "lead_slug": "uliyannoor-sree-mahadeva-temple-ernakulam",
+      "slug_hint": "uliyannoor-mahadeva-temple-aluva-ernakulam",
+      "site_type": "temple",
+      "district": "Ernakulam",
+      "locality": "Uliyannoor, Aluva",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Uliyannoor Sree Mahadeva Temple",
+          "kind": "primary",
+          "source": "L-S17",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.099169,
+        "lng": 76.342608,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "L-S17"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S17"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Uliyannoor, Aluva, about 1.5 km from Aluva railway station and KSRTC bus station.",
+          "statement_ml": "ആലുവ റെയിൽവേ സ്റ്റേഷനിൽ നിന്നും കെഎസ്ആർടിസി ബസ് സ്റ്റാൻഡിൽ നിന്നും ഏകദേശം 1.5 കിലോമീറ്റർ അകലെ ആലുവ ഉളിയന്നൂരിലാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S17",
+              "locator": "Body text",
+              "summary": "Places it at Uliyannoor, Aluva, about 1.5 km from Aluva railway station and the KSRTC bus station.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "This Shiva temple is believed to have been built by the legendary master builder Perunthachan.",
+          "statement_ml": "ഈ ശിവക്ഷേത്രം ഐതിഹ്യപുരുഷനായ പെരുന്തച്ചൻ നിർമ്മിച്ചതാണെന്ന് വിശ്വസിക്കപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S17",
+              "locator": "Body text",
+              "summary": "Says the temple is believed to have been built by the legendary traditional architect Perunthachan.",
+              "supports": true,
+              "quote": "believed to have been built by the legendary traditional architect Perunthachan",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Its circular sanctum (vatta sreekovil) has 68 wooden beams converging under a single dome.",
+          "statement_ml": "68 മരക്കഴുക്കോലുകൾ ഒരേ താഴികക്കുടത്തിനു കീഴിൽ സംഗമിക്കുന്ന വട്ടശ്രീകോവിലാണ് ഇവിടെ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S17",
+              "locator": "Architecture",
+              "summary": "Describes a vatta (circular) sreekovil with 68 wooden beams converging under a single dome.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Uliyannoor Sree Mahadeva Temple at Aluva in Ernakulam district is a Shiva temple believed to have been built by the master builder Perunthachan. Its circular sanctum has 68 wooden beams meeting under a single dome.",
+      "summary_ml": "എറണാകുളം ജില്ലയിൽ ആലുവ ഉളിയന്നൂരിലുള്ള ശ്രീ മഹാദേവക്ഷേത്രം പെരുന്തച്ചൻ നിർമ്മിച്ചതാണെന്ന് വിശ്വസിക്കപ്പെടുന്ന ശിവക്ഷേത്രമാണ്. 68 മരക്കഴുക്കോലുകൾ ഒരേ താഴികക്കുടത്തിനു കീഴിൽ സംഗമിക്കുന്ന വട്ടശ്രീകോവിലാണ് ഇവിടെ.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Festivals",
+        "Managing body",
+        "Second accountable source"
+      ],
+      "research_notes": "Kerala Tourism only."
+    },
+    {
+      "lead_slug": "peruvanthanam-valliyankavu-devi-temple-idukki",
+      "slug_hint": "valliyankavu-devi-temple-peruvanthanam-idukki",
+      "site_type": "temple",
+      "district": "Idukki",
+      "locality": "Peruvanthanam (address on Paloorkavu Road, Mundakayam)",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Peruvanthanam Valliyankavu Devi Temple",
+          "kind": "primary",
+          "source": "L-S18",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Devi (Durga / Bhadra)",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S18"
+        },
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S18"
+        },
+        {
+          "name_en": "Ganapathi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S18"
+        },
+        {
+          "name_en": "Bhuvaneswari",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S18"
+        },
+        {
+          "name_en": "Nagaraja",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S18"
+        },
+        {
+          "name_en": "Nagayakshi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S18"
+        },
+        {
+          "name_en": "Kalayakshi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S18"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Thiruutsavam and Pongala",
+          "name_ml": null,
+          "timing": "May (sheet also says Meenam); one day",
+          "source": "L-S18"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple, in Peruvanthanam panchayat in Idukki district, is dedicated to Devi, with separate shrines added for Shiva, Ganapathi, Bhuvaneswari, Nagaraja, Nagayakshi and Kalayakshi.",
+          "statement_ml": "ഇടുക്കി ജില്ലയിലെ പെരുവന്താനം പഞ്ചായത്തിലുള്ള ഈ ക്ഷേത്രം ദേവിക്ക് സമർപ്പിച്ചതാണ്; ശിവൻ, ഗണപതി, ഭുവനേശ്വരി, നാഗരാജാവ്, നാഗയക്ഷി, കാലയക്ഷി എന്നിവർക്കായി പ്രത്യേക ശ്രീകോവിലുകളുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S18",
+              "locator": "Description",
+              "summary": "Names Devi as the deity and lists shrines for Shiva, Ganapathi, Sree Bhuvaneswari devi, Nagaraja, Nagayakshi and Kalayakshi added after a devaprasnam; gives Peruvanthanam Grama Panchayat, Idukki.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to the temple's tradition, the Pandavas, during their exile at Panchalimedu, gave an image of Durga to a tribal chief; worshipped by the tribal community, the goddess took a fiercer form and came to Valliyankavu. A Bhuvaneswari shrine at Panchalimedu is believed to be her original seat.",
+          "statement_ml": "ക്ഷേത്രത്തിന്റെ ഐതിഹ്യമനുസരിച്ച്, പാഞ്ചാലിമേട്ടിൽ വനവാസകാലത്ത് പാണ്ഡവർ ഒരു ഗോത്രത്തലവന് ദുർഗാവിഗ്രഹം നൽകി; ഗോത്രസമൂഹത്തിന്റെ ആരാധനയിൽ ദേവി ഉഗ്രരൂപം പ്രാപിച്ച് വള്ളിയാങ്കാവിലെത്തി. പാഞ്ചാലിമേട്ടിലെ ഭുവനേശ്വരി സന്നിധിയാണ് ദേവിയുടെ മൂലസ്ഥാനമെന്ന് വിശ്വസിക്കപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S18",
+              "locator": "Legend/History/Myth",
+              "summary": "Tells the Pandava and tribal-chief story and says the Bhuvaneswari shrine at Panchalimedu is believed to be the moolasthana of Devi.",
+              "supports": true,
+              "quote": "believed to the moolasthana of Devi",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual Thiruutsavam and Pongala, in which women cook offerings at open hearths, is held in May; Tuesdays, Fridays and Durgashtami are special days.",
+          "statement_ml": "സ്ത്രീകൾ അടുപ്പുകളിൽ നിവേദ്യം പാകം ചെയ്യുന്ന പൊങ്കാലയോടു കൂടിയ വാർഷിക തിരുവുത്സവം മേയ് മാസത്തിലാണ്; ചൊവ്വ, വെള്ളി ദിവസങ്ങളും ദുർഗാഷ്ടമിയും വിശേഷദിവസങ്ങളാണ്.",
+          "status": "single_source",
+          "conflict_note": "The sheet prints 'May (Meenam)', but Meenam falls in March-April; the month is uncertain.",
+          "evidence": [
+            {
+              "source": "L-S18",
+              "locator": "Festival sheet",
+              "summary": "Gives Thiruutsavam and Pongala in 'May (Meenam)', one day, with Tuesday, Friday and Durgashtami as special days.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Valliyankavu Devi Temple at Peruvanthanam in Idukki district is dedicated to Devi, with shrines for Shiva, Ganapathi, Bhuvaneswari and serpent deities. According to its tradition, the goddess was first given by the Pandavas to a tribal chief and came to Valliyankavu through tribal worship. Its Thiruutsavam and Pongala are held once a year.",
+      "summary_ml": "ഇടുക്കി ജില്ലയിലെ പെരുവന്താനത്തുള്ള വള്ളിയാങ്കാവ് ദേവീക്ഷേത്രം ദേവിക്ക് സമർപ്പിച്ചതാണ്; ശിവൻ, ഗണപതി, ഭുവനേശ്വരി, നാഗദേവതകൾ എന്നിവരുടെ ശ്രീകോവിലുകളുമുണ്ട്. ഐതിഹ്യമനുസരിച്ച് പാണ്ഡവർ ഒരു ഗോത്രത്തലവന് നൽകിയ ദേവി ഗോത്രാരാധനയിലൂടെ വള്ളിയാങ്കാവിലെത്തി. വർഷത്തിലൊരിക്കൽ തിരുവുത്സവവും പൊങ്കാലയുമുണ്ട്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Managing body (the sheet says a Devaswom Board acquired rights in 1993 but does not name it)",
+        "Coordinates",
+        "Independent source",
+        "Reliable festival month"
+      ],
+      "research_notes": "SENSITIVE, for an editor: the festival sheet also recounts tribal custodianship, a court case against sacrifice, and a Devaswom Board taking over the temple's rights in 1993 after the death of a named tribal elder. These touch on community rights and could be contested; they were left out of the claims, and the person's name was not recorded. No coordinates recorded. Spelling: 'Valliyankavu' (lead) and 'Valliyamkavu' (sheet)."
+    },
+    {
+      "lead_slug": "sreekrishna-temple-thodupuzha-idukki",
+      "slug_hint": "sree-krishna-swamy-temple-thodupuzha-idukki",
+      "site_type": "temple",
+      "district": "Idukki",
+      "locality": "Thodupuzha",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Krishna Swamy Temple, Thodupuzha",
+          "kind": "primary",
+          "source": "L-S19",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Krishna (four-armed, holding butter)",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S19"
+        },
+        {
+          "name_en": "Bhagavathy",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S19"
+        },
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S19"
+        },
+        {
+          "name_en": "Sastha",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S19"
+        },
+        {
+          "name_en": "Ganapathy",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S19"
+        },
+        {
+          "name_en": "Nagaraja",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "L-S19"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Annual festival ending with the Thiruvonam Arattu",
+          "name_ml": null,
+          "timing": "Meenam (March-April); ten days",
+          "source": "L-S19"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The main deity is a four-armed Krishna holding butter in one hand, with Bhagavathy, Shiva, Sastha, Ganapathy and Nagaraja.",
+          "statement_ml": "ഒരു കൈയിൽ വെണ്ണയേന്തിയ ചതുർബാഹുവായ ശ്രീകൃഷ്ണനാണ് പ്രധാന പ്രതിഷ്ഠ; ഭഗവതി, ശിവൻ, ശാസ്താവ്, ഗണപതി, നാഗരാജാവ് എന്നിവരുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S19",
+              "locator": "Description",
+              "summary": "Names Chathubahu Sreekrishna with butter in one hand, and Bhagavathy, Sivan, Sastha, Ganapathy and Nagaraja.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to popular tradition, a wandering Brahmin, after a vision of Krishna, bathed in the Thodupuzha river and offered nivedyam with a lamp on Chothi star in Meenam; this is believed to be the origin of the temple, which was later built by the ruler of Keezhmalanadu.",
+          "statement_ml": "പ്രചാരത്തിലുള്ള ഐതിഹ്യമനുസരിച്ച്, ശ്രീകൃഷ്ണദർശനം ലഭിച്ച ഒരു ബ്രാഹ്മണൻ തൊടുപുഴയാറ്റിൽ കുളിച്ച് മീനമാസത്തിലെ ചോതി നാളിൽ വിളക്കുകൊളുത്തി നിവേദ്യം അർപ്പിച്ചു; ഇതാണ് ക്ഷേത്രോത്പത്തിയെന്നാണ് വിശ്വാസം. പിന്നീട് കീഴ്മലനാട് രാജാവ് ക്ഷേത്രം പണിതു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S19",
+              "locator": "Legend/History/Myth",
+              "summary": "Calls it popular myth: a Brahmin's vision, bath in the Thodupuzhayar and nivedyam on Chothi in Meenam, commonly believed to be the origin; later the Keezhmalanadu raja built the shrine.",
+              "supports": true,
+              "quote": "This incident is commonly believed to be the prime reason for the temple's origin.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The ten-day annual festival in Meenam (March-April) ends with the Thiruvonam Arattu and includes Utsavabali on the ninth day, processions to neighbouring temples, Kathakali and a free feast (Chothiyoottu).",
+          "statement_ml": "മീനമാസത്തിലെ (മാർച്ച്-ഏപ്രിൽ) പത്തു ദിവസത്തെ ഉത്സവം തിരുവോണം ആറാട്ടോടെ സമാപിക്കുന്നു; ഒമ്പതാം ദിവസം ഉത്സവബലി, അയൽക്ഷേത്രങ്ങളിലേക്കുള്ള എഴുന്നള്ളിപ്പ്, കഥകളി, ചോതിയൂട്ട് എന്നിവയുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S19",
+              "locator": "Festival sheet",
+              "summary": "Gives a 10-day annual festival in Meenam (March/April) with the Thiruvonam Arattu, Utsav Bali on the ninth day, processions to Mailakombu and Karikode, Kathakali and the Chothioottu feast.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Sree Krishna Swamy Temple at Thodupuzha in Idukki district is dedicated to a four-armed Krishna holding butter. According to popular tradition, it began with a Brahmin's offering on the river bank on Chothi in Meenam. Its ten-day festival in Meenam ends with the Thiruvonam Arattu.",
+      "summary_ml": "ഇടുക്കി ജില്ലയിലെ തൊടുപുഴ ശ്രീകൃഷ്ണസ്വാമി ക്ഷേത്രം വെണ്ണയേന്തിയ ചതുർബാഹുവായ ശ്രീകൃഷ്ണന് സമർപ്പിച്ചതാണ്. ഐതിഹ്യമനുസരിച്ച് മീനത്തിലെ ചോതി നാളിൽ ഒരു ബ്രാഹ്മണൻ പുഴയോരത്ത് നടത്തിയ നിവേദ്യത്തിൽ നിന്നാണ് ക്ഷേത്രത്തിന്റെ തുടക്കം. മീനത്തിലെ പത്തു ദിവസത്തെ ഉത്സവം തിരുവോണം ആറാട്ടോടെ സമാപിക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Managing body",
+        "Coordinates",
+        "Independent source"
+      ],
+      "research_notes": "Festival inventory only."
+    },
+    {
+      "lead_slug": "uravappara-subrahmanya-swamy-temple-idukki",
+      "slug_hint": "uravappara-subrahmanya-swamy-temple-thodupuzha-idukki",
+      "site_type": "temple",
+      "district": "Idukki",
+      "locality": "Olamattom, Thodupuzha",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Uravapara Sree Subrahmanya Swamy Temple",
+          "kind": "primary",
+          "source": "L-S20",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Subrahmanya (as a child)",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "L-S20"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Makara Mahotsavam",
+          "name_ml": null,
+          "timing": "Makaram (January-February); three days, main day on Punartham",
+          "source": "L-S20"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple at Olamattom, Thodupuzha, is dedicated to Subrahmanya in the form of a child, and is also called 'Malayala Palani'.",
+          "statement_ml": "തൊടുപുഴ ഓലമറ്റത്തുള്ള ഈ ക്ഷേത്രം ബാലരൂപത്തിലുള്ള സുബ്രഹ്മണ്യന് സമർപ്പിച്ചതാണ്; 'മലയാള പഴനി' എന്നും വിളിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S20",
+              "locator": "Description",
+              "summary": "Names Lord Subrahmanya as presiding deity as a child, and says the temple is also called 'Malayala Palani'; address Olamattom, Thodupuzha.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the image is self-manifested, and the Pandavas stayed here during their exile; three boulders are believed to be the stand of their stone oven, and a spring is said to have sprung from Bhima's foot.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, വിഗ്രഹം സ്വയംഭൂവാണ്; വനവാസകാലത്ത് പാണ്ഡവർ ഇവിടെ താമസിച്ചു; മൂന്ന് പാറകൾ അവരുടെ അടുപ്പുകല്ലുകളാണെന്നും ഭീമന്റെ കാലടിയിൽ നിന്ന് ഒരു നീരുറവ ഉണ്ടായെന്നും വിശ്വസിക്കപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S20",
+              "locator": "Legend/History/Myth",
+              "summary": "Says legend has it the idol is self-manifested; Pandavas stayed during exile; three boulders believed to be their oven stands; Bhima's foot produced a spring.",
+              "supports": true,
+              "quote": "Legend has it that the idol of Lord Subrahmanya here is a self-manifested one.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The three-day Makara Mahotsavam in Makaram (January-February), whose main day falls on Punartham, centres on a kavadi procession; some devotees enter trance and pierce their bodies with small lances (vel). Kurathiyattam and thalapoli are also part of it.",
+          "statement_ml": "മകരമാസത്തിലെ (ജനുവരി-ഫെബ്രുവരി) മൂന്നു ദിവസത്തെ മകരമഹോത്സവത്തിന്റെ പ്രധാന ദിവസം പുണർതമാണ്; കാവടിഘോഷയാത്രയാണ് മുഖ്യം; ചില ഭക്തർ സമാധിയിലെന്നപോലെ ശരീരത്തിൽ വേൽ കുത്തുന്നു. കുറത്തിയാട്ടം, താലപ്പൊലി എന്നിവയുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "L-S20",
+              "locator": "Festival sheet",
+              "summary": "Gives a three-day Makara Mahotsavam in Makaram, main day on Punartham, with kavadi procession, Kurathiyattam, thalapoli, and devotees in trance piercing their bodies with vel.",
+              "supports": true,
+              "quote": "Devotees also enter into a trance and pierce their body with vel or small lances.",
+              "quote_lang": "en"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Uravappara Sree Subrahmanya Swamy Temple at Olamattom near Thodupuzha, called 'Malayala Palani', is dedicated to Subrahmanya as a child; according to tradition the image is self-manifested and the Pandavas stayed here. Its three-day Makara Mahotsavam centres on a kavadi procession.",
+      "summary_ml": "തൊടുപുഴയ്ക്കടുത്ത് ഓലമറ്റത്തുള്ള, 'മലയാള പഴനി' എന്നറിയപ്പെടുന്ന ഉറവപ്പാറ ശ്രീ സുബ്രഹ്മണ്യസ്വാമി ക്ഷേത്രം ബാലസുബ്രഹ്മണ്യന് സമർപ്പിച്ചതാണ്; പാരമ്പര്യമനുസരിച്ച് വിഗ്രഹം സ്വയംഭൂവാണ്, പാണ്ഡവർ ഇവിടെ താമസിച്ചു. മൂന്നു ദിവസത്തെ മകരമഹോത്സവത്തിൽ കാവടിഘോഷയാത്രയാണ് മുഖ്യം.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Managing body",
+        "Coordinates",
+        "Independent source"
+      ],
+      "research_notes": "Festival inventory only. The sheet spells it 'Uravapara'."
+    }
+  ],
+  "candidates": [],
+  "leads_not_promoted": [
+    {
+      "lead_slug": "cherpu-bhagavathy-temple-thrissur",
+      "tried": "Opened the Kerala Tourism Thrissur listing, which links /temples/thrissur/cherpu-bhagavathi; that page returned 'Page not found'. Searched the Cochin Devaswom Board diary; it is not listed there.",
+      "why": "No accountable page about the temple could be opened."
+    },
+    {
+      "lead_slug": "oorakam-ammathiruvadi-thrissur",
+      "tried": "Reopened the Cochin Devaswom Board diary (L-S7).",
+      "why": "Only a list entry (Urakam Devaswom, Thiruvanchikulam Group, Oorakam, Thrissur) and a website-list entry; no description, deity detail or festival."
+    },
+    {
+      "lead_slug": "puthan-bungalow-temple-ernakulam",
+      "tried": "Opened the Kerala Tourism page https://www.keralatourism.org/temples/ernakulam/puthan-bungalow.",
+      "why": "The page names no deity and describes the temple only as a memorial of the Puthan Bungalow Palace at Tripunithura, with carved ceilings and murals. Its link with the former royal palace leaves ownership and access unclear, so it stays a lead for a person to decide."
+    },
+    {
+      "lead_slug": "kanjiramattom-siva-temple-thodupuzha-idukki",
+      "tried": "Searched in English for Kanjiramattom Siva Temple; opened twelve festival-inventory sheets that the searches returned for Idukki and Kottayam temples.",
+      "why": "None of the opened sheets is about this temple, and searches returned only Wikipedia, listing sites and blogs. No accountable source opened."
+    },
+    {
+      "lead_slug": "puthukkulam-sree-nagaraja-swami-temple-vengalloor-idukki",
+      "tried": "Searched in English for Puthukkulam Sree Nagaraja Swami Temple; opened twelve festival-inventory sheets that the searches returned for Idukki and Kottayam temples.",
+      "why": "None of the opened sheets is about this temple, and searches returned only Wikipedia, listing sites and blogs. No accountable source opened."
+    },
+    {
+      "lead_slug": "puthuchirakavu-devi-temple-purappuzha-idukki",
+      "tried": "Searched in English for Puthuchirakavu Devi Temple; opened twelve festival-inventory sheets that the searches returned for Idukki and Kottayam temples.",
+      "why": "None of the opened sheets is about this temple, and searches returned only Wikipedia, listing sites and blogs. No accountable source opened."
+    },
+    {
+      "lead_slug": "vandanmedu-mahaganapathi-temple-idukki",
+      "tried": "Searched in English for Vandanmedu Mahaganapathi Temple; opened twelve festival-inventory sheets that the searches returned for Idukki and Kottayam temples.",
+      "why": "None of the opened sheets is about this temple, and searches returned only Wikipedia, listing sites and blogs. No accountable source opened."
+    },
+    {
+      "lead_slug": "subramanya-temple-munnar-idukki",
+      "tried": "Searched in English for Subramanya Temple, Munnar; opened twelve festival-inventory sheets that the searches returned for Idukki and Kottayam temples.",
+      "why": "None of the opened sheets is about this temple, and searches returned only Wikipedia, listing sites and blogs. No accountable source opened."
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://www.keralatourism.org/temples/thrissur/cherpu-bhagavathi",
+      "reason": "HTTP 200 but 'Page not found' template"
+    }
+  ],
+  "worker_notes": "Thrissur 9 of 11, Ernakulam 5 of 6, Idukki 3 of 8 leads became records. The Cochin Devaswom Board diary (2023) is independent of Kerala Tourism and gives managing body and several multi_source claims for Board temples. Idukki records rest only on the festival inventory. The Valliyankavu record carries a sensitivity note on tribal rights. No Malayalam-script names found."
+}

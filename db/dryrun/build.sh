@@ -30,6 +30,8 @@ for m in 0002_security 0004_reference_data 0005_contributions 0006_editor_desk 0
   run -d $DB < "$REPO/db/migrations/$m.sql" > /dev/null 2>&1
 done
 echo "schema built from migrations 0001, 0002, 0004, 0005, 0006 and 0007"
+# db/dryrun/rehearse_import.sh wants the empty schema only, without the access checks' test rows.
+[ -n "$KS_DRY_SCHEMA_ONLY" ] && exit 0
 
 # The checks print what happened. Refusals are expected and are part of the result.
 runuser -u postgres -- psql -X -q -d $DB < "$HERE/check_0006_0007.sql" 2>&1 | grep -v -E '^[tf]$'

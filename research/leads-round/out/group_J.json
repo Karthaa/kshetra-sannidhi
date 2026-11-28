@@ -1,0 +1,2007 @@
+{
+  "group": "J",
+  "researcher": "ai-research-agent",
+  "researched_on": "2026-11-28",
+  "districts": [
+    "Malappuram",
+    "Kozhikode",
+    "Wayanad"
+  ],
+  "sources": [
+    {
+      "ref": "J-S1",
+      "title": "Triprangode Siva Temple | Temples in Malappuram | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/malappuram/triprangode-siva",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Triprangode Shiva Temple, Malappuram",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S2",
+      "title": "Sukapuram Sree Dakshinamoorthy Temple | Temples in Malappuram | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/malappuram/sukapuram-dakshinamoorthy",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sukapuram Sree Dakshinamoorthy Temple, Malappuram",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S3",
+      "title": "Neerputhoor Mahadeva Temple, Puthoor | Temples in Malappuram | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/malappuram/neerputhoor-mahadeva",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Neerputhoor Shiva Temple, Puthoor, Malappuram",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Title says 'Neerputhoor Mahadeva Temple, Puthoor'; body heading says 'Sree Neerputhoor Shiva Temple, Puthoor'."
+    },
+    {
+      "ref": "J-S4",
+      "title": "Sree Balussery Vettakkorumakan Temple | Temples in Kozhikode | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/kozhikode/balussery-vettakkorumakan",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Balussery Vettakkorumakan Temple, Kozhikode",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S5",
+      "title": "Azhakodi Devi Temple | Temples in Kozhikode | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/kozhikode/azhakodi-devi",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Azhakodi Devi Temple, Kozhikode",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S6",
+      "title": "Puthur Durga Devi Temple, Puthiyangadi | Temples in Kozhikode | Kerala Temple Architecture",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/kozhikode/puthur-durga-puthiyangadi",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Puthur Durga Devi Temple, Puthiyangadi, Kozhikode",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S7",
+      "title": "Thrissilery Shiva Temple, Mananthavady, Wayanad, District, Kerala, India",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/wayanad/thrissilery-shiva-temple.php",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thrissilery Shiva Temple, Wayanad",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S8",
+      "title": "Pulpalli Sitadevi Temple, Wayanad, District, Kerala, India",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://keralatourism.org/wayanad/pulpalli-sitadevi-temple.php",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sitadevi temple, Pulpally, Wayanad",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S9",
+      "title": "Seetha Devi Lava Kusha Temple | Kerala Tourism (newsletter article, Issue No. 367, March 2024)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/kerala-article/2024/seethadevi-temple/1390",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Seetha Devi Lava Kusha Temple, Pulpally, Wayanad",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Same publisher as J-S8, so the two count as one source. Gives DTPC Wayanad as contact."
+    },
+    {
+      "ref": "J-S10",
+      "title": "Ananthanatha Swami Temple near Kalpetta, Wayanad, District, Kerala, India",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/wayanad/ananthanatha-swami-temple.php",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Ananthanatha Swami (Jain) Temple, Puliyar Mala, Wayanad",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S11",
+      "title": "Glass temple of Koottamunda, Wayanad, District, Kerala, India",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/wayanad/glass-temple-koottamunda.php",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Glass temple of Koottamunda, Wayanad",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S12",
+      "title": "Batheri Mahaganapthy Temple, Sultan Bathery, Wayanad, District, Kerala, India",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/wayanad/batheri-mahaganapthy-temple.php",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Batheri Mahaganapthy Temple, Sulthan Bathery, Wayanad",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S13",
+      "title": "Culture & Heritage",
+      "publisher": "District Administration, Wayanad (wayanad.gov.in; publisher inferred from the domain)",
+      "url": "https://wayanad.gov.in/en/culture-heritage/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "District administration website; its temple text closely follows Kerala Tourism wording, so it is not treated as independent of Kerala Tourism.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Temples and other heritage places in Wayanad district",
+      "usage_restrictions": "not stated in the fetched text",
+      "notes": "Wording for Thrissilery and the Lava-Kusha temple closely matches Kerala Tourism pages; counted as the same source line for status purposes. Distances printed for Thrissilery (50/25/41 km from Kalpetta/Sulthan Bathery/Mananthavady) are identical to those printed for the Lava-Kusha temple, which looks like a copying error."
+    },
+    {
+      "ref": "J-S14",
+      "title": "Sree Thrissillery Mahadeva Temple | Jala Durga | Pazhassi Circuit | Thalassery Heritage Project",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/thalassery/tourist-circuits/pazhassi/thrissilery-mahadeva-temple",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official state tourism department page.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Thrissillery Mahadeva Temple, Wayanad",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026', with separate Copyright and Terms of Use pages; no open licence.",
+      "notes": "Same publisher as J-S7; counted as one source with it."
+    },
+    {
+      "ref": "J-S15",
+      "title": "Sita Devi, Luv and Kush lived in Pulpally (travel article; heading not captured)",
+      "publisher": "Onmanorama (Malayala Manorama group)",
+      "url": "https://www.onmanorama.com/travel/kerala/2018/05/31/sita-devi-luv-kush-lived-pulpally-wayanad-travel-getting-around-kerala.html",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "news_media",
+      "reliability": "medium",
+      "reliability_reason": "Established Kerala news publisher; travel feature, no byline in the extracted text.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sita Devi temple, Pulpally, Wayanad",
+      "usage_restrictions": "not stated in the fetched text",
+      "notes": "Date taken from the URL path (2018-05-31). Title not in the extracted text."
+    },
+    {
+      "ref": "J-S16",
+      "title": "Balusserykotta Sree Vettakkorumakan Temple (festival information sheet, PDF)",
+      "publisher": "Festival Information System (Festival Inventory of Kerala), hosted on the Kerala Tourism site",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1530871540-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "festival_publication",
+      "reliability": "medium",
+      "reliability_reason": "Festival inventory published on the state tourism site; same publisher family as Kerala Tourism, so not independent of it.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Balusserykotta Sree Vettakkorumakan Temple, Balussery, Kozhikode",
+      "usage_restrictions": "not stated",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S17",
+      "title": "Sree Triprangode Maha Siva Temple (festival information sheet, PDF)",
+      "publisher": "Festival Information System (Festival Inventory of Kerala), hosted on the Kerala Tourism site",
+      "url": "https://www.keralatourism.org/1000festivals/assets/uploads/pdf/1507793535-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "festival_publication",
+      "reliability": "medium",
+      "reliability_reason": "Festival inventory published on the state tourism site; same publisher family as Kerala Tourism, so not independent of it.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Triprangode Maha Siva Temple, Tirur, Malappuram",
+      "usage_restrictions": "not stated",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    },
+    {
+      "ref": "J-S18",
+      "title": "Shivarathri, Sree Triprangode Maha Siva Temple (festival information sheet, PDF; no heading)",
+      "publisher": "Festival Information System (Festival Inventory of Kerala), hosted on the Kerala Tourism site",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507798070-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "festival_publication",
+      "reliability": "medium",
+      "reliability_reason": "Festival inventory published on the state tourism site; same publisher family as Kerala Tourism, so not independent of it.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Triprangode Maha Siva Temple, Tirur, Malappuram",
+      "usage_restrictions": "not stated",
+      "notes": "Temple named only in the contact block; participant count field garbled."
+    },
+    {
+      "ref": "J-S19",
+      "title": "Thrissileri Mahadeva Temple festival (festival information sheet, PDF; no heading)",
+      "publisher": "Festival Information System (Festival Inventory of Kerala), hosted on the Kerala Tourism site",
+      "url": "https://www.keralatourism.org/1000festivals/assets/uploads/pdf/1516078072-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "festival_publication",
+      "reliability": "medium",
+      "reliability_reason": "Festival inventory published on the state tourism site; same publisher family as Kerala Tourism, so not independent of it.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thrissileri Mahadeva Temple, Thirunelli Panchayath, Wayanad",
+      "usage_restrictions": "not stated",
+      "notes": "Read through the fetch tool, which returns a digest, not the raw page."
+    }
+  ],
+  "sites": [
+    {
+      "lead_slug": "triprangode-shiva-temple-malappuram",
+      "slug_hint": "triprangode-shiva-temple-tirur-malappuram",
+      "site_type": "temple",
+      "district": "Malappuram",
+      "locality": "Triprangode, near Tirur",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Triprangode Shiva Temple",
+          "kind": "primary",
+          "source": "J-S1",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Triprangode Siva Temple",
+          "kind": "alternate",
+          "source": "J-S1",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Triprangode Maha Siva Temple",
+          "kind": "alternate",
+          "source": "J-S17",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.855565,
+        "lng": 75.9478,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "J-S1"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Triprangottappan",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S17"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Arattu festival (annual utsavam)",
+          "name_ml": null,
+          "timing": "Ends on Thiruvathira asterism in Dhanu (December-January); eight days",
+          "source": "J-S1"
+        },
+        {
+          "name_en": "Sivarathri",
+          "name_ml": null,
+          "timing": "Kumbham (February-March); three days",
+          "source": "J-S18"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Triprangode in Malappuram district, within about 8 km of Tirur railway station and about 5 km from Thirunavaya. The temple grounds cover about six acres.",
+          "statement_ml": "മലപ്പുറം ജില്ലയിലെ തൃപ്രങ്ങോട് ആണ് ക്ഷേത്രം. തിരൂർ റെയിൽവേ സ്റ്റേഷനിൽ നിന്ന് ഏകദേശം 8 കിലോമീറ്ററും തിരുനാവായയിൽ നിന്ന് ഏകദേശം 5 കിലോമീറ്ററും അകലെ. ക്ഷേത്രവളപ്പ് ഏകദേശം ആറ് ഏക്കർ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S1",
+              "locator": "Body text and Getting there",
+              "summary": "Places the temple at Triprangode, Malappuram, within 8 km of Tirur railway station and about 5 km from Thirunavaya, spread over 6 acres.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Shiva, with several sub-shrines in the complex.",
+          "statement_ml": "ശിവനാണ് പ്രധാന പ്രതിഷ്ഠ. ക്ഷേത്രസമുച്ചയത്തിൽ പല ഉപദേവാലയങ്ങളുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S1",
+              "locator": "Body text",
+              "summary": "Names Lord Shiva as main deity and mentions holy sub-shrines (not named).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S17",
+              "locator": "Festival sheet",
+              "summary": "Names the temple as Sree Triprangode Maha Siva Temple (same publisher family as J-S1).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to the temple's tradition, this is where Shiva saved the young Markandeya from Yama, and Shiva is held to have manifested here himself (swayambhu).",
+          "statement_ml": "ക്ഷേത്രത്തിന്റെ ഐതിഹ്യമനുസരിച്ച്, ബാലനായ മാർക്കണ്ഡേയനെ ശിവൻ യമനിൽ നിന്ന് രക്ഷിച്ചത് ഇവിടെയാണ്; ശിവൻ ഇവിടെ സ്വയംഭൂവായി എന്നാണ് വിശ്വാസം.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S17",
+              "locator": "Legend section",
+              "summary": "Gives the Markandeya legend as the legend associated with the temple, ending with Shiva washing his trident in the pond and self-manifesting here.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S18",
+              "locator": "Description",
+              "summary": "Says it is believed that Shiva self-manifested here after killing Yama; the linga faces west.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Kerala Tourism describes the temple as showing a fine example of Kerala mural painting, with a temple pond.",
+          "statement_ml": "കേരളത്തിലെ ചുമർചിത്രകലയുടെ മികച്ച ഉദാഹരണം ഈ ക്ഷേത്രത്തിലുണ്ടെന്ന് കേരള ടൂറിസം പറയുന്നു; ക്ഷേത്രക്കുളവുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S1",
+              "locator": "Body text",
+              "summary": "Says the temple exhibits the best example of Kerala's mural paintings and has a serene pond.",
+              "supports": true,
+              "quote": "It exhibits the best example of Kerala's mural paintings.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual eight-day festival falls in December-January and ends with the arattu on Thiruvathira asterism in the Malayalam month of Dhanu. Its events include Kalavara Nirakkal (offerings of rice, vegetables and fruit), Pallivetta and temple arts such as Chakyarkoothu, Ottanthullal and Tholpavakoothu.",
+          "statement_ml": "എട്ടു ദിവസത്തെ വാർഷിക ഉത്സവം ഡിസംബർ-ജനുവരിയിലാണ്; ധനു മാസത്തിലെ തിരുവാതിര നക്ഷത്രത്തിൽ ആറാട്ടോടെ സമാപിക്കുന്നു. കലവറ നിറയ്ക്കൽ, പള്ളിവേട്ട, ചാക്യാർകൂത്ത്, ഓട്ടൻതുള്ളൽ, തോൽപ്പാവക്കൂത്ത് തുടങ്ങിയവ ഉത്സവത്തിന്റെ ഭാഗമാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S1",
+              "locator": "Festivals",
+              "summary": "Says the annual arattu festival is celebrated on Thiruvathira asterism in Dhanu (December-January).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S17",
+              "locator": "Festival sheet",
+              "summary": "Gives an annual eight-day festival in December-January with Kalavara Nirakkal, Pallivetta on the second-last day, Arattu on the last day, and temple arts.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Sivarathri is celebrated over three days, in Kumbham (February-March), with temple arts and annadanam.",
+          "statement_ml": "കുംഭമാസത്തിൽ (ഫെബ്രുവരി-മാർച്ച്) മൂന്നു ദിവസങ്ങളിലായി ശിവരാത്രി ആഘോഷിക്കുന്നു; ക്ഷേത്രകലകളും അന്നദാനവുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S1",
+              "locator": "Festivals",
+              "summary": "Says Sivarathri is celebrated for three days (no month given).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S18",
+              "locator": "Festival sheet",
+              "summary": "Gives Shivarathri in February-March (Kumbham), three days, with Kathakali, Ottanthullal, Chakyarkoothu and annadanam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "The most important offering is Sayanapradakshinam, in which devotees circle the temple by rolling on the ground.",
+          "statement_ml": "ശയനപ്രദക്ഷിണമാണ് പ്രധാന വഴിപാട്; ഭക്തർ നിലത്ത് ഉരുണ്ട് ക്ഷേത്രം പ്രദക്ഷിണം ചെയ്യുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S1",
+              "locator": "Offerings",
+              "summary": "Names Sayanapradakshinam (circumambulating by rolling on the ground) as the most important offering.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Triprangode Shiva Temple stands on about six acres at Triprangode near Tirur in Malappuram district. Kerala Tourism notes its mural paintings and its offering of Sayanapradakshinam; according to the temple's tradition, Shiva saved Markandeya from Yama here. Its eight-day festival ends with the arattu on Thiruvathira in Dhanu, and Sivarathri is kept for three days in Kumbham.",
+      "summary_ml": "മലപ്പുറം ജില്ലയിൽ തിരൂരിനടുത്ത് തൃപ്രങ്ങോട് ഏകദേശം ആറ് ഏക്കറിലാണ് തൃപ്രങ്ങോട് ശിവക്ഷേത്രം. ചുമർചിത്രങ്ങളും ശയനപ്രദക്ഷിണം എന്ന വഴിപാടും കേരള ടൂറിസം എടുത്തുപറയുന്നു; ക്ഷേത്രത്തിന്റെ ഐതിഹ്യമനുസരിച്ച് ശിവൻ മാർക്കണ്ഡേയനെ യമനിൽ നിന്ന് രക്ഷിച്ചത് ഇവിടെയാണ്. എട്ടു ദിവസത്തെ ഉത്സവം ധനുവിലെ തിരുവാതിരയിൽ ആറാട്ടോടെ സമാപിക്കുന്നു; കുംഭത്തിൽ മൂന്നു ദിവസം ശിവരാത്രിയുമുണ്ട്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name (none seen in a fetched source)",
+        "Managing body",
+        "Date or period of the temple",
+        "Names of the sub-shrines",
+        "Independent (non-Kerala Tourism) source"
+      ],
+      "research_notes": "Both festival sheets (J-S17, J-S18) are on the Kerala Tourism festival inventory, the same publisher family as J-S1, so no claim is multi_source. A Malayalam search found only Wikipedia and listing sites. The Kerala Tourism coordinates are printed on the page; treated as approximate."
+    },
+    {
+      "lead_slug": "sukapuram-sree-dakshinamoorthy-temple-malappuram",
+      "slug_hint": "sukapuram-dakshinamoorthy-temple-edappal-malappuram",
+      "site_type": "temple",
+      "district": "Malappuram",
+      "locality": "Sukapuram, near Edappal",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sukapuram Sree Dakshinamoorthy Temple",
+          "kind": "primary",
+          "source": "J-S2",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.780635,
+        "lng": 76.014826,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "J-S2"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Dakshinamoorthy",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S2"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is in the village of Sukapuram in Malappuram district, about one kilometre east of Edappal on the Palakkad road.",
+          "statement_ml": "മലപ്പുറം ജില്ലയിലെ ശുകപുരം ഗ്രാമത്തിൽ, എടപ്പാളിൽ നിന്ന് പാലക്കാട് റോഡിൽ ഏകദേശം ഒരു കിലോമീറ്റർ കിഴക്കാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S2",
+              "locator": "Body text",
+              "summary": "Places the temple in Sukapuram village, about one kilometre east of Edappal on the Palakkad route.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Shiva in the form of Dakshinamoorthy.",
+          "statement_ml": "ദക്ഷിണാമൂർത്തി രൂപത്തിലുള്ള ശിവനാണ് പ്രധാന പ്രതിഷ്ഠ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S2",
+              "locator": "Body text",
+              "summary": "Names Lord Shiva in the form of Dakshinamoorthy as presiding deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the temple was founded by the sage Suka.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, ശുകമഹർഷിയാണ് ക്ഷേത്രം സ്ഥാപിച്ചത്.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S2",
+              "locator": "Body text",
+              "summary": "Says the temple is reckoned to have been established by the legendary Sage Suka.",
+              "supports": true,
+              "quote": "Reckoned to be established by the legendary Sage Suka",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "inscription",
+          "statement": "Kerala Tourism records four inscriptions in the temple dating to the Chera period.",
+          "statement_ml": "ക്ഷേത്രത്തിൽ ചേര കാലഘട്ടത്തിലെ നാല് ലിഖിതങ്ങളുണ്ടെന്ന് കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S2",
+              "locator": "Body text",
+              "summary": "States there are four inscriptions in the temple dating to the Chera period.",
+              "supports": true,
+              "quote": "There are four inscriptions in this temple dating to the Chera period.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is built in the traditional style, with elaborate carving.",
+          "statement_ml": "പരമ്പരാഗത ശൈലിയിലാണ് ക്ഷേത്രനിർമ്മാണം; വിപുലമായ കൊത്തുപണികളുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S2",
+              "locator": "Body text",
+              "summary": "Describes a traditional style of architecture with elaborate carvings and fine artistry.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "The main offering is Chathusatham, an offering of 101 nazhi (a traditional measure) of rice.",
+          "statement_ml": "101 നാഴി അരി സമർപ്പിക്കുന്ന ചതുശ്ശതമാണ് പ്രധാന വഴിപാട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S2",
+              "locator": "Offerings",
+              "summary": "Names Chathusatham, offering 101 naazhy of rice to the deity, as the most important offering.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Sukapuram Sree Dakshinamoorthy Temple, about a kilometre east of Edappal in Malappuram district, is dedicated to Shiva as Dakshinamoorthy. According to tradition it was founded by the sage Suka. Kerala Tourism records four Chera-period inscriptions in the temple and names Chathusatham as its main offering.",
+      "summary_ml": "മലപ്പുറം ജില്ലയിൽ എടപ്പാളിന് ഏകദേശം ഒരു കിലോമീറ്റർ കിഴക്കുള്ള ശുകപുരം ശ്രീ ദക്ഷിണാമൂർത്തി ക്ഷേത്രം ദക്ഷിണാമൂർത്തി രൂപത്തിലുള്ള ശിവന് സമർപ്പിച്ചതാണ്. പാരമ്പര്യമനുസരിച്ച് ശുകമഹർഷിയാണ് ഇത് സ്ഥാപിച്ചത്. ചേര കാലഘട്ടത്തിലെ നാല് ലിഖിതങ്ങൾ ക്ഷേത്രത്തിലുണ്ടെന്നും ചതുശ്ശതമാണ് പ്രധാന വഴിപാടെന്നും കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Festivals",
+        "Managing body",
+        "Text or reading of the Chera inscriptions (an epigraphic source would be needed)",
+        "Second accountable source"
+      ],
+      "research_notes": "Only Kerala Tourism found among accountable sources. The inscription claim deserves an epigraphy source (for example a Travancore Archaeological Series or ASI epigraphy volume) before an editor relies on it."
+    },
+    {
+      "lead_slug": "sree-neerputhoor-shiva-temple-puthoor-malappuram",
+      "slug_hint": "neerputhoor-mahadeva-temple-puthoor-malappuram",
+      "site_type": "temple",
+      "district": "Malappuram",
+      "locality": "Puthoor",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Neerputhoor Shiva Temple, Puthoor",
+          "kind": "primary",
+          "source": "J-S3",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Neerputhoor Mahadeva Temple, Puthoor",
+          "kind": "alternate",
+          "source": "J-S3",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Malabar Devaswom Board",
+        "source": "J-S3"
+      },
+      "location": {
+        "lat": 10.991985,
+        "lng": 76.359239,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "J-S3"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S3"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple at Puthoor village in Malappuram district is dedicated to Shiva. Its sanctum, holding the Shivalinga, is described as fully filled with water.",
+          "statement_ml": "മലപ്പുറം ജില്ലയിലെ പുത്തൂർ ഗ്രാമത്തിലുള്ള ഈ ക്ഷേത്രം ശിവന് സമർപ്പിച്ചതാണ്. ശിവലിംഗമുള്ള ശ്രീകോവിൽ പൂർണ്ണമായും വെള്ളം നിറഞ്ഞതാണെന്ന് വിവരിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S3",
+              "locator": "Body text",
+              "summary": "Names Lord Shiva; says the sanctum with the Shivalinga is fully filled with water; places it in Puthoor village, Malappuram.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The temple is under the Malabar Devaswom Board.",
+          "statement_ml": "മലബാർ ദേവസ്വം ബോർഡിന്റെ കീഴിലാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S3",
+              "locator": "Body text",
+              "summary": "States the temple is currently under the aegis of Malabar Devaswom Board.",
+              "supports": true,
+              "quote": "The temple is currently under the aegis of Malabar Devaswom Board.",
+              "quote_lang": "en"
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Neerputhoor Shiva Temple at Puthoor in Malappuram district is dedicated to Shiva, and its sanctum is described as fully filled with water. It is under the Malabar Devaswom Board.",
+      "summary_ml": "മലപ്പുറം ജില്ലയിലെ പുത്തൂരിലുള്ള നീർപുത്തൂർ ശിവക്ഷേത്രം ശിവന് സമർപ്പിച്ചതാണ്; ശ്രീകോവിൽ പൂർണ്ണമായും വെള്ളം നിറഞ്ഞതാണെന്ന് വിവരിക്കുന്നു. മലബാർ ദേവസ്വം ബോർഡിന്റെ കീഴിലാണ് ക്ഷേത്രം.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Festivals",
+        "History or age (travel sites claim 3,000 years; no accountable source seen)",
+        "Second accountable source"
+      ],
+      "research_notes": "Thin but distinctive record. Travel pieces (Outlook Traveller, Organiser, blogs) repeat an age of 3,000 years; none were used. The Malabar Devaswom Board site is known to be unreachable from here. The coordinates printed by Kerala Tourism (10.99, 76.36) place it far east of most Malappuram temples; an editor should check the locality."
+    },
+    {
+      "lead_slug": "sree-balussery-vettakkorumakan-temple-kozhikode",
+      "slug_hint": "balussery-kotta-vettakkorumakan-temple-kozhikode",
+      "site_type": "temple",
+      "district": "Kozhikode",
+      "locality": "Balussery",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Balussery Vettakkorumakan Temple",
+          "kind": "primary",
+          "source": "J-S4",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Balusserykotta Sree Vettakkorumakan Temple",
+          "kind": "alternate",
+          "source": "J-S16",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 11.456024,
+        "lng": 75.836705,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "J-S4"
+      },
+      "deities": [
+        {
+          "name_en": "Vettakkorumakan",
+          "local_name_en": "Vettakkorumakan",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S4"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Annual festival with Pantheerayiram Thengayeru",
+          "name_ml": null,
+          "timing": "January; three days",
+          "source": "J-S16"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The shrine stands within the ruins of Balussery Kotta (fort) in Kozhikode district.",
+          "statement_ml": "കോഴിക്കോട് ജില്ലയിലെ ബാലുശ്ശേരി കോട്ടയുടെ അവശിഷ്ടങ്ങൾക്കുള്ളിലാണ് ഈ ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S4",
+              "locator": "Body text",
+              "summary": "Describes an ancient shrine within the ruins of Balussery Kotta (Fort), Kozhikode.",
+              "supports": true,
+              "quote": "This is an ancient shrine situated within the ruins of Balussery Kotta (Fort) in Kozhikode district, Kerala.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Vettakkorumakan, a hunter god worshipped in many villages of northern Kerala. According to belief, he is the son of Shiva and Parvathi.",
+          "statement_ml": "വടക്കൻ കേരളത്തിലെ പല ഗ്രാമങ്ങളിലും ആരാധിക്കപ്പെടുന്ന വേട്ടദേവനായ വേട്ടക്കൊരുമകനാണ് പ്രധാന പ്രതിഷ്ഠ. വിശ്വാസമനുസരിച്ച് അദ്ദേഹം ശിവപാർവതിമാരുടെ പുത്രനാണ്.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S4",
+              "locator": "Body text",
+              "summary": "Says the presiding deity is believed to be the son of Shiva and Parvathy, a hunter god popular in northern Kerala villages.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S16",
+              "locator": "Legend/History/Myth",
+              "summary": "Describes Vettakkorumakan as son of Shiva and Parvathi, born during a hunting trip.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The festival sheet says Vettakkorumakan was the family deity of the Rajas of Chirakkal, Neeleswaram and Kottakal, and that this temple is considered the main centre of Vettakkorumakan worship in Kerala.",
+          "statement_ml": "വേട്ടക്കൊരുമകൻ ചിറക്കൽ, നീലേശ്വരം, കോട്ടക്കൽ രാജാക്കന്മാരുടെ കുലദേവതയായിരുന്നുവെന്നും ഈ ക്ഷേത്രം കേരളത്തിലെ വേട്ടക്കൊരുമകൻ ആരാധനയുടെ പ്രധാന കേന്ദ്രമായി കണക്കാക്കപ്പെടുന്നുവെന്നും ഉത്സവവിവരരേഖ പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S16",
+              "locator": "Legend/History/Myth",
+              "summary": "States Vettakkorumakan was the family deity of the Rajas of Chirakkal, Neeleswaram and Kottakal and calls the Kota temple the prime centre of Vettakkorumakan deities.",
+              "supports": true,
+              "quote": "Vettakkorumakan was the family deity of the Rajas of Chirakkal and Neeleswaram and Kottakal.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The ceiling and walls carry mural paintings; the Ananthashayanam mural of Vishnu reclining is described as the best known.",
+          "statement_ml": "മേൽക്കൂരയിലും ചുമരുകളിലും ചുമർചിത്രങ്ങളുണ്ട്; ശയിക്കുന്ന വിഷ്ണുവിന്റെ അനന്തശയനം ചിത്രമാണ് ഏറ്റവും പ്രസിദ്ധം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S4",
+              "locator": "Body text",
+              "summary": "Mentions mural paintings on ceiling and walls, with the Ananthashayanam mural among the most popular.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual three-day festival in January features Pantheerayiram Thengayeru, the continuous, rhythmic breaking of 12,000 coconuts, along with Kalam Pattu, a procession with elephants and Thayambaka.",
+          "statement_ml": "ജനുവരിയിലെ മൂന്നു ദിവസത്തെ വാർഷിക ഉത്സവത്തിൽ 12,000 തേങ്ങ താളത്തിൽ തുടർച്ചയായി എറിഞ്ഞുടയ്ക്കുന്ന പന്തീരായിരം തേങ്ങയേറ്, കളംപാട്ട്, ആനയെഴുന്നള്ളിപ്പ്, തായമ്പക എന്നിവയുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S4",
+              "locator": "Festival",
+              "summary": "Describes Pantheerayiram thengayeru, breaking 12,000 coconuts continuously in rhythm, at the annual festival (no timing).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S16",
+              "locator": "Festival sheet",
+              "summary": "Gives an annual three-day festival in January with Kalam Pattu, Pantheerayiram Thengayeru, Utsava Ezhunellathu and Thayambaka.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "Vettakkorumakan Pattu, a song in praise of the deity, is performed at the temple, mostly by authorised Namboothiris.",
+          "statement_ml": "ദേവനെ സ്തുതിക്കുന്ന വേട്ടക്കൊരുമകൻ പാട്ട് ക്ഷേത്രത്തിൽ നടത്തുന്നു; കൂടുതലും അധികാരപ്പെട്ട നമ്പൂതിരിമാരാണ് ഇത് അവതരിപ്പിക്കുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S16",
+              "locator": "Rituals",
+              "summary": "Says Vettakkorumakan Pattu is performed mostly by authorised Namboothiris.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Sree Balussery Vettakkorumakan Temple stands within the ruins of Balussery fort in Kozhikode district. Its deity, Vettakkorumakan, is a hunter god of northern Kerala, believed to be the son of Shiva and Parvathi. The temple has mural paintings, and its three-day January festival is known for Pantheerayiram Thengayeru, the breaking of 12,000 coconuts.",
+      "summary_ml": "കോഴിക്കോട് ജില്ലയിൽ ബാലുശ്ശേരി കോട്ടയുടെ അവശിഷ്ടങ്ങൾക്കുള്ളിലാണ് ശ്രീ ബാലുശ്ശേരി വേട്ടക്കൊരുമകൻ ക്ഷേത്രം. വടക്കൻ കേരളത്തിലെ വേട്ടദേവനായ വേട്ടക്കൊരുമകൻ ശിവപാർവതിമാരുടെ പുത്രനാണെന്നാണ് വിശ്വാസം. ക്ഷേത്രത്തിൽ ചുമർചിത്രങ്ങളുണ്ട്; ജനുവരിയിലെ മൂന്നു ദിവസത്തെ ഉത്സവം 12,000 തേങ്ങയെറിയുന്ന പന്തീരായിരം തേങ്ങയേറിന് പ്രസിദ്ധമാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Managing body",
+        "Date of the fort or the shrine",
+        "Exact Malayalam-calendar timing of the festival",
+        "Independent source on the fort"
+      ],
+      "research_notes": "The festival sheet (J-S16) gives a temple website domain (balusserykottavettakkorumakantemple.com) that was not opened. A Malayalam search returned only listing sites. The royal-family statement comes from one festival sheet and should be checked."
+    },
+    {
+      "lead_slug": "azhakodi-devi-temple-kozhikode",
+      "slug_hint": "azhakodi-devi-temple-kozhikode",
+      "site_type": "temple",
+      "district": "Kozhikode",
+      "locality": "Kozhikode town",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Azhakodi Devi Temple",
+          "kind": "primary",
+          "source": "J-S5",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 11.263379,
+        "lng": 75.790487,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "J-S5"
+      },
+      "deities": [
+        {
+          "name_en": "Bhadrakali",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S5"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Annual nine-day festival",
+          "name_ml": null,
+          "timing": "Kodiyettam on Utrattathi in Medam (mid-April to mid-May); arattu on Punartham",
+          "source": "J-S5"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is in Kozhikode town, about 2 km from the Mofussil bus stand and 3 km from the KSRTC bus stand.",
+          "statement_ml": "കോഴിക്കോട് നഗരത്തിൽ, മൊഫ്യൂസിൽ ബസ് സ്റ്റാൻഡിൽ നിന്ന് ഏകദേശം 2 കിലോമീറ്ററും കെഎസ്ആർടിസി ബസ് സ്റ്റാൻഡിൽ നിന്ന് 3 കിലോമീറ്ററും അകലെയാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S5",
+              "locator": "Getting there",
+              "summary": "Gives about 2 km from the Mofussil bus stand and 3 km from the KSRTC bus stand in Kozhikode town.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Bhadrakali, shown as a martial goddess with sword, trident and crescent moon, holding a skull and a snake.",
+          "statement_ml": "വാൾ, ത്രിശൂലം, ചന്ദ്രക്കല എന്നിവയേന്തി തലയോട്ടിയും സർപ്പവും പിടിച്ച യോദ്ധാവായ ദേവിയായി ചിത്രീകരിക്കപ്പെടുന്ന ഭദ്രകാളിയാണ് പ്രധാന പ്രതിഷ്ഠ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S5",
+              "locator": "Body text",
+              "summary": "Names Bhadrakali as presiding deity, depicted as a martial goddess with sword, trident, crescent moon, skull and snake.",
+              "supports": true,
+              "quote": "the presiding deity, Bhadrakali, is depicted as a martial goddess",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Kerala Tourism notes the temple for its Kerala style of architecture.",
+          "statement_ml": "കേരളീയ വാസ്തുശൈലിക്ക് ക്ഷേത്രം പ്രസിദ്ധമാണെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S5",
+              "locator": "Body text",
+              "summary": "Says the temple is known for its Kerala style of architecture.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The nine-day annual festival begins with the flag hoisting (kodiyettam) on Utrattathi asterism in Medam (mid-April to mid-May) and ends with the arattu on Punartham asterism.",
+          "statement_ml": "ഒമ്പതു ദിവസത്തെ വാർഷിക ഉത്സവം മേടമാസത്തിലെ (ഏപ്രിൽ പകുതി - മേയ് പകുതി) ഉത്രട്ടാതി നക്ഷത്രത്തിൽ കൊടിയേറ്റത്തോടെ തുടങ്ങി പുണർതം നക്ഷത്രത്തിൽ ആറാട്ടോടെ സമാപിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S5",
+              "locator": "Festivals",
+              "summary": "Gives a nine-day festival from kodiyettam on Utrattathi in Medam to arattu on Punartham.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Azhakodi Devi Temple in Kozhikode town is dedicated to Bhadrakali, shown as a martial goddess, and is noted for its Kerala-style architecture. Its nine-day festival runs from the flag hoisting on Utrattathi in Medam to the arattu on Punartham.",
+      "summary_ml": "കോഴിക്കോട് നഗരത്തിലെ അഴകൊടി ദേവീക്ഷേത്രം യോദ്ധാവായ ദേവിയായി ചിത്രീകരിക്കപ്പെടുന്ന ഭദ്രകാളിക്ക് സമർപ്പിച്ചതാണ്; കേരളീയ വാസ്തുശൈലിക്ക് പ്രസിദ്ധം. ഒമ്പതു ദിവസത്തെ ഉത്സവം മേടത്തിലെ ഉത്രട്ടാതിയിൽ കൊടിയേറി പുണർതത്തിൽ ആറാട്ടോടെ സമാപിക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name (the Malayalam spelling in the summary above is a translation, not a sourced name)",
+        "Managing body",
+        "History",
+        "Second accountable source"
+      ],
+      "research_notes": "Wikipedia says the temple relies on primary sources; not used. Only Kerala Tourism opened."
+    },
+    {
+      "lead_slug": "puthur-durga-devi-temple-puthiyangadi-kozhikode",
+      "slug_hint": "puthur-durga-devi-temple-puthiyangadi-kozhikode",
+      "site_type": "temple",
+      "district": "Kozhikode",
+      "locality": "Puthiyangadi",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Puthur Durga Devi Temple, Puthiyangadi",
+          "kind": "primary",
+          "source": "J-S6",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 11.314649,
+        "lng": 75.754124,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "J-S6"
+      },
+      "deities": [
+        {
+          "name_en": "Durga",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S6"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Pooram festival",
+          "name_ml": null,
+          "timing": "Ten days; usually on Pooram asterism in Meenam (mid-March to mid-April)",
+          "source": "J-S6"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple at Puthiyangadi in Kozhikode district is dedicated to the goddess Durga.",
+          "statement_ml": "കോഴിക്കോട് ജില്ലയിലെ പുതിയങ്ങാടിയിലുള്ള ഈ ക്ഷേത്രം ദുർഗാദേവിക്ക് സമർപ്പിച്ചതാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S6",
+              "locator": "Body text",
+              "summary": "Says the temple is dedicated to Goddess Durga and is at Puthiyangadi, Kozhikode.",
+              "supports": true,
+              "quote": "The temple is dedicated to Goddess Durga and is famed for its ten-day Pooram festival.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Its architecture is noted for delicate wooden ceilings and sculpture.",
+          "statement_ml": "സൂക്ഷ്മമായ മരമേൽക്കൂരകളും ശില്പങ്ങളുമാണ് ക്ഷേത്രവാസ്തുവിദ്യയുടെ പ്രത്യേകത.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S6",
+              "locator": "Body text",
+              "summary": "Says intricate architecture with delicate wood ceilings and sculptures is the temple's peculiarity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The temple is known for its ten-day Pooram festival, which usually falls on Pooram asterism in Meenam (mid-March to mid-April).",
+          "statement_ml": "മീനമാസത്തിലെ (മാർച്ച് പകുതി - ഏപ്രിൽ പകുതി) പൂരം നക്ഷത്രത്തിൽ സാധാരണ വരുന്ന പത്തു ദിവസത്തെ പൂരോത്സവത്തിന് ക്ഷേത്രം പ്രസിദ്ധമാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S6",
+              "locator": "Festivals",
+              "summary": "Says the ten-day Pooram festival usually falls on Pooram asterism in Meenam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Puthur Durga Devi Temple at Puthiyangadi in Kozhikode district is dedicated to Durga. It is noted for its wooden ceilings and sculpture and for a ten-day Pooram festival in Meenam.",
+      "summary_ml": "കോഴിക്കോട് ജില്ലയിലെ പുതിയങ്ങാടിയിലുള്ള പുത്തൂർ ദുർഗാദേവി ക്ഷേത്രം ദുർഗയ്ക്ക് സമർപ്പിച്ചതാണ്. മരമേൽക്കൂരകൾക്കും ശില്പങ്ങൾക്കും മീനമാസത്തിലെ പത്തു ദിവസത്തെ പൂരോത്സവത്തിനും പ്രസിദ്ധം.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Managing body",
+        "History",
+        "Second accountable source"
+      ],
+      "research_notes": "A festival-inventory PDF that came up in the search (1507714384-0.pdf) is about Puthur Thirpuraikal Bhagavathi Temple in Palakkad, a different temple; not used here."
+    },
+    {
+      "lead_slug": "thrissilery-shiva-temple-wayanad",
+      "slug_hint": "thrissilery-mahadeva-temple-wayanad",
+      "site_type": "temple",
+      "district": "Wayanad",
+      "locality": "Thrissilery, near Kattikulam, Mananthavady",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thrissilery Shiva Temple",
+          "kind": "primary",
+          "source": "J-S7",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Thrissillery Mahadeva Temple",
+          "kind": "alternate",
+          "source": "J-S14",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thrissileri Mahadeva Temple",
+          "kind": "alternate",
+          "source": "J-S19",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S14"
+        },
+        {
+          "name_en": "Parvathi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "J-S14"
+        },
+        {
+          "name_en": "Durga",
+          "local_name_en": "Jala Durga",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "J-S14"
+        },
+        {
+          "name_en": "Ayyappa",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "J-S14"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Annual festival",
+          "name_ml": null,
+          "timing": "Meenam (March-April); three days",
+          "source": "J-S19"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is in Wayanad district about 8 km north-west of Mananthavady, reached by turning off the Mananthavady-Mysore road at Kattikulam; it is about 19 km from Thirunelli.",
+          "statement_ml": "വയനാട് ജില്ലയിൽ മാനന്തവാടിയിൽ നിന്ന് ഏകദേശം 8 കിലോമീറ്റർ വടക്കുപടിഞ്ഞാറ്, മാനന്തവാടി-മൈസൂർ റോഡിൽ കാട്ടിക്കുളത്തു നിന്ന് തിരിഞ്ഞാണ് ക്ഷേത്രത്തിലെത്തുന്നത്; തിരുനെല്ലിയിൽ നിന്ന് ഏകദേശം 19 കിലോമീറ്റർ.",
+          "status": "single_source",
+          "conflict_note": "J-S13 prints distances of 50, 25 and 41 km from Kalpetta, Sulthan Bathery and Mananthavady, identical to its figures for the Lava-Kusha temple at Pulpally; this looks like a copying error and was not used.",
+          "evidence": [
+            {
+              "source": "J-S14",
+              "locator": "Body text",
+              "summary": "Says the temple is 8 km north-west of Mananthavady.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S7",
+              "locator": "Body text",
+              "summary": "Says it is about 19 km from Thirunelli, reached by diverting from Kartikulam on the Mananthavady-Mysore highway and going about 4 km.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Shiva, with shrines of Parvathi, Durga and Ayyappa, and a shrine of Jala Durga standing in water.",
+          "statement_ml": "ശിവനാണ് പ്രധാന പ്രതിഷ്ഠ; പാർവതി, ദുർഗ, അയ്യപ്പൻ എന്നിവരുടെ ഉപക്ഷേത്രങ്ങളും വെള്ളത്തിൽ നിൽക്കുന്ന ജലദുർഗയുടെ ശ്രീകോവിലുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S14",
+              "locator": "Body text",
+              "summary": "Names Lord Siva as presiding deity, with shrines to Parvathi, Durga and Ayyappa, and the Jala Durga shrine surrounded by water.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S7",
+              "locator": "Body text",
+              "summary": "Names Lord Shiva and the Jala Durga shrine in water.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The temple is closely linked with the Vishnu temple at Thirunelli: it is believed that ancestral rites performed at Thirunelli are incomplete without an offering here.",
+          "statement_ml": "തിരുനെല്ലി വിഷ്ണുക്ഷേത്രവുമായി ഈ ക്ഷേത്രത്തിന് അടുത്ത ബന്ധമുണ്ട്: തിരുനെല്ലിയിലെ പിതൃകർമ്മങ്ങൾ ഇവിടെ വഴിപാട് നടത്താതെ പൂർണ്ണമാകില്ലെന്നാണ് വിശ്വാസം.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S7",
+              "locator": "Body text",
+              "summary": "Says it is believed that ancestral rites at Thirunelli are incomplete without an offering here.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S14",
+              "locator": "Body text",
+              "summary": "Says the same, framed as a belief.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S19",
+              "locator": "Festival sheet",
+              "summary": "Says the temple is closely related to Thirunelli and gives the belief that Shiva's head rests here and his feet at Thirunelli.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the Jala Durga shrine was installed by Parasurama and is one of 108 Durga temples he founded; the water around it, said to come from the Papanasini spring at Thirunelli, is said never to dry up.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, ജലദുർഗയുടെ ശ്രീകോവിൽ പരശുരാമൻ പ്രതിഷ്ഠിച്ചതും അദ്ദേഹം സ്ഥാപിച്ച 108 ദുർഗാക്ഷേത്രങ്ങളിലൊന്നുമാണ്; തിരുനെല്ലിയിലെ പാപനാശിനിയിൽ നിന്നെത്തുന്നുവെന്ന് പറയുന്ന ചുറ്റുമുള്ള വെള്ളം ഒരിക്കലും വറ്റാറില്ലെന്നും പറയപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S7",
+              "locator": "Body text",
+              "summary": "Says legends hold that the shrine was installed by Parasurama and that the water never dries up.",
+              "supports": true,
+              "quote": "legends say that the shrine was installed by Lord Parasurama",
+              "quote_lang": "en"
+            },
+            {
+              "source": "J-S14",
+              "locator": "Body text",
+              "summary": "Says the temple is said to be one of 108 Durga temples installed by Parasurama and that the water comes from the Papanasini spring and has never dried up.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "The festival inventory gives, as legend, an age of 500 years for the temple and describes the linga as swayambhu, facing west.",
+          "statement_ml": "ക്ഷേത്രത്തിന് 500 വർഷത്തെ ചരിത്രമുണ്ടെന്നും ശിവലിംഗം പടിഞ്ഞാറോട്ട് ദർശനമുള്ള സ്വയംഭൂവാണെന്നും ഐതിഹ്യമായി ഉത്സവവിവരരേഖ നൽകുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S19",
+              "locator": "Description",
+              "summary": "Says 'the legend says' the temple has a 500-year history; Shiva is swayambhu, facing west.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual three-day festival is held in Meenam (March-April), with Kathakali, Chakyarkoothu and annadanam.",
+          "statement_ml": "മൂന്നു ദിവസത്തെ വാർഷിക ഉത്സവം മീനമാസത്തിലാണ് (മാർച്ച്-ഏപ്രിൽ); കഥകളി, ചാക്യാർകൂത്ത്, അന്നദാനം എന്നിവയുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S19",
+              "locator": "Festival sheet",
+              "summary": "Gives an annual three-day festival in March-April (Meenam) with Kathakali, Chakyarkoothu and annadanam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "visitor_info",
+          "statement": "Kerala Tourism gives temple timings of 6.00 am to 12.30 pm and 5.00 pm to 7.30 pm.",
+          "statement_ml": "രാവിലെ 6.00 മുതൽ 12.30 വരെയും വൈകിട്ട് 5.00 മുതൽ 7.30 വരെയുമാണ് ക്ഷേത്രസമയമെന്ന് കേരള ടൂറിസം നൽകുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S14",
+              "locator": "Temple Timings",
+              "summary": "Gives timings 6.00 am to 12.30 pm and 5.00 pm to 07.30 pm.",
+              "supports": true,
+              "quote": "Temple Timings: 6.00 am to 12.30 pm & 5.00 pm to 07.30 pm",
+              "quote_lang": "en"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Thrissilery Mahadeva Temple, about 8 km north-west of Mananthavady in Wayanad, is a Shiva temple with shrines of Parvathi, Durga and Ayyappa and a Jala Durga shrine standing in water. It is closely tied to Thirunelli: it is believed that ancestral rites there are incomplete without an offering here, and according to tradition the Jala Durga shrine was installed by Parasurama. A three-day festival is held in Meenam.",
+      "summary_ml": "വയനാട്ടിൽ മാനന്തവാടിയിൽ നിന്ന് ഏകദേശം 8 കിലോമീറ്റർ വടക്കുപടിഞ്ഞാറുള്ള തൃശ്ശിലേരി മഹാദേവക്ഷേത്രം പാർവതി, ദുർഗ, അയ്യപ്പൻ എന്നിവരുടെ ഉപക്ഷേത്രങ്ങളും വെള്ളത്തിൽ നിൽക്കുന്ന ജലദുർഗാ ശ്രീകോവിലുമുള്ള ശിവക്ഷേത്രമാണ്. തിരുനെല്ലിയുമായി അടുത്ത ബന്ധമുണ്ട്: അവിടത്തെ പിതൃകർമ്മങ്ങൾ ഇവിടെ വഴിപാടില്ലാതെ പൂർണ്ണമാകില്ലെന്നാണ് വിശ്വാസം; പാരമ്പര്യമനുസരിച്ച് ജലദുർഗയെ പ്രതിഷ്ഠിച്ചത് പരശുരാമനാണ്. മീനമാസത്തിൽ മൂന്നു ദിവസത്തെ ഉത്സവമുണ്ട്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Managing body",
+        "Coordinates from an accountable source",
+        "Independent (non-government-tourism) source"
+      ],
+      "research_notes": "Three Kerala Tourism pages (J-S7, J-S14, J-S19) and the Wayanad district page (J-S13), whose text follows Kerala Tourism closely, so no claim is marked multi_source. The festival inventory spells the name 'Thrissileri'; Kerala Tourism uses both 'Thrissilery' and 'Thrissillery'. The existing record thirunelli-temple-wayanad is a different temple; editors may want to link the two."
+    },
+    {
+      "lead_slug": "pulpalli-sitadevi-temple-wayanad",
+      "slug_hint": "seetha-devi-lava-kusha-temple-pulpally-wayanad",
+      "site_type": "temple",
+      "district": "Wayanad",
+      "locality": "Pulpally",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Seetha Devi Lava Kusha Temple",
+          "kind": "primary",
+          "source": "J-S9",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Pulpalli Sitadevi Temple",
+          "kind": "alternate",
+          "source": "J-S8",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sita Lava-Kusha Temple",
+          "kind": "alternate",
+          "source": "J-S13",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Sita",
+          "local_name_en": "Seetha Devi",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S8"
+        },
+        {
+          "name_en": "Lava and Kusha",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S9"
+        },
+        {
+          "name_en": "Ayyappa",
+          "local_name_en": "Ayyappan",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "J-S8"
+        },
+        {
+          "name_en": "Subrahmanya",
+          "local_name_en": "Subramanyan",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "J-S8"
+        },
+        {
+          "name_en": "Ganapathy",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "J-S8"
+        },
+        {
+          "name_en": "Vettakkaran",
+          "local_name_en": "Vettakaran",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "J-S8"
+        },
+        {
+          "name_en": "Naga",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "J-S8"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Annual temple festival",
+          "name_ml": null,
+          "timing": "First week of January",
+          "source": "J-S9"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple at Pulpally in Wayanad is dedicated to Sita and to Lava and Kusha, whose images share a single sanctum. It is described as one of very few temples, perhaps the only one, dedicated to Lava and Kusha.",
+          "statement_ml": "വയനാട്ടിലെ പുൽപ്പള്ളിയിലുള്ള ഈ ക്ഷേത്രം സീതാദേവിക്കും ലവകുശന്മാർക്കും സമർപ്പിച്ചതാണ്; ലവകുശന്മാരുടെ വിഗ്രഹങ്ങൾ ഒരേ ശ്രീകോവിലിലാണ്. ലവകുശന്മാർക്ക് സമർപ്പിച്ച വളരെ ചുരുക്കം ക്ഷേത്രങ്ങളിലൊന്ന്, ഒരുപക്ഷേ ഏക ക്ഷേത്രം, എന്നാണ് വിവരണം.",
+          "status": "multi_source",
+          "conflict_note": "Kerala Tourism (J-S8) says 'one of the very few'; the Wayanad district page (J-S13) says 'the only known temple'. The difference is in emphasis; the statement keeps both.",
+          "evidence": [
+            {
+              "source": "J-S8",
+              "locator": "Body text",
+              "summary": "Names Goddess Sita; Lava and Kusha idols in a single sanctum; one of very few temples dedicated to them.",
+              "supports": true,
+              "quote": "one of the very few temples dedicated to Lava and Kusha",
+              "quote_lang": "en"
+            },
+            {
+              "source": "J-S15",
+              "locator": "Article text",
+              "summary": "Describes a temple to Sita Devi and her sons Luv and Kush at Pulpally.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "Subsidiary deities named are Thalachilavan, Ayyappan, Subrahmanyan, Ganapathy, Vettakkaran and Naga.",
+          "statement_ml": "തലച്ചിലവൻ, അയ്യപ്പൻ, സുബ്രഹ്മണ്യൻ, ഗണപതി, വേട്ടക്കാരൻ, നാഗം എന്നിവയാണ് ഉപദേവതകൾ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S8",
+              "locator": "Body text",
+              "summary": "Lists sub-deities Lavan, Kushan, Thalachiluan, Ayyappan, Subramanyan, Ganapathy, Vettakaran and Naga.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, Sita was sheltered here by the sage Valmiki after Rama abandoned her, and gave birth to Lava and Kusha; local belief derives the name Pulpally from the grass bed on which Lava played, and credits Sita's power for the absence of leeches in the area.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, രാമൻ ഉപേക്ഷിച്ചശേഷം വാല്മീകി മഹർഷി സീതയ്ക്ക് ഇവിടെ അഭയം നൽകി; ഇവിടെ അവർ ലവകുശന്മാർക്ക് ജന്മം നൽകി. ലവൻ കളിച്ച പുൽമെത്തയിൽ നിന്നാണ് പുൽപ്പള്ളി എന്ന പേരെന്നും പ്രദേശത്ത് അട്ടകളില്ലാത്തത് സീതയുടെ ശക്തികൊണ്ടാണെന്നും പ്രാദേശിക വിശ്വാസം.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S9",
+              "locator": "Legend",
+              "summary": "Gives, as legend and belief, Sita's shelter with Valmiki, the birth of Lava and Kusa, the Pulpally name story and the absence of leeches.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S15",
+              "locator": "Article text",
+              "summary": "Gives the legend that Rama banished Sita here, and the belief about leeches.",
+              "supports": true,
+              "quote": "The legend says that it was here that Lord Rama banished Sita Devi",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "The temple is associated with Pazhassi Raja. Kerala Tourism says it is believed to have been built by him in the 18th century, Onmanorama says it was built in his time, and the district page calls it a favoured shrine of his.",
+          "statement_ml": "ക്ഷേത്രം പഴശ്ശിരാജയുമായി ബന്ധപ്പെട്ടതാണ്. പതിനെട്ടാം നൂറ്റാണ്ടിൽ അദ്ദേഹം പണികഴിപ്പിച്ചതാണെന്ന് വിശ്വസിക്കപ്പെടുന്നുവെന്ന് കേരള ടൂറിസവും, അദ്ദേഹത്തിന്റെ കാലത്ത് നിർമ്മിച്ചതാണെന്ന് ഓൺമനോരമയും പറയുന്നു; അദ്ദേഹത്തിന്റെ പ്രിയപ്പെട്ട ക്ഷേത്രമായിരുന്നുവെന്ന് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": "Kerala Tourism frames construction by Pazhassi Raja as a belief; Onmanorama states 'built during the time of' without attributing construction to him. The statement keeps the association, not a construction date.",
+          "evidence": [
+            {
+              "source": "J-S9",
+              "locator": "History",
+              "summary": "Says the temple was believed to have been constructed by Pazhassi Raja in the 18th century.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S15",
+              "locator": "Article text",
+              "summary": "Says the temple was built during the time of Kerala Varma Pazhassi Raja.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "J-S13",
+              "locator": "Sita Lava-Kusha Temple",
+              "summary": "Calls it a favoured shrine of Pazhassi Raja.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The temple admits devotees of all faiths.",
+          "statement_ml": "എല്ലാ മതവിശ്വാസികൾക്കും ക്ഷേത്രത്തിൽ പ്രവേശനമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S8",
+              "locator": "Body text",
+              "summary": "States the temple permits entry to devotees from all faiths.",
+              "supports": true,
+              "quote": "The temple permits entry to devotees from all faiths.",
+              "quote_lang": "en"
+            },
+            {
+              "source": "J-S13",
+              "locator": "Sita Lava-Kusha Temple",
+              "summary": "Says it is traditionally open to devotees of all faiths.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual temple festival is held in the first week of January.",
+          "statement_ml": "വാർഷിക ക്ഷേത്രോത്സവം ജനുവരി ആദ്യവാരത്തിലാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S9",
+              "locator": "Festival",
+              "summary": "Says the annual temple festival occurs in the first week of January.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple compound has a pond described as one of the largest in Wayanad.",
+          "statement_ml": "വയനാട്ടിലെ ഏറ്റവും വലിയവയിലൊന്നെന്ന് വിവരിക്കുന്ന ഒരു കുളം ക്ഷേത്രവളപ്പിലുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S9",
+              "locator": "Body text",
+              "summary": "Says a pond in the compound is one of the largest in Wayanad.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Seetha Devi Lava Kusha Temple at Pulpally in Wayanad is dedicated to Sita and her sons Lava and Kusha, among very few temples to the two brothers. According to tradition, Sita was sheltered here by Valmiki and gave birth to them. The temple is associated with Pazhassi Raja, admits devotees of all faiths and holds its festival in the first week of January.",
+      "summary_ml": "വയനാട്ടിലെ പുൽപ്പള്ളിയിലുള്ള സീതാദേവി ലവകുശ ക്ഷേത്രം സീതയ്ക്കും പുത്രന്മാരായ ലവകുശന്മാർക്കും സമർപ്പിച്ചതാണ്; ഇരുവർക്കുമുള്ള വളരെ ചുരുക്കം ക്ഷേത്രങ്ങളിലൊന്ന്. പാരമ്പര്യമനുസരിച്ച് വാല്മീകി സീതയ്ക്ക് ഇവിടെ അഭയം നൽകി, അവർ ഇവിടെ ലവകുശന്മാർക്ക് ജന്മം നൽകി. ക്ഷേത്രം പഴശ്ശിരാജയുമായി ബന്ധപ്പെട്ടതാണ്; എല്ലാ മതവിശ്വാസികൾക്കും പ്രവേശനമുണ്ട്; ഉത്സവം ജനുവരി ആദ്യവാരത്തിലാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Managing body",
+        "Coordinates from an accountable source",
+        "Malayalam-calendar timing of the festival"
+      ],
+      "research_notes": "Kerala Tourism (J-S8, J-S9) is one source line; Onmanorama (J-S15) is independent press. The district page (J-S13) follows Kerala Tourism wording and is not counted as independent. The Tipu Sultan legend on J-S9 was left out as a lone local legend."
+    },
+    {
+      "lead_slug": "ananthanatha-swami-temple-wayanad",
+      "slug_hint": "ananthanatha-swami-jain-temple-puliyarmala-wayanad",
+      "site_type": "temple",
+      "district": "Wayanad",
+      "locality": "Puliyar Mala, near Kalpetta",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Ananthanatha Swami Temple",
+          "kind": "primary",
+          "source": "J-S10",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Ananthanatha (Jain Tirthankara)",
+          "local_name_en": "Ananthanatha Swami",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S10"
+        },
+        {
+          "name_en": "Mahavira",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "J-S10"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "This is a Jain temple at Puliyar Mala, about 5 km from Kalpetta, dedicated to the Tirthankara Ananthanatha Swami; a carving of Mahavira is also present.",
+          "statement_ml": "കൽപ്പറ്റയിൽ നിന്ന് ഏകദേശം 5 കിലോമീറ്റർ അകലെ പുളിയാർമലയിലുള്ള ഈ ജൈനക്ഷേത്രം തീർത്ഥങ്കരനായ അനന്തനാഥ സ്വാമിക്ക് സമർപ്പിച്ചതാണ്; മഹാവീരന്റെ കൊത്തുപണിയുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S10",
+              "locator": "Body text",
+              "summary": "Names Jain Thirthankar Ananthanatha Swami, gives Puliyar Mala about 5 km from Kalpetta, and mentions a carving of Mahavir.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism says the temple is believed to have stood first at Kalpetta (formerly Kalpavathy), and that Mandappa Gowder, who later took over its management, moved it to Puliyar Mala in 1931.",
+          "statement_ml": "ക്ഷേത്രം ആദ്യം കൽപ്പറ്റയിലായിരുന്നുവെന്ന് (മുമ്പ് കൽപവതി) വിശ്വസിക്കപ്പെടുന്നുവെന്നും പിന്നീട് നടത്തിപ്പ് ഏറ്റെടുത്ത മണ്ടപ്പ ഗൗഡർ 1931-ൽ അത് പുളിയാർമലയിലേക്ക് മാറ്റിയെന്നും കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S10",
+              "locator": "History",
+              "summary": "Says it is believed the temple was originally at Kalpetta (earlier Kalpavathy) and that Mandappa Gowder, who took over management, shifted it to Puliyar Mala in 1931.",
+              "supports": true,
+              "quote": "shifted it to the beautiful hillock, Puliyar Mala in 1931",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is built in the Dravidian style, with carved entrance doors, a large carved granite pillar near the main gate, Jain idols and stone symbols, and a smaller temple on a rock below the hillock.",
+          "statement_ml": "ദ്രാവിഡ ശൈലിയിലാണ് ക്ഷേത്രനിർമ്മാണം; കൊത്തുപണിയുള്ള പ്രവേശനവാതിലുകൾ, പ്രധാന കവാടത്തിനടുത്ത് കൊത്തുപണിയുള്ള വലിയ കരിങ്കൽത്തൂൺ, ജൈനവിഗ്രഹങ്ങൾ, കൽച്ചിഹ്നങ്ങൾ എന്നിവയും കുന്നിനു താഴെ പാറമേൽ ഒരു ചെറിയ ക്ഷേത്രവുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S10",
+              "locator": "Architecture",
+              "summary": "Describes traditional Dravidian style, carved doors, a large carved granite pillar near the main gate, Jain idols and stone symbols, and a smaller temple on a rock below.",
+              "supports": true,
+              "quote": "constructed in traditional Dravidian style",
+              "quote_lang": "en"
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Ananthanatha Swami Temple at Puliyar Mala, about 5 km from Kalpetta in Wayanad, is a Jain temple dedicated to the Tirthankara Ananthanatha. Kerala Tourism says it is believed to have stood first at Kalpetta and was moved to Puliyar Mala in 1931; it is built in the Dravidian style with carved doors and a large granite pillar.",
+      "summary_ml": "വയനാട്ടിൽ കൽപ്പറ്റയിൽ നിന്ന് ഏകദേശം 5 കിലോമീറ്റർ അകലെ പുളിയാർമലയിലുള്ള അനന്തനാഥ സ്വാമി ക്ഷേത്രം തീർത്ഥങ്കരനായ അനന്തനാഥന് സമർപ്പിച്ച ജൈനക്ഷേത്രമാണ്. ഇത് ആദ്യം കൽപ്പറ്റയിലായിരുന്നുവെന്ന് വിശ്വസിക്കപ്പെടുന്നുവെന്നും 1931-ൽ പുളിയാർമലയിലേക്ക് മാറ്റിയെന്നും കേരള ടൂറിസം പറയുന്നു; കൊത്തുപണിയുള്ള വാതിലുകളും വലിയ കരിങ്കൽത്തൂണുമുള്ള ദ്രാവിഡ ശൈലിയിലാണ് നിർമ്മാണം.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Current managing body",
+        "Festivals",
+        "Second accountable source"
+      ],
+      "research_notes": "Mandappa Gowder is named on an official page as a historical manager (1931); kept because it is published by Kerala Tourism and refers to a historical figure, but an editor may prefer to drop the name. Jainmandir.org lists the temple (lead only, not opened)."
+    },
+    {
+      "lead_slug": "glass-temple-of-koottamunda-wayanad",
+      "slug_hint": "glass-temple-koottamunda-wayanad",
+      "site_type": "temple",
+      "district": "Wayanad",
+      "locality": "Koottamunda, slopes of Vellarimala",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Glass temple of Koottamunda",
+          "kind": "primary",
+          "source": "J-S11",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Parswanatha (Jain Tirthankara)",
+          "local_name_en": "Parswanatha Swami",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S11"
+        },
+        {
+          "name_en": "Padmavathi Devi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "J-S11"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is on the slopes of Vellarimala, about 20 km from Kalpetta in Wayanad.",
+          "statement_ml": "വയനാട്ടിൽ കൽപ്പറ്റയിൽ നിന്ന് ഏകദേശം 20 കിലോമീറ്റർ അകലെ വെള്ളരിമലയുടെ ചരിവിലാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S11",
+              "locator": "Body text",
+              "summary": "Places it on the slopes of Vellarimala, about 20 km from Kalpetta.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "It is a Jain temple whose sanctum holds images of Parswanatha Swami and Padmavathi Devi. Kerala Tourism calls Parswanatha the third Tirthankara.",
+          "statement_ml": "പാർശ്വനാഥ സ്വാമിയുടെയും പത്മാവതി ദേവിയുടെയും വിഗ്രഹങ്ങൾ ശ്രീകോവിലിലുള്ള ജൈനക്ഷേത്രമാണിത്. പാർശ്വനാഥനെ മൂന്നാമത്തെ തീർത്ഥങ്കരനെന്നാണ് കേരള ടൂറിസം വിളിക്കുന്നത്.",
+          "status": "single_source",
+          "conflict_note": "The ordinal 'third' is as printed by Kerala Tourism. Editors should check it against a Jain reference before publication, because Parshvanatha is usually counted differently; no fetched source contradicts it, so the status is not disputed.",
+          "evidence": [
+            {
+              "source": "J-S11",
+              "locator": "Body text",
+              "summary": "Says it is dedicated to the third Thirthankara of the Jains, Parswanatha Swami, with icons of Parswanatha Swami and Padmavathi Devi in the sanctum.",
+              "supports": true,
+              "quote": "It is dedicated to the third Thirthankara of the Jains, Parswanatha Swami.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Mirrors on the inner walls reflect the images of the deities, which gives the temple its name.",
+          "statement_ml": "അകത്തെ ചുമരുകളിലെ കണ്ണാടികൾ വിഗ്രഹങ്ങളെ പ്രതിഫലിപ്പിക്കുന്നു; അതിൽ നിന്നാണ് ക്ഷേത്രത്തിന് ഈ പേര്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S11",
+              "locator": "Body text",
+              "summary": "Says mirrors are placed on the inner walls and show reflection patterns of the idols.",
+              "supports": true,
+              "quote": "Mirrors are placed in the inner walls of the temple",
+              "quote_lang": "en"
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Glass temple of Koottamunda, on the slopes of Vellarimala about 20 km from Kalpetta in Wayanad, is a Jain temple with images of Parswanatha Swami and Padmavathi Devi. Mirrors on its inner walls reflect the images.",
+      "summary_ml": "വയനാട്ടിൽ കൽപ്പറ്റയിൽ നിന്ന് ഏകദേശം 20 കിലോമീറ്റർ അകലെ വെള്ളരിമലയുടെ ചരിവിലുള്ള കൂട്ടമുണ്ട ഗ്ലാസ് ക്ഷേത്രം പാർശ്വനാഥ സ്വാമിയുടെയും പത്മാവതി ദേവിയുടെയും വിഗ്രഹങ്ങളുള്ള ജൈനക്ഷേത്രമാണ്. അകത്തെ ചുമരുകളിലെ കണ്ണാടികൾ വിഗ്രഹങ്ങളെ പ്രതിഫലിപ്പിക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Date of construction",
+        "Managing body",
+        "Second accountable source",
+        "Check of the 'third Tirthankara' wording"
+      ],
+      "research_notes": "Thin record. The 'third Thirthankara' wording on Kerala Tourism looks like an error (from general knowledge, which is not used as evidence); flagged for the editor rather than corrected. The summary deliberately leaves the ordinal out."
+    },
+    {
+      "lead_slug": "batheri-mahaganapthy-temple-wayanad",
+      "slug_hint": "batheri-mahaganapathy-temple-sulthan-bathery-wayanad",
+      "site_type": "temple",
+      "district": "Wayanad",
+      "locality": "Sulthan Bathery",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Batheri Mahaganapthy Temple",
+          "kind": "primary",
+          "source": "J-S12",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Ganapathy",
+          "local_name_en": "Mahaganapathy",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "J-S12"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Temple festival",
+          "name_ml": null,
+          "timing": "Makaram (January/February)",
+          "source": "J-S12"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple in Sulthan Bathery town is dedicated to Ganesha (Ganapathy).",
+          "statement_ml": "സുൽത്താൻ ബത്തേരി പട്ടണത്തിലുള്ള ഈ ക്ഷേത്രം ഗണപതിക്ക് സമർപ്പിച്ചതാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S12",
+              "locator": "Body text",
+              "summary": "Says the temple is dedicated to Lord Ganesha and is at Sulthan Bathery.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "It is believed that Ganapathyvattom, the earlier name of Sulthan Bathery, came from the presence of this temple.",
+          "statement_ml": "സുൽത്താൻ ബത്തേരിയുടെ പഴയ പേരായ ഗണപതിവട്ടം ഈ ക്ഷേത്രത്തിന്റെ സാന്നിധ്യം കൊണ്ടാണെന്ന് വിശ്വസിക്കപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S12",
+              "locator": "Body text",
+              "summary": "Says it is believed the earlier name of Sulthan Bathery, Ganapathyvattom, was due to this temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The temple festival falls in the Malayalam month of Makaram (January/February) and draws thousands of devotees.",
+          "statement_ml": "ക്ഷേത്രോത്സവം മകരമാസത്തിലാണ് (ജനുവരി/ഫെബ്രുവരി); ആയിരക്കണക്കിന് ഭക്തർ പങ്കെടുക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "J-S12",
+              "locator": "Festival",
+              "summary": "Says the festival falls in Makaram (January/February) and is attended by thousands.",
+              "supports": true,
+              "quote": "The temple festival falls in the Malayalam month of Makaram (January/February)",
+              "quote_lang": "en"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Batheri Mahaganapthy Temple in Sulthan Bathery, Wayanad, is dedicated to Ganapathy. It is believed that the town's earlier name, Ganapathyvattom, came from the temple. Its festival falls in Makaram (January/February).",
+      "summary_ml": "വയനാട്ടിലെ സുൽത്താൻ ബത്തേരിയിലുള്ള ബത്തേരി മഹാഗണപതി ക്ഷേത്രം ഗണപതിക്ക് സമർപ്പിച്ചതാണ്. പട്ടണത്തിന്റെ പഴയ പേരായ ഗണപതിവട്ടം ഈ ക്ഷേത്രത്തിൽ നിന്നാണെന്ന് വിശ്വസിക്കപ്പെടുന്നു. ഉത്സവം മകരമാസത്തിലാണ് (ജനുവരി/ഫെബ്രുവരി).",
+      "image": null,
+      "missing": [
+        "Malayalam-script name",
+        "Managing body",
+        "History",
+        "Second accountable source"
+      ],
+      "research_notes": "Thin but adds a Ganapathy temple to Wayanad. The existing record bathery-jain-temple-sulthan-bathery is a different place."
+    }
+  ],
+  "candidates": [],
+  "leads_not_promoted": [],
+  "fetch_failures": [],
+  "worker_notes": "All 11 leads for Malappuram, Kozhikode and Wayanad became records. Every record rests mainly on Kerala Tourism; the festival inventory and the Wayanad district page are not counted as independent of it. Only the Pulpally temple has an independent press source (Onmanorama). No Malayalam-script name was seen in any fetched source; Malayalam searches returned only Wikipedia and listing sites. All coordinates are as printed by Kerala Tourism and marked approximate."
+}

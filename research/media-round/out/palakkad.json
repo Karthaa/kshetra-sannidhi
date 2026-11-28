@@ -1,0 +1,554 @@
+{
+ "round": "media-2026-11",
+ "district": "Palakkad",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "PKD-S1",
+   "source_code": null,
+   "title": "Kalpathy Ratholsavam: The traditions and stories behind Palakkad's grand chariot festival",
+   "publisher": "Onmanorama; author Gowri Lekshmi S; 16 November 2026",
+   "url": "https://www.onmanorama.com/travel/kerala/2026/11/16/kalpathy-ratholsavam-traditions-stories-chariot-festival.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "A signed, dated newspaper feature quoting a temple office-holder.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kalpathy Viswanatha Swamy Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The page carries an 'In Brief' box marked 'Summary is AI-generated'; nothing here is taken from that box."
+  },
+  {
+   "ref": "PKD-S2",
+   "source_code": null,
+   "title": "Kalpathy Ratholsavam (Newsletter Issue No. 327, November 2020)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://keralatourism.org/kerala-article/2020/kalpathy-ratholsavam/1029",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism newsletter; no author. It calls the presiding deity 'Vishwanatha Swamy or Lord Vishnu', which conflicts with every other source, so it is used only for the festival's structure.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kalpathy Viswanatha Swamy Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "PKD-S3",
+   "source_code": null,
+   "title": "Column | A look at Kerala's almost forgotten Jain heritage",
+   "publisher": "Onmanorama (Keralaspora column); author Ajay Kamalakaran; 26 July 2021",
+   "url": "https://www.onmanorama.com/lifestyle/keralaspora/2021/07/26/kerala-jain-heritage-temples-palakkad-wayanad.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "low",
+   "reliability_reason": "A signed opinion column, not a report; no references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Jainimedu Jain Temple; Bathery Jain Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "PKD-S4",
+   "source_code": null,
+   "title": "Manapullikavu Vela (1000 Festivals of Kerala information sheet)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507712075-0.pdf",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "An official festival information sheet; undated.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Manapullikavu Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. A PDF. Contact details on the sheet are not recorded."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "kalpathy-viswanatha-swamy-temple-palakkad",
+   "searched": [
+    "recent newspaper feature",
+    "Kerala Tourism newsletter and video",
+    "Ministry of Tourism event listing",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "festival",
+     "statement": "Onmanorama reported in 2026 that the ten-day Ratholsavam is jointly celebrated by four temples: the Viswanatha Swamy temple, the Chathapuram Sri Prasanna Maha Ganapathy temple, the Old Kalpathy Sri Lakshmi Narayana Perumal temple and the New Kalpathy Mandakara Sri Maha Ganapathy temple.",
+     "statement_ml": "പത്തു ദിവസത്തെ രഥോത്സവം വിശ്വനാഥസ്വാമി ക്ഷേത്രം, ചാത്തപുരം ശ്രീ പ്രസന്ന മഹാഗണപതി ക്ഷേത്രം, പഴയ കല്പാത്തി ശ്രീ ലക്ഷ്മീനാരായണ പെരുമാൾ ക്ഷേത്രം, പുതിയ കല്പാത്തി മന്ദക്കര ശ്രീ മഹാഗണപതി ക്ഷേത്രം എന്നീ നാലു ക്ഷേത്രങ്ങൾ ചേർന്നാണ് ആഘോഷിക്കുന്നതെന്ന് 2026-ൽ ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്തു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "fills_gap": "Names of the participating temples",
+     "evidence": [
+      {
+       "source": "PKD-S1",
+       "locator": "Body",
+       "summary": "'jointly celebrated by four temples', naming all four.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "PKD-S2",
+       "locator": "Body",
+       "summary": "A 'ten-day long festival'; chariots from New Kalpathy, Old Kalpathy and Chathapuram join on the last day.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "Kerala Tourism says the chariots go round the village on the last three days, and on the final day the chariots of the neighbouring temples meet in the Devaratha Sangamam; Onmanorama places the meeting at Therumutty junction.",
+     "statement_ml": "അവസാനത്തെ മൂന്നു ദിവസം രഥങ്ങൾ ഗ്രാമം ചുറ്റുന്നുവെന്നും അവസാന ദിവസം സമീപക്ഷേത്രങ്ങളുടെ രഥങ്ങൾ ദേവരഥസംഗമത്തിൽ ഒത്തുചേരുന്നുവെന്നും കേരള ടൂറിസം പറയുന്നു; തേരുമുട്ടി ജംഗ്ഷനിലാണ് സംഗമമെന്ന് ഓൺമനോരമ.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PKD-S2",
+       "locator": "Body",
+       "summary": "Chariots go around the village on the last three days; 'Devaratha Sangamom' on the final day.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "PKD-S1",
+       "locator": "Body",
+       "summary": "The Devaratha Sanghamam takes place at Therumutty Junction.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "Kerala Tourism says a week-long Carnatic music festival is held alongside the Ratholsavam.",
+     "statement_ml": "രഥോത്സവത്തോടൊപ്പം ഒരാഴ്ച നീളുന്ന കർണാടക സംഗീതോത്സവവും നടക്കുന്നുവെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "PKD-S2",
+       "locator": "Body",
+       "summary": "A week-long Carnatic music festival runs alongside.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C06",
+     "source": "PKD-S1",
+     "locator": "Body",
+     "summary": "Ten-day chariot festival; in 2026 it closed on 17 November.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "PKD-S1",
+     "locator": "Body",
+     "summary": "Tamil Brahmin families were invited by the King of Palakkatussery.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://keralatourism.org/video-gallery/kalpathy-ratholsavam/150",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Kalpathy Ratholsavam, Chariot festival, Palakkad, Video, Kerala, India",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's video of the chariot festival.",
+     "claims_to_check": [
+      "The shrine is 'believed to be over 700 years old'"
+     ],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "article",
+     "url": "https://www.onmanorama.com/travel/kerala/2026/11/16/kalpathy-ratholsavam-traditions-stories-chariot-festival.html",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Kalpathy Ratholsavam: The traditions and stories behind Palakkad's grand chariot festival",
+     "title_language": "en",
+     "creator_name": "Gowri Lekshmi S",
+     "creator_url": null,
+     "publisher_name": "Onmanorama",
+     "publisher_type": "news_media",
+     "published_on": "2026-11-16",
+     "published_precision": "day",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "festival",
+      "history"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A recent signed feature on the festival and the four temples.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Kalpathy_Ratholsavam_chariots.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Kalpathy Ratholsavam chariots.jpg",
+     "title": "File:Kalpathy Ratholsavam chariots.jpg",
+     "title_language": "en",
+     "creator_name": "Itsn4kul10",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2018-11-13",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the festival chariots.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Malayalam month and star of the Ratholsavam (no page read gives them)",
+    "Managing body",
+    "Basis for the 1425 date",
+    "Heritage-village designation"
+   ],
+   "notes": "The Ministry of Tourism's Utsav listing repeats Kerala Tourism's wording and is not counted as a separate source."
+  },
+  {
+   "slug": "jainimedu-jain-temple-palakkad",
+   "searched": [
+    "Kerala Tourism Malabar page (not reached)",
+    "newspaper column",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "history",
+     "statement": "An Onmanorama column describes the temple as a 15th-century temple built by a family of diamond merchants, and says it was renovated in 2013 and is fully functional.",
+     "statement_ml": "പതിനഞ്ചാം നൂറ്റാണ്ടിൽ ഒരു വജ്രവ്യാപാരി കുടുംബം നിർമ്മിച്ചതാണ് ക്ഷേത്രമെന്നും 2013-ൽ പുതുക്കിപ്പണിതുവെന്നും ഇപ്പോൾ പൂർണമായി പ്രവർത്തിക്കുന്നുവെന്നും ഒരു ഓൺമനോരമ കോളം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "An opinion column without references; the date and founders need a scholarly or archaeological source.",
+     "fills_gap": "Founding tradition and date",
+     "evidence": [
+      {
+       "source": "PKD-S3",
+       "locator": "Body",
+       "summary": "'The 15th century Jainimedu Jain temple ... was built by a family of diamond merchants'; 'renovated in 2013 and is fully functional'.",
+       "supports": true,
+       "quote": "was built by a family of diamond merchants",
+       "quote_lang": "en"
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C04",
+     "source": "PKD-S3",
+     "locator": "Body",
+     "summary": "Says the place was once home to more than 400 Jain families.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Jain_temple_palakkad.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Jain temple palakkad.jpg",
+     "title": "File:Jain temple palakkad.jpg",
+     "title_language": "en",
+     "creator_name": "Shafeeq basheer",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2022-10-21",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Jain_temple_jainimed.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Jain temple jainimed.JPG",
+     "title": "File:Jain temple jainimed.JPG",
+     "title_language": "en",
+     "creator_name": "Shijualex at Malayalam Wikipedia",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2009-07-29",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "An older public-domain photograph of the temple, useful for comparison with its state after the 2013 renovation the column mentions.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "Public domain",
+     "rights_note": "Licence as stated on the Commons file page: Public domain. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Which Tirthankara",
+    "Managing body",
+    "Protected status",
+    "Malayalam-script name"
+   ],
+   "notes": "Kerala Tourism's Malabar page on the temple was not reached (fetch limit)."
+  },
+  {
+   "slug": "manapullikavu-temple-east-yakkara-palakkad",
+   "searched": [
+    "Kerala Tourism festival sheet",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "deity",
+     "statement": "Kerala Tourism's festival sheet names the temple Sree Manappully Bhagavathy Temple and the goddess Manappulli Bhagavathi, also called Sree Bhadrakali Amman.",
+     "statement_ml": "കേരള ടൂറിസത്തിന്റെ ഉത്സവവിവരപത്രം ക്ഷേത്രത്തെ ശ്രീ മണപ്പുള്ളി ഭഗവതി ക്ഷേത്രമെന്നും ദേവിയെ മണപ്പുള്ളി ഭഗവതി (ശ്രീ ഭദ്രകാളി അമ്മൻ) എന്നും വിളിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Presiding deity",
+     "evidence": [
+      {
+       "source": "PKD-S4",
+       "locator": "Header and legend",
+       "summary": "Sree Manappully Bhagavathy Temple, East Yakkara; Manappulli Bhagavathi, also 'Sree Bhadrakali Amman'.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The sheet describes the Manapullikavu Vela as an annual seven-day festival between the last week of February and the first week of March, organised by a Vela committee, with a kodiyettam, fireworks and velichappadu (oracles).",
+     "statement_ml": "മണപ്പുള്ളിക്കാവ് വേല ഫെബ്രുവരി അവസാനവാരത്തിനും മാർച്ച് ആദ്യവാരത്തിനുമിടയിൽ വേലക്കമ്മിറ്റി നടത്തുന്ന ഏഴു ദിവസത്തെ വാർഷിക ഉത്സവമാണെന്നും കൊടിയേറ്റം, വെടിക്കെട്ട്, വെളിച്ചപ്പാട് എന്നിവ ഉണ്ടെന്നും വിവരപത്രം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Malayalam-calendar timing of the Vela and its rituals (rituals only; the sheet gives no month or star)",
+     "evidence": [
+      {
+       "source": "PKD-S4",
+       "locator": "Festival details",
+       "summary": "'7 Days'; 'between last week of February and first week of March based on the Malayalam Calendar year'; Vela Committee; Kodiyettam, Vedikettu, Velichappadu.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C04",
+     "source": "PKD-S4",
+     "locator": "Festival details",
+     "summary": "February-March, annual.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Manapullikavu_Vela.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Manapullikavu Vela.JPG",
+     "title": "File:Manapullikavu Vela.JPG",
+     "title_language": "en",
+     "creator_name": "Abhishekradhakrishnan",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2013-02-28",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the Vela procession.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Malayalam month and star of the Vela",
+    "Managing body (only the Vela committee is named)",
+    "Origin legend",
+    "Malayalam-script name"
+   ],
+   "notes": null
+  },
+  {
+   "slug": "vadakkanthara-bhagavathy-temple-palakkad",
+   "searched": [
+    "Palakkad Tourism site",
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Vadakkanthara_Temple_01.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Vadakkanthara Temple 01.jpg",
+     "title": "File:Vadakkanthara Temple 01.jpg",
+     "title_language": "en",
+     "creator_name": "Itsn4kul10",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2014-08-15",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "All earlier gaps remain"
+   ],
+   "notes": "palakkadtourism.org was read but names no publisher beyond 'Palakkad Tourism' and adds only that the temple is known for its Vela; it is not counted as accountable. Blogs found in search (hindu-blog, hindupedia) are leads only."
+  }
+ ],
+ "excluded": [
+  {
+   "url": "https://www.keralatourism.org/1000festivals/assets/uploads/pdf/1507712292-0.pdf",
+   "title": "Mangottukavu Vela (Kerala Tourism festival sheet)",
+   "slug": "manapullikavu-temple-east-yakkara-palakkad",
+   "reason": "About a different temple (Mangottukavu, Alathur); not one of the 54 records."
+  },
+  {
+   "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507793036-0.pdf",
+   "title": "Parakkat Devi Temple Pooramahotsavam (Kerala Tourism festival sheet)",
+   "slug": "manapullikavu-temple-east-yakkara-palakkad",
+   "reason": "About a different temple (Parakkat, Alathur); not one of the 54 records."
+  },
+  {
+   "url": "https://palakkadtourism.org/temple.php?id=5",
+   "title": "Vadakkanthara Temple | Palakkad Tourism",
+   "slug": "vadakkanthara-bhagavathy-temple-palakkad",
+   "reason": "Publisher not identifiable; content is one generic sentence."
+  }
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://www.keralatourism.org/malabar/jain-temple-jainamedu/28",
+   "reason": "fetch budget exhausted (403)"
+  }
+ ],
+ "worker_notes": "Four records researched. PKD-S3 also covers the Bathery Jain temple (Wayanad), used in that district's file. No video was watched."
+}

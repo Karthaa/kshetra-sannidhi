@@ -1,0 +1,497 @@
+{
+ "round": "media-2026-11",
+ "district": "Kozhikode",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "KZD-S1",
+   "source_code": null,
+   "title": "Lokanarkavu Temple, Vadakara ('Temples of Kerala' section)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/kozhikode/lokanarkavu-vadakara",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; no author, date or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Lokanarkavu Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The page embeds a YouTube video (id voXkUugr9fA)."
+  },
+  {
+   "ref": "KZD-S2",
+   "source_code": null,
+   "title": "Rediscovering the historic Lokanarkavu temple",
+   "publisher": "Deccan Chronicle; author Amiya Meethal; 25 October 2015",
+   "url": "https://deccanchronicle.com/151025/nation-current-affairs/article/rediscovering-historic-lokanarkavu-temple",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "A signed, dated newspaper feature quoting a trustee-board member.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Lokanarkavu Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "KZD-S3",
+   "source_code": null,
+   "title": "Tali Shiva Temple ('Temples of Kerala' section)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/kozhikode/tali",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; no author, date or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Tali Shiva Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The page embeds a YouTube video (id lfUM44pl5vc)."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "lokanarkavu-temple-memunda-vadakara",
+   "searched": [
+    "Kerala Tourism temple page",
+    "newspaper feature",
+    "Kerala Tourism videos",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "festival",
+     "statement": "Kerala Tourism says the annual festival is celebrated on the Pooram asterism in the Malayalam month of Meenam (mid-March to mid-April).",
+     "statement_ml": "വാർഷിക ഉത്സവം മീനമാസത്തിലെ പൂരം നക്ഷത്രത്തിലാണ് ആഘോഷിക്കുന്നതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Malayalam months and stars of the festivals (Meenam festival only)",
+     "evidence": [
+      {
+       "source": "KZD-S1",
+       "locator": "Festivals",
+       "summary": "'celebrated on Pooram asterism in the Malayalam month of Meenam (Mid-March- Mid April)'.",
+       "supports": true,
+       "quote": "celebrated on Pooram asterism in the Malayalam month of Meenam",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "Kerala Tourism gives the temple's coordinates as latitude 11.5980612, longitude 75.6174728.",
+     "statement_ml": "കേരള ടൂറിസം ക്ഷേത്രത്തിന്റെ സ്ഥാനം അക്ഷാംശം 11.5980612, രേഖാംശം 75.6174728 എന്നു നൽകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Coordinates",
+     "evidence": [
+      {
+       "source": "KZD-S1",
+       "locator": "Location box",
+       "summary": "Lattitude 11.5980612, Longitude 75.6174728.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "heritage_status",
+     "statement": "Kerala Tourism describes the temple's murals as a protected heritage site of the Kerala Archaeology Department.",
+     "statement_ml": "ക്ഷേത്രത്തിലെ ചുവർചിത്രങ്ങൾ കേരള പുരാവസ്തു വകുപ്പിന്റെ സംരക്ഷിത പൈതൃകമാണെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "Needs the department's own notification; archaeology.kerala.gov.in could not be fetched this month.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "KZD-S1",
+       "locator": "Body",
+       "summary": "Murals are a 'protected heritage site of the Kerala Archaeology Department'.",
+       "supports": true,
+       "quote": "protected heritage site of the Kerala Archaeology Department",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "administration",
+     "statement": "A trustee-board member quoted by the Deccan Chronicle in 2015 said the temple is under the Malabar Devaswom Board.",
+     "statement_ml": "ക്ഷേത്രം മലബാർ ദേവസ്വം ബോർഡിന്റെ കീഴിലാണെന്ന് 2015-ൽ ഡെക്കാൻ ക്രോണിക്കിൾ ഉദ്ധരിച്ച ഒരു ട്രസ്റ്റി ബോർഡ് അംഗം പറഞ്ഞു.",
+     "status": "single_source",
+     "conflict_note": "A 2015 quotation; confirm on the Malabar Devaswom Board's list when that site can be reached.",
+     "fills_gap": "Managing body",
+     "evidence": [
+      {
+       "source": "KZD-S2",
+       "locator": "Body",
+       "summary": "'Now the temple is under the Malabar Devasom board', a trustee board member said.",
+       "supports": true,
+       "quote": "Now the temple is under the Malabar Devasom board",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "Kerala Tourism says the temple is believed to be the family temple of the community it calls the Aryans, whose descendants keep special rights, and that Thacholikkali is performed only here; the Deccan Chronicle reports that the community migrated to Vadakara about 1,500 years ago.",
+     "statement_ml": "ആര്യന്മാർ എന്നു വിളിക്കുന്ന സമുദായത്തിന്റെ കുടുംബക്ഷേത്രമാണിതെന്നും അവരുടെ പിന്മുറക്കാർക്ക് പ്രത്യേക അവകാശങ്ങളുണ്ടെന്നും തച്ചോളിക്കളി ഇവിടെ മാത്രമാണ് അവതരിപ്പിക്കുന്നതെന്നും കേരള ടൂറിസം പറയുന്നു; ഈ സമുദായം ഏകദേശം 1500 വർഷം മുമ്പ് വടകരയിലേക്ക് കുടിയേറിയെന്ന് ഡെക്കാൻ ക്രോണിക്കിൾ.",
+     "status": "traditional_account",
+     "conflict_note": "A community tradition reported without evidence; the community name should be checked with the temple before it is shown.",
+     "fills_gap": "Founding period and founding community",
+     "evidence": [
+      {
+       "source": "KZD-S1",
+       "locator": "Body",
+       "summary": "'believed to be the family temple of the Aryans'; descendants have special rights; Thacholikkali 'exclusively performed at this temple'.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "KZD-S2",
+       "locator": "Body",
+       "summary": "Built by 'Aryan's Vaishya Brahmins who migrated to Vadakara some 1500 years back'.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C03",
+     "source": "KZD-S1",
+     "locator": "Body",
+     "summary": "Associated with Thacholi Othenan and the Vadakkan Pattukal.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C02",
+     "source": "KZD-S2",
+     "locator": "Body",
+     "summary": "Main idol Bhagavati, with Shiva and Durga as other idols.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "KZD-S2",
+     "locator": "Body",
+     "summary": "An eight-day pooram in March, and a November festival with Thacholikkali.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=voXkUugr9fA",
+     "provider": "youtube",
+     "provider_ref": "voXkUugr9fA",
+     "title": "Lokanarkavu Temple, Vadakara | Kozhikode | Kerala Temples| ലോകനാർകാവ് ക്ഷേത്രം",
+     "title_language": null,
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own short film on the temple, embedded on its temple page.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-gallery/lokanarkavu-temple-360/1197/",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Lokanarkavu Temple, Kozhikode | 360° video",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A 360-degree video from the state tourism department.",
+     "claims_to_check": [
+      "The page's meta description places the temple in Kannur, which conflicts with its title"
+     ],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "article",
+     "url": "https://deccanchronicle.com/151025/nation-current-affairs/article/rediscovering-historic-lokanarkavu-temple",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Rediscovering the historic Lokanarkavu temple",
+     "title_language": "en",
+     "creator_name": "Amiya Meethal",
+     "creator_url": null,
+     "publisher_name": "Deccan Chronicle",
+     "publisher_type": "news_media",
+     "published_on": "2015-10-25",
+     "published_precision": "day",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "history",
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A signed newspaper feature with a trustee's account of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Lokanarkavu_Temple_2018_(8).jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Lokanarkavu Temple 2018 (8).jpg",
+     "title": "File:Lokanarkavu Temple 2018 (8).jpg",
+     "title_language": "en",
+     "creator_name": "Vinayaraj",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2018-12-08",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Malayalam-script name",
+    "Star of the November festival",
+    "Notification for the murals' protection"
+   ],
+   "notes": null
+  },
+  {
+   "slug": "tali-shiva-temple-kozhikode",
+   "searched": [
+    "Kerala Tourism temple page",
+    "Kerala Tourism event page (not reached)",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "tradition",
+     "statement": "Kerala Tourism says the Revathi Pattathanam, a seven-day cultural and intellectual event, is held in the Malayalam month of Thulam (mid-October to mid-November).",
+     "statement_ml": "ഏഴു ദിവസത്തെ സാംസ്കാരിക-ബൗദ്ധിക സംഗമമായ രേവതി പട്ടത്താനം തുലാമാസത്തിലാണ് നടക്കുന്നതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Malayalam months and stars for the festivals and for Revathi Pattathanam (month only)",
+     "evidence": [
+      {
+       "source": "KZD-S3",
+       "locator": "Festivals",
+       "summary": "'a cultural and intellectual seven-day event celebrated in the Malayalam month of Thulam (mid-October – mid-November)'.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "Kerala Tourism gives the temple's coordinates as latitude 11.247731, longitude 75.787328.",
+     "statement_ml": "കേരള ടൂറിസം ക്ഷേത്രത്തിന്റെ സ്ഥാനം അക്ഷാംശം 11.247731, രേഖാംശം 75.787328 എന്നു നൽകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Coordinates",
+     "evidence": [
+      {
+       "source": "KZD-S3",
+       "locator": "Location box",
+       "summary": "Lattitude 11.247731, Longitude 75.787328.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C04",
+     "source": "KZD-S3",
+     "locator": "Body",
+     "summary": "'dates back to the 14th century CE'.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "KZD-S3",
+     "locator": "Body",
+     "summary": "Sreekovil walls 'built in the shape of a chariot'.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C06",
+     "source": "KZD-S3",
+     "locator": "Festivals",
+     "summary": "Seven-day Revathi Pattathanam.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=lfUM44pl5vc",
+     "provider": "youtube",
+     "provider_ref": "lfUM44pl5vc",
+     "title": "Tali Shiva Temple, Kozhikode | Kerala Temples",
+     "title_language": null,
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.youtube.com/@keralatourism",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's own short film on the temple, embedded on its temple page.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:09192022_Tali_Shiva_Mahakshetra_temples,_Kozhikode_037.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:09192022 Tali Shiva Mahakshetra temples, Kozhikode 037.jpg",
+     "title": "File:09192022 Tali Shiva Mahakshetra temples, Kozhikode 037.jpg",
+     "title_language": "en",
+     "creator_name": "Ms Sarah Welch",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2022-09-19",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed (CC0) photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC0",
+     "rights_note": "Licence as stated on the Commons file page: CC0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body (Zamorin's trusteeship not confirmed)",
+    "Star of Revathi Pattathanam",
+    "Scholarly basis for the 14th-century date"
+   ],
+   "notes": null
+  },
+  {
+   "slug": "pisharikavu-temple-kollam-koyilandy",
+   "searched": [
+    "Kerala Tourism destination page (not reached)",
+    "news search",
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [],
+   "gaps_remaining": [
+    "All earlier gaps remain"
+   ],
+   "notes": "A Kerala Kaumudi report (date not seen) about a festival-ground entry dispute was seen in search; it concerns a living local dispute and was not used."
+  }
+ ],
+ "excluded": [],
+ "fetch_failures": [
+  {
+   "url": "https://www.keralatourism.org/event/revathi-pattathanam/90",
+   "reason": "fetch budget exhausted (403)"
+  },
+  {
+   "url": "https://keralatourism.org/destination/pishakarikavu-kozhikode/528",
+   "reason": "fetch budget exhausted (403)"
+  },
+  {
+   "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507728516-0.pdf",
+   "reason": "fetch budget exhausted (403)"
+  }
+ ],
+ "worker_notes": "Three records researched. The Lokanarkavu community tradition is recorded as tradition with a note. No video was watched."
+}

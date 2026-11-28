@@ -1,0 +1,308 @@
+{
+ "round": "media-2026-11",
+ "district": "Idukki",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "IDK-S1",
+   "source_code": null,
+   "title": "Mangaladevi temple festival information (headline not captured; address dated 2023/05/02)",
+   "publisher": "Onmanorama (Malayala Manorama)",
+   "url": "https://www.onmanorama.com/travel/kerala/2023/05/02/mangaladevi-temple-idukki-festival-information-may-5.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "An established newspaper's pre-festival report; no author shown.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Mangala Devi Kannagi Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "IDK-S2",
+   "source_code": null,
+   "title": "Chitra Pournami: Tamil epic heroine Kannagi's idol portion missing for 50 years",
+   "publisher": "The Federal; author Pramila Krishnan; 12 May 2025",
+   "url": "https://thefederal.com/category/states/south/tamil-nadu/chitra-pournami-tamil-epic-heroine-kannagi-idol-portion-missing-for-50-years-186441",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "A named-author report in a digital newspaper, quoting a trust office-holder; it states the 2,000-year age as fact without evidence.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Mangala Devi Kannagi Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "mangala-devi-kannagi-temple-periyar-idukki",
+   "searched": [
+    "access and administration on the festival day",
+    "boundary question",
+    "architecture",
+    "news videos, Malayalam and Tamil",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "location",
+     "statement": "The temple is about 13 km from Kumily, reached through the Periyar Wildlife Sanctuary.",
+     "statement_ml": "കുമളിയിൽ നിന്ന് ഏകദേശം 13 കിലോമീറ്റർ അകലെ, പെരിയാർ വന്യജീവി സങ്കേതത്തിലൂടെയാണ് ക്ഷേത്രത്തിലേക്കുള്ള വഴി.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": "Distance from Kumily",
+     "evidence": [
+      {
+       "source": "IDK-S1",
+       "locator": "Access",
+       "summary": "13 km from Kumily, entry through the Periyar Wildlife Sanctuary.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "administration",
+     "statement": "Onmanorama reported in 2023 that, because the area is in dispute, entry on the festival day is allowed only in the presence of the District Collectors and police chiefs of both Theni and Idukki, with jeeps running from Kumily and private vehicles not allowed.",
+     "statement_ml": "പ്രദേശം തർക്കത്തിലുള്ളതിനാൽ ഉത്സവദിവസം തേനി, ഇടുക്കി ജില്ലാ കളക്ടർമാരുടെയും പോലീസ് മേധാവികളുടെയും സാന്നിധ്യത്തിൽ മാത്രമാണ് പ്രവേശനമെന്നും കുമളിയിൽ നിന്ന് ജീപ്പുകൾ ഓടുന്നുവെന്നും സ്വകാര്യ വാഹനങ്ങൾ അനുവദിക്കില്ലെന്നും 2023-ൽ ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്തു.",
+     "status": "single_source",
+     "conflict_note": "A 2023 news report, not an official notice; arrangements may change each year.",
+     "fills_gap": "Exact access route and rules on the festival day (the festival page is self-contradictory)",
+     "evidence": [
+      {
+       "source": "IDK-S1",
+       "locator": "Access",
+       "summary": "Entry 6 am to 4 pm through the sanctuary; jeeps from Kumily; no private vehicles; entry only in the presence of the Theni and Idukki Collectors and police chiefs because the area is disputed.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "administration",
+     "statement": "The Federal reported in 2025 that the Tamil Nadu government had declared in December 2022 that the temple would be taken over by its Hindu Religious and Charitable Endowments Department, that a Kannagi Temple Trust is active, and that the Kerala government has maintained the area since the Periyar Tiger Reserve was set up in 1982.",
+     "statement_ml": "2022 ഡിസംബറിൽ ക്ഷേത്രം തമിഴ്നാട് ഹിന്ദു മത ധർമ്മസ്ഥാപന വകുപ്പ് ഏറ്റെടുക്കുമെന്ന് തമിഴ്നാട് സർക്കാർ പ്രഖ്യാപിച്ചതായും ഒരു കണ്ണകി ക്ഷേത്ര ട്രസ്റ്റ് പ്രവർത്തിക്കുന്നതായും 1982-ൽ പെരിയാർ കടുവാ സങ്കേതം രൂപീകരിച്ചതു മുതൽ പ്രദേശം കേരള സർക്കാരാണ് സംരക്ഷിക്കുന്നതെന്നും 2025-ൽ ദ ഫെഡറൽ റിപ്പോർട്ട് ചെയ്തു.",
+     "status": "single_source",
+     "conflict_note": "A live interstate matter; whether the takeover happened is not shown. Needs official sources from both states before use.",
+     "fills_gap": "Managing body or custodian of the structure",
+     "evidence": [
+      {
+       "source": "IDK-S2",
+       "locator": "Body",
+       "summary": "Reports the December 2022 Tamil Nadu declaration of an HR&CE takeover, names a Kannagi Temple Trust, and says Kerala began maintaining the area after the Periyar Tiger Reserve was set up in 1982.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "The temple consists of four granite structures built of square blocks; worship is offered in two of them, to Mangaladevi and to Shiva.",
+     "statement_ml": "ചതുരക്കല്ലുകൾ കൊണ്ടു നിർമ്മിച്ച നാലു കരിങ്കൽ നിർമ്മിതികളാണ് ക്ഷേത്രത്തിലുള്ളത്; അവയിൽ രണ്ടിലാണ് മംഗളാദേവിക്കും ശിവനും പൂജ.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "IDK-S1",
+       "locator": "Architecture",
+       "summary": "Four granite temple complexes of square blocks; main puja in two, for Mangaladevi and Shiva; pillars about 10 ft.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "The Federal reports that the upper half of the Kannagi image was handed over for restoration in the 1970s and has not been returned, and that a recreated upper part in sandal paste is worshipped at the festival.",
+     "statement_ml": "കണ്ണകി വിഗ്രഹത്തിന്റെ മുകൾഭാഗം 1970-കളിൽ പുനരുദ്ധാരണത്തിനായി കൈമാറിയെന്നും അതു തിരിച്ചുകിട്ടിയിട്ടില്ലെന്നും ഉത്സവത്തിന് ചന്ദനത്തിൽ പുനഃസൃഷ്ടിച്ച ഭാഗമാണ് ആരാധിക്കുന്നതെന്നും ദ ഫെഡറൽ റിപ്പോർട്ട് ചെയ്യുന്നു.",
+     "status": "single_source",
+     "conflict_note": "Rests on one report quoting one person; Onmanorama (IDK-S1) describes the idol as silver, which does not obviously agree.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "IDK-S2",
+       "locator": "Body",
+       "summary": "The upper half of the idol was handed over in the 1970s (1971 per a trust office-holder) and remains missing; a sandal-paste upper portion is worshipped on Chitra Pournami.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C09",
+     "source": "IDK-S1",
+     "locator": "Body",
+     "summary": "Entry is permitted only once a year, during the Chitra Pournami festival.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C09",
+     "source": "IDK-S2",
+     "locator": "Body",
+     "summary": "Devotees are allowed once a year, on Chitra Pournami.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C08",
+     "source": "IDK-S2",
+     "locator": "Body",
+     "summary": "The temple is in ruins, with entrance tower, walls and sanctum badly damaged.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "IDK-S2",
+     "locator": "Body",
+     "summary": "Repeats the tradition that Cheran Senguttuvan built the temple.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.youtube.com/watch?v=y4dZci5nU_w",
+     "provider": "youtube",
+     "provider_ref": "y4dZci5nU_w",
+     "title": "മംഗളാദേവി ക്ഷേത്രത്തിലെ ചിത്ര പൗർണ്ണമി ഉത്സവം | Mangala Devi Kannagi Temple",
+     "title_language": "ml",
+     "creator_name": "Samakalika Malayalam",
+     "creator_url": "https://www.youtube.com/@samakalikamalayalam",
+     "publisher_name": null,
+     "publisher_type": "news_media",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "news",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A Malayalam newspaper's video of the once-a-year Chitra Pournami festival at the forest temple.",
+     "claims_to_check": [],
+     "embed_allowed": true,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "article",
+     "url": "https://thefederal.com/category/states/south/tamil-nadu/chitra-pournami-tamil-epic-heroine-kannagi-idol-portion-missing-for-50-years-186441",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Chitra Pournami: Tamil epic heroine Kannagi's idol portion missing for 50 years",
+     "title_language": "en",
+     "creator_name": "Pramila Krishnan",
+     "creator_url": null,
+     "publisher_name": "The Federal",
+     "publisher_type": "news_media",
+     "published_on": "2025-05-12",
+     "published_precision": "day",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "history",
+      "conservation"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A report on the temple's condition and the long story of its idol and restoration plans.",
+     "claims_to_check": [
+      "The temple is 2000 years old"
+     ],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": "Concerns a living interstate dispute over the temple's location and administration; an editor must decide.",
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Malayalam-script and Tamil-script names from an accountable source",
+    "An authoritative statement of the boundary position",
+    "Archaeological dating, inscriptions or protected status",
+    "No freely licensed Commons image clearly of this temple was found"
+   ],
+   "notes": "Kerala Tourism's 2024 newsletter article on the temple was found but not opened (fetch limit). A Tamil-language history video (5qu__MMYEPc) is a lead for later. Videos titled '2000 YEARS OLD HIDDEN TEMPLE' were excluded for framing."
+  },
+  {
+   "slug": "karikkode-bhagavathy-temple-thodupuzha-idukki",
+   "searched": [
+    "Kerala Tourism destination page reopened",
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [],
+   "gaps_remaining": [
+    "Malayalam-script name",
+    "Coordinates and distance",
+    "Managing body",
+    "Founder or ruling house",
+    "Origin legend",
+    "The 'annamalai temple' link: Wikimedia Commons has photographs by Ms Sarah Welch of an 'Annamala Nathar Mahadeva temple' at Karikode, Thodupuzha, captioned as a 10th-century Shiva temple. This is a lead to a neighbouring temple, not evidence.",
+    "Protected status"
+   ],
+   "notes": "Kerala Tourism's destination page (203) repeats KS-SRC-0183 and adds only visitor notes (no entry fee, modest dress) that are not from the temple's own page, so nothing new is recorded. No video clearly about this temple was found."
+  },
+  {
+   "slug": "amaramkavu-devi-temple-kolani-thodupuzha-idukki",
+   "searched": [
+    "general web search",
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [],
+   "gaps_remaining": [
+    "All known gaps remain: Malayalam-script name, whether there is a sacred grove, origin legend, managing body, coordinates, what the Pooram Idi and Kappukettu involve"
+   ],
+   "notes": "Only listing sites (oneindia, keralatemples.info) came up; none is accountable. No video or Commons image found."
+  }
+ ],
+ "excluded": [
+  {
+   "url": "https://www.youtube.com/watch?v=RTXFz6yCA9g",
+   "title": "Mangala Devi Kannagi Temple Chitra Pournami - Kerala9.com",
+   "slug": "mangala-devi-kannagi-temple-periyar-idukki",
+   "reason": "Second news video of the same festival; one is enough."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7BXZ9c5eq8Y",
+   "title": "2000 YEARS OLD HIDDEN TEMPLE",
+   "slug": "mangala-devi-kannagi-temple-periyar-idukki",
+   "reason": "'Hidden temple' framing and an unsupported age; the page does not show which temple. Not opened."
+  }
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://www.keralatourism.org/kerala-article/2024/mangaladevi-kannagi-temple-idukki-mangaladevi/1433",
+   "reason": "fetch budget exhausted (403)"
+  }
+ ],
+ "worker_notes": "Mangala Devi Kannagi was researched; the two Thodupuzha temples found nothing accountable beyond what the record already has. The Mangaladevi administration question is a living interstate matter and is recorded only as reported, with a flag. No video was watched."
+}

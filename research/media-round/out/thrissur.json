@@ -1,0 +1,851 @@
+{
+ "round": "media-2026-11",
+ "district": "Thrissur",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "sources": [
+  {
+   "ref": "TSR-S1",
+   "source_code": null,
+   "title": "Vadakkumnathan Temple - A Legacy in Architecture (Enchanting Kerala, Newsletter Issue No. 278, October 2016)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/kerala-article/2016/vadakkumnathan-temple-thrissur/614",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism newsletter feature; no author or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Vadakkumnathan Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "TSR-S2",
+   "source_code": null,
+   "title": "India wins UNESCO award for conserving major temple in Kerala",
+   "publisher": "Deccan Chronicle (DC Correspondent, credited to PTI); 1 September 2015",
+   "url": "https://www.deccanchronicle.com/150901/world-asia/article/india-wins-unesco-award-conserving-major-temple-kerala",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "A dated wire report of the award announcement.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Vadakkumnathan Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "TSR-S3",
+   "source_code": null,
+   "title": "Arattupuzha Pooram",
+   "publisher": "Vallachira Grama Panchayat (Local Self Government Department, Government of Kerala)",
+   "url": "https://vallachirapanchayat.lsgkerala.gov.in/en/node/33",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "The local body's own page; it states traditions as fact, and the site says it is under construction.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Arattupuzha Sree Sastha Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. Footer 'Last updated on 26-Oct-2026'; no article date."
+  },
+  {
+   "ref": "TSR-S4",
+   "source_code": null,
+   "title": "Huge devotee turnout at Guruvayur for Ekadashi; temple open for 53 hrs",
+   "publisher": "Onmanorama (Onmanorama Staff); 1 December 2025",
+   "url": "https://www.onmanorama.com/news/kerala/2025/12/01/huge-devotee-turnout-guruvayur-ekadeshi-temple-open-53-hours.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "A dated news report from an established newspaper group.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Guruvayur Sree Krishna Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "TSR-S5",
+   "source_code": null,
+   "title": "2 held for rooster sacrifice at Kodungalloor temple",
+   "publisher": "The Hindu (Special Correspondent), as shown on inkl; date not shown",
+   "url": "https://www.inkl.com/news/2-held-for-rooster-sacrifice-at-kodungalloor-temple",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "A national newspaper's report read through a syndication site; the date was not visible.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Sree Kurumba Bhagavathy Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor. The original The Hindu URL was not found."
+  },
+  {
+   "ref": "TSR-S6",
+   "source_code": null,
+   "title": "Kodungalloor Bharani decoded (title as in the URL; no title in the fetched text)",
+   "publisher": "Onmanorama (Travel); URL path 2018/06/30",
+   "url": "https://www.onmanorama.com/travel/kerala/2018/06/30/kodungalloor-bharani-decoded.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "An unsigned newspaper travel explainer.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Sree Kurumba Bhagavathy Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  },
+  {
+   "ref": "TSR-S7",
+   "source_code": null,
+   "title": "Sree Vilwadrinatha Temple Thiruvilwamala (destination page)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/destination/vilwadrinatha-temple-sacred-landmark-thiruvilwamala/747/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Official tourism page; no author, date or references.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Vilwadrinatha Temple",
+   "usage_restrictions": "not stated",
+   "notes": "The fetch tool returns a model-written digest, not the raw page; figures and spellings should be checked against the page by an editor."
+  }
+ ],
+ "site_findings": [
+  {
+   "slug": "vadakkumnathan-temple-thrissur",
+   "searched": [
+    "UNESCO award year and conservation",
+    "Kerala Tourism newsletter",
+    "Kerala Tourism video gallery",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "heritage_status",
+     "statement": "The UNESCO Award of Excellence for the temple's conservation was announced in 2015, in the Asia-Pacific Heritage Awards for Cultural Heritage Conservation.",
+     "statement_ml": "ക്ഷേത്രസംരക്ഷണത്തിനുള്ള യുനെസ്കോ ഏഷ്യ-പസഫിക് സാംസ്കാരിക പൈതൃക സംരക്ഷണ പുരസ്കാരങ്ങളിലെ 'അവാർഡ് ഓഫ് എക്സലൻസ്' 2015-ലാണ് പ്രഖ്യാപിച്ചത്.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "fills_gap": "Year of the UNESCO award",
+     "evidence": [
+      {
+       "source": "TSR-S2",
+       "locator": "Body",
+       "summary": "India won the 'Award of Excellence' 2015 for conservation of Sree Vadakkunnathan Temple; dated 1 September 2015.",
+       "supports": true,
+       "quote": "Award of Excellence",
+       "quote_lang": "en"
+      },
+      {
+       "source": "TSR-S1",
+       "locator": "Body",
+       "summary": "An October 2016 newsletter says the temple won the award 'last year'.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "heritage_status",
+     "statement": "Kerala Tourism's 2016 newsletter says the restoration took more than ten years and was carried out under the guidance and control of the Archaeological Survey of India, restoring murals and woodwork with traditional methods and organic materials.",
+     "statement_ml": "പുനരുദ്ധാരണം പത്തു വർഷത്തിലേറെ നീണ്ടുവെന്നും ആർക്കിയോളജിക്കൽ സർവേ ഓഫ് ഇന്ത്യയുടെ മാർഗനിർദേശത്തിലും നിയന്ത്രണത്തിലുമായിരുന്നുവെന്നും പരമ്പരാഗത രീതികളും ജൈവവസ്തുക്കളും ഉപയോഗിച്ച് ചുവർചിത്രങ്ങളും ദാരുശില്പങ്ങളും പുനഃസ്ഥാപിച്ചുവെന്നും 2016-ലെ കേരള ടൂറിസം വാർത്താപത്രിക പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "Shows the ASI's role in conservation; it does not by itself establish that the temple is an ASI-protected monument.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "TSR-S1",
+       "locator": "Body",
+       "summary": "Restoration took 'more than 10 years' 'under the guidance and control of Archaeological Survey of India (ASI)'.",
+       "supports": true,
+       "quote": "under the guidance and control of Archaeological Survey of India (ASI)",
+       "quote_lang": "en"
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C01",
+     "source": "TSR-S1",
+     "locator": "Body",
+     "summary": "A nine-acre walled area in Thrissur.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "TSR-S2",
+     "locator": "Body",
+     "summary": "The award was in the Asia-Pacific Heritage Awards for Cultural Heritage Conservation.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C03",
+     "source": "TSR-S1",
+     "locator": "Body",
+     "summary": "Calls it one of the oldest temples in the state, with no date.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-gallery/aanayoottu-vadakkumnathan-temple-elephant-mass-feeding/1737",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Aanayoottu | Vadakkumnathan Temple | Ayurvedic medicines | Elephant | Mass Feeding | Thrissur",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival",
+      "ritual"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's video of the Aanayoottu (feeding of elephants) held at the temple in Karkkidakam.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "article",
+     "url": "https://www.deccanchronicle.com/150901/world-asia/article/india-wins-unesco-award-conserving-major-temple-kerala",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "India wins UNESCO award for conserving major temple in Kerala",
+     "title_language": "en",
+     "creator_name": "DC Correspondent (PTI)",
+     "creator_url": null,
+     "publisher_name": "Deccan Chronicle",
+     "publisher_type": "news_media",
+     "published_on": "2015-09-01",
+     "published_precision": "day",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "conservation"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A dated report of the UNESCO conservation award.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Vadakkunnathan_Temple_Thrissur.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Vadakkunnathan Temple Thrissur.jpg",
+     "title": "File:Vadakkunnathan Temple Thrissur.jpg",
+     "title_language": "en",
+     "creator_name": "Sidheeq",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2023-03-27",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Protected-monument status (the ASI guided the restoration, but no ASI list was fetched)",
+    "Deities of the shrines and the ghee-covered linga tradition",
+    "Origin legend",
+    "Thrissur Pooram timing",
+    "Koothambalam details",
+    "Malayalam-script name"
+   ],
+   "notes": "The Incredible India page on the temple was not reached (fetch limit)."
+  },
+  {
+   "slug": "arattupuzha-sree-sastha-temple-arattupuzha",
+   "searched": [
+    "the panchayat's page",
+    "Kerala Tourism video gallery",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "festival",
+     "statement": "The Vallachira Grama Panchayat says the Peruvanam Pooram is held two days before the Arattupuzha Pooram.",
+     "statement_ml": "ആറാട്ടുപുഴ പൂരത്തിനു രണ്ടു ദിവസം മുമ്പാണ് പെരുവനം പൂരമെന്ന് വല്ലച്ചിറ ഗ്രാമപഞ്ചായത്ത് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "TSR-S3",
+       "locator": "Body",
+       "summary": "The Peruvanam Pooram comes two days before the Arattupuzha Pooram.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "According to tradition recorded by the panchayat, 108 temples once took part in the pooram, and temples including Vadakkunnathan, Koodalmanikyam and Suchindram traditionally closed their sanctums early on the day.",
+     "statement_ml": "പഞ്ചായത്ത് രേഖപ്പെടുത്തുന്ന പാരമ്പര്യമനുസരിച്ച്, ഒരുകാലത്ത് 108 ക്ഷേത്രങ്ങൾ പൂരത്തിൽ പങ്കെടുത്തിരുന്നു; വടക്കുന്നാഥൻ, കൂടൽമാണിക്യം, ശുചീന്ദ്രം തുടങ്ങിയ ക്ഷേത്രങ്ങൾ അന്ന് നേരത്തെ നടയടച്ചിരുന്നു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "TSR-S3",
+       "locator": "Body",
+       "summary": "'108 temples' once participated; Vadakkunnathan, Koodalmanikyam and Suchindram traditionally closed their sanctums early on the day.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C05",
+     "source": "TSR-S3",
+     "locator": "Body",
+     "summary": "Held in Meenam; 23 deities take part.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C07",
+     "source": "TSR-S3",
+     "locator": "Body",
+     "summary": "Calls it 'the oldest temple festival in Kerala' and 'Mother of all Poorams'.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-gallery/arattupuzha-pooram-thrissur/1456",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Arattupuzha Pooram | #GetEcstaticinKerala | Kerala 365",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's video of the pooram, part of its Kerala 365 campaign.",
+     "claims_to_check": [
+      "'Every year during the Malayalam month of Meenam (April/May)': the page's own month gloss differs from the usual March-April"
+     ],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Arattupuzha_Sree_Sastha_Temple.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Arattupuzha Sree Sastha Temple.JPG",
+     "title": "File:Arattupuzha Sree Sastha Temple.JPG",
+     "title_language": "en",
+     "creator_name": "Baiju T Balan",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2012-03-27",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Arattupuzha_Pooram_views_IMG_2816.JPG",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Arattupuzha Pooram views IMG 2816.JPG",
+     "title": "File:Arattupuzha Pooram views IMG 2816.JPG",
+     "title_language": "en",
+     "creator_name": "User:Sivavkm",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2013-03-25",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the 2013 pooram.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 3.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 3.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "The star of the pooram",
+    "Names of the participating temples from an official list",
+    "Architecture and dated history",
+    "Daily worship and timings"
+   ],
+   "notes": "The panchayat page does not give the star. A listing blog names 24 participating temples; it is a lead only."
+  },
+  {
+   "slug": "guruvayur-sree-krishna-temple-guruvayur",
+   "searched": [
+    "Guruvayur Ekadasi news",
+    "the Guruvayoor Devaswom Act 1978 on India Code (not reached)",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "festival",
+     "statement": "Onmanorama reported that Guruvayur Ekadasi falls in the Malayalam month of Vrischikam, and that in 2025 the temple stayed open for 53 hours, from 3 am on Sunday to 8 am on Tuesday.",
+     "statement_ml": "ഗുരുവായൂർ ഏകാദശി വൃശ്ചികമാസത്തിലാണെന്നും 2025-ൽ ഞായറാഴ്ച പുലർച്ചെ 3 മുതൽ ചൊവ്വാഴ്ച രാവിലെ 8 വരെ 53 മണിക്കൂർ ക്ഷേത്രം തുറന്നിരുന്നുവെന്നും ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്തു.",
+     "status": "single_source",
+     "conflict_note": "The 53-hour opening is for 2025; arrangements may differ each year.",
+     "fills_gap": "Malayalam months and stars for Ekadasi, Vaishakam and Ashtami Rohini (Ekadasi month only)",
+     "evidence": [
+      {
+       "source": "TSR-S4",
+       "locator": "Body",
+       "summary": "Ekadashi in Vrischikam; the temple opened 'at 3 am on Sunday' and stays open 53 hours, closing 'at 8 am on Tuesday'; dated 1 December 2025.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "article",
+     "url": "https://www.onmanorama.com/news/kerala/2025/12/01/huge-devotee-turnout-guruvayur-ekadeshi-temple-open-53-hours.html",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Huge devotee turnout at Guruvayur for Ekadashi; temple open for 53 hrs",
+     "title_language": "en",
+     "creator_name": "Onmanorama Staff",
+     "creator_url": null,
+     "publisher_name": "Onmanorama",
+     "publisher_type": "news_media",
+     "published_on": "2025-12-01",
+     "published_precision": "day",
+     "language_codes": [
+      "en"
+     ],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A dated news report of the 2025 Ekadasi.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated",
+     "source_code": null,
+     "content_seen": "title_and_description",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Guruvayur_Sree_Krishna_Temple.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Guruvayur Sree Krishna Temple.jpg",
+     "title": "File:Guruvayur Sree Krishna Temple.jpg",
+     "title_language": "en",
+     "creator_name": "Pyngodan",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2010-11-07",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple (from Flickr).",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY 2.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY 2.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Managing body from a fetched page: the Guruvayoor Devaswom Act 1978 (India Code) is the obvious primary source and should be opened",
+    "Months and stars of Vaishakam and Ashtami Rohini",
+    "Origin tradition",
+    "Krishnanattam, Udayasthamana Pooja and Chuttuvilakku"
+   ],
+   "notes": "No accountable video was confirmed. The Supreme Court's direction on the Ekadasi Udayasthamana Pooja (LiveLaw) is a lead for an editor; it concerns a dispute and should be flagged if used."
+  },
+  {
+   "slug": "koodalmanikyam-temple-irinjalakuda",
+   "searched": [
+    "Christ College Irinjalakuda PDF on the temple (not reached)",
+    "Commons"
+   ],
+   "new_claims": [],
+   "added_evidence": [],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Koodalmanikyam.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Koodalmanikyam.jpg",
+     "title": "File:Koodalmanikyam.jpg",
+     "title_language": "en",
+     "creator_name": "Ajeeshkumar",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2011-12-25",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "All earlier gaps remain; a Christ College (Irinjalakuda) repository PDF found in search may discuss the 854 A.D. inscription and should be opened"
+   ],
+   "notes": "Nothing new could be read in this round."
+  },
+  {
+   "slug": "sree-kurumba-bhagavathy-temple-kodungallur",
+   "searched": [
+    "rooster sacrifice and the law",
+    "Bharani explainer",
+    "Kerala Tourism video",
+    "Commons"
+   ],
+   "new_claims": [
+    {
+     "type": "ritual",
+     "statement": "The Hindu reported that two youths were taken into custody for a rooster sacrifice at the temple's Kozhikkallu, and that the Kerala Animals and Birds Sacrifices Prohibition Act of 1968 prohibits animal sacrifice in temples.",
+     "statement_ml": "ക്ഷേത്രത്തിലെ കോഴിക്കല്ലിൽ കോഴിബലി നടത്തിയതിന് രണ്ടു യുവാക്കളെ കസ്റ്റഡിയിലെടുത്തുവെന്നും 1968-ലെ കേരള മൃഗബലി, പക്ഷിബലി നിരോധന നിയമം ക്ഷേത്രങ്ങളിലെ മൃഗബലി നിരോധിക്കുന്നുവെന്നും ദ ഹിന്ദു റിപ്പോർട്ട് ചെയ്തു.",
+     "status": "single_source",
+     "conflict_note": "Sensitive. The report's date was not visible; the Act's text should be checked on an official source before this is shown.",
+     "fills_gap": "Whether Kozhikkallu moodal today involves an actual sacrifice",
+     "evidence": [
+      {
+       "source": "TSR-S5",
+       "locator": "Body",
+       "summary": "Two youths taken into custody for rooster sacrifice at the Kozhikkallu; 'The Kerala Animals and Bird Sacrifices Prohibition Act of 1968' prohibits animal sacrifice in temples.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "Onmanorama says the temple is referred to in literature dating back to the Sangam era.",
+     "statement_ml": "സംഘകാലം മുതലുള്ള സാഹിത്യത്തിൽ ക്ഷേത്രത്തെക്കുറിച്ച് പരാമർശങ്ങളുണ്ടെന്ന് ഓൺമനോരമ പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "An unsigned explainer; no text is cited. Needs a scholarly source.",
+     "fills_gap": null,
+     "evidence": [
+      {
+       "source": "TSR-S6",
+       "locator": "Body",
+       "summary": "'references ... in literature dating back to the Sangam era'.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C06",
+     "source": "TSR-S6",
+     "locator": "Body",
+     "summary": "Bharani in Meenam; Kozhikalmudal a month earlier; Revathi Vilakku two days before Meena Bharani; Kaavutheendal a day before; Aswathi puja at night.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "TSR-S6",
+     "locator": "Body",
+     "summary": "Some say Parasurama established it; others identify the goddess with Kannaki.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [
+    {
+     "kind": "video",
+     "url": "https://www.keralatourism.org/video-clips/kodungalloor-bharani/155",
+     "provider": "web",
+     "provider_ref": null,
+     "title": "Kodungalloor Bharani",
+     "title_language": "en",
+     "creator_name": "Kerala Tourism",
+     "creator_url": "https://www.keralatourism.org/",
+     "publisher_name": "Department of Tourism, Government of Kerala",
+     "publisher_type": "government",
+     "published_on": null,
+     "published_precision": null,
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": "promotional",
+     "topics": [
+      "festival"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "The state tourism department's video of the Bharani festival.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": null,
+     "rights_note": "not stated on the page as fetched",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": "The Bharani involves oracles (velichappadu) who cut their foreheads, and the songs are traditionally explicit; an editor must decide whether and how to show footage.",
+     "checked_on": "2026-11-28"
+    },
+    {
+     "kind": "photograph",
+     "url": "https://commons.wikimedia.org/wiki/File:Kodungallur_Bhagavathy_Temple_11.jpg",
+     "provider": "wikimedia_commons",
+     "provider_ref": "File:Kodungallur Bhagavathy Temple 11.jpg",
+     "title": "File:Kodungallur Bhagavathy Temple 11.jpg",
+     "title_language": "en",
+     "creator_name": "Vis M",
+     "creator_url": null,
+     "publisher_name": null,
+     "publisher_type": "independent_creator",
+     "published_on": "2024-02-04",
+     "published_precision": "day",
+     "language_codes": [],
+     "duration_seconds": null,
+     "nature": null,
+     "topics": [
+      "general"
+     ],
+     "relevance": "main_subject",
+     "why_useful": "A recent freely licensed photograph of the temple.",
+     "claims_to_check": [],
+     "embed_allowed": null,
+     "licence": "CC BY-SA 4.0",
+     "rights_note": "Licence as stated on the Commons file page: CC BY-SA 4.0. Attribution to the named author required where the licence asks for it.",
+     "source_code": null,
+     "content_seen": "provider_data_only",
+     "sensitivity_flag": null,
+     "checked_on": "2026-11-28"
+    }
+   ],
+   "gaps_remaining": [
+    "Malayalam-script name",
+    "Dated history or inscriptions",
+    "Architecture",
+    "Darshan timings",
+    "The devaswom name",
+    "A scholarly source for the Kannaki, Chera and Sangam references"
+   ],
+   "notes": "The Kerala Tourism video page was found in search but not opened; its title is as shown in search results."
+  },
+  {
+   "slug": "vilwadrinatha-temple-thiruvilwamala",
+   "searched": [
+    "Kerala Tourism destination page",
+    "Onmanorama 2025 report on the cave (not reached)",
+    "Commons (no photograph clearly of this temple found)"
+   ],
+   "new_claims": [
+    {
+     "type": "other",
+     "statement": "Kerala Tourism describes the Punarjani cave as a 150-metre passage through Bhoothathanmala hill, entered on one day each year, Guruvayur Ekadasi.",
+     "statement_ml": "പുനർജനി ഗുഹ ഭൂതത്താൻമലയിലൂടെയുള്ള 150 മീറ്റർ നീളമുള്ള വഴിയാണെന്നും വർഷത്തിൽ ഒരു ദിവസം, ഗുരുവായൂർ ഏകാദശിക്കു മാത്രമാണ് പ്രവേശനമെന്നും കേരള ടൂറിസം പറയുന്നു.",
+     "status": "disputed",
+     "conflict_note": "The Cochin Devaswom Board's diary (C08) gives roughly 500 metres. Kerala Tourism is not independent research either.",
+     "fills_gap": "A source independent of the Devaswom Board for the cave's distance and length",
+     "evidence": [
+      {
+       "source": "TSR-S7",
+       "locator": "Body",
+       "summary": "'a 150-metre passage through Bhoothathanmala Hill'; entry limited to one day each year, Guruvayur Ekadasi.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "added_evidence": [
+    {
+     "claim_ref": "C03",
+     "source": "TSR-S7",
+     "locator": "Body",
+     "summary": "Twin double-storied sreekovils; a five-foot Rama idol of 'Pathalanjana Sila'.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C05",
+     "source": "TSR-S7",
+     "locator": "Body",
+     "summary": "Entry to the cave is limited to one day a year, Guruvayur Ekadasi.",
+     "supports": true
+    },
+    {
+     "claim_ref": "C01",
+     "source": "TSR-S7",
+     "locator": "Body",
+     "summary": "On Vilwadri Hill, which it puts at 'about 100 feet above sea level'.",
+     "supports": true
+    }
+   ],
+   "corrections": [],
+   "resources": [],
+   "gaps_remaining": [
+    "Which of Rama and Lakshmana is at which nada",
+    "Dated history",
+    "Darshan timings",
+    "Other festivals"
+   ],
+   "notes": "The Punarjani Noozhal is a crowded, physically demanding rite; any video of it should be checked for safety framing by an editor."
+  }
+ ],
+ "excluded": [
+  {
+   "url": "https://www.keralatourism.org/video-gallery/aanayoottu-thrissur-vadakkumnathan-temple/1723/",
+   "title": "Aanayoottu (Kerala Tourism)",
+   "slug": "vadakkumnathan-temple-thrissur",
+   "reason": "A second Kerala Tourism Aanayoottu video; the fuller page (1737) is kept."
+  },
+  {
+   "url": "https://www.hindu-blog.com/2021/08/the-24-temples-participating-in-arattupuzha-pooram.html",
+   "title": "The 24 temples participating in Arattupuzha Pooram",
+   "slug": "arattupuzha-sree-sastha-temple-arattupuzha",
+   "reason": "Blog; a lead only."
+  }
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://www.incredibleindia.gov.in/en/kerala/thrissur/the-vadakkumnathan-temple",
+   "reason": "fetch budget exhausted (403)"
+  },
+  {
+   "url": "https://www.indiacode.nic.in/handle/123456789/15559",
+   "reason": "fetch budget exhausted (403)"
+  },
+  {
+   "url": "https://www.onmanorama.com/news/kerala/2025/12/02/thiruvilwamala-punarjani-cave-ritual.html",
+   "reason": "fetch budget exhausted (403)"
+  },
+  {
+   "url": "https://dspace.christcollegeijk.edu.in/jspui/bitstream/123456789/1422/7/CCASADER20.pdf",
+   "reason": "fetch budget exhausted (403)"
+  }
+ ],
+ "worker_notes": "Six records researched. The Kodungallur rooster-sacrifice report and the Bharani video carry flags. No video was watched."
+}
