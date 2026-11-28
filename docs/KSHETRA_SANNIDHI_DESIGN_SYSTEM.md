@@ -61,8 +61,9 @@ Text over a photograph sits on the dark glass chip (`.glass-dark`, deep forest a
 
 ## 4. Layout
 
-- 12-column grid, content width 1200 px (`.container-page`), 16 px side gutter on phones.
-- Checked at nine widths: 320, 360, 375, 390, 430, 768, 1024, 1280 and 1440 px. No page may scroll sideways at any of them (`e2e/widths.spec.ts`).
+- 12-column grid, content width 1200 px (`.container-page`), 1.25rem side gutter on phones (about 21 px, because the root size is 17 px).
+- Checked at nine widths: 320, 360, 375, 390, 430, 768, 1024, 1280 and 1440 px. No page may scroll sideways at any of them (`e2e/widths.spec.ts`). The test waits until every part of the page is in place before it measures (`settled` in `e2e/helpers.ts`): a list that depends on the address is sent after the rest of its page and appears about a third of a second later.
+- Page numbers under a long list (`Pagination.tsx`): below 768 px the row shows the first, the current and the last page between two arrow buttons, which fits a 320 px screen on one line with 44 px targets. From 768 px it adds the current page's two neighbours and the words for previous and next. Each run of pages left out is marked once with an ellipsis. The Malayalam words are long, which is why the full row waits for 768 px.
 - The full navigation appears from 72rem; below that a drawer is used. There is no permanent bottom navigation bar.
 - Radius: 0.5rem controls, 0.75rem cards, 1.125rem photographs and panels.
 

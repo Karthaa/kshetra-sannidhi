@@ -122,6 +122,38 @@ test("filters stay out of the way until asked for, then narrow the list", async 
   await expect(page.getByLabel("District", { exact: true })).toBeVisible();
 });
 
+test("a long list is split into pages that can be stepped through or jumped to", async ({ page }) => {
+  await page.goto("/en/temples?sort=sources");
+  const nav = page.getByRole("navigation", { name: "Pages" });
+  await expect(nav.getByRole("link", { name: "Page 1", exact: true })).toHaveAttribute("aria-current", "page");
+  // The first page has nothing before it, so "Previous" is not a link there.
+  await expect(nav.getByRole("link", { name: "Previous" })).toHaveCount(0);
+  // The row of page numbers stays inside the screen, and everything in it is large enough to tap.
+  const sizes = await nav.getByRole("link").evaluateAll((links) => links.map((a) => { const r = a.getBoundingClientRect(); return { w: Math.round(r.width), h: Math.round(r.height), right: r.right }; }));
+  const screen = page.viewportSize()!.width;
+  expect(sizes.length).toBeGreaterThan(2);
+  for (const s of sizes) {
+    expect(Math.min(s.w, s.h)).toBeGreaterThanOrEqual(44);
+    expect(s.right).toBeLessThanOrEqual(screen);
+  }
+  // Stepping forward keeps the chosen order.
+  await nav.getByRole("link", { name: "Next" }).click();
+  await expect(page).toHaveURL(/[?&]page=2(&|$)/);
+  await expect(page).toHaveURL(/[?&]sort=sources(&|$)/);
+  await expect(nav.getByRole("link", { name: "Page 2", exact: true })).toHaveAttribute("aria-current", "page");
+  // The last page is always one tap away, and it has nothing after it.
+  const last = (await nav.locator("ol a").last().textContent())?.trim();
+  expect(Number(last)).toBeGreaterThan(3);
+  await nav.getByRole("link", { name: `Page ${last}`, exact: true }).click();
+  await expect(page).toHaveURL(new RegExp(`[?&]page=${last}(&|$)`));
+  await expect(nav.getByRole("link", { name: `Page ${last}`, exact: true })).toHaveAttribute("aria-current", "page");
+  await expect(nav.getByRole("link", { name: "Next" })).toHaveCount(0);
+  await expect(page.locator("article h3 a").first()).toBeVisible();
+  // So is the first, and its address carries no page number.
+  await nav.getByRole("link", { name: "Page 1", exact: true }).click();
+  await expect(page).toHaveURL(/\/en\/temples\?sort=sources$/);
+});
+
 test("the language switch keeps the reader on the same page and filters", async ({ page, isMobile }) => {
   await page.goto("/en/temples?district=kannur");
   const other = page.getByRole("navigation", { name: "Language", exact: true }).getByRole("link", { name: "മലയാളം" });

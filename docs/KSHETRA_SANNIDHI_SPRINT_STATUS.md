@@ -289,3 +289,20 @@ Checked on staging afterwards: nothing is marked Verified; every resource is pen
 Held for a person: Kaliyattakkavu (privately owned, as before), Valliyankavu, Tulur Vanam and the Valiyakoikal temple at Pandalam; and three statements, on Mangala Devi (the interstate dispute), Lokanarkavu (the name of a community) and Kodungallur (a police matter).
 
 Not done: nobody has watched any video the researchers recorded, so only titles and channels are stored. No human has reviewed any of the new statements.
+
+### Checked against the new content (cloud sandbox, 28 November 2026)
+
+| Check | Result |
+|---|---|
+| Build against staging | 741 pages |
+| Type check and lint | Clean |
+| Database security tests | 21 passed, 0 failed, 1 skipped by design |
+| Browser tests, first run against the new content | Four failures. Two tests assumed that only one temple records the Thrissur Pooram, and two do now, so the tests were corrected. The layout test failed on the temples list in both languages, which was a real fault (item 1 below) |
+| Complete browser suite after the fixes, in two parts on one build, both screen sizes (384 tests) | 372 passed, 0 failed, 12 skipped by design |
+
+Found and fixed:
+
+1. **The row of page numbers was too wide for a phone.** With 126 records the temples list has 11 pages, and the row pushed the page sideways at every width from 320 to 430 px. The row now shows the first, current and last page between two arrows below 768 px, and adds the neighbours and the words from 768 px. Measured on one line at thirteen widths in both languages.
+2. **The layout test could measure too early.** A list that depends on the address is sent after the rest of its page and is put in place about a third of a second later. The test measured as soon as the page reported that it had loaded, so on those pages it sometimes measured a page without its list. It now waits for every part (`settled` in `e2e/helpers.ts`), a new test proves the wait on a long list, and the middle pages of the two long lists were added to the pages it checks.
+
+The complete suite on the founder's PC against this content is recorded in section 9 once it has run.

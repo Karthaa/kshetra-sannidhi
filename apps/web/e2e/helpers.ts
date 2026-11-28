@@ -25,6 +25,18 @@ export function watchConsole(page: Page): string[] {
   return errors;
 }
 
+/**
+ * Waits until the whole page is on screen. The server sends some pages in parts, and the browser puts
+ * the later parts in place a moment after the page reports that it has loaded, so a measurement taken
+ * straight away can see a page without its list. React keeps a part that has arrived but is not yet
+ * shown in a hidden <div id="S:…"> and marks where it will go with a <template id="B:…">. Both are
+ * gone once every part is in place. Tests that find things by role or text wait on their own.
+ */
+export async function settled(page: Page): Promise<void> {
+  await page.waitForFunction(() => !document.querySelector('div[hidden][id^="S:"], template[id^="B:"]'));
+  await page.evaluate(() => document.fonts.ready);
+}
+
 export async function horizontalOverflow(page: Page): Promise<number> {
   return page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 }
