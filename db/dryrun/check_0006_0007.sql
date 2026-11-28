@@ -111,8 +111,8 @@ insert into public.site_resources (site_id, resource_id) values
   ('10000000-0000-4000-8000-000000000001', :'r2'),
   ('10000000-0000-4000-8000-000000000002', :'r3'),
   ('10000000-0000-4000-8000-000000000001', :'r4');
-insert into public.resource_notes (resource_id, claims_to_check, content_seen, found_by) values
-  (:'r1', 'The description says the temple is 2,000 years old.', 'title_and_description', 'dry-run researcher');
+insert into public.resource_notes (resource_id, claims_to_check, content_seen, sensitivity_note, found_by) values
+  (:'r1', 'The description says the temple is 2,000 years old.', 'title_and_description', 'Dry-run note: shows a private shrine.', 'dry-run researcher');
 select 'R8 links: ' || (select count(*) from public.site_resources) || ', notes: ' || (select count(*) from public.resource_notes);
 \echo R9 researcher tries to decide (expect: row-level security)
 insert into public.resource_decisions (resource_id, decision, reason, seen_by_editor) values (:'r1', 'approved', 'A researcher may not decide.', true);

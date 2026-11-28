@@ -78,7 +78,7 @@ test("sources that were never opened stay private", async () => {
 });
 
 test("staff-only tables cannot be read", async () => {
-  for (const table of ["audit_log", "site_research", "submissions", "profiles", "verification_reviews", "_deploy_inbox"]) {
+  for (const table of ["audit_log", "site_research", "submissions", "profiles", "verification_reviews", "_deploy_inbox", "resource_notes", "resource_decisions"]) {
     const r = await rest(`${table}?select=*&limit=1`);
     assert.ok(denied(r) || (r.status === 200 && r.json.length === 0), `${table}: HTTP ${r.status} ${r.text.slice(0, 80)}`);
   }
@@ -143,8 +143,58 @@ test("visitors cannot add, approve or remove a photograph", async () => {
   }
 });
 
+test("visitors cannot decide on a submission", async () => {
+  for (const body of [{ status: "accepted" }, { moderator_note: "approved by a visitor" }]) {
+    const r = await rest(`submissions?id=eq.${fakeId}`, { method: "PATCH", body, prefer: "return=representation" });
+    assert.ok(denied(r) || (r.json ?? []).length === 0, `${Object.keys(body)[0]}: HTTP ${r.status}`);
+  }
+  // Aimed at every row at once, a careless rule would change them all. It must change none.
+  const all = await rest("submissions?id=not.is.null", { method: "PATCH", body: { status: "spam" }, prefer: "return=representation" });
+  assert.ok(denied(all) || (all.json ?? []).length === 0, `every row: HTTP ${all.status}`);
+});
+
+test("a visitor sees only outside resources an editor approved, on records the public can see", async () => {
+  const r = await rest("external_resources?select=id,review_state,sensitivity,reviewed_by");
+  assert.equal(r.status, 200);
+  for (const row of r.json) {
+    assert.equal(row.review_state, "approved", row.id);
+    assert.equal(row.sensitivity, "public", row.id);
+    assert.ok(row.reviewed_by, `${row.id} has no editor's name behind it`);
+  }
+  const visible = new Set(r.json.map((row) => row.id));
+  const sites = new Set((await rest("sacred_sites?select=id")).json.map((row) => row.id));
+  const links = await rest("site_resources?select=site_id,resource_id");
+  assert.equal(links.status, 200);
+  for (const link of links.json) {
+    assert.ok(visible.has(link.resource_id), `a link shows a resource that is not visible: ${link.resource_id}`);
+    assert.ok(sites.has(link.site_id), `a link shows a record that is not visible: ${link.site_id}`);
+  }
+  for (const id of visible) assert.ok(links.json.some((link) => link.resource_id === id), `${id} is visible without a visible record`);
+});
+
+test("visitors cannot add, link, approve or remove an outside resource", async () => {
+  const add = await rest("external_resources", { method: "POST", body: { kind: "article", url: "https://example.invalid/rls-test", title: "Automated security test" } });
+  assert.ok(denied(add), `add: HTTP ${add.status}`);
+  const approved = await rest("external_resources", { method: "POST", body: { kind: "article", url: "https://example.invalid/rls-test-2", title: "Automated security test", review_state: "approved" } });
+  assert.ok(denied(approved), `add as approved: HTTP ${approved.status}`);
+  const link = await rest("site_resources", { method: "POST", body: { site_id: fakeId, resource_id: fakeId } });
+  assert.ok(denied(link), `link: HTTP ${link.status}`);
+  const decide = await rest("resource_decisions", { method: "POST", body: { resource_id: fakeId, decision: "approved", reason: "Automated security test", seen_by_editor: true } });
+  assert.ok(denied(decide), `decide: HTTP ${decide.status}`);
+  const note = await rest("resource_notes", { method: "POST", body: { resource_id: fakeId, research_notes: "Automated security test" } });
+  assert.ok(denied(note), `note: HTTP ${note.status}`);
+  // Both are aimed at every row at once.
+  const state = await rest("external_resources?id=not.is.null", { method: "PATCH", body: { review_state: "approved" }, prefer: "return=representation" });
+  assert.ok(denied(state) || (state.json ?? []).length === 0, `set state: HTTP ${state.status}`);
+  const remove = await rest("external_resources?id=not.is.null", { method: "DELETE", prefer: "return=representation" });
+  assert.ok(denied(remove) || (remove.json ?? []).length === 0, `remove: HTTP ${remove.status}`);
+});
+
 test("privileged functions are not callable", async () => {
-  for (const [fn, args] of [["_deploy_apply", { p_label: "x", p_sha256: "x" }], ["find_duplicate_candidates", {}], ["has_role", { min_role: "admin" }]]) {
+  for (const [fn, args] of [
+    ["_deploy_apply", { p_label: "x", p_sha256: "x" }], ["find_duplicate_candidates", {}], ["has_role", { min_role: "admin" }],
+    ["can_edit_resource", { p_resource: fakeId }], ["apply_resource_decision", {}], ["check_resource_decision", {}], ["stamp_submission_handling", {}],
+  ]) {
     const r = await rest(`rpc/${fn}`, { method: "POST", body: args });
     assert.ok(denied(r) || r.json === false, `${fn}: HTTP ${r.status} ${r.text.slice(0, 80)}`);
   }

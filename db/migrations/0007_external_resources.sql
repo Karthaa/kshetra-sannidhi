@@ -111,6 +111,7 @@ create table public.resource_notes (
                   check (content_seen in ('not_recorded', 'provider_data_only', 'title_only', 'title_and_description',
                                           'seen_in_part', 'seen_in_full')),
   rights_note     text check (rights_note is null or length(rights_note) <= 1000),
+  sensitivity_note text check (sensitivity_note is null or length(sensitivity_note) <= 1000),
   research_notes  text check (research_notes is null or length(research_notes) <= 4000),
   found_by        text check (found_by is null or length(found_by) <= 120),
   updated_at      timestamptz not null default now()
@@ -119,6 +120,7 @@ comment on table public.resource_notes is 'Internal notes on a resource. Kept ap
 comment on column public.resource_notes.claims_to_check is 'Factual claims the resource makes that would need an independent written source before the site repeated them.';
 comment on column public.resource_notes.claims_support is 'Whether those claims have independent support. A judgement about the resource, never a status for any claim.';
 comment on column public.resource_notes.content_seen is 'How much of the resource whoever described it actually saw.';
+comment on column public.resource_notes.sensitivity_note is 'Why whoever found the resource thinks an editor should look closely before showing it: a sacred or private place, children, a live dispute. A resource that arrives with such a note arrives restricted.';
 
 -- ---------------------------------------------------------------------------
 -- 4. Decisions: who decided, what, and why. Added to, never edited.
@@ -302,8 +304,8 @@ create policy resource_notes_insert on public.resource_notes for insert to authe
 create policy resource_notes_update on public.resource_notes for update to authenticated
   using (public.can_edit_resource(resource_id)) with check (public.can_edit_resource(resource_id));
 grant select on public.resource_notes to authenticated;
-grant insert (resource_id, claims_to_check, claims_support, content_seen, rights_note, research_notes, found_by),
-      update (claims_to_check, claims_support, content_seen, rights_note, research_notes, found_by)
+grant insert (resource_id, claims_to_check, claims_support, content_seen, rights_note, sensitivity_note, research_notes, found_by),
+      update (claims_to_check, claims_support, content_seen, rights_note, sensitivity_note, research_notes, found_by)
   on public.resource_notes to authenticated;
 
 -- Decisions: staff read them. Only an editor adds one, under their own name. Nobody edits or deletes one.
