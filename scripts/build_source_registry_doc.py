@@ -91,12 +91,11 @@ need a human check against the live page before they are relied on.
 """
 
 LICENSING_FRAME = """\
-The table below repeats, source by source, the usage terms that researchers recorded. It covers every \
-source whose policy is not plain `cite_and_summarise`, and every other source for which specific terms \
-were recorded. "Not stated" means the digest of the opened page showed no terms, which can also mean the \
-tool did not return the page footer. Nothing in this section is legal advice. Before any text is quoted \
-at length, any image is used, or any list is harvested systematically, a person must read the live terms \
-of that source.
+This section repeats the usage terms that researchers recorded. The first table covers every source \
+whose policy is not plain `cite_and_summarise`. The second groups the remaining sources by website. \
+Where no terms were captured, that can mean the page states none, or that the reading tool did not return \
+the page footer. Nothing in this section is legal advice. Before any text is quoted at length, any image \
+is used, or any list is harvested systematically, a person must read the live terms of that source.
 """
 
 
@@ -388,7 +387,7 @@ def main() -> None:
         w("")
     plain = [r for r in rows if r["use_policy"] == "cite_and_summarise"]
     if plain:
-        nothing = re.compile(r"^\s*(not stated|none stated|not checked|unknown|n/?a|same site as|footer not captured)", re.I)
+        nothing = re.compile(r"^\s*(not (stated|checked|noted|captured|recorded)|none( stated)?\b|unknown|n/?a\b|same site as|footer not captured)", re.I)
         sites: dict[str, list[dict]] = {}
         for r in plain:
             sites.setdefault(host_of(r["url"]) or "(no web address)", []).append(r)
