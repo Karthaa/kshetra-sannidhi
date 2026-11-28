@@ -22,7 +22,7 @@ Throughout, "verified" means a test or query was run and its result is recorded 
 | Who or what | What they might do | Control today | State |
 |---|---|---|---|
 | An anonymous visitor or script with the publishable key | Read unpublished leads, private notes or contact details. Change or delete records. Mark a statement verified. | Row level security and grants. The public roles can read only publishable rows and can insert only into `submissions`. | Verified for the anonymous role (section 4). |
-| A spammer or bot | Flood the contribute form or post directly to the submissions endpoint. | Honeypot field and input checks in the form. Length and format checks in the database. | Partial. There is no rate limiting or CAPTCHA (section 8). |
+| A spammer or bot | Flood the contribute form or post directly to the submissions endpoint. | Honeypot field and input checks in the form. Length and format checks in the database. A site-wide limit in the database on how fast the queue can fill, and a limit per email address (migration `0005`). | Partial. The limit is site-wide, so a flood can close the form to everyone for up to an hour. There is no per-visitor limit and no CAPTCHA (section 8). |
 | A person who signs up for an account | Gain staff rights by signing up. | New accounts get the `contributor` role, which has no staff rights. Only an admin can change a role. | By design. Not tested with a signed-in account. |
 | A staff member acting beyond their role, or a stolen staff account | Publish without review, verify their own research, edit published records, erase traces. | Role checks in policies and guard triggers. Reviewer and publisher are stamped from the session. Audit log that staff cannot write to. | By design. Not tested with signed-in accounts. No multi-factor sign-in is required yet. |
 | The AI research process | Produce confident text that reaches the public as fact. | The importer cannot emit verified claims, downgrades unsupported ones, and marks everything AI-assisted and unreviewed. The database requires a human reviewer for verified claims and for reviewed or published sites. Preview pages are labelled and not indexable. | Importer rules by design. Zero verified claims and zero published sites confirmed on staging by query. |
@@ -99,7 +99,7 @@ Known gaps:
 - `site_research`, `verification_reviews` and the vocabulary tables are not audited. `verification_reviews` is itself an append-only record, since no role is granted update or delete on it.
 - Changes made in a privileged session, such as the SQL editor, are recorded with no user. The research import runs this way and writes a large number of such rows on every run.
 - A database owner can alter or delete audit rows. The log protects against API users, not against the owner.
-- When a submission is updated or deleted, its previous contents, including any name and email address, are copied into the audit log and stay there. Section 10 returns to this.
+- When a submission is updated or deleted, its previous contents are copied into the audit log, without the sender's name and email address. Migration `0005` removed those two fields from the copy and from the log rows that already held them. The message text is still copied, and a sender may have put personal details in it.
 - There is no retention rule and no review routine for the log.
 
 ## 7. Secrets handling
@@ -159,14 +159,16 @@ The form is the only place where the public writes to the database.
 | Honeypot: a hidden field named `website`. If it is filled, the action reports success and stores nothing. | Same file | Read in code. Not tested by an automated test. |
 | Input checks: message of at least 10 characters, evidence link must start with `http://` or `https://`, email must look like an address, every field trimmed and cut to a maximum length, kind and language limited to known values, site id must be a UUID | Same file | The empty-message case is covered by a browser test. |
 | The insert runs as the public role with the publishable key | `publicClient()` | Read in code. |
-| Column-level grant: the public may set only `kind`, `site_id`, `claim_id`, `subject`, `message`, `evidence_url`, `evidence_note`, `language_code`, `submitter_name` and `submitter_email` | `0002_security.sql` | Verified. Attempts to set moderator fields were refused. |
+| Column-level grant: the public may set only `kind`, `site_id`, `claim_id`, `subject`, `message`, `evidence_url`, `evidence_note`, `language_code`, `submitter_name`, `submitter_email`, and since `0005` `topic` and `rights_confirmed` | `0002_security.sql`, `0005_contributions.sql` | Verified. Attempts to set moderator fields or a reference number were refused. |
+| `submit_contribution(...)`: the one function the public form calls. It runs with the owner's rights so it can return the reference number, and sets only the fields a sender may supply. It cannot read a submission back | `0005_contributions.sql` | Verified. An unknown path, a photograph without a rights statement, a short message and a malformed email were each refused with nothing stored. |
+| `guard_submission` trigger: gives every new submission its reference number and refuses it when the limits in `app_settings.submission_limits` are reached (30 an hour and 200 a day site-wide, 5 an hour from one email address). Staff are exempt | `0005_contributions.sql` | Tried on a local copy of the tables: the sixth submission from one address and the first beyond the site-wide limit were refused, through the function and through a plain insert. Not tried on staging, to avoid filling the queue. |
 | Policy check: a new row must have status `new`, no moderator fields, and `submitted_by` empty or the caller's own id | `0002_security.sql` | Verified for the anonymous role. |
 | Database checks on length and format of message, link and email | `0001_foundation.sql` | The short-message case was verified. |
 | A submission never changes a record. A reviewer reads it and acts on it by hand. | Schema design | By design. |
 
 **What is missing, and required before any public launch:**
 
-- **No rate limiting.** Nothing limits how many submissions one address can send.
+- **Rate limiting is partial.** Since `0005` the database refuses new submissions beyond 30 an hour or 200 a day across the whole site, and beyond 5 an hour from one email address. It cannot tell one anonymous visitor from another, so there is no per-visitor limit: one sender can use up the hourly allowance and close the form to everyone until the hour passes. A per-visitor limit belongs at the hosting edge, with a challenge such as Turnstile, once hosting is chosen.
 - **No CAPTCHA or similar challenge.** Cloudflare Turnstile is the intended choice.
 - **The form's checks can be bypassed.** Because the publishable key is public, anyone can post directly to the `submissions` endpoint and skip the honeypot and the server action. Only the database checks apply to such a request. Limits therefore have to exist at the edge or in the database, not only in the form. One option is to remove the direct insert grant from `anon` and route all submissions through a server-side function that verifies a challenge token.
 - **No moderation screen.** When one is built, submitted text and links must be shown as plain text, links must not be fetched automatically by the server, and external links must open without passing a referrer.
@@ -196,7 +198,7 @@ An honest limit: the constraints stop accidents and stop API users. They do not 
 ## 11. Privacy
 
 - **Submitter contact details.** Name and email are optional. They are readable by reviewers, editors and admins, and by the submitter if they were signed in. A visitor cannot read any submission, including their own, which the anonymous test confirmed. The form tells people that their name and email are seen only by "our editors", which in database terms means reviewer and above.
-- **Retention.** No retention period is defined. Deleting a submission leaves a copy of its contents in the audit log. Before launch the founder should decide how long contact details are kept, and the audit trigger for `submissions` should be changed to leave out the name and email columns or the old data altogether.
+- **Retention.** No retention period is defined. Deleting a submission leaves a copy of its contents in the audit log, without the sender's name and email (since `0005`). Before launch the founder should decide how long contact details and messages are kept.
 - **Privacy notice.** The site has no privacy policy page. One is needed before the form is open to the public, and it should name the legal basis the founder chooses. This document does not give legal advice.
 - **Restricted and family sites.** A restricted site is invisible to the public in every mode and cannot be published. The site type `family_temple` cannot be public without a recorded authorisation. Research notes live in a separate staff-only table.
 - **Locations.** Every position carries an accuracy level and a method. Some sacred groves and shrines stand on private land. Whether to show exact coordinates for such places, or only the locality, is a policy decision that has not been made.
@@ -242,9 +244,9 @@ Nothing below is done unless marked. Every production step needs the founder's e
 | 4 | Fix the `has_role` test argument and add signed-in tests for every role. | Open |
 | 5 | Add fixtures and tests for restricted sites and family temples. | Open |
 | 6 | Root ignore file added (done). Enable GitHub secret scanning and push protection on the repository. | Partly done |
-| 7 | Apply migrations 0001 to 0004 to production through a reviewed, tracked process. Do not run anything in `db/seed/`. | Open |
+| 7 | Apply migrations 0001 to 0005 to production through a reviewed, tracked process. Do not run anything in `db/seed/`. | Open |
 | 8 | Confirm on production that `public_min_record_status` is `"published"` and that no table lacks row level security. | Open |
-| 9 | Rate limiting and Turnstile on submissions, including the direct API path. | Open |
+| 9 | Rate limiting and Turnstile on submissions, including the direct API path. | Partly done: a site-wide and per-email limit in the database (`0005`). A per-visitor limit and a challenge at the hosting edge are open. |
 | 10 | Security headers and content security policy. | Open |
 | 11 | Backups configured and one restore tested. | Open |
 | 12 | CI with type check, lint, rule tests, browser tests and dependency audit. | Open |

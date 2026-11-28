@@ -211,6 +211,36 @@ test("the contribute form rejects an empty message without sending", async ({ pa
   await expect(page.getByRole("alert").filter({ hasText: "at least ten characters" })).toBeVisible();
 });
 
+test("the contribute form offers every guided path and explains each one", async ({ page }) => {
+  await page.goto("/en/contribute");
+  const paths = page.getByRole("group", { name: "Kind of contribution" });
+  const names = ["A place we have not recorded", "A correction", "Something out of date", "Historical information", "A ritual or tradition", "A story or legend", "A source", "A photograph", "Something else about a recorded place"];
+  for (const name of names) await expect(paths.getByText(name, { exact: true })).toBeVisible();
+  await expect(paths.getByRole("radio")).toHaveCount(names.length);
+  await paths.getByText("A story or legend", { exact: true }).click();
+  await expect(page.locator("label[for='message']")).toContainText("labelled as tradition, not as history");
+  await paths.getByText("Historical information", { exact: true }).click();
+  await expect(page.locator("label[for='message']")).toContainText("History needs a source we can read");
+  // A photograph is the one path that asks for a statement of rights.
+  await expect(page.getByRole("checkbox")).toHaveCount(0);
+  await paths.getByText("A photograph", { exact: true }).click();
+  await expect(page.getByRole("checkbox", { name: /I took this photograph/ })).toBeVisible();
+});
+
+test("a contribution is stored once and the sender is given a reference number", async ({ page, isMobile }) => {
+  test.skip(process.env.KS_TEST_WRITE !== "1" || isMobile, "set KS_TEST_WRITE=1 to store one marked test row on staging (desktop project only)");
+  await page.goto("/en/contribute?topic=story");
+  await page.getByLabel("What should we know?").fill("[automated test] Checking that the contribution form gives a reference number. Safe to delete.");
+  await page.getByRole("button", { name: "Send to the editors" }).click();
+  const done = page.locator("main [role='status']").filter({ hasText: "Your reference number" });
+  await expect(done).toBeVisible();
+  // The form is long; the confirmation and its number must be brought into view, not left above the screen.
+  await expect(done.locator("[lang='en']", { hasText: /^KS-[0-9A-F]{5}-[0-9A-F]{5}$/ })).toBeInViewport();
+  await expect(done.getByRole("heading", { level: 2 })).toBeInViewport();
+  await expect(done).toContainText("Nothing is published automatically.");
+  await expect(done.getByRole("button", { name: "Copy the reference number" })).toBeVisible();
+});
+
 test("the contribute form preselects the record it was opened from", async ({ page }) => {
   const path = await firstRecordPath(page, "en");
   await page.goto(path);

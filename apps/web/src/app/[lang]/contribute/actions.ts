@@ -1,25 +1,16 @@
 "use server";
 
+import { REFERENCE, isTopic } from "@/lib/contribute";
 import { publicClient } from "@/lib/supabase";
 
-export type ContributeError = "generic" | "message" | "url" | "email" | "rights";
+export type ContributeError = "generic" | "message" | "url" | "email" | "rights" | "busy";
 export interface ContributeState {
   ok: boolean;
   error?: ContributeError;
+  /** The reference number the database gave this submission. */
+  reference?: string;
 }
 
-// What the reader chose on the form, and how it is stored. The database knows
-// five kinds; "a source" and "out of date" are stored under the nearest kind
-// with a plain-text marker so an editor can still tell them apart.
-const TOPICS: Record<string, { kind: string; marker?: string }> = {
-  new_site: { kind: "new_site" },
-  new_information: { kind: "new_information" },
-  correction: { kind: "correction" },
-  source: { kind: "new_information", marker: "[Source suggestion]" },
-  outdated: { kind: "correction", marker: "[Out of date]" },
-  image: { kind: "image", marker: "[Photograph offer. The sender confirmed they may share it.]" },
-  other: { kind: "other" },
-};
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 function text(form: FormData, key: string, max: number): string | null {
@@ -30,8 +21,10 @@ function text(form: FormData, key: string, max: number): string | null {
 }
 
 /**
- * Stores a public submission for moderation. It runs as the public role, which
- * may only insert into `submissions`; nothing here can change a record.
+ * Stores a public submission for moderation and returns its reference number.
+ * It runs as the public role through one database function, which sets only the
+ * fields a sender may supply. Nothing here can change a record, and the call is
+ * never repeated on failure, so one press stores at most one submission.
  */
 export async function submitContribution(_prev: ContributeState, form: FormData): Promise<ContributeState> {
   // Honeypot: a field people never see. Bots that fill it get a polite success and nothing is stored.
@@ -46,27 +39,34 @@ export async function submitContribution(_prev: ContributeState, form: FormData)
   const email = text(form, "email", 254);
   if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return { ok: false, error: "email" };
 
-  const topic = TOPICS[text(form, "topic", 40) ?? "other"] ?? TOPICS.other;
+  const asked = text(form, "topic", 40) ?? undefined;
+  const topic = isTopic(asked) ? asked : "other";
   // A photograph is only accepted for consideration with a statement of rights.
-  if (topic.kind === "image" && form.get("rights") !== "yes") return { ok: false, error: "rights" };
+  const rights = form.get("rights") === "yes";
+  if (topic === "image" && !rights) return { ok: false, error: "rights" };
 
   const siteId = text(form, "site_id", 40);
-  const language = text(form, "language_code", 5);
-
-  const { error } = await publicClient().from("submissions").insert({
-    kind: topic.kind,
-    site_id: siteId && UUID.test(siteId) ? siteId : null,
-    subject: text(form, "subject", 300),
-    message: topic.marker ? `${topic.marker}\n${message}` : message,
-    evidence_url: evidenceUrl,
-    evidence_note: text(form, "evidence_note", 2000),
-    language_code: language === "ml" ? "ml" : "en",
-    submitter_name: text(form, "name", 120),
-    submitter_email: email,
+  const { data, error } = await publicClient().rpc("submit_contribution", {
+    p_topic: topic,
+    p_message: message,
+    p_site_id: siteId && UUID.test(siteId) ? siteId : null,
+    p_subject: text(form, "subject", 300),
+    p_evidence_url: evidenceUrl,
+    p_evidence_note: text(form, "evidence_note", 2000),
+    p_language_code: text(form, "language_code", 5) === "ml" ? "ml" : "en",
+    p_submitter_name: text(form, "name", 120),
+    p_submitter_email: email,
+    p_rights_confirmed: topic === "image" && rights,
   });
   if (error) {
+    // The database refuses new submissions for a while when too many arrive at once.
+    if (error.code === "PT429" || /rate_limited/.test(error.message)) return { ok: false, error: "busy" };
     console.error("submission failed:", error.code, error.message);
     return { ok: false, error: "generic" };
   }
-  return { ok: true };
+  if (typeof data !== "string" || !REFERENCE.test(data)) {
+    console.error("submission stored without a readable reference");
+    return { ok: false, error: "generic" };
+  }
+  return { ok: true, reference: data };
 }

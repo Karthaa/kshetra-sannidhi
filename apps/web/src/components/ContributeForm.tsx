@@ -1,18 +1,22 @@
 "use client";
 
-import { BookMarked, Camera, CircleCheck, FilePlus2, History, MapPinPlus, PencilLine, type LucideIcon } from "lucide-react";
-import { useActionState, useState } from "react";
+import { BookMarked, BookOpen, Camera, CircleCheck, FilePlus2, Flame, History, Landmark, MapPinPlus, PencilLine, type LucideIcon } from "lucide-react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import { submitContribution, type ContributeState } from "@/app/[lang]/contribute/actions";
+import { CopyButton } from "@/components/CopyButton";
 import type { Locale } from "@/i18n/config";
 import { TOPIC_KEYS, type Topic } from "@/lib/contribute";
 
 const TOPIC_ICON: Record<Topic, LucideIcon> = {
   new_site: MapPinPlus,
-  new_information: FilePlus2,
   correction: PencilLine,
-  source: BookMarked,
   outdated: History,
+  history: Landmark,
+  ritual: Flame,
+  story: BookOpen,
+  source: BookMarked,
   image: Camera,
+  new_information: FilePlus2,
 };
 
 /** Text for the form. Plain strings only, so it can cross to the browser. */
@@ -36,6 +40,10 @@ export interface ContributeStrings {
   sending: string;
   thanksTitle: string;
   thanksBody: string;
+  referenceLabel: string;
+  referenceNote: string;
+  reviewNote: string;
+  copy: { copy: string; copied: string; failed: string; name: string };
   another: string;
   errors: Record<NonNullable<ContributeState["error"]>, string>;
 }
@@ -55,12 +63,32 @@ export function ContributeForm({ locale, t, sites, defaultSiteId, defaultTopic }
   const [state, action, pending] = useActionState(submitContribution, INITIAL);
   const [topic, setTopic] = useState<Topic>(defaultTopic ?? (defaultSiteId ? "correction" : "new_information"));
 
+  // After sending, the reader is usually at the foot of a long form. Bring the confirmation,
+  // and the reference number in it, into view and tell assistive technology where they are.
+  const done = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!state.ok || !done.current) return;
+    done.current.scrollIntoView({ block: "start" }); // the scroll margin on the panel clears the fixed header
+    done.current.focus({ preventScroll: true });
+  }, [state.ok]);
+
   if (state.ok) {
     return (
-      <div role="status" className="rounded-[var(--radius-panel)] bg-st-verified-bg px-7 py-9">
+      <div ref={done} tabIndex={-1} role="status" className="scroll-mt-28 rounded-[var(--radius-panel)] bg-st-verified-bg px-7 py-9 focus:outline-none">
         <CircleCheck size={40} aria-hidden="true" className="text-st-verified" />
         <h2 className="h-section mt-4">{t.thanksTitle}</h2>
         <p className="mt-2 text-ink-soft">{t.thanksBody}</p>
+        {state.reference && (
+          <div className="mt-5 rounded-[var(--radius-card)] border border-line bg-surface px-4 py-3.5">
+            <p className="text-[0.88rem] font-semibold text-ink-mute" id="reference-label">{t.referenceLabel}</p>
+            <p className="mt-1 flex flex-wrap items-center gap-3">
+              <span className="select-all font-mono text-[1.25rem] font-semibold tracking-wide text-ink" lang="en" aria-labelledby="reference-label">{state.reference}</span>
+              <CopyButton text={state.reference} labels={t.copy} />
+            </p>
+            <p className="mt-2 text-[0.9rem] text-ink-soft">{t.referenceNote}</p>
+          </div>
+        )}
+        <p className="mt-4 text-[0.95rem] text-ink-soft">{t.reviewNote}</p>
         <a href={`/${locale}/contribute`} className="btn btn-secondary mt-6">{t.another}</a>
       </div>
     );
@@ -81,7 +109,7 @@ export function ContributeForm({ locale, t, sites, defaultSiteId, defaultTopic }
 
       <fieldset>
         <legend className="mb-2 text-[0.94rem] font-semibold text-ink">{t.topicLabel}</legend>
-        <div className="grid gap-2.5 sm:grid-cols-2">
+        <div className="grid gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
           {TOPIC_KEYS.map((k) => {
             const Icon = TOPIC_ICON[k];
             return (

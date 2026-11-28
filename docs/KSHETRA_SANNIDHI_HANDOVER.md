@@ -116,8 +116,8 @@ Each statement carries its own status and evidence. The reader sees one of four 
 1. No human has reviewed any record, translation, coordinate or photograph.
 2. All Malayalam statement text is machine translated.
 3. Photographs load straight from Wikimedia. Copy them to our own storage before launch.
-4. No rate limit on the contribution form.
-5. The change log copies a submitter's name and email on edit or delete.
+4. The contribution limit is site-wide (30 an hour, 200 a day, 5 an hour per email address, in `app_settings.submission_limits`). There is no per-visitor limit; add one at the hosting edge.
+5. The change log leaves out a sender's name and email but still copies the message text on edit or delete.
 6. No backups on staging. No hosting. No monitoring.
 7. Email sign-up is open on staging. New users get the lowest role and can change nothing, but it should be closed until the editor workspace exists.
 8. `main` on GitHub is not protected, and there is no automated check on pull requests.

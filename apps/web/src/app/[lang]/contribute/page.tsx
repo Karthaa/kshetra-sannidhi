@@ -28,7 +28,7 @@ function strings(dict: Dictionary): ContributeStrings {
   return {
     topicLabel: u.topicLabel,
     topics: u.topics,
-    hints: { new_site: u.newSiteHint, source: u.sourceHint, outdated: u.outdatedHint },
+    hints: { new_site: u.newSiteHint, source: u.sourceHint, outdated: u.outdatedHint, history: u.historyHint, ritual: u.ritualHint, story: u.storyHint },
     imageNote: u.imageNote,
     imageRights: u.imageRights,
     site: c.site,
@@ -45,8 +45,12 @@ function strings(dict: Dictionary): ContributeStrings {
     sending: c.sending,
     thanksTitle: c.thanksTitle,
     thanksBody: c.thanksBody,
+    referenceLabel: u.referenceLabel,
+    referenceNote: u.referenceNote,
+    reviewNote: u.reviewNote,
+    copy: { copy: dict.ui.support.copy, copied: dict.ui.support.copied, failed: dict.ui.support.copyFailed, name: u.copyReference },
     another: c.another,
-    errors: { generic: c.errorGeneric, message: c.errorMessage, url: c.errorUrl, email: c.errorEmail, rights: u.errorRights },
+    errors: { generic: c.errorGeneric, message: c.errorMessage, url: c.errorUrl, email: c.errorEmail, rights: u.errorRights, busy: u.errorBusy },
   };
 }
 

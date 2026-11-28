@@ -68,7 +68,21 @@ Goal: bring the existing prototype into line with the founder's master prompt of
    - Festival names on the home page, district pages, temple pages and search now open the festival's page.
    - Not built, because the record does not hold the data: ritual and Ekadashi filters, cultural background, regional variations, and confirmed dates for a year.
 
-Database change in Phase 1B (staging only, data only, no structure change). Applied on 28 November 2026 through the staging inbox, from `db/seed/staging_patches/20261128_festival_months.sql`:
+8. Contributions:
+   - Every submission now gets a reference number such as KS-85499-D0E32, shown to the sender with a copy button once the submission is stored. The number identifies the submission and gives no access to it. The confirmation is brought into view, because the form is long.
+   - Nine guided paths, covering the seven the master prompt lists: a place we have not recorded, a correction, something out of date, historical information, a ritual or tradition, a story or legend, a source, a photograph, and anything else about a recorded place. Each path has its own instruction. A photograph still needs a statement of rights, now stored as its own field.
+   - The confirmation says what to expect: an editor reads every submission, no time is promised, a reply comes only if an email address was left, and nothing is published automatically.
+   - A limit on how fast the queue can fill, held in the database so it cannot be bypassed: 30 an hour and 200 a day across the site, and 5 an hour from one email address. When it is reached the form says so and stores nothing.
+   - The change log no longer copies a sender's name or email.
+   - Not built: photograph upload (the form still asks where the photograph can be seen), contributor accounts, and a per-visitor limit.
+
+Database change for contributions (staging only), `db/migrations/0005_contributions.sql`, applied on 28 November 2026 through the staging inbox after a dry run on a local copy of the tables:
+
+- Adds three columns to `submissions` (`topic`, `rights_confirmed`, `reference`), three checks, one unique index, one setting (`submission_limits`), one trigger (`guard_submission`) and two functions (`submit_contribution`, `new_submission_reference`). Replaces the `audit_row` function with one that leaves a sender's name and email out.
+- Changes no temple record and publishes nothing. Sites (152) and statements (442) were counted after the change.
+- To undo: drop the trigger, the two functions, the setting and the three columns, and restore `audit_row` from `0002_security.sql`.
+
+Database change for festivals in Phase 1B (staging only, data only, no structure change). Applied on 28 November 2026 through the staging inbox, from `db/seed/staging_patches/20261128_festival_months.sql`:
 
 - Purpose: store the Malayalam month on festival rows whose source names it, and stop storing "the source does not say" research notes as if they were timing.
 - Effect: of the 85 festival rows, 36 now hold a month (0 before) and 11 now hold no timing (their text was only a note such as "Not stated in the source"). The other 74 timing texts are unchanged, checked by comparing a hash of them before and after. No row was added or removed.
@@ -120,7 +134,13 @@ Phase 1B checks so far (cloud workspace, same day). The whole browser suite has 
 | Page rendering and accessibility for the festival routes (24 tests, desktop and phone, both languages) | 24 passed |
 | Nine design widths, now including a festival page (desktop project) | 2 passed, 2 skipped by design on the phone project |
 
-The whole browser suite has not been run in the cloud since the festival change; that run is for the founder's PC.
+| Contribution migration on a local copy of the tables (PostgreSQL 16) | Applied twice without error. An older test row received a reference. The public role could call the function, could not read submissions, could not choose a reference and could not arrive pre-approved. The sixth submission from one address and the first beyond the site-wide limit were refused. Old and new log rows held no name or email |
+| Database security rules after the migration (19 tests against staging) | 18 passed, 0 failed, 1 skipped by design. Run once more with the write test switched on: 19 passed, storing one marked test row |
+| Flow and festival tests after the contribution change (66 tests) | 62 passed, 0 failed, 4 skipped by design (two are device-specific, two are the write test, which stores a row only when asked) |
+| The form's write test, run on its own on desktop | Passed twice (once before and once after the confirmation was changed to come into view). Each run stored one marked test row |
+| Contribute and festival pages: rendering, accessibility and nine widths (36 tests) | 34 passed, 0 failed, 2 skipped by design |
+
+The whole browser suite has not been run in the cloud since the festival and contribution changes; that run is for the founder's PC.
 
 Not tested: a person using a screen reader or keyboard only; real phones; slow networks; load; the contribution form storing a real row (the write test is skipped by default).
 
@@ -129,8 +149,9 @@ Not tested: a person using a screen reader or keyboard only; real phones; slow n
 - The public key can read only what the security rules allow. Anonymous visitors cannot add, approve or remove a photograph, change a record, or mark anything Verified (all tested).
 - Photographs are loaded directly from Wikimedia. Wikimedia limits heavy use, and the reader's browser contacts Wikimedia. Before launch the photographs should be copied to our own storage with their credits. A failed photograph now shows a quiet mark, not a broken picture.
 - Map tiles come from OpenStreetMap, a third party. The map never asks for the reader's location on its own.
-- The contribution form has no rate limit yet.
-- The change log copies a submitter's name and email when a submission is edited or deleted. This needs a privacy fix before real submissions are invited.
+- Contributions are limited in the database to 30 an hour and 200 a day across the site, and 5 an hour from one email address. There is no per-visitor limit yet, so one sender could close the form to everyone for up to an hour. That limit belongs at the hosting edge once hosting is chosen.
+- The change log no longer copies a sender's name or email. It still copies the message text when a submission is edited or deleted.
+- Staging holds five submissions that begin "[automated test]" (counted in the database). They were stored by the write tests and the screenshots on 28 November 2026 and can be deleted by an administrator.
 - No backups are configured on staging.
 - "Kshetra Sannidhi" is a working name. No registry or trademark search has been done.
 
@@ -139,7 +160,7 @@ Not tested: a person using a screen reader or keyboard only; real phones; slow n
 ### Phase 1B: finish the public foundation
 1. Done: a dedicated search page across temples, deities, festivals and districts.
 2. Done: festival pages, a district filter, and Malayalam months stored as data (36 of 85 festival rows name a month in their source). Still open: ritual and Ekadashi filters and confirmed yearly dates, which need data the record does not hold.
-3. Reference numbers, more paths and a rate limit for contributions; the change-log privacy fix.
+3. Done: reference numbers, the guided paths, a database limit on the queue, and the change-log privacy fix. Still open: a per-visitor limit at the hosting edge, and photograph upload.
 4. Methodology additions, a contact page (needs the founder's details), footer per the master prompt.
 5. Search-engine foundations (kept switched off), brand assets, web app manifest, WhatsApp sharing, security headers.
 6. A minimal editor sign-in and review queue, so a human can start approving records and photographs.

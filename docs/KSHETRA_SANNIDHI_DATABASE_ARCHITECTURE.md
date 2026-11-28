@@ -147,7 +147,7 @@ Author, licence and source page are all required. An image without a recorded li
 
 | Table | Purpose and notable columns |
 |---|---|
-| `submissions` | Public corrections and contributions. `kind`, optional `site_id` and `claim_id`, `subject`, `message` (10 to 5000 characters), `evidence_url`, `evidence_note`, `language_code`, `submitter_name`, `submitter_email`, `submitted_by`, `status`, `moderator_note`, `handled_by`, `handled_at`. A submission never changes a record directly. |
+| `submissions` | Public corrections and contributions. `kind`, optional `site_id` and `claim_id`, `subject`, `message` (10 to 5000 characters), `evidence_url`, `evidence_note`, `language_code`, `submitter_name`, `submitter_email`, `submitted_by`, `status`, `moderator_note`, `handled_by`, `handled_at`. Since `0005`: `topic` (the guided path chosen on the form), `rights_confirmed` (required for a photograph) and `reference` (a number such as KS-85499-D0E32, unique, set by the database, shown to the sender). A submission never changes a record directly. |
 | `verification_reviews` | A reviewer's recorded decision on a site or a claim. `reviewer_id`, `decision`, `from_status`, `to_status`, `notes`. Rows can be inserted and read, and no role is granted update or delete. |
 | `audit_log` | History of changes. `table_name`, `row_pk`, `action`, `old_data`, `new_data`, `actor`, `db_role`, `at`. |
 | `app_settings` | Key and JSON value pairs, each with an `is_public` flag. Holds `public_min_record_status` and `environment`. |
@@ -221,7 +221,7 @@ Helper functions used by the policies: `has_role`, `is_staff`, `preview_mode`, `
 Row level security is enabled on all 30 tables. The security migration first revokes every privilege from the `anon` and `authenticated` roles, then grants back only what each policy needs. The detailed matrix of who may do what is in the security plan. In outline:
 
 - The public reads reference data, public sources, visible sites and their child rows, claims with a public status on visible sites, and the evidence and translations of those claims.
-- The public writes exactly one thing: a new row in `submissions`, limited to ten named columns.
+- The public writes exactly one thing: a new row in `submissions`. The form does it through the function `submit_contribution`, which returns the reference number. A plain insert is still allowed, limited to twelve named columns. Both pass through the `guard_submission` trigger, which sets the reference and applies the limits in `app_settings.submission_limits`.
 - Staff rights come from `profiles.role` and are checked in the database.
 - Children are visible exactly when their parent is. The policies on names, locations, deities, festivals, practices and texts test for the existence of the parent site, and that test is itself subject to the site policy.
 
@@ -289,10 +289,11 @@ Identifiers are UUIDv5 values derived from stable keys (a fixed namespace plus t
 | 2 | `db/migrations/0002_security.sql` | Helper functions, new-user trigger, guard triggers, audit triggers, row level security, policies and grants. |
 | 3 | `db/migrations/0003_views_and_functions.sql` | Views, search, coverage, duplicate finder, quality views. |
 | 4 | `db/migrations/0004_reference_data.sql` | Languages, Kerala and its districts, site types, claim types, source categories, default settings. Safe to run in every environment. |
+| 5 | `db/migrations/0005_contributions.sql` | Submission reference numbers, guided paths, the rights statement, the queue limit, the public form function, and the audit change that leaves out a sender's name and email. Safe to run again. |
 | Staging only | `db/seed/staging_settings.sql` | Preview mode on, environment name set to staging. |
 | Staging only | `db/seed/research_import.sql` | Generated research content. |
 
-To apply to a fresh Supabase project, run files 1 to 4 in order as the project owner, for example in the SQL editor or with `psql`. The files are plain SQL, schema-qualified, and assume the standard Supabase roles `anon` and `authenticated` and the `auth.users` table. The foundation and security files are not written to be re-run on a database that already has the schema. The reference-data file is idempotent. There is no migration-tracking table yet, so which files have been applied to which project is recorded only in the sprint documents. Adopting the Supabase CLI migration format would fix that and is a recommended next step.
+To apply to a fresh Supabase project, run files 1 to 5 in order as the project owner, for example in the SQL editor or with `psql`. The files are plain SQL, schema-qualified, and assume the standard Supabase roles `anon` and `authenticated` and the `auth.users` table. The foundation and security files are not written to be re-run on a database that already has the schema. The reference-data file is idempotent. There is no migration-tracking table yet, so which files have been applied to which project is recorded only in the sprint documents. Adopting the Supabase CLI migration format would fix that and is a recommended next step.
 
 ## 11. What is not built yet
 

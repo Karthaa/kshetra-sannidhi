@@ -160,12 +160,37 @@ test("a submission cannot arrive pre-approved or with moderator fields", async (
   assert.equal(tooShort.status, 400);
 });
 
-test("a well-formed submission is accepted for moderation", { skip: process.env.KS_TEST_WRITE !== "1" && "set KS_TEST_WRITE=1 to store one marked test row" }, async () => {
-  const r = await rest("submissions", {
+test("a visitor cannot choose a reference number or call the helpers behind it", async () => {
+  const chosen = await rest("submissions", { method: "POST", body: { kind: "other", message: "Automated security test. This row should never be stored.", reference: "KS-AAAAA-AAAAA" } });
+  assert.ok(denied(chosen) || chosen.status === 400, `reference: HTTP ${chosen.status}`);
+  for (const fn of ["new_submission_reference", "guard_submission"]) {
+    const r = await rest(`rpc/${fn}`, { method: "POST", body: {} });
+    assert.ok(denied(r), `${fn}: HTTP ${r.status} ${r.text.slice(0, 80)}`);
+  }
+});
+
+test("the contribution function refuses what the form would refuse, and stores nothing", async () => {
+  const send = (body) => rest("rpc/submit_contribution", { method: "POST", body });
+  const unknown = await send({ p_topic: "nonsense", p_message: "Automated security test. This row should never be stored." });
+  assert.equal(unknown.status, 400, unknown.text.slice(0, 120));
+  const noRights = await send({ p_topic: "image", p_message: "Automated security test. This row should never be stored." });
+  assert.equal(noRights.status, 400, noRights.text.slice(0, 120));
+  const tooShort = await send({ p_topic: "other", p_message: "short" });
+  assert.equal(tooShort.status, 400, tooShort.text.slice(0, 120));
+  const badEmail = await send({ p_topic: "other", p_message: "Automated security test. This row should never be stored.", p_submitter_email: "not-an-address" });
+  assert.equal(badEmail.status, 400, badEmail.text.slice(0, 120));
+});
+
+test("a well-formed submission is accepted for moderation and gets a reference number", { skip: process.env.KS_TEST_WRITE !== "1" && "set KS_TEST_WRITE=1 to store one marked test row" }, async () => {
+  const r = await rest("rpc/submit_contribution", {
     method: "POST",
-    body: { kind: "other", message: "[automated test] Checking that the public contribution form can reach moderation. Safe to delete.", language_code: "en" },
+    body: { p_topic: "other", p_message: "[automated test] Checking that the public contribution form can reach moderation. Safe to delete.", p_language_code: "en" },
   });
-  assert.equal(r.status, 201);
+  assert.equal(r.status, 200, r.text.slice(0, 160));
+  assert.match(r.json, /^KS-[0-9A-F]{5}-[0-9A-F]{5}$/);
+  // The sender still cannot read it back, with or without the reference.
+  const read = await rest(`submissions?reference=eq.${r.json}&select=id`);
+  assert.ok(denied(read) || (Array.isArray(read.json) && read.json.length === 0), `read back: HTTP ${read.status}`);
 });
 
 test("search works in English and in Malayalam script", async () => {
