@@ -1,0 +1,87 @@
+schema built from migrations 0001, 0002, 0004, 0005, 0006 and 0007
+profiles made by the trigger: contributor, researcher, reviewer, editor, admin
+anon sees sites: visible-temple
+submission stored: true
+second submission stored: true
+
+== 0006 ==
+D1 reviewer reads the queue: 2
+D2 reviewer decision stored: triaged, by the reviewer: true, time stamped: true
+D3 reviewer tries to rewrite the message a sender wrote (expect: permission denied)
+ERROR:  permission denied for table submissions
+D4 reviewer tries to name someone else as the moderator (expect: permission denied)
+ERROR:  permission denied for table submissions
+D5 reviewer tries to change the reference number (expect: permission denied)
+ERROR:  permission denied for table submissions
+D6 a note over 2000 characters (expect: check violation)
+ERROR:  new row for relation "submissions" violates check constraint "submissions_note_length"
+D7 contributor reads the queue: 0
+D8 contributor rows changed: 0
+D9 the public tries to read and change the queue (expect: permission denied twice)
+ERROR:  permission denied for table submissions
+ERROR:  permission denied for table submissions
+D10 message unchanged: true
+D11 log rows for the decision: 1, holding a name or email: 0, actor is the reviewer: true
+
+== 0007 ==
+R1 the public tries to add a resource (expect: permission denied)
+ERROR:  permission denied for table external_resources
+R2 researcher added: 4, all pending: true, created_by set: true
+R3 researcher tries to add a resource already approved (expect: permission denied)
+ERROR:  permission denied for table external_resources
+R4 same address in capitals (expect: duplicate key)
+ERROR:  duplicate key value violates unique constraint "external_resources_url_unique"
+R5 same video id under another address (expect: duplicate key)
+ERROR:  duplicate key value violates unique constraint "external_resources_provider_ref_unique"
+R6 a YouTube resource without a video id (expect: check violation)
+ERROR:  new row for relation "external_resources" violates check constraint "youtube_needs_video_id"
+R7 a topic outside the list, a date without its precision (expect: check violation twice)
+ERROR:  new row for relation "external_resources" violates check constraint "external_resources_topics_check"
+ERROR:  new row for relation "external_resources" violates check constraint "date_and_precision_together"
+R8 links: 4, notes: 1
+R9 researcher tries to decide (expect: row-level security)
+ERROR:  new row violates row-level security policy for table "resource_decisions"
+R10 public sees resources while all are pending: 0
+R10b public sees links: 0
+R11 the public tries to read notes and decisions (expect: permission denied twice)
+ERROR:  permission denied for table resource_notes
+ERROR:  permission denied for table resource_decisions
+R12 approval without the editor having seen it (expect: check violation)
+ERROR:  new row for relation "resource_decisions" violates check constraint "approval_needs_viewing"
+R13 a decision with no real reason (expect: check violation)
+ERROR:  new row for relation "resource_decisions" violates check constraint "resource_decisions_reason_check"
+R14 a decision in the name of someone else (expect: permission denied)
+ERROR:  permission denied for table resource_decisions
+R15 editor changes the state directly, without a decision (expect: permission denied)
+ERROR:  permission denied for table external_resources
+R16 after the decision: approved, by the editor: true, time stamped: true
+R17 approving a resource that credits nobody (expect: check violation, and no decision kept)
+ERROR:  new row for relation "external_resources" violates check constraint "approved_needs_credit"
+R17b state: pending, decisions kept: 0
+R18 approving a restricted resource (expect: check violation)
+ERROR:  new row for relation "external_resources" violates check constraint "restricted_never_approved"
+R19 states: Article with no named author = rejected; Photograph of the hidden lead = approved; Restricted ritual = on_hold; Test documentary = approved
+R20 editor tries to edit or delete a decision (expect: permission denied twice)
+ERROR:  permission denied for table resource_decisions
+ERROR:  permission denied for table resource_decisions
+R21 public sees: Test documentary
+R21b public sees links: 1
+R22 signed-in non-staff sees resources: Test documentary, notes: 0, decisions: 0
+R23 researcher rows changed on an approved resource: 0
+R24 researcher rows changed on a rejected resource: 1
+R25 researcher rows deleted: 0
+R26 researcher links removed from an approved resource: 0
+R27 researcher reads notes: 1, decisions: 4
+R28 an import tries to add a resource already approved (expect: refused by the trigger)
+ERROR:  a resource stays pending until an editor records a decision
+R29 an import tries to flip a pending resource to approved (expect: refused by the trigger)
+ERROR:  a resource stays pending until an editor records a decision
+R30 an import tries to record a decision (expect: decided_by is null)
+ERROR:  null value in column "decided_by" of relation "resource_decisions" violates not-null constraint
+R31 imported row: pending
+R32 public sees after the hold: (nothing)
+R33 admin rows deleted: 1
+R34 log rows: external_resources 12, resource_decisions 5, resource_notes 1, site_resources 4
+R35 log rows with no row label: 0
+R36 decisions in order: approved > on_hold
+R37 nothing links a claim to a resource: true
