@@ -151,6 +151,30 @@ test.describe("installing and protecting the site", () => {
     }
   });
 
+  test("the brand mark is in the header and footer, and the tab icon is the same drawing", async ({ page, request }) => {
+    await page.goto("/en");
+    // The compact cut of the logo: roof and pillars in the text colour, the lamp in brass.
+    for (const where of ["header", "footer"]) {
+      const mark = page.locator(`${where} a[href="/en"] svg[viewBox="4 3 112 106"]`);
+      await expect(mark, where).toHaveCount(1);
+      await expect(mark).toHaveAttribute("aria-hidden", "true");
+    }
+    const home = page.getByRole("banner").getByRole("link", { name: /Kshetra Sannidhi/ });
+    await expect(home).toHaveCount(1);
+    const lamp = await home.locator("svg g").evaluate((g) => getComputedStyle(g).fill);
+    expect(lamp).toBe("rgb(185, 150, 63)");
+
+    const icon = await request.get("/icon.svg");
+    expect(icon.status()).toBe(200);
+    expect(icon.headers()["content-type"]).toContain("image/svg+xml");
+    const drawing = await icon.text();
+    expect(drawing).toContain("#1f3d2f");
+    expect(drawing).toContain("#b9963f");
+    // Only the design-system colours, and nothing but shapes.
+    expect([...new Set(drawing.match(/#[0-9a-f]{6}/gi))].sort()).toEqual(["#1f3d2f", "#b9963f", "#f4f0e6"]);
+    expect(drawing).not.toMatch(/<image|<text|gradient|filter/);
+  });
+
   test("every page is sent with the security headers", async ({ request }) => {
     for (const path of ["/en", `/ml/festivals/${FESTIVAL}`, "/en/contribute"]) {
       const h = (await request.get(path)).headers();

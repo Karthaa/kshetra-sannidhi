@@ -3,7 +3,7 @@ import { en } from "@/i18n/en";
 
 /**
  * /manifest.webmanifest: lets a phone add the site to its home screen.
- * The name is the working name and the icons are the working mark; both change with the brand decision.
+ * The icons are the compact cut of the brand mark, rendered by scripts/make-icons.mjs.
  * Nothing is cached for offline use yet, so an installed copy always shows what the site shows.
  */
 export default function manifest(): MetadataRoute.Manifest {

@@ -5,16 +5,15 @@ import { navModel, searchStrings } from "@/lib/nav";
 import { DesktopNav, MobileMenu } from "./HeaderNav";
 import { LanguageSwitch } from "./LanguageSwitch";
 import { SearchLauncher } from "./SearchLauncher";
-import { TempleMark } from "./icons";
+import { BrandMark } from "./icons";
 
 export function Brand({ locale, dict, onDark = false }: { locale: Locale; dict: Dictionary; onDark?: boolean }) {
   return (
     <Link href={`/${locale}`} className="flex min-w-0 shrink-0 items-center gap-2 rounded-[var(--radius-control)] no-underline sm:gap-2.5">
-      <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-[0.65rem] sm:h-10 sm:w-10 ${onDark ? "bg-inverse text-brand-deep" : "bg-brand text-accent-soft"}`}>
-        <TempleMark size={23} />
-      </span>
+      {/* The same 36 and 40 pixel box the header was laid out around, so nothing shifts at 360 pixels. */}
+      <BrandMark className={`h-9 w-9 shrink-0 sm:h-10 sm:w-10 ${onDark ? "text-inverse" : "text-brand"}`} />
       <span className="flex min-w-0 flex-col leading-tight">
-        <span className={`whitespace-nowrap font-display text-[1rem] font-semibold sm:text-[1.18rem] ${onDark ? "text-inverse" : "text-ink"}`}>{dict.brand.name}</span>
+        <span className={`whitespace-nowrap font-display text-[1rem] font-[560] sm:text-[1.18rem] ${onDark ? "text-inverse" : "text-brand"}`}>{dict.brand.name}</span>
         <span className={`hidden whitespace-nowrap text-[0.8rem] sm:block ${onDark ? "text-inverse-mute" : "text-ink-mute"}`} lang={locale === "en" ? "ml" : "en"}>{dict.brand.altName}</span>
       </span>
     </Link>

@@ -126,4 +126,24 @@ Code: `components/StatusChip.tsx` (`evidenceLabel`, `isTradition`, `StatusChip`,
 
 ## 10. What is not built yet
 
-Dark mode, a print style, a brand mark beyond the placeholder glyph, illustrations, and the editor workspace components. See `KSHETRA_SANNIDHI_SPRINT_STATUS.md` for the full list.
+Dark mode, a print style, a Malayalam wordmark for the logo, illustrations, and the editor workspace components. See `KSHETRA_SANNIDHI_SPRINT_STATUS.md` for the full list.
+
+## 11. Logo
+
+Chosen by the founder on 28 November 2026 from three concepts: "Sannidhi", a two-tier Kerala roof on two pillars with a standing lamp lit between them. The roof opens in a small gable over the flame.
+
+| Item | Rule |
+|---|---|
+| Files | `brand/logo/svg`: horizontal, small horizontal, stacked, symbol, compact symbol, icon tiles, maskable icon and favicon, each in colour, reverse, forest, white and black |
+| Source | `brand/source/shapes.py` holds the geometry, `brand.py` writes every file, `wordmark.py` outlines the name. Change the drawing there, never by hand in one file |
+| Colours | Forest `#1F3D2F` for roof, pillars and name. Brass, bright `#B9963F` for the lamp only. Inverse `#F4F0E6` for roof and name on dark grounds. Black and white only in the single-colour files |
+| Wordmark | "Kshetra Sannidhi" in Literata, weight 560, optical size 48, tracking +0.01 em, converted to outlines in the files |
+| Cuts | Full symbol above 40 px. Compact cut from 40 px down to 32 px (this is the one in the site header). Favicon cut below 32 px |
+| Smallest sizes | Horizontal logo 40 px high, small horizontal 24 px, stacked 96 px |
+| Clear space | The height of the capital K on every side |
+| Never | Stretch, tilt, recolour, add effects, or add a line of text under the name. On photographs use the white version |
+
+In the site: the header and footer use the `BrandMark` component with the name as live text, so the Malayalam name shows in Malayalam. `src/app/icon.svg` is the favicon cut. `node scripts/make-icons.mjs public/icons src/app` (from `apps/web`) renders the PNG icons from `brand/logo/svg`.
+
+Not done: no search for similar logos or registered marks, no review by anyone with knowledge of temple architecture, and no Malayalam wordmark.
+

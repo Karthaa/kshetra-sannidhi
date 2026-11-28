@@ -120,7 +120,7 @@ drop table public._deploy_inbox;
 - Link previews carry text only. Do not add a photograph to a preview until photographs are in our own storage with a credit that travels with the image.
 - No structured data yet. Add it only for records a person has reviewed.
 - Share controls are `ShareBar` and `ShareRow`. They load nothing from a third party.
-- Icons: `apps/web/src/app/icon.svg` is the drawing; `node scripts/make-icons.mjs public/icons src/app` (run from `apps/web`) renders the PNG files. Replace the drawing when the brand mark is decided.
+- Icons: `apps/web/src/app/icon.svg` is the drawing; `node scripts/make-icons.mjs public/icons src/app` (run from `apps/web`) renders the PNG files. The drawings come from `brand/logo/svg`, written by `brand/source/brand.py`; the logo was chosen on 28 November 2026 (design system, section 11).
 - Security headers and the content security policy are in `apps/web/next.config.ts`. A new third-party host (a new image source, an analytics service) will be blocked until it is added there, and one test checks that pages contact only this site, Wikimedia and OpenStreetMap. Add Strict-Transport-Security at the host once a domain is chosen.
 
 ## 7. How a record becomes trustworthy

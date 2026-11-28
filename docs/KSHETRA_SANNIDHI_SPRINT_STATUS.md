@@ -88,7 +88,7 @@ Goal: bring the existing prototype into line with the founder's master prompt of
    - `/robots.txt` and `/sitemap.xml` exist. While the site is a research preview, robots.txt asks every crawler to stay out and the sitemap is empty; every page also keeps its `noindex` mark. The switch is the database setting that marks the preview, not a setting in code. Outside the preview the sitemap lists each public page once per language. Search results and the support page are never listed.
    - Not built: structured data. The master prompt allows it only where the information is factual and sufficiently supported, and no record has been reviewed by a person yet.
    - Sharing: records, festivals, deities and districts each carry "Copy link" and a WhatsApp link that works in a browser with no app installed, plus the device's own share sheet where there is one. The link shared is the page's own address in the language being read. Nothing is loaded from WhatsApp or anyone else.
-   - A web app manifest and icons at 192 and 512 pixels, so a phone can add the site to its home screen. The icons are the working mark from the site header, redrawn in the locked palette; the browser tab icon was changed to match. They change with the brand decision. Nothing is cached for offline use yet.
+   - A web app manifest and icons at 192 and 512 pixels, so a phone can add the site to its home screen. The icons were first the working mark from the site header. On 28 November the founder chose the "Sannidhi" logo, and the header, footer, browser tab icon and these icons now carry it (see section 11 of the design system). Nothing is cached for offline use yet.
    - Security headers on every page: no content sniffing, no framing by other sites, a referrer policy, a permissions policy (position only on request, for the map), and a content security policy that lets the browser load only this site, photographs from Wikimedia and map tiles from OpenStreetMap. The policy still allows inline scripts, which the framework writes into each page; a stricter per-request policy is a later step. Strict-Transport-Security is left to the host, because it binds a domain and no domain has been chosen.
 
 11. The founder's decisions of 28 November 2026 (5:52 PM IST), applied:
@@ -210,7 +210,7 @@ Deeper knowledge (deity profiles, stories, trails, learning pages), optional acc
 ## 8. Decisions waiting for the founder
 
 1. Who the first human reviewer is, and who reviews Malayalam.
-2. The brand mark.
+2. Decided on 28 November 2026: the brand mark is the "Sannidhi" logo (design system, section 11). Still open: a Malayalam wordmark, and a check for similar logos or registered marks, which has not been done.
 3. Decided on 28 November 2026: the creator's email address is the contact address for general enquiries, collaboration and research.
 4. Whether to close open sign-up on staging now.
 5. Where to host a shareable preview.
