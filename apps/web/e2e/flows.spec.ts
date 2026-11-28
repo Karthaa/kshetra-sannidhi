@@ -44,13 +44,15 @@ test("the search page groups what it finds into temples, festivals, deities and 
 });
 
 test("a festival is found by name and leads to its own page", async ({ page }) => {
-  await page.goto("/en/search?q=pooram");
-  const festivals = page.locator("section[aria-labelledby='found-festival']");
-  await expect(festivals.getByRole("heading", { level: 3, name: "Thrissur Pooram" })).toBeVisible();
-  await expect(festivals).toContainText("Vadakkumnathan Temple");
   // A word that only sits inside a longer name ("puram" in a district) is not offered as a match.
+  await page.goto("/en/search?q=pooram");
+  await expect(page.locator("section[aria-labelledby='found-festival']")).toBeVisible();
   await expect(page.getByRole("heading", { level: 2, name: "Districts" })).toHaveCount(0);
-  await festivals.getByRole("link", { name: "Thrissur Pooram" }).click();
+  // More than one temple records the Thrissur Pooram, so the result is picked by the place it is at.
+  await page.goto("/en/search?q=thrissur+pooram");
+  const result = page.locator("section[aria-labelledby='found-festival'] li").filter({ hasText: "Vadakkumnathan Temple" });
+  await expect(result.getByRole("heading", { level: 3, name: "Thrissur Pooram" })).toBeVisible();
+  await result.getByRole("link", { name: "Thrissur Pooram" }).click();
   await expect(page).toHaveURL(/\/en\/festivals\/thrissur-pooram-vadakkumnathan-temple-thrissur$/);
   await expect(page.getByRole("heading", { level: 1, name: "Thrissur Pooram" })).toBeVisible();
 });

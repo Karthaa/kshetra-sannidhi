@@ -17,17 +17,23 @@ Related: the full inspection and gap report (49 areas compared with the founder'
 
 ## 2. What staging holds
 
+As counted on staging on 28 November 2026, after the research import of that evening (three research rounds, see section 10).
+
 | Item | Count | Note |
 |---|---|---|
-| Sacred sites | 152 | 54 source-supported and visible in the preview, 1 held in research, 97 leads that are not shown |
-| Statements (claims) | 442 | Each tied to its evidence. 0 are Verified, because no human has reviewed any |
-| Sources | 206 | 178 opened and cited, 28 unopened leads kept private |
+| Sacred sites | 154 | 126 source-supported and visible in the preview, 4 held in research for a person's decision, 24 leads that are not shown |
+| Visible records by kind | 126 | 110 temples, 8 kavus, 5 cave temples, 2 shrines, 1 temple complex. Every one of the 14 districts has at least 5 |
+| Statements (claims) | 848 | Each tied to its evidence. 11 are hidden as unverified. 0 are Verified, because no human has reviewed any |
+| Sources | 360 | 334 opened and cited, 26 unopened leads kept private |
+| Outside resources | 126 | 52 videos, 57 photographs, 12 articles, 3 official pages, 2 archive items, joined to records by 127 links. All wait for an editor and none is shown. 9 arrived restricted, each with the researcher's reason |
 | Photographs | 47 | Wikimedia Commons, each with author, licence, file page and a description. All await an editor's approval |
 | Photographs held back | 1 | Sabarimala: shows the sanctum with pilgrims. Held until an editor decides |
-| Visible records without a suitable photograph | 6 | No file, identity not provable, or only unsuitable pictures. They show a placeholder |
-| Malayalam statement text | 428 | Machine translated, unreviewed, and marked so on every page |
-| Coordinates | 34 sites | All approximate and unreviewed |
-| Users | 0 | Email sign-up is still open on staging (founder decision pending) |
+| Visible records without a photograph | 79 | The 72 records made from leads have none yet, and 7 first-round records have no suitable one. They show a placeholder |
+| Malayalam statement text | 848 | Machine translated, unreviewed, and marked so on every page |
+| Malayalam names seen in a source | 8 records | The other names in Malayalam script are not yet recorded |
+| Coordinates | 79 sites | All approximate and unreviewed |
+| Festival entries | 152 | 78 carry a Malayalam month read from the source's own wording |
+| Users | 1 | The founder's owner account, made by the founder. It had not been signed in to by 17:00 UTC. Sign-up was closed at 15:55 UTC and is open again, with phone sign-in on, after the founder's own changes to the page (decision pending) |
 
 ## 3. Phase 1A: what changed
 
@@ -251,3 +257,35 @@ Later the same day, after the founder approved installing the test browser on th
 | Browser tests on `6fdd6db` | 210 tests: 206 passed, 0 failed, 4 skipped by design, in 1.9 minutes |
 
 The support page has not yet been run on the PC.
+
+## 10. Research import of 28 November 2026 (staging only)
+
+What was imported: the second research round, which looked again at all 97 leads, and the media round, which went back over the 54 first-round records and collected videos, photographs and articles.
+
+| Step | Result |
+|---|---|
+| The import rewritten as a merge | It adds and updates in place, never deletes a record or a source, and leaves alone anything a signed-in person has reviewed, edited, held or removed. Outside resources arrive as pending only |
+| Rehearsal on a throwaway local database (`db/dryrun/rehearse_import.sh`) | 43 checks, all passed: the first round alone changes nothing, the trial undoes itself, a second run changes nothing, and the work of a pretend editor (an edited statement, a rewritten note, a held video, a hand-registered source, a removed link) is left alone |
+| The import's own report read in full | Fixed before anything went to staging: gap lines split in two at a semicolon inside brackets, about twenty gaps listed twice in different words, three gaps wrongly marked as answered, researchers' working notes in public text (one naming a photographer), and one managing body misspelt on its source page |
+| Trial on staging, first round only | Stopped itself as designed. It reported no change at all, which shows staging held exactly what the first-round files describe |
+| Trial on staging, all rounds | Stopped itself as designed, with the same numbers as the rehearsal |
+| The import (commit `bad834f`, 1,786,220 characters, one transaction, about 8 seconds) | Applied at 17:05 UTC |
+
+| Changed by the import | Count |
+|---|---|
+| Leads made into records | 75 (72 can be shown, 3 are held for a person). 22 leads stay hidden with the researcher's reason, and 2 new leads were added |
+| Records | 152 to 154 |
+| Statements | 442 to 848 (406 added, 27 changed) |
+| Evidence rows | 765 to 1,388 |
+| Sources | 206 to 360 |
+| Outside resources | 0 to 126, with 127 links |
+| Names | 65 added, 39 changed, 25 removed (the list forms of 25 lead names, kept in the staff notes) |
+| Map positions | 45 added |
+| Festival entries | 85 to 152 |
+| Change-log rows written | 2,672, none with a person as actor |
+
+Checked on staging afterwards: nothing is marked Verified; every resource is pending and none is visible to a visitor; the 4 held records and the 3 held statements are hidden; no record has two main names in one language; every shown statement has supporting evidence; `claim_integrity_issues` returns no rows; a visitor sees 126 records, 816 statements and 334 sources and cannot read staff notes, the change log, submissions or the import's summary.
+
+Held for a person: Kaliyattakkavu (privately owned, as before), Valliyankavu, Tulur Vanam and the Valiyakoikal temple at Pandalam; and three statements, on Mangala Devi (the interstate dispute), Lokanarkavu (the name of a community) and Kodungallur (a police matter).
+
+Not done: nobody has watched any video the researchers recorded, so only titles and channels are stored. No human has reviewed any of the new statements.

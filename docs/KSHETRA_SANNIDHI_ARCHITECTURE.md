@@ -154,7 +154,7 @@ A sacred site is an identity row. Every fact about it is a separate claim with i
 
 1. Researchers (AI research agents in this sprint) follow `research/RESEARCH_BRIEF.md` and write one JSON file per group of districts into `research/raw/`. Each file lists the sources that were opened, the researched sites with their statements and evidence, and candidate leads.
 2. `scripts/build_research_import.py` reads all raw files and writes `db/seed/research_import.sql` plus exports in `research/export/` (JSON, CSV and an import report). It enforces the evidence rules mechanically, whatever the researcher wrote: no statement may arrive as verified, evidence citing an unopened source is dropped, a statement is downgraded if it lacks the accountable sources its label requires, and a site is source-supported only if at least one publishable statement survives.
-3. The generated SQL is a full replace of AI-imported content and is safe to run again. It uses deterministic identifiers, so re-running an import keeps the same record ids and source codes.
+3. The generated SQL is a merge, not a replacement, and is safe to run again: it adds and updates in place, never deletes a record or a source, and leaves alone anything a signed-in person has worked on. It uses deterministic identifiers, so re-running an import keeps the same record ids and source codes. `db/dryrun/rehearse_import.sh` rehearses it on a throwaway local database first.
 4. The SQL is applied to staging as described in section 3.
 
 Every imported row is marked `origin = 'ai_assisted'` and `review = 'unreviewed'`. The methodology, source rules and data-quality policy have their own documents.

@@ -67,12 +67,17 @@ npm run test:e2e     # browser tests: desktop and phone, both languages
 
 There is no database connector and no database password in use. The working method:
 
-1. Edit the raw research files or the importer.
-2. Run `python3 scripts/build_research_import.py`. It rewrites `db/seed/research_import.sql` and a report in `research/export/import_report.md`.
-3. Post the SQL to the staging inbox: `python3 scripts/staging_inbox_post.py <label> db/seed/research_import.sql`. This only stores text, and prints a command with a hash.
-4. A project owner runs that printed `select public._deploy_apply('<label>', '<hash>');` in the Supabase SQL editor for the staging project. The call refuses any text whose hash differs.
+1. Edit the research files or the importer.
+2. Run `python3 scripts/build_research_import.py`. It rewrites `db/seed/research_import.sql` and a report in `research/export/import_report.md`. Read the whole report: it is where wrongly split lines, repeated gaps and a misspelt managing body were caught in November 2026.
+3. Rehearse it: `bash db/dryrun/rehearse_import.sh` (as root, with a local PostgreSQL 16). Every line must say `ok`.
+4. Build a trial copy: `python3 scripts/build_research_import.py --out <folder>` writes `research_import_preview.sql`, the same import followed by a deliberate error that carries the before and after counts, so it changes nothing.
+5. Post the trial to the staging inbox: `python3 scripts/staging_inbox_post.py <label> <folder>/research_import_preview.sql`. This only stores text, and prints a command with a hash.
+6. A project owner runs that printed `select public._deploy_apply('<label>', '<hash>');` in the Supabase SQL editor for the staging project. The call refuses any text whose hash differs. The trial must stop with `KSIMPORT` and the numbers the rehearsal gave.
+7. Post and run `db/seed/research_import.sql` itself the same way, then read `app_settings.last_research_import` and count the tables.
 
-The import is a full replace of AI-imported research rows. It never touches rows made by people.
+The import is a merge. It adds and updates AI-imported research rows in place, never deletes a record or a source, and leaves alone anything a signed-in person has reviewed, edited, held or removed. A second run changes nothing. If the importer changes after a build but before the import is applied, restore `research/source_codes.json` from git and delete `research/import_state.json` before building again; once an import has been applied, leave both alone, because they record what staging holds.
+
+Imported on 28 November 2026 (commit `bad834f`): all three research rounds. Staging went from 152 to 154 records (126 shown, 4 held, 24 leads), 442 to 848 statements, 206 to 360 sources, and gained 126 outside resources, all waiting for review.
 
 For a small correction to rows that are already on staging, write a one-off patch in `db/seed/staging_patches/` that changes only the columns concerned, and post that file the same way. The importer must produce the same result, so a fresh import and a patched database agree. `20261128_festival_months.sql` is the example.
 

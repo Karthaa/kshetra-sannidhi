@@ -185,7 +185,7 @@ Round 1 example: the researcher for Kaliyattakkavu left out the name of the owni
 
 ## 11. The import step and its mechanical safeguards
 
-Research files do not go into the database directly. `scripts/build_research_import.py` reads every file in `research/raw/`, applies fixed rules, and writes an SQL file for staging, the export files in `research/export/` and a report of everything it changed. These rules apply whatever a researcher wrote.
+Research files do not go into the database directly. `scripts/build_research_import.py` reads every file of every round (`research/raw/`, `research/leads-round/out/` and `research/media-round/out/`), applies fixed rules, and writes an SQL file for staging, the export files in `research/export/` and a report of everything it changed. These rules apply whatever a researcher wrote.
 
 | Safeguard | Rule in the script |
 |---|---|
@@ -279,6 +279,6 @@ These are stated plainly so that nobody mistakes the prototype dataset for finis
 5. **If the limit is reached.** Save, continue planning with searches, and try again after a few minutes, up to three spaced attempts. Then finish with what was gathered.
 6. **Build the import.** Run `python3 scripts/build_research_import.py` from the repository root. Read `research/export/import_report.md` and investigate every line under "Automatic corrections and flags".
 7. **Regenerate the registry document.** Run `python3 scripts/build_source_registry_doc.py`.
-8. **Load staging.** An authorised operator applies `db/seed/research_import.sql` to the staging database. Production is not touched.
+8. **Rehearse, then load staging.** Run `bash db/dryrun/rehearse_import.sh` on a local database first. Then an authorised operator applies a trial copy to the staging database, which must undo itself and report the expected counts, and after it `db/seed/research_import.sql`. The import is a merge: it never deletes a record or a source and leaves alone anything a person has worked on. Production is not touched.
 9. **Check the result.** On staging, confirm that `claim_integrity_issues` returns no rows, run `find_duplicate_candidates`, and compare the counts with the import report.
 10. **Queue for review.** New `source_supported` records join the human review queue. Nothing moves further without a reviewer.

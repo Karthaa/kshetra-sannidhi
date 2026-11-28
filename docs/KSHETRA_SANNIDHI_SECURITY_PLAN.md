@@ -97,7 +97,7 @@ No API role is granted insert, update or delete on `audit_log`. Editors and admi
 Known gaps:
 
 - `site_research`, `verification_reviews` and the vocabulary tables are not audited. `verification_reviews` is itself an append-only record, since no role is granted update or delete on it.
-- Changes made in a privileged session, such as the SQL editor, are recorded with no user. The research import runs this way and writes a large number of such rows on every run.
+- Changes made in a privileged session, such as the SQL editor, are recorded with no user. The research import runs this way. Since it became a merge on 28 November 2026 it writes rows only for what it actually changes (2,672 for the import of that day, none for a repeat run), and it treats a change-log row that does carry a user as a sign that a person has worked on the record, which it then leaves alone.
 - A database owner can alter or delete audit rows. The log protects against API users, not against the owner.
 - When a submission is updated or deleted, its previous contents are copied into the audit log, without the sender's name and email address. Migration `0005` removed those two fields from the copy and from the log rows that already held them. The message text is still copied, and a sender may have put personal details in it.
 - There is no retention rule and no review routine for the log.
@@ -187,6 +187,8 @@ These rules exist so that the platform cannot present unreviewed material as est
 | A restricted site can never be published. A family temple must be restricted or carry a recorded authorisation. | Table constraints `restricted_never_published` and `family_temple_needs_authorization`. |
 | The research importer cannot produce a verified claim. Any status outside its allowed list becomes unverified. A claim keeps multi_source or single_source only if enough opened, accountable sources support it. | `scripts/build_research_import.py`. |
 | Everything the importer writes is marked AI-assisted and unreviewed. Malayalam text it produces is marked machine translation. | Same script, using the `origin`, `review` and translation-origin columns. |
+| The research import never deletes a record or a source, and never changes a record, a staff note, a resource or a link that a signed-in person has reviewed, edited, held or removed. | `scripts/research_import_merge.sql`. Rehearsed before every import by `db/dryrun/rehearse_import.sh`, with a pretend editor's work in place. |
+| Outside resources (videos, photographs, articles) are imported as pending only, are never linked to a statement as evidence, and a resource a researcher flagged arrives restricted with the reason. Nothing is shown until an editor approves it. | Same merge file, and the policies on `external_resources` and `site_resources`. Checked on staging after the import of 28 November 2026: a visitor sees none of the 126. |
 | Sources that nobody opened are not shown to the public and cannot support a claim. | Importer sets `is_public` from `was_fetched`. Policy on `sources`. Verified by test. |
 | Unverified, community-contributed and rejected claims are never public. | Policy on `claims`. Verified by test. |
 | An image cannot be stored without an author, a licence and a source page. | Not-null columns on `media_assets`. |

@@ -55,7 +55,10 @@ Migrations are kept in `db/migrations` rather than `supabase/migrations` on purp
 
 ```bash
 python3 scripts/build_research_import.py   # rebuilds db/seed/research_import.sql and research/export/*
+bash db/dryrun/rehearse_import.sh           # rehearses the import on a throwaway local database
 ```
+
+The import is a merge: it adds and updates in place, never deletes a record or a source, and leaves alone anything a signed-in person has worked on. `docs/KSHETRA_SANNIDHI_HANDOVER.md` section 5 gives the steps for applying it to staging.
 
 The importer enforces the evidence rules mechanically. It never emits a "verified" status, it drops evidence that cites a source nobody opened, and it downgrades statements that lack an accountable source. Read `docs/KSHETRA_SANNIDHI_RESEARCH_METHODOLOGY.md` before adding records.
 

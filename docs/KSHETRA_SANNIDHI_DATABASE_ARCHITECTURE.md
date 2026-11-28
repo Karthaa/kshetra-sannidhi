@@ -255,7 +255,7 @@ A Malayalam name is stored only when it was seen in Malayalam script in a source
 
 ## 9. How the research import maps to tables
 
-`scripts/build_research_import.py` reads `research/raw/*.json` and writes `db/seed/research_import.sql`.
+`scripts/build_research_import.py` reads the research files of three rounds and writes `db/seed/research_import.sql`: `research/raw/*.json` (the first round), `research/leads-round/out/group_*.json` (the second round, which looked again at the 97 leads) and `research/media-round/out/*.json` (the media round, which went back over the 54 first-round records and collected outside resources). The table below describes the first round's files; the two later rounds use the same shapes, and what they add is listed after it.
 
 | Raw JSON | Table | Notes |
 |---|---|---|
@@ -272,6 +272,17 @@ A Malayalam name is stored only when it was seen in Malayalam script in a source
 | `sites[].managing_body` | `organizations` | Created on first mention. |
 | `candidates[]` | `sacred_sites` with status candidate, plus a primary name | Leads only. Never public. |
 
+What the later rounds add:
+
+| Research file | Table | Notes |
+|---|---|---|
+| Second round, `sites[]` with a `lead_slug` | `sacred_sites` and its child tables | The lead keeps its row and its id and becomes a record under the researcher's name for it. The form of the name the first round listed is kept in the staff notes. |
+| Second round, `leads_not_promoted[]` | `site_research` | The lead stays a candidate. What was tried and why it was not made into a record go into its staff notes. |
+| Media round, `site_findings[].new_claims[]` | `claims`, `claim_evidence`, `claim_translations` | New statements on first-round records, through the same checks. |
+| Media round, `added_evidence[]` | `claim_evidence` | More support for a first-round statement. Each reference such as `C03` is checked against `research/media-round/round1_claim_refs.json`, and the build stops if it no longer points at the same statement. Two independent accountable publishers lift single_source to multi_source. |
+| Media round, `resources[]` | `external_resources`, `resource_notes`, `site_resources` | Videos, photographs, articles and official pages. Always `review_state = 'pending'`. A resource the researcher flagged arrives `restricted` with the reason in `resource_notes.sensitivity_note`. Never linked to a statement as evidence. |
+| Media round, `gaps_remaining[]` | `sacred_sites.known_gaps` | The public list of what is not yet documented, rebuilt from the researcher's list and the earlier gaps that were neither answered nor listed again. |
+
 Checks the importer applies whatever the researcher wrote:
 
 - A claim that arrives with any status outside multi_source, single_source, traditional_account, disputed or unverified is stored as unverified. In particular, nothing can arrive as verified.
@@ -279,7 +290,20 @@ Checks the importer applies whatever the researcher wrote:
 - multi_source needs two accountable sources and single_source needs one. Otherwise the claim is downgraded. An accountable source is one that was opened, has high or medium reliability, and is not lead-only.
 - Every row is written with `origin = 'ai_assisted'` and stays `review = 'unreviewed'`.
 
-Identifiers are UUIDv5 values derived from stable keys (a fixed namespace plus the slug or URL), so rebuilding the import produces the same ids. The script starts by deleting AI-imported sites whose `origin_detail` begins with `research-import`, which cascades to their child rows, and then re-inserts everything. It is a full replace of imported content and does not touch rows created by people. One side effect is that each run writes a large number of audit rows.
+Identifiers are UUIDv5 values derived from stable keys (a fixed namespace plus the slug or URL), so rebuilding the import produces the same ids.
+
+**The import is a merge, not a replacement** (since 28 November 2026). The generated file has two parts. The first loads what the research files say into temporary tables. The second, `scripts/research_import_merge.sql`, changes the database only where it differs:
+
+- It never deletes a record or a source. A source already stored under the same address is reused, whoever registered it.
+- It leaves alone every record a signed-in person has reviewed, published or changed (worked out from the record's status, its reviewer columns, `verification_reviews`, verified statements, and change-log rows that carry an actor), and it lists those records in its summary.
+- It replaces a record's staff notes only when the stored text is one the import itself wrote (fingerprints are kept in `research/import_state.json`).
+- Outside resources are only ever added as pending. One an editor has approved, rejected, held or removed is not changed or added again, and a link an editor removed is not put back.
+- It ends with its own checks (no count falls, nothing import-made is verified, every new resource is pending, the statements equal the files) and writes a summary to `app_settings.last_research_import`, which is not public.
+- A second run with the same files changes nothing and writes no change-log rows.
+
+A few decisions are made by a person and written into the importer as short tables, each with its reason: records and statements held for an editor (`HOLD`, `HOLD_CLAIMS`), the reader's wording of five "sources differ" notes (`PUBLIC_NOTES`), one accepted correction (`CORRECTIONS`), four map positions taken from statements (`POSITION_FROM_STATEMENT`), edits to the public lists of gaps (`GAP_EDITS`) and one misspelt managing body (`ORG_SPELLING`). The build stops if an entry no longer matches the research files.
+
+`db/dryrun/rehearse_import.sh` rehearses an import on a throwaway local database before it goes anywhere near staging: the first round alone must change nothing, the preview must undo itself, a second run must change nothing, and the work of a pretend editor must be left alone.
 
 ## 10. Migration order and applying to a fresh project
 

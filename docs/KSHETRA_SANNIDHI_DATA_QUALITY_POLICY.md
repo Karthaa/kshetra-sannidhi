@@ -216,7 +216,7 @@ Nothing that was once visible is silently deleted.
 | `archived` | Site | The record should no longer be used: a duplicate after merging, a site recorded in error, or a withdrawal requested by those responsible for a private site. | Hidden from visitors. Kept for the record. Only an editor can archive a published site. |
 | Source withdrawn | Source | A page disappears or is found unreliable. | The source stays in the registry with a note. Its reliability is lowered, and every statement that relied on it is re-evaluated. A dead link is not a reason to delete evidence. |
 
-Deleting a site needs the admin role. Deletion is for test rows and legal removal requests only. The full replace performed by the research import applies only to AI-imported rows on staging. Once human review begins, the import must be changed so that it never overwrites a reviewed record. That change is not built and is a condition for starting review.
+Deleting a site needs the admin role. Deletion is for test rows and legal removal requests only. The research import no longer deletes anything: since 28 November 2026 it is a merge that adds and updates AI-imported rows in place and leaves alone every record a person has worked on. The condition set earlier for starting human review, that the import must never overwrite a reviewed record, is now met and is rehearsed before every import (`db/dryrun/rehearse_import.sh`).
 
 ## 8. Metrics
 

@@ -7,9 +7,10 @@ test("festivals are grouped by the Malayalam month their source names", async ({
   await expect(kumbham.getByRole("heading", { level: 3 })).toContainText("Kumbham");
   await expect(kumbham.getByRole("link", { name: "Attukal Pongala" })).toBeVisible();
   // A festival whose source names no month is listed apart, never placed in a month by guesswork.
+  // More than one temple records the Thrissur Pooram, so the entry is found by its own address.
   const other = page.locator("section[aria-labelledby='other-timing']");
-  await expect(other.getByRole("link", { name: "Thrissur Pooram" })).toBeVisible();
-  await expect(page.locator("section[aria-labelledby='by-month']").getByRole("link", { name: "Thrissur Pooram" })).toHaveCount(0);
+  await expect(other.locator(`a[href$="/festivals/${FESTIVAL_NO_TIMING}"]`)).toBeVisible();
+  await expect(page.locator(`section[aria-labelledby='by-month'] a[href$="/festivals/${FESTIVAL_NO_TIMING}"]`)).toHaveCount(0);
 });
 
 test("the festival list can be narrowed to one district and widened again", async ({ page }) => {
