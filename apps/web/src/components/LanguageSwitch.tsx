@@ -33,12 +33,30 @@ function Links({ current, target, onDark, compact }: { current: Locale; target: 
   );
 }
 
+interface SwitchProps {
+  current: Locale;
+  onDark: boolean;
+  compact: boolean;
+}
+
 /** Keeps the reader on the same page, with the same filters, in the other language. */
-function SamePageLinks({ current, onDark, compact }: { current: Locale; onDark: boolean; compact: boolean }) {
-  const pathname = usePathname() || `/${current}`;
+function SamePageLinks({ rest, ...props }: SwitchProps & { rest: string }) {
   const query = useSearchParams().toString();
+  return <Links {...props} target={(l) => `/${l}${rest}${query ? `?${query}` : ""}`} />;
+}
+
+/**
+ * The page address is known before the filters are, so the link is built in two steps.
+ * Until the browser has read the filters, the link already leads to the same page.
+ */
+function SamePathLinks(props: SwitchProps) {
+  const pathname = usePathname() || `/${props.current}`;
   const rest = pathname.replace(/^\/(en|ml)(?=\/|$)/, "");
-  return <Links current={current} onDark={onDark} compact={compact} target={(l) => `/${l}${rest}${query ? `?${query}` : ""}`} />;
+  return (
+    <Suspense fallback={<Links {...props} target={(l) => `/${l}${rest}`} />}>
+      <SamePageLinks {...props} rest={rest} />
+    </Suspense>
+  );
 }
 
 /** `compact` shortens the label on narrow screens, where the header has room for little more than a glyph. */
@@ -46,7 +64,7 @@ export function LanguageSwitch({ current, label, onDark = false, compact = false
   return (
     <nav aria-label={label} className={`flex items-center ${className}`}>
       <Suspense fallback={<Links current={current} onDark={onDark} compact={compact} target={(l) => `/${l}`} />}>
-        <SamePageLinks current={current} onDark={onDark} compact={compact} />
+        <SamePathLinks current={current} onDark={onDark} compact={compact} />
       </Suspense>
     </nav>
   );
