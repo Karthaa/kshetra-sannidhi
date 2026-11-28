@@ -88,6 +88,17 @@ drop table public._deploy_inbox;
 - Imported photographs are `pending`. An editor has to approve each one before it can appear outside the research preview.
 - Six visible records have no photograph. The reasons are in the `skipped` list of `site_images.json`. Do not fill the gap with a picture of another place.
 
+## 6a. The support page
+
+`/support` is a quiet "Buy me a coffee" page. The founder's rules: it is not a donation campaign, the creator is never the centre of the site, there are no pop-ups or banners, and nothing about it appears on the home page.
+
+- Payment details are configuration, never code. They are read from the server's environment each time the page is asked for (`apps/web/src/lib/support-config.ts`). The keys are listed, blank, in `apps/web/.env.example`.
+- To open support: add `SUPPORT_UPI_ID` (and, if wanted, `SUPPORT_UPI_NAME`) to `apps/web/.env.local` on the machine that serves the site, then restart the server. No rebuild is needed. With no valid UPI address the page says support is not open yet.
+- Bank transfer details show only when `SUPPORT_BANK_ENABLED=true` and the bank fields are complete. Leave this off unless the founder has confirmed, in their own words, that the account may be public.
+- Never commit a real UPI address, account number or IFSC, and never put one in a document, a test or a screenshot. The tests use made-up values on two extra copies of the server (ports 3101 and 3102, see `playwright.config.ts`).
+- The page only prepares a payment: a `upi://pay` link and the same link as a QR code. It cannot know whether a payment happened, and must never say that one did. Do not add a payment gateway or a verification step without the founder's separate approval.
+- The creator's details live in `apps/web/src/lib/creator.ts`, and the portrait in `apps/web/public/creator/`. Only the name, the role, the portrait and the three links the founder supplied are shown.
+
 ## 7. How a record becomes trustworthy
 
 `candidate` (a lead, never shown) → `in_research` → `source_supported` (shown in the preview, labelled as awaiting review) → `human_reviewed` → `published`.

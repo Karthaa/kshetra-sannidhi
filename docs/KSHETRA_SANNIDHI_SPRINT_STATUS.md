@@ -1,6 +1,6 @@
 # Kshetra Sannidhi sprint status
 
-Updated: 28 November 2026, Phase 1B in progress (search page done).
+Updated: 28 November 2026, Phase 1B in progress (search page and support page done).
 This is a research preview on staging. It is a prototype, not a production-ready system, and nothing in it has been reviewed by a human editor.
 
 Related: the full inspection and gap report (49 areas compared with the founder's master prompt) is the Claude Doc "Kshetra Sannidhi inspection and gap report". This file is the short running status.
@@ -52,6 +52,14 @@ Goal: bring the existing prototype into line with the founder's master prompt of
 4. The link to the other language keeps the reader on the same page from the first moment, then adds the filters.
 5. The app now gives each staging read a time limit and tries a failed read up to three times. A write, such as a contribution, is never repeated. This follows one build on the founder's PC that timed out on a slow staging read and passed when run again.
 
+6. A creator note and a "Buy me a coffee" support page, from the founder's brief of 28 November 2026:
+   - `/support` in English and Malayalam: what support helps with, a choice of ₹51, ₹101, ₹251 or a custom amount, a UPI payment link for phones and a QR code for other devices, plain payment instructions, and a small creator note.
+   - A small creator note on the About page (portrait, name, role, three links) and one link in the footer. Nothing on the home page, no pop-up, no banner.
+   - No payment detail is in the code. The UPI address is read from the server's configuration. With none set, the page says support is not open yet and the amount choices are switched off.
+   - Bank transfer details are built but hidden. They show only when the configuration switches them on. The founder's brief both forbids and permits publishing them, so they stay off until the founder confirms.
+   - The page prepares a payment and stops. It never learns whether a payment was made and never says one was. It asks for no PIN, password or personal detail.
+   - One new runtime dependency, `qrcode-generator` (MIT, no dependencies of its own), draws the QR code in the browser. One new test-only dependency, `jsqr` (Apache-2.0), reads the code back in the tests.
+
 No database change has been made in Phase 1B so far.
 
 ## 4. Database changes in Phase 1A (staging only)
@@ -90,6 +98,9 @@ Phase 1B checks so far (cloud workspace, same day). The whole browser suite has 
 | Nine design widths, now including the search page (desktop project) | 2 passed, 2 skipped by design on the phone project |
 | Page rendering on desktop after the data-read change (42 tests) | 42 passed |
 | Retry behaviour of the data client, with a stand-in network (8 cases) | As designed: reads retried up to three times, writes never retried |
+| Support page tests, first run (24 tests: desktop and phone, no payment details and made-up test details, both languages) | 22 passed, 2 failed. Both failures were one test locator that also matched a hidden page announcer |
+| Support page tests after fixing the locator and adding a check that reads the QR code back (24 tests) | 24 passed. The QR code holds exactly the same payment link as the button |
+| All other browser tests after the footer and About changes (218 tests) | 214 passed, 0 failed, 4 skipped by design. Together with the 24 above that is the whole browser suite: 242 tests, 238 passed, 0 failed, 4 skipped |
 
 Not tested: a person using a screen reader or keyboard only; real phones; slow networks; load; the contribution form storing a real row (the write test is skipped by default).
 
@@ -128,6 +139,10 @@ Deeper knowledge (deity profiles, stories, trails, learning pages), optional acc
 6. Analytics: none, or a privacy-respecting one.
 7. Backups and the Supabase plan.
 
+8. Support page: the UPI address to receive support (none was supplied, so the page shows "not open yet").
+9. Support page: whether the bank account details may be shown publicly. The brief says both no and yes.
+10. Support page: how the creator's name should be written in Malayalam (it is shown in English for now), and whether the line "no tax receipt is issued" is right.
+
 Decided on 28 November 2026: four evidence labels plus a "Tradition or belief" marker; long test runs and builds go to the founder's PC.
 
 ## 9. Results on the founder's PC
@@ -145,4 +160,16 @@ Run on 28 November 2026 on KarthaPC, on the Phase 1A code (commit `f15811a`), af
 | Database security rules | 16 passed, 0 failed, 1 skipped by design |
 | Browser tests | Not run. The test browser was not installed on the PC. The founder approved installing it later the same day |
 
-The browser test numbers in section 5 therefore come from the cloud workspace. When the suite runs on the PC, its numbers belong here.
+Later the same day, after the founder approved installing the test browser on the PC:
+
+| Step | Result |
+|---|---|
+| Test browser | Playwright's Chromium installed (about 116 MB downloaded) |
+| Browser tests on the Phase 1A code (`f15811a`) | 182 tests: 178 passed, 0 failed, 4 skipped by design, in 1.8 minutes |
+| Update to the search page code (`6fdd6db`) | Bundle hash checked, fast-forwarded, pushed to GitHub |
+| Build | Passed first time, 243 pages |
+| Type check and lint | Passed |
+| Database security rules | 16 passed, 0 failed, 1 skipped by design |
+| Browser tests on `6fdd6db` | 210 tests: 206 passed, 0 failed, 4 skipped by design, in 1.9 minutes |
+
+The support page has not yet been run on the PC.

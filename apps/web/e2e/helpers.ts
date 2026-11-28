@@ -44,3 +44,31 @@ export async function openFilters(page: Page, label: string): Promise<void> {
   const summary = page.locator("form details > summary", { hasText: label });
   if (!(await summary.locator("xpath=..").evaluate((d) => (d as HTMLDetailsElement).open))) await summary.click();
 }
+
+const axePath = require.resolve("axe-core/axe.min.js");
+
+export interface AxeViolation {
+  id: string;
+  impact: string | null;
+  help: string;
+  nodes: { target: string[] }[];
+}
+
+/** Runs axe on the page as it stands and returns what it finds against WCAG 2.2 A and AA. */
+export async function audit(page: Page): Promise<AxeViolation[]> {
+  await page.addScriptTag({ path: axePath });
+  return page.evaluate(async () => {
+    // @ts-expect-error axe is injected above
+    const result = await window.axe.run(document, { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"] } });
+    return result.violations.map((v: AxeViolation) => ({ id: v.id, impact: v.impact, help: v.help, nodes: v.nodes.slice(0, 3).map((n) => ({ target: n.target })) }));
+  });
+}
+
+/**
+ * The support page is checked under two configurations, each on its own copy of the server
+ * (see playwright.config.ts). The payment details there are made up and exist only for the tests.
+ */
+export const SUPPORT_OFF = process.env.E2E_SUPPORT_OFF_URL || "http://localhost:3101";
+export const SUPPORT_ON = process.env.E2E_SUPPORT_ON_URL || "http://localhost:3102";
+export const TEST_UPI = { id: "kshetra.test@invalid", name: "Test Payee" };
+export const TEST_BANK = { holder: "Test Holder", account: "000000000000", ifsc: "TEST0000000", bank: "Test Bank", branch: "Testville" };

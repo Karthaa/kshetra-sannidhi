@@ -33,6 +33,7 @@ export function SiteFooter({ locale, dict, preview }: { locale: Locale; dict: Di
         { href: `${p}/about/methodology`, label: t.methodology },
         { href: `${p}/about/policies`, label: t.policies },
         { href: `${p}/contribute`, label: t.contribute },
+        { href: `${p}/support`, label: dict.ui.support.footerLink },
       ],
     },
   ];

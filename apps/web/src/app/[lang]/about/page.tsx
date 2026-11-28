@@ -1,5 +1,6 @@
 import { CircleDashed } from "lucide-react";
 import type { Metadata } from "next";
+import { CreatorCard } from "@/components/CreatorCard";
 import { MoreLink, PageIntro } from "@/components/Section";
 import { getDictionary } from "@/i18n";
 import { getLocale } from "@/lib/locale";
@@ -80,6 +81,16 @@ export default async function AboutPage() {
               <MoreLink href={`/${locale}/about/policies`}>{u.readPolicies}</MoreLink>
               <MoreLink href={`/${locale}/sources`}>{dict.sources.title}</MoreLink>
             </div>
+          </div>
+        </section>
+
+        {/* Kept small on purpose: the record is the subject of this site, not the person who builds it. */}
+        <section aria-labelledby="creator" className="mt-16 grid gap-x-14 gap-y-5 border-t border-line pt-10 lg:grid-cols-[0.6fr_1.4fr]">
+          <h2 id="creator" className="h-sub">{dict.ui.support.creatorTitle}</h2>
+          <div>
+            <CreatorCard dict={dict} />
+            <p className="measure mt-4 text-[0.97rem] text-ink-soft">{dict.ui.support.aboutLine}</p>
+            <div className="mt-2"><MoreLink href={`/${locale}/support`}>{dict.ui.support.footerLink}</MoreLink></div>
           </div>
         </section>
       </div>
