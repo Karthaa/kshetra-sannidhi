@@ -40,6 +40,7 @@ export function navModel(locale: Locale, dict: Dictionary): NavGroup[] {
         { href: `${p}/about/methodology`, label: t.methodology, hint: t.hintMethodology },
         { href: `${p}/sources`, label: t.sources, hint: t.hintSources },
         { href: `${p}/about/policies`, label: t.policies, hint: t.hintPolicies },
+        { href: `${p}/about/contact`, label: t.contact, hint: t.hintContact },
       ],
     },
   ];

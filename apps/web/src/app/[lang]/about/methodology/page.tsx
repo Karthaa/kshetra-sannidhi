@@ -14,6 +14,21 @@ export async function generateMetadata(): Promise<Metadata> {
   return { title: dict.ui.about.methodTitle, description: dict.ui.about.methodLead, alternates: languageAlternates("/about/methodology") };
 }
 
+/** A titled list of plain statements about how the record works. */
+function Points({ id, title, items, row, children }: { id: string; title: string; items: string[]; row: string; children?: React.ReactNode }) {
+  return (
+    <section id={id} aria-labelledby={`h-${id}`} className={`mt-16 scroll-mt-24 ${row}`}>
+      <h2 id={`h-${id}`} className="h-section">{title}</h2>
+      <div>
+        <ul className="measure border-b border-line">
+          {items.map((line) => (<li key={line} className="border-t border-line py-3.5 text-ink-soft">{line}</li>))}
+        </ul>
+        {children}
+      </div>
+    </section>
+  );
+}
+
 export default async function MethodologyPage() {
   const locale = await getLocale();
   const dict = getDictionary(locale);
@@ -36,8 +51,14 @@ export default async function MethodologyPage() {
             { id: "labels", label: a.statusTitle },
             { id: "stages", label: a.stagesTitle },
             { id: "which-sources", label: a.sourcesTitle },
+            { id: "differ", label: u.differTitle },
+            { id: "publication", label: u.publishTitle },
+            { id: "contributions", label: u.contribTitle },
+            { id: "guidelines", label: u.guideTitle },
+            { id: "history", label: u.historyTitle },
             { id: "ai", label: a.aiTitle },
             { id: "rights", label: a.rightsTitle },
+            { id: "limits", label: u.limitsTitle },
             { id: "coverage", label: a.coverageTitle },
           ]}
         />
@@ -66,9 +87,21 @@ export default async function MethodologyPage() {
           <h2 id="h-which-sources" className="h-section">{a.sourcesTitle}</h2>
           <div>
             <p className="prose-read">{a.sourcesBody}</p>
+            <p className="measure mt-4 text-ink-soft"><span className="font-semibold text-ink">{u.registryTitle}.</span> {u.registryBody}</p>
             <div className="mt-4"><MoreLink href={`/${locale}/sources`}>{dict.sources.title}</MoreLink></div>
           </div>
         </section>
+
+        <Points id="differ" title={u.differTitle} items={u.differ} row={row} />
+        <Points id="publication" title={u.publishTitle} items={u.publish} row={row} />
+        <Points id="contributions" title={u.contribTitle} items={u.contrib} row={row}>
+          <div className="mt-4 flex flex-wrap gap-x-8 gap-y-2">
+            <MoreLink href={`/${locale}/contribute`}>{dict.ui.nav.contribute}</MoreLink>
+            <MoreLink href={`/${locale}/about/policies#corrections`}>{u.readCorrections}</MoreLink>
+          </div>
+        </Points>
+        <Points id="guidelines" title={u.guideTitle} items={u.guide} row={row} />
+        <Points id="history" title={u.historyTitle} items={u.history} row={row} />
 
         <section id="ai" aria-labelledby="h-ai" className={`mt-16 scroll-mt-24 ${row}`}>
           <h2 id="h-ai" className="h-section">{a.aiTitle}</h2>
@@ -82,6 +115,8 @@ export default async function MethodologyPage() {
             <div className="mt-4"><MoreLink href={`/${locale}/about/policies`}>{u.readPolicies}</MoreLink></div>
           </div>
         </section>
+
+        <Points id="limits" title={u.limitsTitle} items={u.limits} row={row} />
 
         <section id="coverage" aria-labelledby="h-coverage" className="mt-16 scroll-mt-24">
           <h2 id="h-coverage" className="h-section">{a.coverageTitle}</h2>

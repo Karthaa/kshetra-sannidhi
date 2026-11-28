@@ -22,7 +22,7 @@ These come from the founder's briefs and apply to every change.
 |---|---|
 | Repository | GitHub `Karthaa/kshetra-sannidhi` (private). Work branch `claude/kerala-foundation`, draft pull request #1 |
 | Web app | `apps/web` (Next.js App Router, React, TypeScript, Tailwind, Supabase JS, Leaflet) |
-| Database migrations | `db/migrations/0001` to `0003` (foundation, security, views and functions) |
+| Database migrations | `db/migrations/`: `0001_foundation.sql`, `0002_security.sql`, `0003_views_and_functions.sql`, `0004_reference_data.sql`, `0005_contributions.sql` |
 | Research data, raw | `research/raw/group_A.json` to `group_H.json`, `source_registry.json`, `site_images.json` |
 | Importer | `scripts/build_research_import.py` writes `db/seed/research_import.sql` and `research/export/` |
 | Founder's document set | `docs/KSHETRA_SANNIDHI_*.md` |
@@ -103,6 +103,12 @@ drop table public._deploy_inbox;
 - The page only prepares a payment: a `upi://pay` link and the same link as a QR code. It cannot know whether a payment happened, and must never say that one did. Do not add a payment gateway or a verification step without the founder's separate approval.
 - The creator's details live in `apps/web/src/lib/creator.ts`, and the portrait in `apps/web/public/creator/`. Only the name, the role, the portrait and the three links the founder supplied are shown.
 
+## 6b. Contact, methodology and footer
+
+- `/about/contact` shows one email address, read from `apps/web/src/lib/creator.ts`. It is the address the founder supplied for display. Do not add a telephone number, a postal address or another address unless the founder supplies it. Corrections always go to the contribution form.
+- The methodology page (`/about/methodology`) states what the system does today, line by line. When behaviour changes (an editor is appointed, a review happens, a change page is built), change the matching line in `apps/web/src/i18n/ui.en.ts` and `ui.ml.ts` in the same commit. Never let it claim a review, a verification or an affiliation that has not happened.
+- The footer has four link columns and a language link. Privacy, terms and editorial standards are sections of `/about/policies`.
+
 ## 7. How a record becomes trustworthy
 
 `candidate` (a lead, never shown) → `in_research` → `source_supported` (shown in the preview, labelled as awaiting review) → `human_reviewed` → `published`.
@@ -125,4 +131,4 @@ Each statement carries its own status and evidence. The reader sees one of four 
 
 ## 9. Next task
 
-Phase 1B, in this order: dedicated search page (done, at `/search`), festival pages and month data, contribution reference numbers and rate limit, contact and methodology pages, search-engine and sharing foundations (kept switched off), a minimal editor sign-in and review queue. Details are in the sprint status file and the gap report.
+Phase 1B, in this order: dedicated search page (done, at `/search`), festival pages and month data (done), contribution reference numbers and rate limit (done), contact and methodology pages (done), search-engine and sharing foundations (kept switched off), a minimal editor sign-in and review queue. Details are in the sprint status file and the gap report.

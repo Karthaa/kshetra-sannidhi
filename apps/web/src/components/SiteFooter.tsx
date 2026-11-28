@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
+import { LanguageSwitch } from "./LanguageSwitch";
 import { Brand } from "./SiteHeader";
 
 export function SiteFooter({ locale, dict, preview }: { locale: Locale; dict: Dictionary; preview: boolean }) {
@@ -31,16 +32,25 @@ export function SiteFooter({ locale, dict, preview }: { locale: Locale; dict: Di
       links: [
         { href: `${p}/about`, label: t.project },
         { href: `${p}/about/methodology`, label: t.methodology },
-        { href: `${p}/about/policies`, label: t.policies },
         { href: `${p}/contribute`, label: t.contribute },
         { href: `${p}/support`, label: dict.ui.support.footerLink },
+      ],
+    },
+    {
+      title: dict.ui.footer.help,
+      links: [
+        { href: `${p}/about/contact`, label: t.contact },
+        { href: `${p}/contribute?topic=correction`, label: dict.ui.footer.correction },
+        { href: `${p}/about/policies#editorial`, label: dict.ui.footer.editorial },
+        { href: `${p}/about/policies#privacy`, label: dict.ui.footer.privacy },
+        { href: `${p}/about/policies#terms`, label: dict.ui.footer.terms },
       ],
     },
   ];
   const link = "inline-flex min-h-9 items-center text-inverse-mute underline decoration-transparent underline-offset-4 transition-colors duration-[var(--duration-fast)] hover:text-inverse hover:decoration-accent-bright";
   return (
     <footer className="mt-24 bg-brand-deep text-inverse">
-      <div className="container-page grid gap-x-10 gap-y-10 py-14 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+      <div className="container-page grid gap-x-10 gap-y-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1.1fr]">
         <div>
           <Brand locale={locale} dict={dict} onDark />
           <p className="mt-5 max-w-sm text-[0.97rem] text-inverse-mute">{dict.footer.about}</p>
@@ -56,9 +66,16 @@ export function SiteFooter({ locale, dict, preview }: { locale: Locale; dict: Di
         ))}
       </div>
       <div className="border-t border-white/12">
-        <div className="container-page space-y-1 py-5 text-[0.86rem] text-inverse-mute">
-          <p>{preview ? dict.footer.disclaimer : dict.home.coverageNote}</p>
-          <p>{dict.ui.footer.photos}</p>
+        <div className="container-page flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-5 text-[0.86rem] text-inverse-mute">
+          <div className="space-y-1">
+            <p>{preview ? dict.footer.disclaimer : dict.home.coverageNote}</p>
+            <p>{dict.ui.footer.photos}</p>
+          </div>
+          {/* Language access: the same page in the other language, from the foot of every page. */}
+          <div className="flex flex-wrap items-center gap-x-2">
+            <span aria-hidden="true">{dict.ui.footer.language}</span>
+            <LanguageSwitch current={locale} label={dict.ui.footer.language} onDark />
+          </div>
         </div>
       </div>
     </footer>

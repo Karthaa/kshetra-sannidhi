@@ -58,7 +58,7 @@ export default async function PoliciesPage() {
           <h2 id="h-contact" className="h-section">{u.contactTitle}</h2>
           <div>
             <p className="measure text-ink-soft">{u.contactBody}</p>
-            <Link href={`/${locale}/contribute`} className="btn btn-secondary mt-5">{u.contactButton}</Link>
+            <Link href={`/${locale}/about/contact`} className="btn btn-secondary mt-5">{u.contactButton}</Link>
           </div>
         </section>
       </div>

@@ -1,6 +1,6 @@
 # Kshetra Sannidhi sprint status
 
-Updated: 28 November 2026, Phase 1B in progress (search page and support page done).
+Updated: 28 November 2026, Phase 1B in progress (search, support, festivals, contributions, and the contact, methodology and footer step done).
 This is a research preview on staging. It is a prototype, not a production-ready system, and nothing in it has been reviewed by a human editor.
 
 Related: the full inspection and gap report (49 areas compared with the founder's master prompt) is the Claude Doc "Kshetra Sannidhi inspection and gap report". This file is the short running status.
@@ -76,6 +76,12 @@ Goal: bring the existing prototype into line with the founder's master prompt of
    - The change log no longer copies a sender's name or email.
    - Not built: photograph upload (the form still asks where the photograph can be seen), contributor accounts, and a per-visitor limit.
 
+9. Contact, methodology and footer (no database change):
+   - A contact page at `/about/contact`, listed in the About menu. Corrections are sent to the contribution form. Everything else (general enquiries, technical problems, feedback, collaboration, volunteering, research) goes to one email address, shown as text with a copy button. It is the address the founder supplied for public display on the creator note; the founder has not yet said it is also the right address for general enquiries. No telephone number, postal address or other contact detail is shown, and none was invented. The page says there is no support desk, no promised reply time and no institutional affiliation.
+   - The methodology page gained six sections: when sources disagree, what is published and when, how a contribution is handled, community guidelines, update history, and the limits of this record. Each line states what the system does today. Where something is missing the page says so: no editor has been appointed, no human has reviewed a record, the Malayalam statement text is machine translated, positions are approximate, and there is no public page of changes yet.
+   - The line "every statement shown carries evidence from a source that can be named in public" was checked on staging as an anonymous visitor before it was written: 428 visible statements, none without a public source. A database test already fails if that stops being true. It is a tested condition, not a hard rule in the database.
+   - The footer gained a fourth column, "Help and policies": contact, send a correction (which opens the form on the correction path), editorial standards, privacy and terms. It also offers the same page in the other language. The policies page now points to the contact page.
+
 Database change for contributions (staging only), `db/migrations/0005_contributions.sql`, applied on 28 November 2026 through the staging inbox after a dry run on a local copy of the tables:
 
 - Adds three columns to `submissions` (`topic`, `rights_confirmed`, `reference`), three checks, one unique index, one setting (`submission_limits`), one trigger (`guard_submission`) and two functions (`submit_contribution`, `new_submission_reference`). Replaces the `audit_row` function with one that leaves a sender's name and email out.
@@ -140,7 +146,12 @@ Phase 1B checks so far (cloud workspace, same day). The whole browser suite has 
 | The form's write test, run on its own on desktop | Passed twice (once before and once after the confirmation was changed to come into view). Each run stored one marked test row |
 | Contribute and festival pages: rendering, accessibility and nine widths (36 tests) | 34 passed, 0 failed, 2 skipped by design |
 
-The whole browser suite has not been run in the cloud since the festival and contribution changes; that run is for the founder's PC.
+| Contact, methodology and footer tests, first run (16 tests: desktop and phone) | 14 passed, 2 failed. Both were one test selector that looked for a link by the wrong name |
+| The same tests after fixing the selector (16 tests) | 16 passed |
+| Accessibility on every listed page in both languages, and the nine design widths, after the footer changed on every page (96 tests) | 94 passed, 0 failed, 2 skipped by design on the phone project |
+| Menu, footer and About-page tests, with rendering and accessibility for the About routes (58 tests) | 56 passed, 0 failed, 2 skipped by design |
+
+The whole browser suite has not been run in the cloud since the festival, contribution and contact changes; that run is for the founder's PC.
 
 Not tested: a person using a screen reader or keyboard only; real phones; slow networks; load; the contribution form storing a real row (the write test is skipped by default).
 
@@ -161,7 +172,7 @@ Not tested: a person using a screen reader or keyboard only; real phones; slow n
 1. Done: a dedicated search page across temples, deities, festivals and districts.
 2. Done: festival pages, a district filter, and Malayalam months stored as data (36 of 85 festival rows name a month in their source). Still open: ritual and Ekadashi filters and confirmed yearly dates, which need data the record does not hold.
 3. Done: reference numbers, the guided paths, a database limit on the queue, and the change-log privacy fix. Still open: a per-visitor limit at the hosting edge, and photograph upload.
-4. Methodology additions, a contact page (needs the founder's details), footer per the master prompt.
+4. Done: a contact page, six methodology sections and the footer per the master prompt. Still open: the founder's confirmation of the contact address, a Malayalam editor's review of the new text, and a public page of changes over time.
 5. Search-engine foundations (kept switched off), brand assets, web app manifest, WhatsApp sharing, security headers.
 6. A minimal editor sign-in and review queue, so a human can start approving records and photographs.
 7. Accessibility and performance passes with a person, not only tools.
@@ -174,7 +185,7 @@ Deeper knowledge (deity profiles, stories, trails, learning pages), optional acc
 
 1. Who the first human reviewer is, and who reviews Malayalam.
 2. The brand mark.
-3. Contact details and a founder introduction for the About pages.
+3. Whether the creator's email address is the right public address for general enquiries, collaboration and research. The contact page uses it for now, because it is the only address the founder supplied for display.
 4. Whether to close open sign-up on staging now.
 5. Where to host a shareable preview.
 6. Analytics: none, or a privacy-respecting one.
