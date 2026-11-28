@@ -1,0 +1,111 @@
+# Kshetra Sannidhi handover
+
+Updated: 28 November 2026. For whoever picks this work up next, human or AI.
+Read `KSHETRA_SANNIDHI_SPRINT_STATUS.md` first for the current state, then this file for how to work.
+
+## 1. The rules that do not bend
+
+These come from the founder's briefs and apply to every change.
+
+1. Never fabricate a temple record, a source, a date, a timing, a photograph or a test result.
+2. Never touch production without the founder's explicit approval. That includes read-only looks.
+3. Never ask the founder for a key, password or token, and never print one.
+4. Never replace real data with mock data.
+5. Nothing made with AI assistance is ever labelled Verified. Only a human reviewer sets that.
+6. Never claim an affiliation with a government body, a temple board or a religious institution.
+7. Explain a database change, its purpose and its consequence, before running it.
+8. Report only checks that actually ran, with their real results.
+
+## 2. What is where
+
+| Thing | Location |
+|---|---|
+| Repository | GitHub `Karthaa/kshetra-sannidhi` (private). Work branch `claude/kerala-foundation`, draft pull request #1 |
+| Web app | `apps/web` (Next.js App Router, React, TypeScript, Tailwind, Supabase JS, Leaflet) |
+| Database migrations | `db/migrations/0001` to `0003` (foundation, security, views and functions) |
+| Research data, raw | `research/raw/group_A.json` to `group_H.json`, `source_registry.json`, `site_images.json` |
+| Importer | `scripts/build_research_import.py` writes `db/seed/research_import.sql` and `research/export/` |
+| Founder's document set | `docs/KSHETRA_SANNIDHI_*.md` |
+| Design system | `docs/KSHETRA_SANNIDHI_DESIGN_SYSTEM.md` and `apps/web/src/app/globals.css` |
+| Staging database | Supabase project `feolidpwxbxwpckuffuq` |
+| Production database | Supabase project `pdwuaxzflhzpfdpavygz`. Untouched |
+| Prototype | The founder's PC, `C:\claude\kshetra-sannidhi`, served at `http://localhost:3000` |
+
+## 3. Running the app
+
+```
+cd apps/web
+npm install
+# .env.local needs three public values only:
+#   NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY, NEXT_PUBLIC_SITE_URL
+npm run build
+npm run start        # http://localhost:3000
+```
+
+The app uses the publishable key only. There is no service-role key anywhere in the project, and none is needed.
+
+After importing new data into staging, delete `apps/web/.next/cache/fetch-cache` before `npm run build`. Otherwise the build reuses the data an earlier build fetched.
+
+## 4. Checks
+
+```
+cd apps/web
+npm run typecheck
+npm run lint
+npm run test:db      # security rules, as an anonymous visitor, against staging
+npm run test:e2e     # browser tests: desktop and phone, both languages
+```
+
+- `test:db` must point at staging, never production. One test stores a marked row and runs only with `KS_TEST_WRITE=1`.
+- `test:e2e` covers page rendering, the home page order, search, filters, the record page order, photograph credits, the four labels in both languages, the menu, accessibility (axe, WCAG 2.2 AA tags) and the nine design widths.
+- The founder chose to run full test suites and long builds on their PC. Short runs and re-runs of failing tests can happen anywhere.
+
+## 5. Changing staging data
+
+There is no database connector and no database password in use. The working method:
+
+1. Edit the raw research files or the importer.
+2. Run `python3 scripts/build_research_import.py`. It rewrites `db/seed/research_import.sql` and a report in `research/export/import_report.md`.
+3. Post the SQL to the staging inbox: `python3 scripts/staging_inbox_post.py <label> db/seed/research_import.sql`. This only stores text, and prints a command with a hash.
+4. A project owner runs that printed `select public._deploy_apply('<label>', '<hash>');` in the Supabase SQL editor for the staging project. The call refuses any text whose hash differs.
+
+The import is a full replace of AI-imported research rows. It never touches rows made by people.
+
+The inbox table and the apply function are temporary. Drop them before any production step:
+
+```
+drop function public._deploy_apply(text, text);
+drop table public._deploy_inbox;
+```
+
+## 6. Photographs
+
+- Candidates live in `research/raw/site_images.json`, one per record, each with the Commons file page, author, licence, a description and the basis on which it was matched to the place.
+- The importer accepts a photograph only if it is a Wikimedia Commons file with an author and a licence on the allow-list (CC0, Public domain, CC BY, CC BY-SA).
+- `IMAGE_HOLD` in the importer lists photographs held back, with the reason. `HERO_NEVER` lists photographs that may not open the home page.
+- Imported photographs are `pending`. An editor has to approve each one before it can appear outside the research preview.
+- Six visible records have no photograph. The reasons are in the `skipped` list of `site_images.json`. Do not fill the gap with a picture of another place.
+
+## 7. How a record becomes trustworthy
+
+`candidate` (a lead, never shown) → `in_research` → `source_supported` (shown in the preview, labelled as awaiting review) → `human_reviewed` → `published`.
+
+Staging runs in preview mode (`app_settings.public_min_record_status = source_supported`). A production site should show `published` only.
+
+Each statement carries its own status and evidence. The reader sees one of four labels; see the design system document for the mapping.
+
+## 8. Known gaps and risks
+
+1. No human has reviewed any record, translation, coordinate or photograph.
+2. All Malayalam statement text is machine translated.
+3. Photographs load straight from Wikimedia. Copy them to our own storage before launch.
+4. No rate limit on the contribution form.
+5. The change log copies a submitter's name and email on edit or delete.
+6. No backups on staging. No hosting. No monitoring.
+7. Email sign-up is open on staging. New users get the lowest role and can change nothing, but it should be closed until the editor workspace exists.
+8. `main` on GitHub is not protected, and there is no automated check on pull requests.
+9. The name "Kshetra Sannidhi" has not been checked against company or trademark registers.
+
+## 9. Next task
+
+Phase 1B, in this order: dedicated search page, festival pages and month data, contribution reference numbers and rate limit, contact and methodology pages, search-engine and sharing foundations (kept switched off), a minimal editor sign-in and review queue. Details are in the sprint status file and the gap report.
