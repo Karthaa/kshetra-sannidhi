@@ -208,6 +208,38 @@ HOLD = {
 # Photographs come from Wikimedia Commons only, and only with a recorded author and an open licence.
 # "No licence, no image" is also enforced by the database.
 OPEN_LICENCE = re.compile(r"^(CC0|Public domain|CC BY(-SA)? [1-4]\.0)$")
+
+# Malayalam calendar months, 1 = Chingam to 12 = Karkidakam, in the spellings the sources use.
+# A month is stored for a festival only when the source's own timing wording names it.
+# Nothing is worked out from Gregorian months, stars or the festival's name.
+ML_MONTHS = [
+    ("Chingam", r"ch?ing[au]m"), ("Kanni", r"\bkanni\b"), ("Thulam", r"th?ulam"),
+    ("Vrischikam", r"vr[iu]s+h?ch?[iu]k+[ah]?m"), ("Dhanu", r"\bdhanu"), ("Makaram", r"\bmakara"),
+    ("Kumbham", r"kumbh?am"), ("Meenam", r"\bmeenam|\bminam"), ("Medam", r"\bmed[ah]+m"),
+    ("Edavam", r"\b[ei]dava"), ("Mithunam", r"\bmi[td]h?unam"), ("Karkidakam", r"kark[ia]dakam"),
+]
+
+
+# A research note that the source gives no timing at all. It is not timing, so nothing is stored as timing.
+NO_TIMING = re.compile(r"^(not stated|no date given)\b", re.I)
+
+
+def timing_of(raw):
+    """The source's timing wording, or None when the research note only says the source gives none."""
+    text = clean(raw)
+    return None if text and NO_TIMING.match(text) else text
+
+
+def ml_month_of(timing):
+    """The first Malayalam month named in a source's timing wording, as 1 to 12, or None."""
+    if not timing:
+        return None
+    best = None
+    for number, (_, pattern) in enumerate(ML_MONTHS, start=1):
+        m = re.search(pattern, timing, re.I)
+        if m and (best is None or m.start() < best[0]):
+            best = (m.start(), number)
+    return best[1] if best else None
 # Photographs held back until a person decides. The reason is kept with the research notes.
 IMAGE_HOLD = {
     "sabarimala-ayyappa-temple-sabarimala":
@@ -375,7 +407,9 @@ for fname, data in raw.items():
             if not clean(f.get("name_en")):
                 continue
             site["festivals"].append({"id": uid("festival", slug, str(i), f["name_en"]), "name_en": clean(f["name_en"]),
-                                      "name_ml": clean(f.get("name_ml")), "timing": clean(f.get("timing")),
+                                      "name_ml": clean(f.get("name_ml")), "timing": timing_of(f.get("timing")),
+                                      "timing_note": clean(f.get("timing")) if timing_of(f.get("timing")) is None else None,
+                                      "ml_month": ml_month_of(timing_of(f.get("timing"))),
                                       "source": key_of(f.get("source"))})
 
         for i, c in enumerate(s.get("claims") or []):
@@ -523,7 +557,7 @@ for s in sites:
         w(f"insert into public.site_deities (site_id, deity_id, role, local_name, local_name_local, source_id, note) values ({q(s['id'])}, (select id from public.deities where slug = {q(d['deity'])}), {q(d['role'])}, {q(d['local_name'])}, {qj(ll)}, {sid(d['source'])}, {q(d['note'])});")
     for f in s["festivals"]:
         nl = {"ml": f["name_ml"]} if f["name_ml"] else {}
-        w(f"insert into public.site_festivals (id, site_id, name_en, name_local, timing_text, source_id) values ({q(f['id'])}, {q(s['id'])}, {q(f['name_en'])}, {qj(nl)}, {q(f['timing'])}, {sid(f['source'])});")
+        w(f"insert into public.site_festivals (id, site_id, name_en, name_local, timing_text, ml_month, source_id) values ({q(f['id'])}, {q(s['id'])}, {q(f['name_en'])}, {qj(nl)}, {q(f['timing'])}, {f['ml_month'] or 'null'}, {sid(f['source'])});")
     for c in s["claims"]:
         w(f"insert into public.claims (id, site_id, claim_type, statement, language_code, status, conflict_note, origin, origin_detail, sort_order) values ({q(c['id'])}, {q(s['id'])}, {q(c['type'])}, {q(c['statement'])}, 'en', {q(c['status'])}, {q(c['conflict_note'])}, 'ai_assisted', {q(detail)}, {c['sort']});")
         if c["statement_ml"]:
@@ -580,7 +614,7 @@ for s in sites:
         "locality": s["locality"], "names": [{"lang": n["lang"], "name": n["name"], "kind": n["kind"], "as_found_in_source": n["found"]} for n in s["names"]],
         "managing_body": s["org"]["name_en"] if s["org"] else None, "location": s["location"] and {k: s["location"][k] for k in ("lat", "lng", "accuracy", "method")},
         "deities": [{"deity": deities[d["deity"]]["name_en"], "role": d["role"], "local_name": d["local_name"]} for d in s["deities"]],
-        "festivals": [{"name": f["name_en"], "timing": f["timing"]} for f in s["festivals"]],
+        "festivals": [{"name": f["name_en"], "timing": f["timing"], "ml_month": f["ml_month"]} for f in s["festivals"]],
         "claims": [{"type": c["type"], "status": c["status"], "statement": c["statement"], "statement_ml_machine": c["statement_ml"],
                     "conflict_note": c["conflict_note"],
                     "evidence": [{"source": sources[e["source"]]["code"], "locator": e["locator"], "summary": e["summary"], "supports": e["supports"], "quote": e["quote"], "quote_lang": e["quote_lang"]} for e in c["evidence"]]}
@@ -626,6 +660,14 @@ lines = ["# Research import report", "", "Generated by `scripts/build_research_i
          f"- Sites with coordinates: {sum(1 for s in sites if s['location'])}; with a licensed image: {sum(1 for s in sites if s['image'])}", "",
          "| District | Researched sites | Candidates |", "|---|---|---|"]
 lines += [f"| {d} | {by_d.get(d, 0)} | {cand_d.get(d, 0)} |" for d in DISTRICTS]
+all_festivals = [(s, f) for s in sites for f in s["festivals"]]
+with_month = [(s, f) for s, f in all_festivals if f["ml_month"]]
+lines += ["", "## Festivals and Malayalam months", "",
+          f"{len(with_month)} of {len(all_festivals)} festival rows have a Malayalam month, read from the source's own timing wording. "
+          "Where the wording names two months, the first is stored. The rest have no month, because their source gives none.", "",
+          f"{sum(1 for _, f in all_festivals if f['timing'] is None)} rows have no timing stored, because the source gives none. The research note for each is shown in brackets.", "",
+          "| Site | Festival | Month stored | Source wording |", "|---|---|---|---|"]
+lines += [f"| {s['slug']} | {f['name_en']} | {ML_MONTHS[f['ml_month'] - 1][0] if f['ml_month'] else ''} | {(f['timing'] or '[no timing: ' + (f['timing_note'] or 'none given') + ']').replace('|', '/')} |" for s, f in all_festivals]
 lines += ["", "## Automatic corrections and flags", ""] + ([f"- {r}" for r in report] or ["- None."])
 open(os.path.join(EXPORT, "import_report.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 print("\n".join(lines[:14 + len(DISTRICTS)]))

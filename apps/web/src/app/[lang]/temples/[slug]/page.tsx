@@ -12,7 +12,7 @@ import { EVIDENCE_LABELS, EvidenceChip, evidenceLabel, type EvidenceLabel } from
 import { TypeMark } from "@/components/icons";
 import { getDictionary, type Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
-import { getSiteCards, getSiteDetail } from "@/lib/data";
+import { getFestivals, getSiteCards, getSiteDetail } from "@/lib/data";
 import { formatDate, localText, osmLink, otherName, safeHttpUrl, siteName } from "@/lib/format";
 import { directionsLink, distanceKm, roundKm } from "@/lib/geo";
 import { getLocale } from "@/lib/locale";
@@ -133,7 +133,8 @@ export default async function TemplePage({ params }: PageProps<"/[lang]/temples/
   const [{ slug }, locale] = await Promise.all([params, getLocale()]);
   const dict = getDictionary(locale);
   const u = dict.ui.record;
-  const [detail, allCards] = await Promise.all([getSiteDetail(slug), getSiteCards()]);
+  const [detail, allCards, allFestivals] = await Promise.all([getSiteDetail(slug), getSiteCards(), getFestivals()]);
+  const festivalSlugs = new Map(allFestivals.map((f) => [f.id, f.slug]));
   if (!detail) notFound();
 
   const { card, claims } = detail;
@@ -352,7 +353,9 @@ export default async function TemplePage({ params }: PageProps<"/[lang]/temples/
                 <ul className="mt-5 max-w-[68ch] border-y border-line">
                   {detail.festivals.map((f) => (
                     <li key={f.id} className="border-t border-line py-3 first:border-t-0">
-                      <p className="font-display text-[1.08rem]">{localText(f.name_en, f.name_local, locale)}</p>
+                      <p className="font-display text-[1.08rem]">
+                        {festivalSlugs.has(f.id) ? <Link href={`/${locale}/festivals/${festivalSlugs.get(f.id)}`} className="link-quiet">{localText(f.name_en, f.name_local, locale)}</Link> : localText(f.name_en, f.name_local, locale)}
+                      </p>
                       {f.timing_text && <p className="text-[0.94rem] text-ink-soft" lang="en">{f.timing_text}</p>}
                     </li>
                   ))}

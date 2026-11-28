@@ -131,10 +131,20 @@ export interface DeityFacet {
 
 export interface FestivalListing {
   id: string;
+  /** The address of this festival's page: its English name, then the slug of the place. */
+  slug: string;
   name_en: string;
   name_local: LocalText;
+  /** Timing in the source's own words. Never a date for a particular year. */
   timing_text: string | null;
-  site: Pick<SiteCard, "slug" | "name_en" | "name_ml" | "district_name_en" | "district_name_local" | "locality">;
+  /** Malayalam month, held only when the source's wording names one. */
+  month: string | null;
+  source_id: string | null;
+  created_at: string;
+  site: Pick<
+    SiteCard,
+    "slug" | "name_en" | "name_ml" | "locality" | "district_slug" | "district_name_en" | "district_name_local" | "district_sort" | "deity_slug" | "deity_name_en" | "deity_name_local"
+  >;
 }
 
 export interface ClaimListing {

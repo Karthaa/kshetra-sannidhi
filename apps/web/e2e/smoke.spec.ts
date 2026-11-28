@@ -1,9 +1,9 @@
 import { expect, test } from "@playwright/test";
-import { horizontalOverflow, locales, watchConsole } from "./helpers";
+import { FESTIVAL, horizontalOverflow, locales, watchConsole } from "./helpers";
 
 const routes = [
   "", "/explore", "/temples", "/districts", "/districts/kannur", "/deities", "/deities/shiva", "/festivals", "/heritage", "/stories",
-  "/traditions", "/sources", "/about", "/about/methodology", "/about/policies", "/contribute", "/map", "/search", "/search?q=bhagavathy", "/support",
+  "/traditions", "/sources", "/about", "/about/methodology", "/about/policies", "/contribute", "/map", "/search", "/search?q=bhagavathy", "/support", "/festivals?district=thrissur", `/festivals/${FESTIVAL}`,
 ];
 
 for (const locale of locales) {

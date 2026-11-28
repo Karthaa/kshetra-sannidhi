@@ -2,6 +2,10 @@ import type { Page } from "@playwright/test";
 
 export const locales = ["en", "ml"] as const;
 
+/** A festival whose source names a Malayalam month, and one whose source gives no timing at all. */
+export const FESTIVAL = "attukal-pongala-attukal-bhagavathy-temple-thiruvananthapuram";
+export const FESTIVAL_NO_TIMING = "thrissur-pooram-vadakkumnathan-temple-thrissur";
+
 /** The widths the design is checked at, from the smallest phone to a wide desktop. */
 export const widths = [320, 360, 375, 390, 430, 768, 1024, 1280, 1440] as const;
 

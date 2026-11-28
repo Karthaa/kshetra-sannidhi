@@ -43,7 +43,7 @@ test("the search page groups what it finds into temples, festivals, deities and 
   await expect(page.getByRole("heading", { level: 2, name: "Festivals" })).toBeVisible();
 });
 
-test("a festival is found by name and leads to the place that records it", async ({ page }) => {
+test("a festival is found by name and leads to its own page", async ({ page }) => {
   await page.goto("/en/search?q=pooram");
   const festivals = page.locator("section[aria-labelledby='found-festival']");
   await expect(festivals.getByRole("heading", { level: 3, name: "Thrissur Pooram" })).toBeVisible();
@@ -51,7 +51,8 @@ test("a festival is found by name and leads to the place that records it", async
   // A word that only sits inside a longer name ("puram" in a district) is not offered as a match.
   await expect(page.getByRole("heading", { level: 2, name: "Districts" })).toHaveCount(0);
   await festivals.getByRole("link", { name: "Thrissur Pooram" }).click();
-  await expect(page).toHaveURL(/\/en\/temples\/vadakkumnathan-temple-thrissur#festivals/);
+  await expect(page).toHaveURL(/\/en\/festivals\/thrissur-pooram-vadakkumnathan-temple-thrissur$/);
+  await expect(page.getByRole("heading", { level: 1, name: "Thrissur Pooram" })).toBeVisible();
 });
 
 test("a small spelling difference still finds the place", async ({ page }) => {

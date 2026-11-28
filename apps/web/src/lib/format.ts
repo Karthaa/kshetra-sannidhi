@@ -39,31 +39,33 @@ export function formatDate(iso: string, locale: Locale): string {
   return new Intl.DateTimeFormat(locale === "ml" ? "ml-IN" : "en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" }).format(d);
 }
 
-/** Malayalam calendar months in order, with spellings sources commonly use. */
-export const ML_MONTHS: { key: string; en: string; ml: string; match: RegExp }[] = [
-  { key: "chingam", en: "Chingam", ml: "ചിങ്ങം", match: /ch?ing[au]m|ചിങ്ങ/i },
-  { key: "kanni", en: "Kanni", ml: "കന്നി", match: /\bkanni\b|കന്നി/i },
-  { key: "thulam", en: "Thulam", ml: "തുലാം", match: /th?ulam|തുലാ/i },
-  { key: "vrischikam", en: "Vrischikam", ml: "വൃശ്ചികം", match: /vr[iu]s?ch?[iu]?[ck]+[ah]?m|വൃശ്ചിക/i },
-  { key: "dhanu", en: "Dhanu", ml: "ധനു", match: /dhanu|ധനു/i },
-  { key: "makaram", en: "Makaram", ml: "മകരം", match: /makara|മകര/i },
-  { key: "kumbham", en: "Kumbham", ml: "കുംഭം", match: /kumbh?am|കുംഭ/i },
-  { key: "meenam", en: "Meenam", ml: "മീനം", match: /meenam|minam|മീന/i },
-  { key: "medam", en: "Medam", ml: "മേടം", match: /med[ah]+m|മേട/i },
-  { key: "edavam", en: "Edavam", ml: "ഇടവം", match: /[ei]dava|ഇടവ/i },
-  { key: "mithunam", en: "Mithunam", ml: "മിഥുനം", match: /mith?unam|മിഥുന/i },
-  { key: "karkidakam", en: "Karkidakam", ml: "കർക്കടകം", match: /kark[ia]dakam|കർക്ക[ിട]/i },
+/** The twelve Malayalam months in calendar order, Chingam first. */
+export const ML_MONTHS: { key: string; en: string; ml: string }[] = [
+  { key: "chingam", en: "Chingam", ml: "ചിങ്ങം" },
+  { key: "kanni", en: "Kanni", ml: "കന്നി" },
+  { key: "thulam", en: "Thulam", ml: "തുലാം" },
+  { key: "vrischikam", en: "Vrischikam", ml: "വൃശ്ചികം" },
+  { key: "dhanu", en: "Dhanu", ml: "ധനു" },
+  { key: "makaram", en: "Makaram", ml: "മകരം" },
+  { key: "kumbham", en: "Kumbham", ml: "കുംഭം" },
+  { key: "meenam", en: "Meenam", ml: "മീനം" },
+  { key: "medam", en: "Medam", ml: "മേടം" },
+  { key: "edavam", en: "Edavam", ml: "ഇടവം" },
+  { key: "mithunam", en: "Mithunam", ml: "മിഥുനം" },
+  { key: "karkidakam", en: "Karkidakam", ml: "കർക്കടകം" },
 ];
 
-/** First Malayalam month named in a source's timing text, if any. */
-export function malayalamMonthOf(timing: string | null | undefined): string | null {
-  if (!timing) return null;
-  let best: { key: string; index: number } | null = null;
-  for (const m of ML_MONTHS) {
-    const found = timing.search(m.match);
-    if (found >= 0 && (best === null || found < best.index)) best = { key: m.key, index: found };
-  }
-  return best?.key ?? null;
+/**
+ * The month key for a stored month number, 1 = Chingam to 12 = Karkidakam.
+ * The number is set by the research import, and only when a source's own wording names the month.
+ */
+export function malayalamMonthKey(n: number | null | undefined): string | null {
+  return typeof n === "number" && Number.isInteger(n) && n >= 1 && n <= 12 ? ML_MONTHS[n - 1].key : null;
+}
+
+/** Lower-case words joined by hyphens, for an address. */
+export function slugify(text: string): string {
+  return text.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 }
 
 export function osmLink(lat: number, lng: number): string {

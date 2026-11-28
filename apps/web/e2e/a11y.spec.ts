@@ -1,8 +1,8 @@
 import { expect, test } from "@playwright/test";
-import { audit, firstRecordPath, locales } from "./helpers";
+import { FESTIVAL, audit, firstRecordPath, locales } from "./helpers";
 
 for (const locale of locales) {
-  for (const route of ["", "/explore", "/temples", "/districts", "/districts/kannur", "/deities", "/deities/shiva", "/festivals", "/heritage", "/stories", "/traditions", "/sources", "/about", "/about/methodology", "/about/policies", "/contribute", "/search", "/search?q=pooram", "/support"]) {
+  for (const route of ["", "/explore", "/temples", "/districts", "/districts/kannur", "/deities", "/deities/shiva", "/festivals", "/heritage", "/stories", "/traditions", "/sources", "/about", "/about/methodology", "/about/policies", "/contribute", "/search", "/search?q=pooram", "/support", "/festivals?district=thrissur", `/festivals/${FESTIVAL}`]) {
     test(`${locale}${route || "/"} has no WCAG A/AA violations that axe can detect`, async ({ page }) => {
       await page.goto(`/${locale}${route}`, { waitUntil: "networkidle" });
       expect(await audit(page)).toEqual([]);

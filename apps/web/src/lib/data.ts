@@ -1,4 +1,5 @@
 import { cacheLife, cacheTag } from "next/cache";
+import { malayalamMonthKey, slugify } from "./format";
 import { publicClient } from "./supabase";
 import type { SearchEntry } from "./search";
 import type {
@@ -125,27 +126,39 @@ export async function getFestivals(): Promise<FestivalListing[]> {
   cacheLife("minutes");
   cacheTag("sites");
   const [fest, cards] = await Promise.all([
-    publicClient().from("site_festivals").select("id,site_id,name_en,name_local,timing_text").limit(2000),
+    publicClient().from("site_festivals").select("id,site_id,name_en,name_local,timing_text,ml_month,source_id,created_at").order("id").limit(2000),
     getSiteCards(),
   ]);
   if (fest.error) fail("festivals", fest.error.message);
   const byId = new Map(cards.map((c) => [c.id, c]));
   const out: FestivalListing[] = [];
+  const taken = new Set<string>();
+  // Rows arrive in id order, so a repeated name at one place always gets the same address.
   for (const f of fest.data ?? []) {
     const c = byId.get(f.site_id as string);
     if (!c) continue;
+    const base = `${slugify(f.name_en as string) || "festival"}-${c.slug}`;
+    let slug = base;
+    for (let n = 2; taken.has(slug); n += 1) slug = `${base}-${n}`;
+    taken.add(slug);
     out.push({
       id: f.id as string,
+      slug,
       name_en: f.name_en as string,
       name_local: (f.name_local ?? {}) as FestivalListing["name_local"],
       timing_text: f.timing_text as string | null,
+      month: malayalamMonthKey(f.ml_month as number | null),
+      source_id: f.source_id as string | null,
+      created_at: f.created_at as string,
       site: {
         slug: c.slug, name_en: c.name_en, name_ml: c.name_ml, locality: c.locality,
-        district_name_en: c.district_name_en, district_name_local: c.district_name_local,
+        district_slug: c.district_slug, district_name_en: c.district_name_en, district_name_local: c.district_name_local, district_sort: c.district_sort,
+        deity_slug: c.deity_slug, deity_name_en: c.deity_name_en, deity_name_local: c.deity_name_local,
       },
     });
   }
-  return out;
+  const placeName = (f: FestivalListing) => f.site.name_en ?? f.site.slug;
+  return out.sort((a, b) => a.site.district_sort - b.site.district_sort || placeName(a).localeCompare(placeName(b), "en") || a.name_en.localeCompare(b.name_en, "en"));
 }
 
 export async function getClaimsByType(types: ClaimType[]): Promise<ClaimListing[]> {
@@ -265,7 +278,7 @@ export async function getSearchIndex(): Promise<SearchEntry[]> {
   for (const g of deities) {
     out.push({ kind: "deity", slug: g.slug, en: g.name_en, ml: g.name_local?.ml ?? null, count: g.site_count });
   }
-  // A festival is found under the place where a source records it. There are no festival pages yet.
+  // A festival is recorded at one place. The same name at two places is two entries, each with its own page.
   const seen = new Set<string>();
   for (const f of festivals) {
     const key = `${f.site.slug}|${f.name_en.toLowerCase()}`;
@@ -273,8 +286,7 @@ export async function getSearchIndex(): Promise<SearchEntry[]> {
     seen.add(key);
     out.push({
       kind: "festival",
-      slug: f.id,
-      siteSlug: f.site.slug,
+      slug: f.slug,
       en: f.name_en,
       ml: f.name_local?.ml ?? null,
       whereEn: [f.site.name_en ?? f.site.name_ml, f.site.district_name_en].filter(Boolean).join(", "),

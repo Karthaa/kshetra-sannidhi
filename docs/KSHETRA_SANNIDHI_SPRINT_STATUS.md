@@ -47,7 +47,7 @@ Goal: bring the existing prototype into line with the founder's master prompt of
 ### Phase 1B so far
 
 1. A dedicated search page at `/search`. It looks across temples and sacred places, festivals, deities and districts, groups what it finds by kind, and offers a tab for each kind. Every search box on the site now leads to it. The temple list keeps its own filter form.
-2. Festivals are part of the search suggestions. A festival leads to the festivals section of the record that documents it, because there are no separate festival pages yet.
+2. Festivals are part of the search suggestions. A festival leads to its own page (see item 7).
 3. Spelling variants are matched through a simplified spelling of each name (for example Etumanur, Chotanikara, Padmanabaswamy). Loose matches are used only when nothing matches firmly, so a word that merely sits inside a longer name is not offered. Transliteration between scripts is still not claimed.
 4. The link to the other language keeps the reader on the same page from the first moment, then adds the filters.
 5. The app now gives each staging read a time limit and tries a failed read up to three times. A write, such as a contribution, is never repeated. This follows one build on the founder's PC that timed out on a slow staging read and passed when run again.
@@ -60,7 +60,20 @@ Goal: bring the existing prototype into line with the founder's master prompt of
    - The page prepares a payment and stops. It never learns whether a payment was made and never says one was. It asks for no PIN, password or personal detail.
    - One new runtime dependency, `qrcode-generator` (MIT, no dependencies of its own), draws the QR code in the browser. One new test-only dependency, `jsqr` (Apache-2.0), reads the code back in the tests.
 
-No database change has been made in Phase 1B so far.
+7. Festival pages, a district filter and stored Malayalam months:
+   - Each festival recorded at a place has its own page at `/festivals/<festival name>-<place>`, in English and Malayalam. It shows only what the record holds: both names, the place and district, the temple's presiding deity (labelled as the temple's, not the festival's), the timing in the source's own words, the Malayalam month when the source names one, the source with its reliability, and the day the entry was added. It then lists other festivals at the same place, the same name at other places, and other festivals in the same month.
+   - No date is worked out anywhere. The page says the record holds no date confirmed with the temple, and that a date inside the source's wording is the source's own for the year it names. It also says plainly that rituals, background and regional differences are not yet recorded.
+   - The festivals page can be narrowed to one district. Only districts with a recorded festival are offered, each with its count.
+   - Months are now data. The importer stores a month number only when the source's timing wording names a Malayalam month, and never from an English month, a star or the festival's name. Where the wording names two months, the first is stored. The site no longer reads months out of the text itself.
+   - Festival names on the home page, district pages, temple pages and search now open the festival's page.
+   - Not built, because the record does not hold the data: ritual and Ekadashi filters, cultural background, regional variations, and confirmed dates for a year.
+
+Database change in Phase 1B (staging only, data only, no structure change). Applied on 28 November 2026 through the staging inbox, from `db/seed/staging_patches/20261128_festival_months.sql`:
+
+- Purpose: store the Malayalam month on festival rows whose source names it, and stop storing "the source does not say" research notes as if they were timing.
+- Effect: of the 85 festival rows, 36 now hold a month (0 before) and 11 now hold no timing (their text was only a note such as "Not stated in the source"). The other 74 timing texts are unchanged, checked by comparing a hash of them before and after. No row was added or removed.
+- To undo: clear the month column; the notes are kept in the raw research files and listed in `research/export/import_report.md`.
+- A first posting of this patch carried only the month change and was applied; a second inbox row with the same text was posted by mistake and never applied. It is harmless and goes when the inbox is dropped.
 
 ## 4. Database changes in Phase 1A (staging only)
 
@@ -102,6 +115,13 @@ Phase 1B checks so far (cloud workspace, same day). The whole browser suite has 
 | Support page tests after fixing the locator and adding a check that reads the QR code back (24 tests) | 24 passed. The QR code holds exactly the same payment link as the button |
 | All other browser tests after the footer and About changes (218 tests) | 214 passed, 0 failed, 4 skipped by design. Together with the 24 above that is the whole browser suite: 242 tests, 238 passed, 0 failed, 4 skipped |
 
+| Festival tests, first run (16 tests: desktop and phone) | 12 passed, 4 failed. All 4 were the tests' own selectors: one matched the filter form as well as its menu, and one counted the list before it had arrived |
+| Festival tests and all flow tests after fixing the selectors (62 tests) | 60 passed, 0 failed, 2 skipped by design |
+| Page rendering and accessibility for the festival routes (24 tests, desktop and phone, both languages) | 24 passed |
+| Nine design widths, now including a festival page (desktop project) | 2 passed, 2 skipped by design on the phone project |
+
+The whole browser suite has not been run in the cloud since the festival change; that run is for the founder's PC.
+
 Not tested: a person using a screen reader or keyboard only; real phones; slow networks; load; the contribution form storing a real row (the write test is skipped by default).
 
 ## 6. Security and editorial notes
@@ -118,7 +138,7 @@ Not tested: a person using a screen reader or keyboard only; real phones; slow n
 
 ### Phase 1B: finish the public foundation
 1. Done: a dedicated search page across temples, deities, festivals and districts.
-2. Festival pages, a district filter, and Malayalam months stored as data (0 of 84 festival rows have a month set).
+2. Done: festival pages, a district filter, and Malayalam months stored as data (36 of 85 festival rows name a month in their source). Still open: ritual and Ekadashi filters and confirmed yearly dates, which need data the record does not hold.
 3. Reference numbers, more paths and a rate limit for contributions; the change-log privacy fix.
 4. Methodology additions, a contact page (needs the founder's details), footer per the master prompt.
 5. Search-engine foundations (kept switched off), brand assets, web app manifest, WhatsApp sharing, security headers.

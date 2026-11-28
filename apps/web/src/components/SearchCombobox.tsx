@@ -32,7 +32,7 @@ interface Option {
 function hrefOf(locale: Locale, e: SearchEntry): string {
   if (e.kind === "site") return `/${locale}/temples/${e.slug}`;
   if (e.kind === "district") return `/${locale}/districts/${e.slug}`;
-  if (e.kind === "festival") return `/${locale}/temples/${e.siteSlug}#festivals`;
+  if (e.kind === "festival") return `/${locale}/festivals/${e.slug}`;
   return `/${locale}/deities/${e.slug}`;
 }
 

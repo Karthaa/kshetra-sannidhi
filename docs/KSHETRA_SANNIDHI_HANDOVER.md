@@ -73,6 +73,10 @@ There is no database connector and no database password in use. The working meth
 
 The import is a full replace of AI-imported research rows. It never touches rows made by people.
 
+For a small correction to rows that are already on staging, write a one-off patch in `db/seed/staging_patches/` that changes only the columns concerned, and post that file the same way. The importer must produce the same result, so a fresh import and a patched database agree. `20261128_festival_months.sql` is the example.
+
+Festival months: the importer stores `site_festivals.ml_month` (1 = Chingam to 12 = Karkidakam) only when the source's timing wording names a Malayalam month. A timing that is only a research note that the source says nothing ("Not stated ...", "No date given ...") is stored as no timing. The app reads the stored month and never parses the text. Each festival's page address is its English name followed by the place's slug.
+
 The inbox table and the apply function are temporary. Drop them before any production step:
 
 ```

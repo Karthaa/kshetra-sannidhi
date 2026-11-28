@@ -10,7 +10,6 @@ export interface SearchEntry {
   /** The record, district or deity address; for a festival, an id that is unique in the index. */
   slug: string;
   /** For a festival: the record it is observed at. */
-  siteSlug?: string;
   en: string;
   ml: string | null;
   /** Where a place is: locality and district. */

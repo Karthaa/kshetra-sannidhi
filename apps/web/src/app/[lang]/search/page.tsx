@@ -67,7 +67,7 @@ function FestivalRow({ festival, locale, dict }: { festival: FestivalListing; lo
       <span aria-hidden="true" className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-brand-soft text-brand"><CalendarDays size={18} /></span>
       <div className="min-w-0">
         <h3 className="text-[1.22rem] leading-snug">
-          <Link href={`/${locale}/temples/${festival.site.slug}#festivals`} className="no-underline hover:text-brand">{localText(festival.name_en, festival.name_local, locale)}</Link>
+          <Link href={`/${locale}/festivals/${festival.slug}`} className="no-underline hover:text-brand">{localText(festival.name_en, festival.name_local, locale)}</Link>
         </h3>
         {festival.timing_text && (
           <p className="mt-1 flex items-start gap-1.5 text-[0.95rem] text-ink-soft">
@@ -141,8 +141,8 @@ async function Results({ searchParams, locale, dict }: { searchParams: PageProps
     sites.push(card);
   }
   if (sites.length > 0 && best.site === 0) best.site = 40;
-  const festivalById = new Map(festivals.map((f) => [f.id, f]));
-  const festivalRows = entries.festival.map((e) => festivalById.get(e.slug)).filter((f): f is FestivalListing => Boolean(f));
+  const festivalBySlug = new Map(festivals.map((f) => [f.slug, f]));
+  const festivalRows = entries.festival.map((e) => festivalBySlug.get(e.slug)).filter((f): f is FestivalListing => Boolean(f));
 
   const counts: Record<Kind, number> = { site: sites.length, festival: festivalRows.length, deity: entries.deity.length, district: entries.district.length };
   const total = KINDS.reduce((n, k) => n + counts[k], 0);

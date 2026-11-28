@@ -110,7 +110,7 @@ export default async function DistrictPage({ params }: PageProps<"/[lang]/distri
                     const where = siteName(f.site, locale);
                     return (
                       <li key={f.id} className="border-t border-line py-3">
-                        <p className="font-display text-[1.08rem] leading-snug">{localText(f.name_en, f.name_local, locale)}</p>
+                        <p className="font-display text-[1.08rem] leading-snug"><Link href={`/${locale}/festivals/${f.slug}`} className="link-quiet">{localText(f.name_en, f.name_local, locale)}</Link></p>
                         {f.timing_text && <p className="text-[0.93rem] text-ink-soft" lang="en">{f.timing_text}</p>}
                         <p className="mt-0.5 text-[0.9rem]">
                           <span className="text-ink-mute">{dict.festivals.at} </span>

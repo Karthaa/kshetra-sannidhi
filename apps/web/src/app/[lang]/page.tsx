@@ -12,7 +12,7 @@ import { getDictionary, type Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
 import { collectionKeys, inCollection, type CollectionKey } from "@/lib/collections";
 import { approximateMalayalamMonth, getClaimsByType, getCoverage, getDeityFacets, getFestivals, getSiteCards, getSiteConfig, getSiteDetail, getStats } from "@/lib/data";
-import { ML_MONTHS, localText, malayalamMonthOf, otherName, siteName } from "@/lib/format";
+import { ML_MONTHS, localText, otherName, siteName } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
 import { searchStrings } from "@/lib/nav";
 import type { ClaimListing, ClaimRow, ClaimStatus, SiteCard } from "@/lib/types";
@@ -111,7 +111,7 @@ export default async function HomePage() {
   const monthCounts = new Map<string, number>();
   const inCurrentMonth = [];
   for (const f of festivals) {
-    const key = malayalamMonthOf(f.timing_text);
+    const key = f.month;
     if (!key) continue;
     monthCounts.set(key, (monthCounts.get(key) ?? 0) + 1);
     if (key === monthKey) inCurrentMonth.push(f);
@@ -292,7 +292,7 @@ export default async function HomePage() {
                     const where = siteName(f.site, locale);
                     return (
                       <li key={f.id} className="border-t border-line py-3.5">
-                        <p className="font-display text-[1.1rem] leading-snug">{localText(f.name_en, f.name_local, locale)}</p>
+                        <p className="font-display text-[1.1rem] leading-snug"><Link href={`/${locale}/festivals/${f.slug}`} className="link-quiet">{localText(f.name_en, f.name_local, locale)}</Link></p>
                         {f.timing_text && <p className="mt-0.5 text-[0.93rem] text-ink-soft" lang="en">{f.timing_text}</p>}
                         <p className="mt-1 text-[0.92rem]">
                           <span className="text-ink-mute">{dict.festivals.at} </span>

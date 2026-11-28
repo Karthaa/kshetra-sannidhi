@@ -55,15 +55,18 @@
    "festivals": [
     {
      "name": "Alpashi Utsavam",
-     "timing": "Malayalam month of Thulam (mid-October to mid-November)"
+     "timing": "Malayalam month of Thulam (mid-October to mid-November)",
+     "ml_month": 3
     },
     {
      "name": "Painkuni Utsavam",
-     "timing": "Malayalam month of Meenam (mid-March to mid-April); ten days"
+     "timing": "Malayalam month of Meenam (mid-March to mid-April); ten days",
+     "ml_month": 8
     },
     {
      "name": "Murajapam",
-     "timing": "Once every six years"
+     "timing": "Once every six years",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -606,7 +609,8 @@
    "festivals": [
     {
      "name": "Attukal Pongala",
-     "timing": "Malayalam month of Kumbham (February-March); ten-day festival with the Pongala offering on the ninth day"
+     "timing": "Malayalam month of Kumbham (February-March); ten-day festival with the Pongala offering on the ninth day",
+     "ml_month": 7
     }
    ],
    "claims": [
@@ -900,11 +904,13 @@
    "festivals": [
     {
      "name": "Kaliyoottu",
-     "timing": "February-March"
+     "timing": "February-March",
+     "ml_month": null
     },
     {
      "name": "Meenabharani",
-     "timing": "Ten days in March-April"
+     "timing": "Ten days in March-April",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -1239,15 +1245,18 @@
    "festivals": [
     {
      "name": "Arattu (annual festival)",
-     "timing": "Ten days in the Malayalam month of Meenam (March-April): flag hoisting on Atham, concluding on Thiruvonam"
+     "timing": "Ten days in the Malayalam month of Meenam (March-April): flag hoisting on Atham, concluding on Thiruvonam",
+     "ml_month": 8
     },
     {
      "name": "Pallipana",
-     "timing": "Once every twelve years"
+     "timing": "Once every twelve years",
+     "ml_month": null
     },
     {
      "name": "Chambakulam Moolam festival and boat race",
-     "timing": "Every year (the source gives no month)"
+     "timing": "Every year (the source gives no month)",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -1608,23 +1617,28 @@
    "festivals": [
     {
      "name": "Thulam Aayilyam (Mannarasala Aayilyam)",
-     "timing": "Aayilyam star in the Malayalam month of Thulam; 2 November 2026 according to the temple's site"
+     "timing": "Aayilyam star in the Malayalam month of Thulam; 2 November 2026 according to the temple's site",
+     "ml_month": 3
     },
     {
      "name": "Kanni Aayilyam",
-     "timing": "Aayilyam star in the Malayalam month of Kanni; 6 October 2026 according to the temple's site"
+     "timing": "Aayilyam star in the Malayalam month of Kanni; 6 October 2026 according to the temple's site",
+     "ml_month": 2
     },
     {
      "name": "Kumbham Aayilyam",
-     "timing": "Aayilyam star in the Malayalam month of Kumbham; 1 March 2026 according to the temple's site"
+     "timing": "Aayilyam star in the Malayalam month of Kumbham; 1 March 2026 according to the temple's site",
+     "ml_month": 7
     },
     {
      "name": "Maha Sivaratri",
-     "timing": "No Malayalam month or star stated; 15 February 2026 according to the temple's site"
+     "timing": "No Malayalam month or star stated; 15 February 2026 according to the temple's site",
+     "ml_month": null
     },
     {
      "name": "Sarpam Pattu",
-     "timing": "Once every forty-one years"
+     "timing": "Once every forty-one years",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -1992,7 +2006,8 @@
    "festivals": [
     {
      "name": "Kumbha Bharani (Chettikulangara Bharani)",
-     "timing": "Bharani star in the Malayalam month of Kumbham (February-March); the festival sheet gives a ten-day duration"
+     "timing": "Bharani star in the Malayalam month of Kumbham (February-March); the festival sheet gives a ten-day duration",
+     "ml_month": 7
     }
    ],
    "claims": [
@@ -2301,15 +2316,18 @@
    "festivals": [
     {
      "name": "Makam Thozhal",
-     "timing": "Makam asterism in the Malayalam month of Kumbham (February-March); the temple site lists 2 March 2026"
+     "timing": "Makam asterism in the Malayalam month of Kumbham (February-March); the temple site lists 2 March 2026",
+     "ml_month": 7
     },
     {
      "name": "Annual Ulsavam",
-     "timing": "Temple site lists 24 February to 5 March 2026"
+     "timing": "Temple site lists 24 February to 5 March 2026",
+     "ml_month": null
     },
     {
      "name": "Navarathri Maholsavam",
-     "timing": "Temple site lists 11 to 21 October 2026"
+     "timing": "Temple site lists 11 to 21 October 2026",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -2624,7 +2642,8 @@
    "festivals": [
     {
      "name": "Thiruvonamahotsavam (Onam festival)",
-     "timing": "Onam season; Kerala Tourism's Onam history page (KS-SRC-0110) describes Onam as running from Atham to Thiruvonam in the month of Chingam"
+     "timing": "Onam season; Kerala Tourism's Onam history page (KS-SRC-0110) describes Onam as running from Atham to Thiruvonam in the month of Chingam",
+     "ml_month": 1
     }
    ],
    "claims": [
@@ -2844,11 +2863,13 @@
    "festivals": [
     {
      "name": "Poora Maholsavam",
-     "timing": "Malayalam month of Meenam (March-April)"
+     "timing": "Malayalam month of Meenam (March-April)",
+     "ml_month": 8
     },
     {
      "name": "Navaratri",
-     "timing": "Not stated beyond the festival name"
+     "timing": null,
+     "ml_month": null
     }
    ],
    "claims": [
@@ -3067,7 +3088,8 @@
    "festivals": [
     {
      "name": "Annual temple festival",
-     "timing": "Karthika in the Malayalam month of Vrischikam (November-December)"
+     "timing": "Karthika in the Malayalam month of Vrischikam (November-December)",
+     "ml_month": 4
     }
    ],
    "claims": [
@@ -3367,7 +3389,8 @@
    "festivals": [
     {
      "name": "Nadathurappu Mahotsavam",
-     "timing": "Twelve days each year, at Thiruvathira in the Malayalam month of Dhanu (mid-December to mid-January)"
+     "timing": "Twelve days each year, at Thiruvathira in the Malayalam month of Dhanu (mid-December to mid-January)",
+     "ml_month": 5
     }
    ],
    "claims": [
@@ -3476,7 +3499,8 @@
    "festivals": [
     {
      "name": "Thrissur Pooram",
-     "timing": "Not stated on the fetched page"
+     "timing": null,
+     "ml_month": null
     }
    ],
    "claims": [
@@ -3650,7 +3674,8 @@
    "festivals": [
     {
      "name": "Kalpathy Ratholsavam (chariot festival)",
-     "timing": "November (no Malayalam-calendar timing given in the sources)"
+     "timing": "November (no Malayalam-calendar timing given in the sources)",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -4017,7 +4042,8 @@
    "festivals": [
     {
      "name": "Vela",
-     "timing": "February/March"
+     "timing": "February/March",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -4150,7 +4176,8 @@
    "festivals": [
     {
      "name": "Valiya Vela",
-     "timing": "Once every three years, jointly with 15 other temples (season not stated)"
+     "timing": "Once every three years, jointly with 15 other temples (season not stated)",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -4311,7 +4338,8 @@
    "festivals": [
     {
      "name": "Karkidaka Vavu (Vavu Bali)",
-     "timing": "New-moon day of the Malayalam month of Karkidakam (July-August); one day, annual"
+     "timing": "New-moon day of the Malayalam month of Karkidakam (July-August); one day, annual",
+     "ml_month": 12
     }
    ],
    "claims": [
@@ -4636,7 +4664,8 @@
    "festivals": [
     {
      "name": "Karthika festival day",
-     "timing": "Karthika day in the Malayalam month of Vrischikam (November-December)"
+     "timing": "Karthika day in the Malayalam month of Vrischikam (November-December)",
+     "ml_month": 4
     }
    ],
    "claims": [
@@ -4935,7 +4964,8 @@
    "festivals": [
     {
      "name": "Pooram",
-     "timing": "Annual, eleven days; the Kerala Tourism pages fetched do not state the month"
+     "timing": "Annual, eleven days; the Kerala Tourism pages fetched do not state the month",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -5129,7 +5159,8 @@
    "festivals": [
     {
      "name": "Kaliyattam festival, including Kozhikkaliyattam",
-     "timing": "Malayalam month of Edavam: Onmanorama says seventeen days beginning on the first Monday of Edavam, with Kozhikkaliyattam on the twelfth day in the daytime; Kerala Tourism lists the 2026 festival date as about 18 May (Edavam 4)"
+     "timing": "Malayalam month of Edavam: Onmanorama says seventeen days beginning on the first Monday of Edavam, with Kozhikkaliyattam on the twelfth day in the daytime; Kerala Tourism lists the 2026 festival date as about 18 May (Edavam 4)",
+     "ml_month": 10
     }
    ],
    "claims": [
@@ -5465,11 +5496,13 @@
    "festivals": [
     {
      "name": "Lokanarkavu Utsavam",
-     "timing": "November-December and March-April (the source gives Gregorian months only)"
+     "timing": "November-December and March-April (the source gives Gregorian months only)",
+     "ml_month": null
     },
     {
      "name": "Pooram",
-     "timing": "Not stated in the source"
+     "timing": null,
+     "ml_month": null
     }
    ],
    "claims": [
@@ -5627,15 +5660,18 @@
    "festivals": [
     {
      "name": "Revathi Pattathanam",
-     "timing": "Annual, seven days, in October or November (the source gives Gregorian months only)"
+     "timing": "Annual, seven days, in October or November (the source gives Gregorian months only)",
+     "ml_month": null
     },
     {
      "name": "Annual festival (eight days, ending with Arattu)",
-     "timing": "April"
+     "timing": "April",
+     "ml_month": null
     },
     {
      "name": "Prathishta festival",
-     "timing": "June-July"
+     "timing": "June-July",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -5818,15 +5854,18 @@
    "festivals": [
     {
      "name": "Meenam Utsavam (with Valiya Vilakku and Kaliyattam)",
-     "timing": "Malayalam month of Meenam; eight days, Valiya Vilakku on the seventh day and Kaliyattam on the eighth"
+     "timing": "Malayalam month of Meenam; eight days, Valiya Vilakku on the seventh day and Kaliyattam on the eighth",
+     "ml_month": 8
     },
     {
      "name": "Navarathri",
-     "timing": "Nine days (month not stated in the source)"
+     "timing": "Nine days (month not stated in the source)",
+     "ml_month": null
     },
     {
      "name": "Makara Vilakku",
-     "timing": "Malayalam month of Makaram"
+     "timing": "Malayalam month of Makaram",
+     "ml_month": 6
     }
    ],
    "claims": [
@@ -5992,7 +6031,8 @@
    "festivals": [
     {
      "name": "Aarattu Mahotsavam",
-     "timing": "March-April, annual, 14 days (the source does not state the Malayalam month)"
+     "timing": "March-April, annual, 14 days (the source does not state the Malayalam month)",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -6171,15 +6211,18 @@
    "festivals": [
     {
      "name": "Bali Tharpanam on Karkidaka Vavu",
-     "timing": "New-moon day of the Malayalam month of Karkidakam (July-August); one day, annual"
+     "timing": "New-moon day of the Malayalam month of Karkidakam (July-August); one day, annual",
+     "ml_month": 12
     },
     {
      "name": "Vishu",
-     "timing": "Malayalam New Year (date not stated in the source)"
+     "timing": "Malayalam New Year (date not stated in the source)",
+     "ml_month": null
     },
     {
      "name": "Navaratri",
-     "timing": "Not stated in the source"
+     "timing": null,
+     "ml_month": null
     }
    ],
    "claims": [
@@ -6373,7 +6416,8 @@
    "festivals": [
     {
      "name": "Mahavir Jayanti",
-     "timing": "Mahavir Jayanti (date not stated in the source)"
+     "timing": "Mahavir Jayanti (date not stated in the source)",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -6550,11 +6594,13 @@
    "festivals": [
     {
      "name": "Puthari Thiruvappana (Muthappan Thiruvappana Festival)",
-     "timing": "16th of the Malayalam month Vrischikam (November/December); Kerala Tourism also says first week of December, Incredible India gives 1 to 2 December"
+     "timing": "16th of the Malayalam month Vrischikam (November/December); Kerala Tourism also says first week of December, Incredible India gives 1 to 2 December",
+     "ml_month": 4
     },
     {
      "name": "Annual concluding Thiruvappana",
-     "timing": "Around 17 to 18 October, as Incredible India states"
+     "timing": "Around 17 to 18 October, as Incredible India states",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -6944,7 +6990,8 @@
    "festivals": [
     {
      "name": "Shivarathri Mahotsavam",
-     "timing": "Malayalam month Kumbham (February to March), two days; the directory entry prints 22 and 23 Kumbham"
+     "timing": "Malayalam month Kumbham (February to March), two days; the directory entry prints 22 and 23 Kumbham",
+     "ml_month": 7
     }
    ],
    "claims": [
@@ -7269,7 +7316,8 @@
    "festivals": [
     {
      "name": "Vaisakha Mahotsavam (Kottiyoor festival)",
-     "timing": "28 days in Edavam and Midhunam (May to June), from the Chothi (Swati) asterism in Edavam to the Chithira asterism in Midhunam"
+     "timing": "28 days in Edavam and Midhunam (May to June), from the Chothi (Swati) asterism in Edavam to the Chithira asterism in Midhunam",
+     "ml_month": 10
     }
    ],
    "claims": [
@@ -8041,15 +8089,18 @@
    "festivals": [
     {
      "name": "Oachira Vrischikam Festival",
-     "timing": "Annual; the page says it is celebrated during December and January"
+     "timing": "Annual; the page says it is celebrated during December and January",
+     "ml_month": null
     },
     {
      "name": "Oachirakkali",
-     "timing": "June; first and second of Mithunam (June-July) according to the district website"
+     "timing": "June; first and second of Mithunam (June-July) according to the district website",
+     "ml_month": 11
     },
     {
      "name": "Irupathattam Onam",
-     "timing": "28 days after Onam"
+     "timing": "28 days after Onam",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -8515,11 +8566,13 @@
    "festivals": [
     {
      "name": "Mandala Pooja",
-     "timing": "December-January"
+     "timing": "December-January",
+     "ml_month": null
     },
     {
      "name": "Festival at Revathi",
-     "timing": "January-February"
+     "timing": "January-February",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -8903,15 +8956,18 @@
    "festivals": [
     {
      "name": "Vishu Vilakku",
-     "timing": "April"
+     "timing": "April",
+     "ml_month": null
     },
     {
      "name": "Mandalapooja",
-     "timing": "November-December"
+     "timing": "November-December",
+     "ml_month": null
     },
     {
      "name": "Makaravilakku",
-     "timing": "Mid-January, coinciding with Sankramam"
+     "timing": "Mid-January, coinciding with Sankramam",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -9117,11 +9173,13 @@
    "festivals": [
     {
      "name": "Vallasadya",
-     "timing": "Served daily from mid-August to the beginning of October"
+     "timing": "Served daily from mid-August to the beginning of October",
+     "ml_month": null
     },
     {
      "name": "Aranmula Vallamkali (snake boat race)",
-     "timing": "During the Onam festival"
+     "timing": "During the Onam festival",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -9554,7 +9612,8 @@
    "festivals": [
     {
      "name": "Annual festival",
-     "timing": "Karthika asterism day in the Malayalam month of Vrishchikam (November/December)"
+     "timing": "Karthika asterism day in the Malayalam month of Vrishchikam (November/December)",
+     "ml_month": 4
     }
    ],
    "claims": [
@@ -9789,7 +9848,8 @@
    "festivals": [
     {
      "name": "Annual festival (Ezhara Ponnana festival)",
-     "timing": "Malayalam month of Kumbham (February/March); ten days; Ezhara Ponnana Darshanam at midnight on the eighth day; Aaraattu on the tenth day, on the Thiruvathira asterism"
+     "timing": "Malayalam month of Kumbham (February/March); ten days; Ezhara Ponnana Darshanam at midnight on the eighth day; Aaraattu on the tenth day, on the Thiruvathira asterism",
+     "ml_month": 7
     }
    ],
    "claims": [
@@ -10061,7 +10121,8 @@
    "festivals": [
     {
      "name": "Vaikathashtami",
-     "timing": "Malayalam month of Vrischikam (November/December); twelve days, the last day being Vaikathashtami"
+     "timing": "Malayalam month of Vrischikam (November/December); twelve days, the last day being Vaikathashtami",
+     "ml_month": 4
     }
    ],
    "claims": [
@@ -10299,7 +10360,8 @@
    "festivals": [
     {
      "name": "Thirunakkara Arattu",
-     "timing": "Not stated on the directory page opened"
+     "timing": null,
+     "ml_month": null
     }
    ],
    "claims": [
@@ -10515,7 +10577,8 @@
    "festivals": [
     {
      "name": "Saraswathi Pooja",
-     "timing": "October/November, as Kerala Tourism states; no Malayalam month given"
+     "timing": "October/November, as Kerala Tourism states; no Malayalam month given",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -10750,7 +10813,8 @@
    "festivals": [
     {
      "name": "Chitra Pournami Festival",
-     "timing": "Full-moon day of the Tamil month of Chithirai (April or May); the only time of year the temple is open"
+     "timing": "Full-moon day of the Tamil month of Chithirai (April or May); the only time of year the temple is open",
+     "ml_month": null
     }
    ],
    "claims": [
@@ -11119,11 +11183,13 @@
    "festivals": [
     {
      "name": "Kumbha Bharani",
-     "timing": "Malayalam month of Kumbham, on the Ashwathy and Bharani days"
+     "timing": "Malayalam month of Kumbham, on the Ashwathy and Bharani days",
+     "ml_month": 7
     },
     {
      "name": "Navaratri",
-     "timing": "No date given on the page"
+     "timing": null,
+     "ml_month": null
     }
    ],
    "claims": [
@@ -11293,7 +11359,8 @@
    "festivals": [
     {
      "name": "Meena Poora Mahotsavam",
-     "timing": "Malayalam month of Meenam, on the Pooram star (April); four days, annual"
+     "timing": "Malayalam month of Meenam, on the Pooram star (April); four days, annual",
+     "ml_month": 8
     }
    ],
    "claims": [
@@ -11470,19 +11537,23 @@
    "festivals": [
     {
      "name": "Annual festival (utsavam)",
-     "timing": "11 days in April-May; begins the day after Thrissur Pooram and ends on Thiruvonam day"
+     "timing": "11 days in April-May; begins the day after Thrissur Pooram and ends on Thiruvonam day",
+     "ml_month": null
     },
     {
      "name": "Thriputhari",
-     "timing": "Thiruvonam day in the month of Thulam (October-November)"
+     "timing": "Thiruvonam day in the month of Thulam (October-November)",
+     "ml_month": 3
     },
     {
      "name": "Mukkudi",
-     "timing": "The day after Thriputhari"
+     "timing": "The day after Thriputhari",
+     "ml_month": null
     },
     {
      "name": "Nalambala Darshanam (pilgrimage season)",
-     "timing": "Malayalam month of Karkidakam (mid-July to mid-August)"
+     "timing": "Malayalam month of Karkidakam (mid-July to mid-August)",
+     "ml_month": 12
     }
    ],
    "claims": [
@@ -11750,19 +11821,23 @@
    "festivals": [
     {
      "name": "Annual festival (utsavam), opening with the Aanayottam elephant race",
-     "timing": "Ten days in the Malayalam month of Kumbham (February-March)"
+     "timing": "Ten days in the Malayalam month of Kumbham (February-March)",
+     "ml_month": 7
     },
     {
      "name": "Guruvayoor Ekadasi",
-     "timing": "Not stated in the sources opened"
+     "timing": null,
+     "ml_month": null
     },
     {
      "name": "Vaishakam",
-     "timing": "Not stated in the sources opened"
+     "timing": null,
+     "ml_month": null
     },
     {
      "name": "Ashtami Rohini",
-     "timing": "Not stated in the sources opened"
+     "timing": null,
+     "ml_month": null
     }
    ],
    "claims": [
@@ -12066,19 +12141,23 @@
    "festivals": [
     {
      "name": "Bharani festival (with Kavu Theendal on the Aswathy day)",
-     "timing": "From the Bharani asterism in Kumbham to seven days after the Bharani asterism in Meenam (March-April); in 2023 Kavutheendal on 24 March and Bharani on 25 March"
+     "timing": "From the Bharani asterism in Kumbham to seven days after the Bharani asterism in Meenam (March-April); in 2023 Kavutheendal on 24 March and Bharani on 25 March",
+     "ml_month": 7
     },
     {
      "name": "Thalappoli",
-     "timing": "Four days from the evening of Makara Sankranti (1st to 4th of Makaram); 15-18 January in 2023"
+     "timing": "Four days from the evening of Makara Sankranti (1st to 4th of Makaram); 15-18 January in 2023",
+     "ml_month": 6
     },
     {
      "name": "Navarathri",
-     "timing": "September or October"
+     "timing": "September or October",
+     "ml_month": null
     },
     {
      "name": "Chandattam",
-     "timing": "Karthika day in the Malayalam month of Medam"
+     "timing": "Karthika day in the Malayalam month of Medam",
+     "ml_month": 9
     }
    ],
    "claims": [
@@ -12402,11 +12481,13 @@
    "festivals": [
     {
      "name": "Ekadasi (Thiruvilwamala Ekadasi)",
-     "timing": "17 February in the Board's 2023 calendar, with Navami Vilakku and Dasami Vilakku before it; Malayalam month not stated"
+     "timing": "17 February in the Board's 2023 calendar, with Navami Vilakku and Dasami Vilakku before it; Malayalam month not stated",
+     "ml_month": null
     },
     {
      "name": "Punarjani Noozhal (passage through the Punarjani cave)",
-     "timing": "Guruvayur Ekadasi in the month of Vrischikam (November-December)"
+     "timing": "Guruvayur Ekadasi in the month of Vrischikam (November-December)",
+     "ml_month": 4
     }
    ],
    "claims": [
@@ -12702,7 +12783,8 @@
    "festivals": [
     {
      "name": "Arattupuzha Pooram",
-     "timing": "Malayalam month of Meenam (March-April); seven days according to Kerala Tourism; the pooram fell on 3 April in 2023"
+     "timing": "Malayalam month of Meenam (March-April); seven days according to Kerala Tourism; the pooram fell on 3 April in 2023",
+     "ml_month": 8
     }
    ],
    "claims": [
@@ -13000,15 +13082,18 @@
    "festivals": [
     {
      "name": "Moodappa Seva",
-     "timing": "Held only at long intervals; the district website records April 1962 and April 1992"
+     "timing": "Held only at long intervals; the district website records April 1962 and April 1992",
+     "ml_month": null
     },
     {
      "name": "Annual festival",
-     "timing": "Not stated in the sources opened"
+     "timing": null,
+     "ml_month": null
     },
     {
      "name": "Ganesh Chaturthi",
-     "timing": "Not stated in the sources opened"
+     "timing": null,
+     "ml_month": null
     }
    ],
    "claims": [
