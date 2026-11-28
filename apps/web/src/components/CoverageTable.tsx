@@ -15,10 +15,10 @@ export function CoverageTable({ coverage, locale, dict }: { coverage: DistrictCo
   ];
   const total = (k: keyof DistrictCoverage) => coverage.reduce((n, d) => n + Number(d[k]), 0);
   return (
-    <div className="mt-6 overflow-x-auto rounded-[var(--radius-card)] border border-line bg-surface">
+    <div className="mt-6 overflow-x-auto rounded-[var(--radius-card)] border border-line bg-surface" tabIndex={0} role="region" aria-label={dict.districts.coverageTitle}>
       <table className="w-full min-w-[40rem] border-collapse text-left text-[0.93rem]">
         <thead>
-          <tr className="border-b border-line bg-paper-deep/50 text-[0.82rem] text-ink-soft">
+          <tr className="border-b border-line bg-sunken/60 text-[0.82rem] text-ink-soft">
             <th scope="col" className="px-4 py-3 font-semibold">{dict.site.district}</th>
             {cols.map((c) => (<th key={c.key} scope="col" className="px-4 py-3 text-right font-semibold">{c.label}</th>))}
           </tr>
@@ -31,13 +31,13 @@ export function CoverageTable({ coverage, locale, dict }: { coverage: DistrictCo
               </th>
               {cols.map((c) => {
                 const n = Number(d[c.key]);
-                return (<td key={c.key} className={`px-4 py-2.5 text-right tabular-nums ${n ? "text-ink" : "text-line-strong"}`} lang="en">{n}</td>);
+                return (<td key={c.key} className={`px-4 py-2.5 text-right tabular-nums ${n ? "text-ink" : "text-ink-mute"}`} lang="en">{n}</td>);
               })}
             </tr>
           ))}
         </tbody>
         <tfoot>
-          <tr className="border-t border-line-strong bg-paper-deep/50 font-semibold">
+          <tr className="border-t border-line-strong bg-sunken/60 font-semibold">
             <th scope="row" className="px-4 py-3">Kerala</th>
             {cols.map((c) => (<td key={c.key} className="px-4 py-3 text-right tabular-nums" lang="en">{total(c.key)}</td>))}
           </tr>

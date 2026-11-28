@@ -11,6 +11,8 @@ function base({ size = 24, ...rest }: IconProps) {
   };
 }
 
+// Marks drawn for this project: the shapes Lucide does not have. Every other icon comes from lucide-react.
+
 /** Kerala-style two-tier sloping roof with a finial. Also the brand mark. */
 export function TempleMark(props: IconProps) {
   return (
@@ -66,27 +68,3 @@ export function TypeMark({ type, ...props }: IconProps & { type: SiteType }) {
     default: return <TempleMark {...props} />;
   }
 }
-
-function small({ size = 16, ...rest }: IconProps) {
-  return {
-    width: size, height: size, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor",
-    strokeWidth: 2, strokeLinecap: "round" as const, strokeLinejoin: "round" as const,
-    "aria-hidden": true, focusable: false, ...rest,
-  };
-}
-
-export const SearchIcon = (p: IconProps) => (<svg {...small(p)}><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>);
-export const ArrowIcon = (p: IconProps) => (<svg {...small(p)}><path d="M5 12h14M13 6l6 6-6 6" /></svg>);
-export const ExternalIcon = (p: IconProps) => (<svg {...small(p)}><path d="M14 5h5v5M19 5l-8 8M11 7H6a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-5" /></svg>);
-export const PinIcon = (p: IconProps) => (<svg {...small(p)}><path d="M12 21s7-6.200 7-11.5a7 7 0 0 0-14 0C5 14.800 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></svg>);
-export const ChevronIcon = (p: IconProps) => (<svg {...small(p)}><path d="m6 9 6 6 6-6" /></svg>);
-export const InfoIcon = (p: IconProps) => (<svg {...small(p)}><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 7.5v.5" /></svg>);
-export const MenuIcon = (p: IconProps) => (<svg {...small(p)}><path d="M4 7h16M4 12h16M4 17h16" /></svg>);
-
-// Evidence status glyphs: shape differs as well as colour, so they do not rely on colour alone.
-export const CheckIcon = (p: IconProps) => (<svg {...small(p)}><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>);
-export const LayersIcon = (p: IconProps) => (<svg {...small(p)}><path d="m12 4 8 4-8 4-8-4z" /><path d="m4 12 8 4 8-4M4 16l8 4 8-4" /></svg>);
-export const DocIcon = (p: IconProps) => (<svg {...small(p)}><path d="M7 3h7l4 4v14H7z" /><path d="M14 3v4h4M10 13h5M10 17h5" /></svg>);
-export const ScrollIcon = (p: IconProps) => (<svg {...small(p)}><path d="M6 4h11a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z" /><path d="M6 6a2 2 0 0 0-2 2v2h2M10 9h5M10 13h5" /></svg>);
-export const SplitIcon = (p: IconProps) => (<svg {...small(p)}><path d="M12 21v-7M12 14 6 8V3M12 14l6-6V3M3.5 5.5 6 3l2.5 2.5M15.5 5.5 18 3l2.5 2.5" /></svg>);
-export const ClockIcon = (p: IconProps) => (<svg {...small(p)}><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>);

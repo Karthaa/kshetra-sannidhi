@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { MapView, type MapPoint } from "@/components/MapView";
-import { PageIntro } from "@/components/Section";
+import { MapExplorer } from "@/components/MapExplorer";
+import type { MapPoint } from "@/components/MapView";
+import { EmptyState, PageIntro } from "@/components/Section";
 import { getDictionary } from "@/i18n";
 import { getSiteCards } from "@/lib/data";
 import { localText, siteName } from "@/lib/format";
+import { directionsLink } from "@/lib/geo";
 import { getLocale } from "@/lib/locale";
 import { languageAlternates } from "@/lib/meta";
 
@@ -16,6 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function MapPage() {
   const locale = await getLocale();
   const dict = getDictionary(locale);
+  const u = dict.ui.map;
   const cards = await getSiteCards();
   const located = cards.filter((c) => c.lat != null && c.lng != null);
   const points: MapPoint[] = located.map((c) => {
@@ -24,30 +26,38 @@ export default async function MapPage() {
       slug: c.slug,
       name: name.text,
       nameLang: name.lang,
-      place: [c.locality, localText(c.district_name_en, c.district_name_local, locale)].filter(Boolean).join(", "),
+      place: [localText(c.locality, c.locality_local, locale), localText(c.district_name_en, c.district_name_local, locale)].filter(Boolean).join(", "),
       lat: c.lat as number,
       lng: c.lng as number,
       href: `/${locale}/temples/${c.slug}`,
+      directions: directionsLink([c.name_en, c.locality, c.district_name_en]),
     };
   });
 
   return (
     <>
-      <PageIntro eyebrow={dict.nav.temples} title={dict.map.title} lead={dict.map.lead} />
-      <div className="container-page grid gap-8 py-10 lg:grid-cols-[1fr_20rem]">
-        {points.length > 0 ? <MapView points={points} label={dict.map.title} attribution={dict.map.attribution} /> : <p className="text-ink-mute">{dict.map.none}</p>}
-        <section aria-labelledby="map-list">
-          <h2 id="map-list" className="text-[1.2rem]">{dict.map.list}</h2>
-          <ul className="mt-3 max-h-[32rem] space-y-2 overflow-y-auto pr-1 text-[0.95rem]">
-            {points.map((p) => (
-              <li key={p.slug}>
-                <Link href={p.href} className="link-quiet font-medium" lang={p.nameLang}>{p.name}</Link>
-                <span className="block text-[0.85rem] text-ink-mute">{p.place}</span>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-4 text-[0.85rem] text-ink-mute" lang="en">{located.length} / {cards.length}</p>
-        </section>
+      <PageIntro
+        title={dict.map.title}
+        lead={dict.map.lead}
+        crumbs={[{ href: `/${locale}`, label: dict.site.breadcrumbHome }, { href: `/${locale}/explore`, label: dict.ui.nav.explore }]}
+        crumbsLabel={dict.ui.common.breadcrumb}
+      />
+      <div className="container-page py-8 md:py-10">
+        {points.length > 0 ? (
+          <MapExplorer
+            points={points}
+            t={{
+              title: dict.map.title, list: dict.map.list, attribution: dict.map.attribution,
+              viewLabel: u.viewLabel, viewMap: u.viewMap, viewList: u.viewList,
+              nearMe: u.nearMe, nearExplain: u.nearExplain, nearAllow: u.nearAllow, nearCancel: u.nearCancel,
+              nearDenied: u.nearDenied, nearUnsupported: u.nearUnsupported, nearSorted: u.nearSorted, nearReset: u.nearReset,
+              away: u.away("{km}"), directions: u.directions, external: dict.common.external,
+            }}
+          />
+        ) : (
+          <EmptyState title={dict.map.none} />
+        )}
+        <p className="tabular mt-6 text-[0.9rem] text-ink-mute">{u.positions(located.length, cards.length)} {u.accuracy}</p>
       </div>
     </>
   );

@@ -1,4 +1,5 @@
 import type { Dictionary } from "./en";
+import { uiMl } from "./ui.ml";
 
 // Malayalam interface text. Drafted by the build assistant; needs review by a Malayalam editor.
 export const ml: Dictionary = {
@@ -321,4 +322,5 @@ export const ml: Dictionary = {
     goHome: "പ്രധാന പേജിലേക്ക്",
     external: "പുതിയ ടാബിൽ തുറക്കും",
   },
+  ui: uiMl,
 };

@@ -1,3 +1,5 @@
+import { uiEn } from "./ui.en";
+
 export const en = {
   brand: {
     name: "Kshetra Sannidhi",
@@ -318,6 +320,7 @@ export const en = {
     goHome: "Go to the home page",
     external: "opens in a new tab",
   },
+  ui: uiEn,
 };
 
 export type Dictionary = typeof en;

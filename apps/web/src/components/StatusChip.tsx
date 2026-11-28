@@ -1,44 +1,114 @@
+import { BadgeCheck, FileText, ScrollText, Split, Users, type LucideIcon } from "lucide-react";
 import type { Dictionary } from "@/i18n";
-import type { ClaimStatus } from "@/lib/types";
-import { CheckIcon, ClockIcon, DocIcon, LayersIcon, ScrollIcon, SplitIcon } from "./icons";
+import type { ClaimStatus, ClaimType } from "@/lib/types";
 
-const STYLE: Record<ClaimStatus, { cls: string; Icon: typeof CheckIcon }> = {
-  verified: { cls: "bg-st-verified-bg text-st-verified border-st-verified/25", Icon: CheckIcon },
-  multi_source: { cls: "bg-st-multi-bg text-st-multi border-st-multi/25", Icon: LayersIcon },
-  single_source: { cls: "bg-st-single-bg text-st-single border-st-single/25", Icon: DocIcon },
-  traditional_account: { cls: "bg-st-tradition-bg text-st-tradition border-st-tradition/25", Icon: ScrollIcon },
-  disputed: { cls: "bg-st-disputed-bg text-st-disputed border-st-disputed/25", Icon: SplitIcon },
-  outdated: { cls: "bg-st-neutral-bg text-st-neutral border-st-neutral/25", Icon: ClockIcon },
-  community_contributed: { cls: "bg-st-neutral-bg text-st-neutral border-st-neutral/25", Icon: DocIcon },
-  unverified: { cls: "bg-st-neutral-bg text-st-neutral border-st-neutral/25", Icon: DocIcon },
-  rejected: { cls: "bg-st-neutral-bg text-st-neutral border-st-neutral/25", Icon: DocIcon },
+/**
+ * The four public evidence labels. The database keeps finer statuses
+ * (one source, several sources, traditional account); this is only how they
+ * are shown, so the mapping can change without touching the data.
+ */
+export type EvidenceLabel = "verified" | "documented" | "community" | "differ";
+export const EVIDENCE_LABELS: EvidenceLabel[] = ["verified", "documented", "community", "differ"];
+
+export function evidenceLabel(status: ClaimStatus): EvidenceLabel | null {
+  switch (status) {
+    case "verified":
+      return "verified";
+    case "multi_source":
+    case "single_source":
+    case "traditional_account":
+      return "documented";
+    case "community_contributed":
+      return "community";
+    case "disputed":
+      return "differ";
+    default:
+      return null; // outdated, unverified and rejected statements are not shown to the public
+  }
+}
+
+/** A tradition, legend or belief. Marked beside the evidence label, never instead of it. */
+export function isTradition(status: ClaimStatus, claimType?: ClaimType | null): boolean {
+  return status === "traditional_account" || claimType === "legend";
+}
+
+// Each label has its own glyph as well as its own colour, so the meaning never depends on colour alone.
+const STYLE: Record<EvidenceLabel, { cls: string; Icon: LucideIcon }> = {
+  verified: { cls: "bg-st-verified-bg text-st-verified", Icon: BadgeCheck },
+  documented: { cls: "bg-st-documented-bg text-st-documented", Icon: FileText },
+  community: { cls: "bg-st-community-bg text-st-community", Icon: Users },
+  differ: { cls: "bg-st-disputed-bg text-st-disputed", Icon: Split },
 };
 
-export function StatusChip({ status, dict, title = true }: { status: ClaimStatus; dict: Dictionary; title?: boolean }) {
-  const { cls, Icon } = STYLE[status];
-  const text = dict.claimStatus[status];
+const chip = "inline-flex items-center gap-1.5 rounded-md px-2 py-0.5 text-[0.82rem] font-semibold leading-6 whitespace-nowrap";
+
+export function EvidenceChip({ label, dict, title = true }: { label: EvidenceLabel; dict: Dictionary; title?: boolean }) {
+  const { cls, Icon } = STYLE[label];
+  const text = dict.ui.evidence[label];
   return (
-    <span
-      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[0.8rem] font-semibold leading-6 whitespace-nowrap ${cls}`}
-      title={title ? text.body : undefined}
-    >
-      <Icon size={14} />
+    <span className={`${chip} ${cls}`} title={title ? text.body : undefined}>
+      <Icon size={14} aria-hidden="true" />
       {text.label}
     </span>
   );
 }
 
-export const PUBLIC_STATUSES: ClaimStatus[] = ["verified", "multi_source", "single_source", "traditional_account", "disputed"];
-
-export function StatusLegend({ dict }: { dict: Dictionary }) {
+export function TraditionMark({ dict, title = true }: { dict: Dictionary; title?: boolean }) {
+  const text = dict.ui.evidence.tradition;
   return (
-    <dl className="grid gap-3 sm:grid-cols-2">
-      {PUBLIC_STATUSES.map((s) => (
-        <div key={s} className="rounded-xl border border-line bg-surface p-4">
-          <dt><StatusChip status={s} dict={dict} title={false} /></dt>
-          <dd className="mt-2 text-[0.95rem] text-ink-soft">{dict.claimStatus[s].body}</dd>
+    <span className={`${chip} border border-line-strong bg-surface py-[1px] text-ink-soft`} title={title ? text.body : undefined}>
+      <ScrollText size={14} aria-hidden="true" />
+      {text.label}
+    </span>
+  );
+}
+
+/**
+ * The label for one statement: its evidence label, the number of sources when
+ * it is source documented, and the tradition marker where it applies.
+ */
+export function StatusChip({ status, dict, title = true, claimType, sources }: {
+  status: ClaimStatus;
+  dict: Dictionary;
+  title?: boolean;
+  claimType?: ClaimType | null;
+  sources?: number;
+}) {
+  const label = evidenceLabel(status);
+  return (
+    <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-1.5 align-middle">
+      {label ? (
+        <EvidenceChip label={label} dict={dict} title={title} />
+      ) : (
+        <span className={`${chip} bg-st-neutral-bg text-st-neutral`}>{dict.claimStatus[status].label}</span>
+      )}
+      {label === "documented" && sources !== undefined && sources > 0 && (
+        <span className="tabular text-[0.82rem] text-ink-mute">{dict.ui.evidence.sourceCount(sources)}</span>
+      )}
+      {isTradition(status, claimType) && <TraditionMark dict={dict} title={title} />}
+    </span>
+  );
+}
+
+/** What each label means, as a definition list. `columns` lays it out for wide pages. */
+export function StatusLegend({ dict, columns = false }: { dict: Dictionary; columns?: boolean }) {
+  const e = dict.ui.evidence;
+  const row = "grid gap-x-4 gap-y-1 border-t border-line py-3.5 sm:grid-cols-[12.5rem_1fr]";
+  return (
+    <div>
+      <dl className={columns ? "grid gap-x-10 md:grid-cols-2" : ""}>
+        {EVIDENCE_LABELS.map((l) => (
+          <div key={l} className={row}>
+            <dt><EvidenceChip label={l} dict={dict} title={false} /></dt>
+            <dd className="text-[0.96rem] text-ink-soft">{e[l].body}</dd>
+          </div>
+        ))}
+        <div className={row}>
+          <dt><TraditionMark dict={dict} title={false} /></dt>
+          <dd className="text-[0.96rem] text-ink-soft">{e.tradition.body}</dd>
         </div>
-      ))}
-    </dl>
+      </dl>
+      <p className="border-t border-line pt-3.5 text-[0.9rem] text-ink-mute">{e.note}</p>
+    </div>
   );
 }

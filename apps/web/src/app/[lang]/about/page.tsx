@@ -1,94 +1,87 @@
+import { CircleDashed } from "lucide-react";
 import type { Metadata } from "next";
-import Link from "next/link";
-import { CoverageTable } from "@/components/CoverageTable";
-import { PageIntro } from "@/components/Section";
-import { StatusLegend } from "@/components/StatusChip";
+import { MoreLink, PageIntro } from "@/components/Section";
 import { getDictionary } from "@/i18n";
-import { getCoverage } from "@/lib/data";
 import { getLocale } from "@/lib/locale";
 import { languageAlternates } from "@/lib/meta";
-import type { RecordStatus } from "@/lib/types";
 
 export async function generateMetadata(): Promise<Metadata> {
   const dict = getDictionary(await getLocale());
-  return { title: dict.about.title, description: dict.about.lead, alternates: languageAlternates("/about") };
-}
-
-function Block({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
-  return (
-    <section aria-labelledby={id} className="mt-14 first:mt-0">
-      <h2 id={id} className="text-[1.6rem]">{title}</h2>
-      <div className="rule-brass mt-3" />
-      <div className="mt-5">{children}</div>
-    </section>
-  );
+  return { title: dict.ui.nav.project, description: dict.about.lead, alternates: languageAlternates("/about") };
 }
 
 export default async function AboutPage() {
   const locale = await getLocale();
   const dict = getDictionary(locale);
-  const coverage = await getCoverage();
   const a = dict.about;
+  const u = dict.ui.about;
   return (
     <>
-      <PageIntro eyebrow={dict.brand.tagline} title={a.title} lead={a.lead} />
-      <div className="container-page py-10">
-        <Block id="principles" title={a.principlesTitle}>
-          <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <PageIntro title={dict.brand.tagline} lead={a.lead} kicker={dict.brand.positioning} />
+      <div className="container-page py-10 md:py-14">
+        <section aria-labelledby="mission" className="grid gap-x-14 gap-y-5 lg:grid-cols-[0.6fr_1.4fr]">
+          <h2 id="mission" className="h-section">{u.missionTitle}</h2>
+          <div className="prose-read space-y-5">
+            {u.mission.map((p) => (<p key={p.slice(0, 24)}>{p}</p>))}
+          </div>
+        </section>
+
+        <section aria-labelledby="for" className="mt-16 grid gap-x-14 gap-y-5 lg:grid-cols-[0.6fr_1.4fr]">
+          <h2 id="for" className="h-section">{u.forTitle}</h2>
+          <dl className="border-b border-line">
+            {u.forList.map((f) => (
+              <div key={f.who} className="grid gap-x-6 gap-y-1 border-t border-line py-4 sm:grid-cols-[16rem_1fr]">
+                <dt className="font-display text-[1.12rem]">{f.who}</dt>
+                <dd className="text-ink-soft">{f.what}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+
+        <section aria-labelledby="principles" className="mt-16 grid gap-x-14 gap-y-5 lg:grid-cols-[0.6fr_1.4fr]">
+          <div>
+            <h2 id="principles" className="h-section">{a.principlesTitle}</h2>
+            <div className="mt-4"><MoreLink href={`/${locale}/about/methodology`}>{u.readMethod}</MoreLink></div>
+          </div>
+          <ol className="border-b border-line">
             {a.principles.map((p, i) => (
-              <li key={p.title} className="rounded-[var(--radius-card)] border border-line bg-surface p-5">
-                <span className="font-display text-[1.5rem] font-semibold text-brass" lang="en">{String(i + 1).padStart(2, "0")}</span>
-                <h3 className="mt-1 text-[1.15rem]">{p.title}</h3>
-                <p className="mt-2 text-[0.96rem] text-ink-soft">{p.body}</p>
+              <li key={p.title} className="grid grid-cols-[2.5rem_1fr] gap-x-3 border-t border-line py-5">
+                <span className="tabular font-display text-[1.3rem] leading-7 text-accent" lang="en" aria-hidden="true">{i + 1}</span>
+                <div>
+                  <h3 className="text-[1.18rem]">{p.title}</h3>
+                  <p className="measure mt-1.5 text-ink-soft">{p.body}</p>
+                </div>
               </li>
             ))}
           </ol>
-        </Block>
+        </section>
 
-        <Block id="labels" title={a.statusTitle}>
-          <StatusLegend dict={dict} />
-        </Block>
-
-        <Block id="stages" title={a.stagesTitle}>
-          <ol className="relative space-y-0 border-l-2 border-brass/30 pl-6">
-            {a.stages.map((s) => (
-              <li key={s.key} className="relative pb-6 last:pb-0">
-                <span className="absolute -left-[1.95rem] top-1.5 h-3 w-3 rounded-full border-2 border-brass bg-paper" aria-hidden="true" />
-                <h3 className="text-[1.08rem]">{dict.recordStatus[s.key as RecordStatus]}</h3>
-                <p className="mt-1 max-w-2xl text-[0.96rem] text-ink-soft">{s.body}</p>
+        <section aria-labelledby="pending" className="mt-16 grid gap-x-14 gap-y-5 rounded-[var(--radius-panel)] bg-sunken/70 p-6 md:p-10 lg:grid-cols-[0.6fr_1.4fr]">
+          <div>
+            <h2 id="pending" className="h-section">{u.pendingTitle}</h2>
+            <p className="mt-2.5 text-ink-soft">{u.pendingLead}</p>
+          </div>
+          <ul className="border-b border-line-strong/60">
+            {u.pending.map((line) => (
+              <li key={line} className="flex items-start gap-3 border-t border-line-strong/60 py-3">
+                <CircleDashed size={18} aria-hidden="true" className="mt-1 shrink-0 text-ink-mute" />
+                <span>{line}</span>
               </li>
             ))}
-          </ol>
-        </Block>
+          </ul>
+        </section>
 
-        <div className="mt-14 grid gap-x-12 gap-y-12 lg:grid-cols-2">
-          <section aria-labelledby="ai">
-            <h2 id="ai" className="text-[1.4rem]">{a.aiTitle}</h2>
-            <div className="rule-brass mt-3" />
-            <p className="mt-4 text-ink-soft">{a.aiBody}</p>
-          </section>
-          <section aria-labelledby="which-sources">
-            <h2 id="which-sources" className="text-[1.4rem]">{a.sourcesTitle}</h2>
-            <div className="rule-brass mt-3" />
-            <p className="mt-4 text-ink-soft">{a.sourcesBody}</p>
-            <p className="mt-3"><Link href={`/${locale}/sources`} className="link-quiet font-medium">{dict.sources.title}</Link></p>
-          </section>
-          <section aria-labelledby="rights">
-            <h2 id="rights" className="text-[1.4rem]">{a.rightsTitle}</h2>
-            <div className="rule-brass mt-3" />
-            <p className="mt-4 text-ink-soft">{a.rightsBody}</p>
-          </section>
-          <section aria-labelledby="name">
-            <h2 id="name" className="text-[1.4rem]">{a.nameTitle}</h2>
-            <div className="rule-brass mt-3" />
-            <p className="mt-4 text-ink-soft">{a.nameBody}</p>
-          </section>
-        </div>
-
-        <Block id="coverage" title={a.coverageTitle}>
-          <p className="max-w-2xl text-ink-soft">{dict.home.coverageNote}</p>
-          <CoverageTable coverage={coverage} locale={locale} dict={dict} />
-        </Block>
+        <section aria-labelledby="name" className="mt-16 grid gap-x-14 gap-y-5 lg:grid-cols-[0.6fr_1.4fr]">
+          <h2 id="name" className="h-section">{a.nameTitle}</h2>
+          <div>
+            <p className="measure text-ink-soft">{a.nameBody}</p>
+            <div className="mt-6 flex flex-wrap gap-x-8 gap-y-1">
+              <MoreLink href={`/${locale}/about/methodology`}>{u.readMethod}</MoreLink>
+              <MoreLink href={`/${locale}/about/policies`}>{u.readPolicies}</MoreLink>
+              <MoreLink href={`/${locale}/sources`}>{dict.sources.title}</MoreLink>
+            </div>
+          </div>
+        </section>
       </div>
     </>
   );

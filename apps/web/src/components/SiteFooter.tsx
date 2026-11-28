@@ -1,39 +1,64 @@
 import Link from "next/link";
 import type { Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
-import { navItems } from "./SiteHeader";
-import { TempleMark } from "./icons";
+import { Brand } from "./SiteHeader";
 
 export function SiteFooter({ locale, dict, preview }: { locale: Locale; dict: Dictionary; preview: boolean }) {
-  const items = navItems(locale, dict);
+  const t = dict.ui.nav;
+  const p = `/${locale}`;
+  const columns = [
+    {
+      title: dict.ui.footer.explore,
+      links: [
+        { href: `${p}/temples`, label: t.temples },
+        { href: `${p}/districts`, label: t.districts },
+        { href: `${p}/deities`, label: t.deities },
+        { href: `${p}/festivals`, label: t.festivals },
+        { href: `${p}/map`, label: t.map },
+      ],
+    },
+    {
+      title: dict.ui.footer.record,
+      links: [
+        { href: `${p}/heritage`, label: t.heritage },
+        { href: `${p}/stories`, label: t.stories },
+        { href: `${p}/traditions`, label: t.traditions },
+        { href: `${p}/sources`, label: t.sources },
+      ],
+    },
+    {
+      title: dict.ui.footer.project,
+      links: [
+        { href: `${p}/about`, label: t.project },
+        { href: `${p}/about/methodology`, label: t.methodology },
+        { href: `${p}/about/policies`, label: t.policies },
+        { href: `${p}/contribute`, label: t.contribute },
+      ],
+    },
+  ];
+  const link = "inline-flex min-h-9 items-center text-inverse-mute underline decoration-transparent underline-offset-4 transition-colors duration-[var(--duration-fast)] hover:text-inverse hover:decoration-accent-bright";
   return (
-    <footer className="mt-20 border-t border-line bg-paper-deep/60">
-      <div className="container-page grid gap-10 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
+    <footer className="mt-24 bg-brand-deep text-inverse">
+      <div className="container-page grid gap-x-10 gap-y-10 py-14 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
         <div>
-          <div className="flex items-center gap-2.5">
-            <span className="grid h-9 w-9 place-items-center rounded-full bg-laterite text-brass-soft"><TempleMark size={20} /></span>
-            <span className="font-display text-lg font-semibold">{dict.brand.name}</span>
-          </div>
-          <p className="mt-3 max-w-sm text-[0.95rem] text-ink-soft">{dict.footer.about}</p>
-          <p className="mt-3 text-[0.9rem] font-medium text-brass">{dict.brand.tagline}</p>
+          <Brand locale={locale} dict={dict} onDark />
+          <p className="mt-5 max-w-sm text-[0.97rem] text-inverse-mute">{dict.footer.about}</p>
+          <p className="mt-4 font-display text-[1.05rem] text-inverse">{dict.brand.tagline}</p>
         </div>
-        <nav aria-label={dict.footer.explore}>
-          <h2 className="eyebrow">{dict.footer.explore}</h2>
-          <ul className="mt-3 space-y-2 text-[0.95rem]">
-            {items.slice(0, 4).map((i) => (<li key={i.href}><Link href={i.href} className="link-quiet">{i.label}</Link></li>))}
-            <li><Link href={`/${locale}/map`} className="link-quiet">{dict.nav.map}</Link></li>
-          </ul>
-        </nav>
-        <nav aria-label={dict.footer.project}>
-          <h2 className="eyebrow">{dict.footer.project}</h2>
-          <ul className="mt-3 space-y-2 text-[0.95rem]">
-            {items.slice(4).map((i) => (<li key={i.href}><Link href={i.href} className="link-quiet">{i.label}</Link></li>))}
-            <li><Link href={`/${locale}/contribute`} className="link-quiet">{dict.nav.contribute}</Link></li>
-          </ul>
-        </nav>
+        {columns.map((c) => (
+          <nav key={c.title} aria-label={c.title}>
+            <h2 className="font-sans text-[0.9rem] font-semibold tracking-normal text-inverse">{c.title}</h2>
+            <ul className="mt-3 text-[0.97rem]">
+              {c.links.map((l) => (<li key={l.href}><Link href={l.href} className={link}>{l.label}</Link></li>))}
+            </ul>
+          </nav>
+        ))}
       </div>
-      <div className="border-t border-line">
-        <p className="container-page py-4 text-[0.85rem] text-ink-mute">{preview ? dict.footer.disclaimer : dict.home.coverageNote}</p>
+      <div className="border-t border-white/12">
+        <div className="container-page space-y-1 py-5 text-[0.86rem] text-inverse-mute">
+          <p>{preview ? dict.footer.disclaimer : dict.home.coverageNote}</p>
+          <p>{dict.ui.footer.photos}</p>
+        </div>
       </div>
     </footer>
   );

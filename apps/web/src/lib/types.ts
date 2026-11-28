@@ -104,6 +104,8 @@ export interface SiteDetail {
     deities: { slug: string; name_en: string; name_local: LocalText } | null;
   }[];
   festivals: { id: string; name_en: string; name_local: LocalText; timing_text: string | null }[];
+  /** The main photograph's description (English) and whether an editor has approved the photograph. */
+  photo: { alt_text: string | null; moderation: "pending" | "approved" | "rejected" } | null;
   claims: ClaimRow[];
 }
 
@@ -147,4 +149,6 @@ export interface ClaimListing {
 export interface SiteConfig {
   environment: string;
   previewMode: boolean;
+  /** Records whose photograph may open the home page, in order of preference. */
+  heroSites: string[];
 }

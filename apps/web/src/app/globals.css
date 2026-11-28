@@ -11,21 +11,22 @@
 
   /* Text */
   --color-ink: #1e2421;         /* charcoal */
-  --color-ink-soft: #4a524d;
-  --color-ink-mute: #5f6761;
+  --color-ink-soft: #4a524d;    /* slate */
+  --color-ink-mute: #69716b;    /* muted slate: captions and hints, on ivory and shell only */
 
   /* Lines */
   --color-line: #ddd8ca;
   --color-line-strong: #c5bfae;
 
   /* Brand: the green of the kavu */
-  --color-brand: #1f3d2f;
+  --color-brand: #1f3d2f;       /* forest */
   --color-brand-mid: #2c5641;
-  --color-brand-deep: #142a20;
-  --color-brand-soft: #e3ece4;
+  --color-brand-deep: #142a20;  /* deep forest */
+  --color-brand-soft: #e3ece4;  /* moss */
 
-  /* Accent: lamp brass. `accent` is safe for text, `accent-bright` is for rules and marks only. */
-  --color-accent: #7a5c14;
+  /* Accent: lamp brass. `accent` is for small labels and marks on ivory and shell,
+     `accent-bright` is for rules and marks only, never text. */
+  --color-accent: #8a6a1f;
   --color-accent-bright: #b9963f;
   --color-accent-soft: #f1e7cc;
 
@@ -33,19 +34,18 @@
   --color-inverse: #f4f0e6;
   --color-inverse-mute: #b9c6bb;
 
-  /* Evidence labels. Semantic only, never decoration. */
-  --color-st-verified: #17603a;
-  --color-st-verified-bg: #e1f1e7;
-  --color-st-multi: #155661;
-  --color-st-multi-bg: #dfeef0;
-  --color-st-single: #33507f;
-  --color-st-single-bg: #e7ecf6;
-  --color-st-tradition: #7a4f0c;
-  --color-st-tradition-bg: #f6e9cf;
+  /* Evidence labels: verified, source documented, community submitted, sources differ.
+     Semantic only, never decoration. Laterite red is kept for disagreement and errors. */
+  --color-st-verified: #1f3d2f;
+  --color-st-verified-bg: #e3ece4;
+  --color-st-documented: #4a524d;
+  --color-st-documented-bg: #eee9dd;
+  --color-st-community: #4a524d;
+  --color-st-community-bg: #f1e7cc;
   --color-st-disputed: #96341a;
   --color-st-disputed-bg: #f9e2d9;
-  --color-st-neutral: #55524c;
-  --color-st-neutral-bg: #ecebe7;
+  --color-st-neutral: #4a524d;
+  --color-st-neutral-bg: #eee9dd;
 
   /* Type */
   --font-display: var(--font-literata), var(--font-ml-serif), Georgia, "Times New Roman", serif;
@@ -130,6 +130,8 @@
   }
 
   p { text-wrap: pretty; }
+  /* A long place name or address never pushes the page sideways. */
+  h1, h2, h3, h4, p, li, dt, dd, figcaption { overflow-wrap: break-word; }
 
   a { color: inherit; }
 
@@ -146,10 +148,25 @@
   dialog { color: inherit; }
 }
 
+/* Brass and muted slate pass AA for small text on ivory and shell only (4.6:1 and 5.0:1).
+   On sand, moss and brass-tint surfaces they reach about 4.2:1, so small text there
+   falls back to slate (6.5:1 or better). A shell or ivory surface nested inside restores them. */
+@layer base {
+  :where(.tone-sand, [class~="bg-sunken"], [class~="bg-sunken/50"], [class~="bg-sunken/55"], [class~="bg-sunken/60"], [class~="bg-sunken/70"],
+         [class~="bg-brand-soft"], [class~="bg-accent-soft"], [class~="bg-accent-soft/60"]) {
+    --color-ink-mute: #4a524d;
+    --color-accent: #4a524d;
+  }
+  :where(.tone-shell, [class~="bg-surface"], [class~="bg-page"]) {
+    --color-ink-mute: #69716b;
+    --color-accent: #8a6a1f;
+  }
+}
+
 @layer components {
   .container-page {
     width: 100%;
-    max-width: 77rem;
+    max-width: calc(1200px + 4rem);  /* 1200 px of content inside the gutters */
     margin-inline: auto;
     padding-inline: 1.25rem;
   }
@@ -182,6 +199,9 @@
   :lang(ml).prose-read, .prose-read:lang(ml), .prose-read [lang="ml"] { font-family: var(--font-ml-sans), var(--font-body), sans-serif; line-height: 1.95; font-size: 1.02rem; }
 
   .measure { max-width: 68ch; }
+
+  /* Grid children may shrink below their content, so one long word can never widen the page. */
+  .grid > * { min-width: 0; }
 
   .link-quiet {
     text-decoration: underline;
@@ -258,6 +278,10 @@
   .btn-on-dark:hover { background: #fff; }
   .btn-sm { min-height: 2.5rem; padding: 0.4rem 0.8rem; font-size: 0.94rem; }
 
+  /* Malayalam words run wider than English ones, so the primary navigation is set a little tighter. */
+  .nav-item { font-size: 0.97rem; padding-inline: 0.75rem; }
+  .nav-item:lang(ml) { font-size: 0.9rem; padding-inline: 0.45rem; }
+
   /* Icon-only control with a full-size hit area */
   .icon-btn {
     display: inline-grid;
@@ -287,8 +311,9 @@
       -webkit-backdrop-filter: saturate(1.5) blur(14px);
       backdrop-filter: saturate(1.5) blur(14px);
     }
+    /* Dense enough that light text keeps 4.5:1 even over the brightest part of a photograph. */
     .glass-dark {
-      background: rgb(20 42 32 / 0.66);
+      background: rgb(20 42 32 / 0.78);
       -webkit-backdrop-filter: blur(10px);
       backdrop-filter: blur(10px);
     }
@@ -345,4 +370,11 @@
   /* Hide scrollbars on horizontal strips that scroll by touch */
   .no-scrollbar { scrollbar-width: none; }
   .no-scrollbar::-webkit-scrollbar { display: none; }
+  /* A strip that scrolls sideways fades out at its end, so a cut-off last item reads as "more this way".
+     The end padding lets the last item scroll clear of the fade. */
+  .strip-fade {
+    padding-inline-end: 2.75rem;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.75rem), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 2.75rem), transparent);
+  }
 }

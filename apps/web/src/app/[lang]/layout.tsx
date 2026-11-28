@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Anek_Malayalam, Fraunces, Noto_Serif_Malayalam, Source_Sans_3 } from "next/font/google";
+import { Anek_Malayalam, Literata, Noto_Serif_Malayalam, Source_Sans_3 } from "next/font/google";
 import "../globals.css";
 import { PreviewBanner } from "@/components/PreviewBanner";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -10,7 +10,9 @@ import { getSiteConfig } from "@/lib/data";
 import { getLocale } from "@/lib/locale";
 import { languageAlternates } from "@/lib/meta";
 
-const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", display: "swap", axes: ["opsz"] });
+// Literata for English headings and long reading, Source Sans 3 for the interface.
+// Malayalam has its own pair, loaded only when a page uses it.
+const literata = Literata({ subsets: ["latin"], variable: "--font-literata", display: "swap", axes: ["opsz"] });
 const body = Source_Sans_3({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 const mlSerif = Noto_Serif_Malayalam({ subsets: ["malayalam"], variable: "--font-ml-serif", display: "swap", preload: false });
 const mlSans = Anek_Malayalam({ subsets: ["malayalam"], variable: "--font-ml-sans", display: "swap", preload: false });
@@ -27,7 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const config = await getSiteConfig();
   return {
     metadataBase: new URL(siteUrl),
-    title: { default: `${dict.brand.name} · ${dict.brand.tagline}`, template: `%s · ${dict.brand.name}` },
+    title: { default: `${dict.brand.name}: ${dict.brand.tagline}`, template: `%s | ${dict.brand.name}` },
     description: dict.home.lead,
     applicationName: dict.brand.name,
     alternates: languageAlternates(""),
@@ -38,7 +40,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#faf6ee",
+  themeColor: "#f8f5ee",
   width: "device-width",
   initialScale: 1,
 };
@@ -48,7 +50,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
   const dict = getDictionary(locale);
   const config = await getSiteConfig();
   return (
-    <html lang={locale} className={`${fraunces.variable} ${body.variable} ${mlSerif.variable} ${mlSans.variable}`}>
+    <html lang={locale} className={`${literata.variable} ${body.variable} ${mlSerif.variable} ${mlSans.variable}`}>
       <body className="flex min-h-dvh flex-col antialiased">
         {config.previewMode && <PreviewBanner locale={locale} dict={dict} />}
         <SiteHeader locale={locale} dict={dict} />
