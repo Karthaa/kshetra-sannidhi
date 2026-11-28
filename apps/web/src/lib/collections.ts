@@ -4,7 +4,7 @@ import type { SiteCard } from "./types";
 // Deity groupings use only slugs from the controlled deity vocabulary.
 
 const GODDESS = new Set(["bhagavathy", "bhadrakali", "durga", "parvathy", "devi", "kali", "saraswathy", "lakshmi", "chamundi", "annapurneshwari"]);
-const VISHNU = new Set(["vishnu", "krishna", "rama", "narasimha", "vamana", "ananthapadmanabha-swamy", "parthasarathy"]);
+const VISHNU = new Set(["vishnu", "krishna", "rama", "narasimha", "vamana", "parthasarathy"]);
 
 export const collectionKeys = ["kavu", "cave", "goddess", "shiva", "vishnu"] as const;
 export type CollectionKey = (typeof collectionKeys)[number];

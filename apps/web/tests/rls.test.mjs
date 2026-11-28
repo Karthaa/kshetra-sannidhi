@@ -112,7 +112,7 @@ test("visitors cannot promote a statement to verified", async () => {
 });
 
 test("privileged functions are not callable", async () => {
-  for (const [fn, args] of [["_deploy_apply", { p_label: "x", p_sha256: "x" }], ["find_duplicate_candidates", {}], ["has_role", { p_role: "admin" }]]) {
+  for (const [fn, args] of [["_deploy_apply", { p_label: "x", p_sha256: "x" }], ["find_duplicate_candidates", {}], ["has_role", { min_role: "admin" }]]) {
     const r = await rest(`rpc/${fn}`, { method: "POST", body: args });
     assert.ok(denied(r) || r.json === false, `${fn}: HTTP ${r.status} ${r.text.slice(0, 80)}`);
   }
