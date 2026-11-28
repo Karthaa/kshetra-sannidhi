@@ -12,7 +12,7 @@ import type { Locale } from "@/i18n/config";
 import { getFestivals, getSearchIndex, getSiteCards, getSiteConfig, searchSites } from "@/lib/data";
 import { localText, siteName } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 import { searchStrings } from "@/lib/nav";
 import { preferFirm, rankAll, type SearchEntry } from "@/lib/search";
 import type { FestivalListing, SiteCard } from "@/lib/types";
@@ -27,9 +27,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const [locale, config] = await Promise.all([getLocale(), getSiteConfig()]);
   const dict = getDictionary(locale);
   return {
-    title: dict.ui.searchPage.title,
-    description: dict.ui.searchPage.lead,
-    alternates: languageAlternates("/search"),
+    ...pageMeta(locale, "/search", { title: dict.ui.searchPage.title, description: dict.ui.searchPage.lead }),
     // A page of search results is never worth indexing, whatever the query.
     robots: { index: false, follow: !config.previewMode },
   };

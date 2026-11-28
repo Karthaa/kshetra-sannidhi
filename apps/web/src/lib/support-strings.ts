@@ -21,6 +21,8 @@ export interface SupportStrings {
   chooseFirst: string;
   setupTitle: string;
   setupBody: string;
+  upiSetupTitle: string;
+  upiSetupBody: string;
   note: string;
   bankTitle: string;
   bankLead: string;
@@ -49,6 +51,8 @@ export function supportStrings(dict: Dictionary): SupportStrings {
     chooseFirst: t.chooseFirst,
     setupTitle: t.setupTitle,
     setupBody: t.setupBody,
+    upiSetupTitle: t.upiSetupTitle,
+    upiSetupBody: t.upiSetupBody,
     note: t.paymentNote,
     bankTitle: t.bankTitle,
     bankLead: t.bankLead,

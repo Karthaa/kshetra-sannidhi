@@ -3,13 +3,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CardGrid, RecordCard } from "@/components/RecordCard";
-import { EmptyState, MoreLink, PageIntro } from "@/components/Section";
+import { EmptyState, MoreLink, PageIntro, ShareRow } from "@/components/Section";
 import { TempleMark } from "@/components/icons";
 import { getDictionary } from "@/i18n";
 import { getCoverage, getDeityFacets, getFestivals, getSiteCards } from "@/lib/data";
 import { localText, siteName } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { absoluteUrl, pageMeta } from "@/lib/meta";
 
 export async function generateStaticParams() {
   const coverage = await getCoverage();
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/districts/
   const dict = getDictionary(locale);
   const d = (await getCoverage()).find((x) => x.district_slug === slug);
   if (!d) return { title: dict.common.notFoundTitle };
-  return { title: dict.districts.sitesIn(localText(d.district_name_en, d.district_name_local, locale)), alternates: languageAlternates(`/districts/${slug}`) };
+  return pageMeta(locale, `/districts/${slug}`, { title: dict.districts.sitesIn(localText(d.district_name_en, d.district_name_local, locale)) });
 }
 
 export default async function DistrictPage({ params }: PageProps<"/[lang]/districts/[slug]">) {
@@ -126,7 +126,9 @@ export default async function DistrictPage({ params }: PageProps<"/[lang]/distri
           </div>
         )}
 
-        <p className="mt-14 flex items-center gap-2">
+        <ShareRow title={dict.districts.sitesIn(name)} url={absoluteUrl(locale, `/districts/${d.district_slug}`)} dict={dict} className="mt-14" />
+
+        <p className="mt-6 flex items-center gap-2">
           <MapIcon size={17} aria-hidden="true" className="text-ink-mute" />
           <Link href={`/${locale}/districts`} className="link-quiet font-semibold">{dict.districts.backAll}</Link>
         </p>

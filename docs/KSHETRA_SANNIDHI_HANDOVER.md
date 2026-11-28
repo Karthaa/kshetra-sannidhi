@@ -57,6 +57,7 @@ npm run test:e2e     # browser tests: desktop and phone, both languages
 ```
 
 - `test:db` must point at staging, never production. One test stores a marked row and runs only with `KS_TEST_WRITE=1`.
+- `test:e2e` starts three extra copies of the site on ports 3101, 3102 and 3103 for the support page's three states (nothing configured, made-up UPI and bank values, made-up bank values only).
 - `test:e2e` covers page rendering, the home page order, search, filters, the record page order, photograph credits, the four labels in both languages, the menu, accessibility (axe, WCAG 2.2 AA tags) and the nine design widths.
 - The founder chose to run full test suites and long builds on their PC. Short runs and re-runs of failing tests can happen anywhere.
 - Search matching lives in `apps/web/src/lib/search.ts`. A firm match is the word itself or its simplified spelling from the start; anything looser is used only when nothing matches firmly. Keep the search hint in the interface no stronger than what the tests prove.
@@ -98,16 +99,28 @@ drop table public._deploy_inbox;
 
 - Payment details are configuration, never code. They are read from the server's environment each time the page is asked for (`apps/web/src/lib/support-config.ts`). The keys are listed, blank, in `apps/web/.env.example`.
 - To open support: add `SUPPORT_UPI_ID` (and, if wanted, `SUPPORT_UPI_NAME`) to `apps/web/.env.local` on the machine that serves the site, then restart the server. No rebuild is needed. With no valid UPI address the page says support is not open yet.
-- Bank transfer details show only when `SUPPORT_BANK_ENABLED=true` and the bank fields are complete. Leave this off unless the founder has confirmed, in their own words, that the account may be public.
+- Bank transfer details show only when `SUPPORT_BANK_ENABLED=true` and the bank fields are complete. The founder approved showing them on 28 November 2026. The values are typed by the founder into `.env.local` on the serving machine; an assistant does not type them, and they go nowhere else.
+- With bank details configured and no UPI address, the page says "UPI is not set up yet" and points to the bank details.
 - Never commit a real UPI address, account number or IFSC, and never put one in a document, a test or a screenshot. The tests use made-up values on two extra copies of the server (ports 3101 and 3102, see `playwright.config.ts`).
 - The page only prepares a payment: a `upi://pay` link and the same link as a QR code. It cannot know whether a payment happened, and must never say that one did. Do not add a payment gateway or a verification step without the founder's separate approval.
-- The creator's details live in `apps/web/src/lib/creator.ts`, and the portrait in `apps/web/public/creator/`. Only the name, the role, the portrait and the three links the founder supplied are shown.
+- The creator's details live in `apps/web/src/lib/creator.ts`, and the portrait in `apps/web/public/creator/`. The creator note shows the portrait, the name, the role, LinkedIn and GitHub, and nothing else. The email address is the project's contact address and appears on the contact page only. The name stays in English until the founder supplies the Malayalam spelling.
+- The page makes no tax claim: it says no tax receipt is issued and no tax benefit is offered.
 
 ## 6b. Contact, methodology and footer
 
 - `/about/contact` shows one email address, read from `apps/web/src/lib/creator.ts`. It is the address the founder supplied for display. Do not add a telephone number, a postal address or another address unless the founder supplies it. Corrections always go to the contribution form.
 - The methodology page (`/about/methodology`) states what the system does today, line by line. When behaviour changes (an editor is appointed, a review happens, a change page is built), change the matching line in `apps/web/src/i18n/ui.en.ts` and `ui.ml.ts` in the same commit. Never let it claim a review, a verification or an affiliation that has not happened.
 - The footer has four link columns and a language link. Privacy, terms and editorial standards are sections of `/about/policies`.
+
+## 6c. Search engines, sharing and headers
+
+- Whether the site may be indexed is decided by one database setting, the one that marks a research preview (`app_settings.public_min_record_status`). In a preview every page carries `noindex`, `/robots.txt` closes the site and `/sitemap.xml` is empty. The rules are plain functions in `apps/web/src/lib/seo.ts`, tested for both states. Do not add a code or environment switch that could open indexing while records are unreviewed.
+- Every page builds its title, description, canonical address, language alternates and link preview through `pageMeta()` in `apps/web/src/lib/meta.ts`. Use it for every new page.
+- Link previews carry text only. Do not add a photograph to a preview until photographs are in our own storage with a credit that travels with the image.
+- No structured data yet. Add it only for records a person has reviewed.
+- Share controls are `ShareBar` and `ShareRow`. They load nothing from a third party.
+- Icons: `apps/web/src/app/icon.svg` is the drawing; `node scripts/make-icons.mjs public/icons src/app` (run from `apps/web`) renders the PNG files. Replace the drawing when the brand mark is decided.
+- Security headers and the content security policy are in `apps/web/next.config.ts`. A new third-party host (a new image source, an analytics service) will be blocked until it is added there, and one test checks that pages contact only this site, Wikimedia and OpenStreetMap. Add Strict-Transport-Security at the host once a domain is chosen.
 
 ## 7. How a record becomes trustworthy
 
@@ -131,4 +144,4 @@ Each statement carries its own status and evidence. The reader sees one of four 
 
 ## 9. Next task
 
-Phase 1B, in this order: dedicated search page (done, at `/search`), festival pages and month data (done), contribution reference numbers and rate limit (done), contact and methodology pages (done), search-engine and sharing foundations (kept switched off), a minimal editor sign-in and review queue. Details are in the sprint status file and the gap report.
+Phase 1B, in this order: dedicated search page (done, at `/search`), festival pages and month data (done), contribution reference numbers and rate limit (done), contact and methodology pages (done), search-engine and sharing foundations (done, kept switched off), a minimal editor sign-in and review queue. Details are in the sprint status file and the gap report.

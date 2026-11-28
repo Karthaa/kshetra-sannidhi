@@ -211,7 +211,7 @@ None of the following is in place. Each is confirmed absent by reading the code 
 
 | Item | Detail |
 |---|---|
-| Security headers | `next.config.ts` sets none. Needed: Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options, Referrer-Policy, a frame-ancestors rule and a Permissions-Policy. The content policy has to allow the Supabase host for data and the map tile host for images. |
+| Security headers | Set in `next.config.ts` since 28 November 2026: Content-Security-Policy (this site, Wikimedia photographs and OpenStreetMap tiles only; inline scripts still allowed), X-Content-Type-Options, Referrer-Policy, X-Frame-Options with a frame-ancestors rule, Permissions-Policy and Cross-Origin-Opener-Policy. The browser never contacts Supabase directly, so the policy does not list it. Still needed: Strict-Transport-Security at the host once a domain is chosen, and a per-request policy without inline scripts. |
 | Rate limiting | On the contribute path and on the data API. Best done at the edge. |
 | Challenge on the form | Turnstile, verified on the server, with its secret in the host's secret store. |
 | Dependency checks | There is no CI. Add `npm audit` or an equivalent, automated update pull requests, and secret scanning on the repository. |
@@ -247,7 +247,7 @@ Nothing below is done unless marked. Every production step needs the founder's e
 | 7 | Apply migrations 0001 to 0005 to production through a reviewed, tracked process. Do not run anything in `db/seed/`. | Open |
 | 8 | Confirm on production that `public_min_record_status` is `"published"` and that no table lacks row level security. | Open |
 | 9 | Rate limiting and Turnstile on submissions, including the direct API path. | Partly done: a site-wide and per-email limit in the database (`0005`). A per-visitor limit and a challenge at the hosting edge are open. |
-| 10 | Security headers and content security policy. | Open |
+| 10 | Security headers and content security policy. | Partly done: headers and a first policy are set and tested. Strict-Transport-Security at the host and a policy without inline scripts are open. |
 | 11 | Backups configured and one restore tested. | Open |
 | 12 | CI with type check, lint, rule tests, browser tests and dependency audit. | Open |
 | 13 | Error monitoring that excludes personal data. | Open |

@@ -6,11 +6,12 @@ import { getDictionary } from "@/i18n";
 import { getDeityFacets, getSiteCards } from "@/lib/data";
 import { localText } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.ui.deities.title, description: dict.ui.deities.lead, alternates: languageAlternates("/deities") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/deities", { title: dict.ui.deities.title, description: dict.ui.deities.lead });
 }
 
 export default async function DeitiesPage() {

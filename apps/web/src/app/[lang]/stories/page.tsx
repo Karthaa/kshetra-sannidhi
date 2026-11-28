@@ -5,11 +5,12 @@ import { JumpNav, StatementList, spreadBySite } from "@/components/StatementList
 import { getDictionary } from "@/i18n";
 import { getClaimsByType } from "@/lib/data";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.ui.stories.title, description: dict.ui.stories.lead, alternates: languageAlternates("/stories") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/stories", { title: dict.ui.stories.title, description: dict.ui.stories.lead });
 }
 
 export default async function StoriesPage() {

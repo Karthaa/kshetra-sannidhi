@@ -74,5 +74,7 @@ export async function audit(page: Page): Promise<AxeViolation[]> {
  */
 export const SUPPORT_OFF = process.env.E2E_SUPPORT_OFF_URL || "http://localhost:3101";
 export const SUPPORT_ON = process.env.E2E_SUPPORT_ON_URL || "http://localhost:3102";
+/** A third copy with the made-up bank details and no UPI address: the state between the two. */
+export const SUPPORT_BANK_ONLY = "http://localhost:3103";
 export const TEST_UPI = { id: "kshetra.test@invalid", name: "Test Payee" };
 export const TEST_BANK = { holder: "Test Holder", account: "000000000000", ifsc: "TEST0000000", bank: "Test Bank", branch: "Testville" };

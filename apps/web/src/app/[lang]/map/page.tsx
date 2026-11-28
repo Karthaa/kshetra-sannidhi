@@ -7,11 +7,12 @@ import { getSiteCards } from "@/lib/data";
 import { localText, siteName } from "@/lib/format";
 import { directionsLink } from "@/lib/geo";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.map.title, description: dict.map.lead, alternates: languageAlternates("/map") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/map", { title: dict.map.title, description: dict.map.lead });
 }
 
 export default async function MapPage() {

@@ -55,5 +55,21 @@ export default defineConfig({
         SUPPORT_BANK_BRANCH: "Testville",
       },
     },
+    // Bank transfer details switched on, no UPI address: what the page shows until UPI is configured.
+    {
+      command: "npx next start -p 3103",
+      url: "http://localhost:3103/en/support",
+      reuseExistingServer: true,
+      timeout: 60_000,
+      env: {
+        ...supportEnv,
+        SUPPORT_BANK_ENABLED: "true",
+        SUPPORT_BANK_HOLDER: "Test Holder",
+        SUPPORT_BANK_ACCOUNT: "000000000000",
+        SUPPORT_BANK_IFSC: "TEST0000000",
+        SUPPORT_BANK_NAME: "Test Bank",
+        SUPPORT_BANK_BRANCH: "Testville",
+      },
+    },
   ],
 });

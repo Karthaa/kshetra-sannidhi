@@ -3,13 +3,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FestivalList } from "@/components/FestivalList";
-import { PageIntro } from "@/components/Section";
+import { PageIntro, ShareRow } from "@/components/Section";
 import { EvidenceChip } from "@/components/StatusChip";
 import { getDictionary } from "@/i18n";
 import { getFestivals, getSources } from "@/lib/data";
 import { ML_MONTHS, formatDate, localText, otherName, safeHttpUrl, siteName } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { absoluteUrl, pageMeta } from "@/lib/meta";
 
 export async function generateStaticParams() {
   const festivals = await getFestivals();
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/festivals/
   if (!f) return { title: dict.common.notFoundTitle };
   const name = localText(f.name_en, f.name_local, locale);
   const place = siteName(f.site, locale).text;
-  return { title: `${name}, ${place}`, description: dict.ui.festivalPage.description(name, place), alternates: languageAlternates(`/festivals/${slug}`) };
+  return pageMeta(locale, `/festivals/${slug}`, { title: `${name}, ${place}`, description: dict.ui.festivalPage.description(name, place) });
 }
 
 function Fact({ label, children }: { label: string; children: React.ReactNode }) {
@@ -187,6 +187,8 @@ export default async function FestivalPage({ params }: PageProps<"/[lang]/festiv
             <div className="mt-4"><FestivalList items={sameMonth} locale={locale} dict={dict} /></div>
           </section>
         )}
+
+        <ShareRow title={`${name}, ${place.text}`} url={absoluteUrl(locale, `/festivals/${f.slug}`)} dict={dict} />
 
         <p><Link href={`/${locale}/festivals`} className="link-quiet font-semibold">{u.allFestivals}</Link></p>
       </div>

@@ -1,6 +1,6 @@
 # Kshetra Sannidhi sprint status
 
-Updated: 28 November 2026, Phase 1B in progress (search, support, festivals, contributions, and the contact, methodology and footer step done).
+Updated: 28 November 2026, Phase 1B in progress (search, support, festivals, contributions, contact and methodology, and the search-engine and sharing foundations done; the founder's decisions of 28 November applied).
 This is a research preview on staging. It is a prototype, not a production-ready system, and nothing in it has been reviewed by a human editor.
 
 Related: the full inspection and gap report (49 areas compared with the founder's master prompt) is the Claude Doc "Kshetra Sannidhi inspection and gap report". This file is the short running status.
@@ -82,6 +82,26 @@ Goal: bring the existing prototype into line with the founder's master prompt of
    - The line "every statement shown carries evidence from a source that can be named in public" was checked on staging as an anonymous visitor before it was written: 428 visible statements, none without a public source. A database test already fails if that stops being true. It is a tested condition, not a hard rule in the database.
    - The footer gained a fourth column, "Help and policies": contact, send a correction (which opens the form on the correction path), editorial standards, privacy and terms. It also offers the same page in the other language. The policies page now points to the contact page.
 
+10. Search-engine and sharing foundations, kept switched off (no database change):
+   - Every page now declares its own canonical address, its counterpart in the other language and a default language. A filtered or searched list names the plain list as canonical.
+   - Link previews (WhatsApp and other apps that read Open Graph) carry the page's own title, description and language. They carry text only. A photograph is left out on purpose: its licence asks for a credit and a link preview cannot show one.
+   - `/robots.txt` and `/sitemap.xml` exist. While the site is a research preview, robots.txt asks every crawler to stay out and the sitemap is empty; every page also keeps its `noindex` mark. The switch is the database setting that marks the preview, not a setting in code. Outside the preview the sitemap lists each public page once per language. Search results and the support page are never listed.
+   - Not built: structured data. The master prompt allows it only where the information is factual and sufficiently supported, and no record has been reviewed by a person yet.
+   - Sharing: records, festivals, deities and districts each carry "Copy link" and a WhatsApp link that works in a browser with no app installed, plus the device's own share sheet where there is one. The link shared is the page's own address in the language being read. Nothing is loaded from WhatsApp or anyone else.
+   - A web app manifest and icons at 192 and 512 pixels, so a phone can add the site to its home screen. The icons are the working mark from the site header, redrawn in the locked palette; the browser tab icon was changed to match. They change with the brand decision. Nothing is cached for offline use yet.
+   - Security headers on every page: no content sniffing, no framing by other sites, a referrer policy, a permissions policy (position only on request, for the map), and a content security policy that lets the browser load only this site, photographs from Wikimedia and map tiles from OpenStreetMap. The policy still allows inline scripts, which the framework writes into each page; a stricter per-request policy is a later step. Strict-Transport-Security is left to the host, because it binds a domain and no domain has been chosen.
+
+11. The founder's decisions of 28 November 2026 (5:52 PM IST), applied:
+   - The contribution limits stand (30 an hour, 200 a day, 5 an hour per email address) and stay configurable in `app_settings.submission_limits`. No change was needed.
+   - The five automated test submissions stay on staging for testing the review queue. They are to be removed before production preparation.
+   - Work continues without human reviewers. The methodology page now opens with a panel that says no record has received human editorial verification, no Malayalam content has received native-speaker review, and nothing is shown as Verified until a human reviewer has checked it.
+   - The creator's email address is confirmed as the contact address for general enquiries, collaboration and research.
+   - Bank transfer details may be shown on the support page. They are still configuration only: the founder types them into `apps/web/.env.local` on the machine that serves the site. They are not in the repository, the tests or any document. When bank details are configured and UPI is not, the page now says "UPI is not set up yet" and points to the bank details, instead of saying nothing can be sent.
+   - The creator note shows the photograph, the name, the role, LinkedIn and GitHub. The email address was removed from the note; it is on the contact page.
+   - UPI details will follow from the founder. None was invented.
+   - The support page says contributions are voluntary support for an independent project, that no tax receipt is issued and that no tax benefit is offered.
+   - The creator's name stays in English until the founder supplies the Malayalam spelling.
+
 Database change for contributions (staging only), `db/migrations/0005_contributions.sql`, applied on 28 November 2026 through the staging inbox after a dry run on a local copy of the tables:
 
 - Adds three columns to `submissions` (`topic`, `rights_confirmed`, `reference`), three checks, one unique index, one setting (`submission_limits`), one trigger (`guard_submission`) and two functions (`submit_contribution`, `new_submission_reference`). Replaces the `audit_row` function with one that leaves a sender's name and email out.
@@ -151,7 +171,11 @@ Phase 1B checks so far (cloud workspace, same day). The whole browser suite has 
 | Accessibility on every listed page in both languages, and the nine design widths, after the footer changed on every page (96 tests) | 94 passed, 0 failed, 2 skipped by design on the phone project |
 | Menu, footer and About-page tests, with rendering and accessibility for the About routes (58 tests) | 56 passed, 0 failed, 2 skipped by design |
 
-The whole browser suite has not been run in the cloud since the festival, contribution and contact changes; that run is for the founder's PC.
+| Search-engine, sharing, manifest and header tests (28 tests: desktop and phone) | 27 passed, 0 failed, 1 skipped by design (the clipboard test runs on the desktop project only) |
+| The whole browser suite in the cloud, because the new security policy touches every page and the PC could not be reached (330 tests) | 321 passed, 2 failed, 7 skipped. Both failures were one test (desktop and phone): its selector for the header's language link also matched the new language link in the footer. The footer link itself worked |
+| After fixing that selector and applying the founder's decisions: the two failed tests and every test touching the changed pages (116 tests) | 115 passed, 0 failed, 1 skipped by design |
+
+The whole browser suite has not been run since those last changes; that run, with every skipped test named, is for the founder's PC.
 
 Not tested: a person using a screen reader or keyboard only; real phones; slow networks; load; the contribution form storing a real row (the write test is skipped by default).
 
@@ -162,7 +186,8 @@ Not tested: a person using a screen reader or keyboard only; real phones; slow n
 - Map tiles come from OpenStreetMap, a third party. The map never asks for the reader's location on its own.
 - Contributions are limited in the database to 30 an hour and 200 a day across the site, and 5 an hour from one email address. There is no per-visitor limit yet, so one sender could close the form to everyone for up to an hour. That limit belongs at the hosting edge once hosting is chosen.
 - The change log no longer copies a sender's name or email. It still copies the message text when a submission is edited or deleted.
-- Staging holds five submissions that begin "[automated test]" (counted in the database). They were stored by the write tests and the screenshots on 28 November 2026 and can be deleted by an administrator.
+- Staging holds five submissions that begin "[automated test]" (counted in the database). They were stored by the write tests and the screenshots on 28 November 2026. The founder decided to keep them for testing the review queue and to remove them before production preparation.
+- Every page is sent with security headers and a content security policy (see item 10). The policy allows inline scripts for now.
 - No backups are configured on staging.
 - "Kshetra Sannidhi" is a working name. No registry or trademark search has been done.
 
@@ -173,7 +198,7 @@ Not tested: a person using a screen reader or keyboard only; real phones; slow n
 2. Done: festival pages, a district filter, and Malayalam months stored as data (36 of 85 festival rows name a month in their source). Still open: ritual and Ekadashi filters and confirmed yearly dates, which need data the record does not hold.
 3. Done: reference numbers, the guided paths, a database limit on the queue, and the change-log privacy fix. Still open: a per-visitor limit at the hosting edge, and photograph upload.
 4. Done: a contact page, six methodology sections and the footer per the master prompt. Still open: the founder's confirmation of the contact address, a Malayalam editor's review of the new text, and a public page of changes over time.
-5. Search-engine foundations (kept switched off), brand assets, web app manifest, WhatsApp sharing, security headers.
+5. Done: canonical addresses and language alternates, text link previews, robots and sitemap rules (closed during the preview), sharing with WhatsApp, a web app manifest with working icons, and security headers. Still open: structured data (waits for reviewed records), preview images (wait for the brand mark and our own photograph storage), offline caching, a stricter content security policy, and the final brand assets.
 6. A minimal editor sign-in and review queue, so a human can start approving records and photographs.
 7. Accessibility and performance passes with a person, not only tools.
 8. Copy photographs to our own storage.
@@ -185,17 +210,17 @@ Deeper knowledge (deity profiles, stories, trails, learning pages), optional acc
 
 1. Who the first human reviewer is, and who reviews Malayalam.
 2. The brand mark.
-3. Whether the creator's email address is the right public address for general enquiries, collaboration and research. The contact page uses it for now, because it is the only address the founder supplied for display.
+3. Decided on 28 November 2026: the creator's email address is the contact address for general enquiries, collaboration and research.
 4. Whether to close open sign-up on staging now.
 5. Where to host a shareable preview.
 6. Analytics: none, or a privacy-respecting one.
 7. Backups and the Supabase plan.
 
-8. Support page: the UPI address to receive support (none was supplied, so the page shows "not open yet").
-9. Support page: whether the bank account details may be shown publicly. The brief says both no and yes.
-10. Support page: how the creator's name should be written in Malayalam (it is shown in English for now), and whether the line "no tax receipt is issued" is right.
+8. Support page: the UPI address to receive support. The founder will supply it separately; until then UPI stays off.
+9. Decided on 28 November 2026: bank transfer details may be shown. The founder still has to type them into `apps/web/.env.local` on the serving machine; they are never committed.
+10. Support page: the Malayalam spelling of the creator's name (shown in English until the founder supplies it). Decided: no tax receipt or tax benefit is claimed.
 
-Decided on 28 November 2026: four evidence labels plus a "Tradition or belief" marker; long test runs and builds go to the founder's PC.
+Decided on 28 November 2026: four evidence labels plus a "Tradition or belief" marker; long test runs and builds go to the founder's PC; the contribution limits stand; the five test submissions stay until production preparation; work continues without waiting for human reviewers, with the lack of review disclosed.
 
 ## 9. Results on the founder's PC
 

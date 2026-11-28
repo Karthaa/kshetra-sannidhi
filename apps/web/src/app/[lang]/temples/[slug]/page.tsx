@@ -7,7 +7,7 @@ import { Photo, PhotoCredit, hasPhoto } from "@/components/Photo";
 import { RecordRow } from "@/components/RecordCard";
 import { Breadcrumbs } from "@/components/Section";
 import { SectionNav, type SectionLink } from "@/components/SectionNav";
-import { ShareButton } from "@/components/ShareButton";
+import { ShareBar } from "@/components/ShareBar";
 import { EVIDENCE_LABELS, EvidenceChip, evidenceLabel, type EvidenceLabel } from "@/components/StatusChip";
 import { TypeMark } from "@/components/icons";
 import { getDictionary, type Dictionary } from "@/i18n";
@@ -16,7 +16,7 @@ import { getFestivals, getSiteCards, getSiteDetail } from "@/lib/data";
 import { formatDate, localText, osmLink, otherName, safeHttpUrl, siteName } from "@/lib/format";
 import { directionsLink, distanceKm, roundKm } from "@/lib/geo";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { absoluteUrl, pageMeta } from "@/lib/meta";
 import type { ClaimRow, ClaimType, SiteCard, SiteDetail, SourceRow } from "@/lib/types";
 
 type SectionKey = "history" | "architecture" | "deities" | "festivals" | "traditions" | "administration" | "other" | "visiting" | "location";
@@ -49,11 +49,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/temples/[s
   const name = siteName(detail.card, locale).text;
   const place = [detail.card.locality, localText(detail.card.district_name_en, detail.card.district_name_local, locale)].filter(Boolean).join(", ");
   const summary = (locale === "ml" && detail.card.summary_ml) || detail.card.summary_en;
-  return {
-    title: `${name}, ${place}`,
-    description: summary?.slice(0, 200) ?? undefined,
-    alternates: languageAlternates(`/temples/${slug}`),
-  };
+  return pageMeta(locale, `/temples/${slug}`, { title: `${name}, ${place}`, description: summary?.slice(0, 200) ?? undefined });
 }
 
 type SourceRef = Pick<SourceRow, "id" | "code" | "title" | "publisher" | "url" | "reliability" | "category">;
@@ -509,9 +505,9 @@ export default async function TemplePage({ params }: PageProps<"/[lang]/temples/
           <div>
             <h2 className="h-sub">{u.actionsTitle}</h2>
             <p className="measure mt-1.5 text-ink-soft">{u.actionsBody}</p>
+            <ShareBar title={name.text} url={absoluteUrl(locale, `/temples/${card.slug}`)} labels={dict.ui.share} className="mt-5" />
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <ShareButton title={name.text} labels={{ share: u.share, copied: u.shareCopied, failed: u.shareFailed }} />
             <Link href={correctHref} className="btn btn-primary btn-sm">
               <PencilLine size={17} aria-hidden="true" />
               {dict.site.correct}

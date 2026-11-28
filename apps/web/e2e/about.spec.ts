@@ -41,6 +41,21 @@ test.describe("contact, methodology and the footer", () => {
     await expect(page.locator("#which-sources a[href='/en/sources']")).toBeVisible();
   });
 
+  test("the methodology page opens by saying what has not been reviewed", async ({ page }) => {
+    await page.goto("/en/about/methodology");
+    const today = page.locator("#today");
+    await expect(today.getByRole("heading", { level: 2, name: "Where the record stands today" })).toBeVisible();
+    await expect(today).toContainText("No record has received human editorial verification yet");
+    await expect(today).toContainText("No Malayalam content has received native-speaker review");
+    await expect(today).toContainText("Only a human reviewer can mark a statement Verified");
+    // It comes before every other section of the page.
+    expect(await page.locator("main section[id]").first().getAttribute("id")).toBe("today");
+
+    await page.goto("/ml/about/methodology");
+    await expect(page.locator("#today")).toContainText("മനുഷ്യ എഡിറ്ററുടെ പരിശോധന ലഭിച്ചിട്ടില്ല");
+    await expect(page.locator("#today")).toContainText("മലയാളം മാതൃഭാഷയായ ഒരാൾ ഇതുവരെ പരിശോധിച്ചിട്ടില്ല");
+  });
+
   test("the policies page points to the contact page", async ({ page }) => {
     await page.goto("/en/about/policies");
     await page.locator("#contact").getByRole("link", { name: "Open the contact page" }).click();

@@ -11,7 +11,7 @@ import { collectionKeys, inCollection, isCollectionKey } from "@/lib/collections
 import { getCoverage, getDeityFacets, searchSites } from "@/lib/data";
 import { localText, siteName } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 import type { SiteCard, SiteType } from "@/lib/types";
 
 const TYPES: SiteType[] = ["temple", "temple_complex", "kavu", "shrine", "cave_temple"];
@@ -20,8 +20,9 @@ type Sort = (typeof SORTS)[number];
 const PAGE_SIZE = 12;
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.discover.title, description: dict.discover.lead, alternates: languageAlternates("/temples") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/temples", { title: dict.discover.title, description: dict.discover.lead });
 }
 
 function first(v: string | string[] | undefined): string | undefined {

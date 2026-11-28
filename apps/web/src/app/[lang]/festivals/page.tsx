@@ -10,12 +10,13 @@ import type { Locale } from "@/i18n/config";
 import { approximateMalayalamMonth, getFestivals } from "@/lib/data";
 import { ML_MONTHS, localText } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 import type { FestivalListing } from "@/lib/types";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.festivals.title, description: dict.festivals.lead, alternates: languageAlternates("/festivals") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/festivals", { title: dict.festivals.title, description: dict.festivals.lead });
 }
 
 function first(v: string | string[] | undefined): string | undefined {

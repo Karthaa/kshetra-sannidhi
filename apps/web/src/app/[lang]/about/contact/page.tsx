@@ -6,11 +6,12 @@ import { PageIntro } from "@/components/Section";
 import { getDictionary } from "@/i18n";
 import { creator } from "@/lib/creator";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.ui.contact.title, description: dict.ui.contact.lead, alternates: languageAlternates("/about/contact") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/about/contact", { title: dict.ui.contact.title, description: dict.ui.contact.lead });
 }
 
 /**

@@ -1,6 +1,8 @@
 import { ChevronRight } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import type { Dictionary } from "@/i18n";
+import { ShareBar } from "./ShareBar";
 
 export function SectionHeading({ title, lead, action, id, className = "" }: { title: string; lead?: string; action?: ReactNode; id?: string; className?: string }) {
   return (
@@ -82,5 +84,15 @@ export function EmptyState({ title, body, children, icon }: { title: string; bod
       {body && <p className="mx-auto mt-2 max-w-md text-ink-soft">{body}</p>}
       {children && <div className="mt-6 flex flex-wrap justify-center gap-3">{children}</div>}
     </div>
+  );
+}
+
+/** A quiet "share this page" line for the foot of a page about one thing: a festival, a deity, a district. */
+export function ShareRow({ title, url, dict, className = "" }: { title: string; url: string; dict: Dictionary; className?: string }) {
+  return (
+    <section aria-labelledby="share-this-page" className={`flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-6 ${className}`}>
+      <h2 id="share-this-page" className="font-sans text-[0.95rem] font-semibold tracking-normal text-ink-mute">{dict.ui.share.title}</h2>
+      <ShareBar title={title} url={url} labels={dict.ui.share} />
+    </section>
   );
 }

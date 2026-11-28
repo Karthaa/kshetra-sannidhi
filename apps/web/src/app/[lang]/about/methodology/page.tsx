@@ -6,12 +6,13 @@ import { JumpNav } from "@/components/StatementList";
 import { getDictionary } from "@/i18n";
 import { getCoverage } from "@/lib/data";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 import type { RecordStatus } from "@/lib/types";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.ui.about.methodTitle, description: dict.ui.about.methodLead, alternates: languageAlternates("/about/methodology") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/about/methodology", { title: dict.ui.about.methodTitle, description: dict.ui.about.methodLead });
 }
 
 /** A titled list of plain statements about how the record works. */
@@ -48,6 +49,7 @@ export default async function MethodologyPage() {
         <JumpNav
           label={u.methodTitle}
           items={[
+            { id: "today", label: u.todayTitle },
             { id: "labels", label: a.statusTitle },
             { id: "stages", label: a.stagesTitle },
             { id: "which-sources", label: a.sourcesTitle },
@@ -62,6 +64,16 @@ export default async function MethodologyPage() {
             { id: "coverage", label: a.coverageTitle },
           ]}
         />
+
+        {/* Said first, and plainly: what has not been reviewed. */}
+        <section id="today" aria-labelledby="h-today" className="mt-10 scroll-mt-24 rounded-[var(--radius-panel)] border border-line-strong bg-sunken/70 px-5 py-6 md:px-8">
+          <div className={row}>
+            <h2 id="h-today" className="h-section">{u.todayTitle}</h2>
+            <ul className="measure">
+              {u.today.map((line, i) => (<li key={line} className={`py-3 text-ink ${i ? "border-t border-line" : "pt-0"}`}>{line}</li>))}
+            </ul>
+          </div>
+        </section>
 
         <section id="labels" aria-labelledby="h-labels" className={`mt-12 scroll-mt-24 ${row}`}>
           <h2 id="h-labels" className="h-section">{a.statusTitle}</h2>

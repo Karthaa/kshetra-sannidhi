@@ -8,11 +8,12 @@ import { isTopic } from "@/lib/contribute";
 import { getSiteCards } from "@/lib/data";
 import { localText, siteName } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.contribute.title, description: dict.contribute.lead, alternates: languageAlternates("/contribute") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/contribute", { title: dict.contribute.title, description: dict.contribute.lead });
 }
 
 async function siteOptions(locale: Locale) {

@@ -8,7 +8,7 @@ import { getDictionary } from "@/i18n";
 import { locales } from "@/i18n/config";
 import { getSiteConfig } from "@/lib/data";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { siteUrl } from "@/lib/meta";
 
 // Literata for English headings and long reading, Source Sans 3 for the interface.
 // Malayalam has its own pair, loaded only when a page uses it.
@@ -21,8 +21,6 @@ export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
-
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const dict = getDictionary(locale);
@@ -32,7 +30,6 @@ export async function generateMetadata(): Promise<Metadata> {
     title: { default: `${dict.brand.name}: ${dict.brand.tagline}`, template: `%s | ${dict.brand.name}` },
     description: dict.home.lead,
     applicationName: dict.brand.name,
-    alternates: languageAlternates(""),
     // A research preview holds unreviewed records, so it must not be indexed.
     robots: config.previewMode ? { index: false, follow: false } : undefined,
     openGraph: { siteName: dict.brand.name, type: "website", locale: locale === "ml" ? "ml_IN" : "en_IN" },

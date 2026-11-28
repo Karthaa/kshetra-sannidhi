@@ -1,4 +1,5 @@
 import { MapPin } from "lucide-react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { claimText } from "@/components/Claim";
 import { MonthStrip } from "@/components/MonthStrip";
@@ -14,6 +15,7 @@ import { collectionKeys, inCollection, type CollectionKey } from "@/lib/collecti
 import { approximateMalayalamMonth, getClaimsByType, getCoverage, getDeityFacets, getFestivals, getSiteCards, getSiteConfig, getSiteDetail, getStats } from "@/lib/data";
 import { ML_MONTHS, localText, otherName, siteName } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
+import { pageMeta } from "@/lib/meta";
 import { searchStrings } from "@/lib/nav";
 import type { ClaimListing, ClaimRow, ClaimStatus, SiteCard } from "@/lib/types";
 
@@ -89,6 +91,14 @@ function RecordSample({ sample, locale, dict }: { sample: NonNullable<Awaited<Re
       </div>
     </aside>
   );
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  const title = `${dict.brand.name}: ${dict.brand.tagline}`;
+  // The home page keeps the full name and tagline as its title, without the "| name" suffix other pages get.
+  return { ...pageMeta(locale, "", { title, description: dict.home.lead }), title: { absolute: title } };
 }
 
 export default async function HomePage() {

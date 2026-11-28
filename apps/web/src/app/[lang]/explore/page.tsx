@@ -6,11 +6,12 @@ import { LampMark, TempleMark } from "@/components/icons";
 import { getDictionary } from "@/i18n";
 import { getCoverage, getDeityFacets, getFestivals, getSiteCards } from "@/lib/data";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.ui.explore.title, description: dict.ui.explore.lead, alternates: languageAlternates("/explore") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/explore", { title: dict.ui.explore.title, description: dict.ui.explore.lead });
 }
 
 export default async function ExplorePage() {

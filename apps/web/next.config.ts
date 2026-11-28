@@ -1,5 +1,36 @@
 import type { NextConfig } from "next";
 
+// What the reader's browser may load. The site's own files, photographs from Wikimedia Commons
+// and map tiles from OpenStreetMap; nothing else. Inline scripts are allowed because the framework
+// writes them into every page; a stricter, per-request policy is a later step.
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: https://upload.wikimedia.org https://tile.openstreetmap.org",
+  "font-src 'self'",
+  "connect-src 'self'",
+  "manifest-src 'self'",
+  "worker-src 'self'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'none'",
+].join("; ");
+
+const securityHeaders = [
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  // Other sites learn only that a reader came from this site, never which page.
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  // The site may not be shown inside another site's frame.
+  { key: "X-Frame-Options", value: "DENY" },
+  // Position is used only by the map's "near me", on the reader's request. The rest is never used.
+  { key: "Permissions-Policy", value: "geolocation=(self), camera=(), microphone=(), payment=(), usb=()" },
+  { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
+  // The development server needs looser rules for live reload, so the policy applies to built sites only.
+  ...(process.env.NODE_ENV === "production" ? [{ key: "Content-Security-Policy", value: contentSecurityPolicy }] : []),
+];
+
 const nextConfig: NextConfig = {
   cacheComponents: true,
   // Off on purpose: with it on, an unknown record address is answered with a
@@ -12,6 +43,9 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
+  },
+  async headers() {
+    return [{ source: "/:path*", headers: securityHeaders }];
   },
 };
 

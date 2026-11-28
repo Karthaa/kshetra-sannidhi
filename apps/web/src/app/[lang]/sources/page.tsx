@@ -5,7 +5,7 @@ import { getDictionary } from "@/i18n";
 import { getSources } from "@/lib/data";
 import { safeHttpUrl } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 import type { Reliability } from "@/lib/types";
 
 const ORDER: Reliability[] = ["high", "medium", "low", "unassessed"];
@@ -17,8 +17,9 @@ const TONE: Record<Reliability, string> = {
 };
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.sources.title, description: dict.sources.lead, alternates: languageAlternates("/sources") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/sources", { title: dict.sources.title, description: dict.sources.lead });
 }
 
 function host(url: string | null): string | null {

@@ -4,15 +4,16 @@ import { JumpNav, StatementList } from "@/components/StatementList";
 import { getDictionary } from "@/i18n";
 import { getClaimsByType } from "@/lib/data";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 import type { ClaimType } from "@/lib/types";
 
 // Legends have their own page under Stories, so this page stays with practice.
 const TYPES: ClaimType[] = ["ritual", "offering", "tradition"];
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.traditions.title, description: dict.traditions.lead, alternates: languageAlternates("/traditions") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/traditions", { title: dict.traditions.title, description: dict.traditions.lead });
 }
 
 export default async function TraditionsPage() {

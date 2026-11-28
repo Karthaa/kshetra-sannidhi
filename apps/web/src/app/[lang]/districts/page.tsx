@@ -7,11 +7,12 @@ import { getDictionary } from "@/i18n";
 import { getCoverage } from "@/lib/data";
 import { localText } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.districts.title, description: dict.districts.lead, alternates: languageAlternates("/districts") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/districts", { title: dict.districts.title, description: dict.districts.lead });
 }
 
 export default async function DistrictsPage() {

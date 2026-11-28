@@ -1,6 +1,7 @@
 /**
  * The person who makes Kshetra Sannidhi. Only what they asked to be shown:
- * a name, a small portrait and three links. No biography.
+ * a name, a small portrait, LinkedIn and GitHub. No biography.
+ * The email address is the project's contact address, shown on the contact page only.
  */
 export const creator = {
   name: "Sreehari S. Kartha",

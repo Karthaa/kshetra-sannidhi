@@ -70,8 +70,8 @@ export function SupportPanel({ upi, bank, t }: { upi: UpiDetails | null; bank: B
         <div role="note" className="mb-5 flex items-start gap-3 rounded-[var(--radius-panel)] border border-line-strong bg-sunken/70 p-4">
           <Info size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-ink-mute" />
           <div>
-            <p className="font-semibold">{t.setupTitle}</p>
-            <p className="mt-1 text-[0.97rem] text-ink-soft">{t.setupBody}</p>
+            <p className="font-semibold">{bank ? t.upiSetupTitle : t.setupTitle}</p>
+            <p className="mt-1 text-[0.97rem] text-ink-soft">{bank ? t.upiSetupBody : t.setupBody}</p>
           </div>
         </div>
       )}

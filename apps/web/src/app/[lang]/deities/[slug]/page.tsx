@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CardGrid, RecordCard } from "@/components/RecordCard";
-import { EmptyState, PageIntro } from "@/components/Section";
+import { EmptyState, PageIntro, ShareRow } from "@/components/Section";
 import { LampMark } from "@/components/icons";
 import { getDictionary } from "@/i18n";
 import { getDeityFacets, getDeityLinks, getSiteCards } from "@/lib/data";
 import { localText, siteName } from "@/lib/format";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { absoluteUrl, pageMeta } from "@/lib/meta";
 
 export async function generateStaticParams() {
   const facets = await getDeityFacets();
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/deities/[s
   const dict = getDictionary(locale);
   const f = (await getDeityFacets()).find((x) => x.slug === slug);
   if (!f) return { title: dict.common.notFoundTitle };
-  return { title: localText(f.name_en, f.name_local, locale), description: dict.ui.deities.presidingAt(f.site_count), alternates: languageAlternates(`/deities/${slug}`) };
+  return pageMeta(locale, `/deities/${slug}`, { title: localText(f.name_en, f.name_local, locale), description: dict.ui.deities.presidingAt(f.site_count) });
 }
 
 export default async function DeityPage({ params }: PageProps<"/[lang]/deities/[slug]">) {
@@ -125,6 +125,7 @@ export default async function DeityPage({ params }: PageProps<"/[lang]/deities/[
         </div>
 
         <p className="measure mt-12 text-[0.9rem] text-ink-mute">{u.vocabNote}</p>
+        <ShareRow title={name} url={absoluteUrl(locale, `/deities/${f.slug}`)} dict={dict} className="mt-10" />
         <p className="mt-6"><Link href={`/${locale}/deities`} className="link-quiet font-semibold">{u.back}</Link></p>
       </div>
     </>

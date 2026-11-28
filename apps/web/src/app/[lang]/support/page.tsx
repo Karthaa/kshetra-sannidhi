@@ -8,13 +8,14 @@ import { SupportPanel } from "@/components/SupportPanel";
 import { getDictionary, type Dictionary } from "@/i18n";
 import { creator } from "@/lib/creator";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 import { readSupportConfig } from "@/lib/support-config";
 import { supportStrings } from "@/lib/support-strings";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.ui.support.title, description: dict.ui.support.voluntary, alternates: languageAlternates("/support") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/support", { title: dict.ui.support.title, description: dict.ui.support.voluntary });
 }
 
 /**

@@ -4,11 +4,12 @@ import { CreatorCard } from "@/components/CreatorCard";
 import { MoreLink, PageIntro } from "@/components/Section";
 import { getDictionary } from "@/i18n";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.ui.nav.project, description: dict.about.lead, alternates: languageAlternates("/about") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/about", { title: dict.ui.nav.project, description: dict.about.lead });
 }
 
 export default async function AboutPage() {

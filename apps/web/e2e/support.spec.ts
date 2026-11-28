@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { SUPPORT_OFF, SUPPORT_ON, TEST_BANK, TEST_UPI, audit, horizontalOverflow } from "./helpers";
+import { SUPPORT_BANK_ONLY, SUPPORT_OFF, SUPPORT_ON, TEST_BANK, TEST_UPI, audit, horizontalOverflow } from "./helpers";
 
 const upiHref = (amount: string) =>
   `upi://pay?pa=${TEST_UPI.id}&pn=${encodeURIComponent(TEST_UPI.name)}&am=${amount}&cu=INR&tn=${encodeURIComponent("Support for Kshetra Sannidhi")}`;
@@ -59,13 +59,15 @@ test.describe("the creator and the way in", () => {
   });
 
   for (const path of ["/en/about", "/en/support", "/ml/support"]) {
-    test(`${path} shows only the name, the role, a small portrait and three links`, async ({ page }) => {
+    test(`${path} shows only the name, the role, a small portrait, LinkedIn and GitHub`, async ({ page }) => {
       await page.goto(path);
       const note = page.locator("section[aria-labelledby='creator']");
       await expect(note).toContainText("Sreehari S. Kartha");
       await expect(note.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://linkedin.com/in/sreehariskartha");
       await expect(note.getByRole("link", { name: "GitHub" })).toHaveAttribute("href", "https://github.com/Karthaa");
-      await expect(note.locator("a[href^='mailto:']")).toHaveAttribute("href", "mailto:sreehariskartha123@gmail.com");
+      // The email address is the project's contact address; it is on the contact page, not in the creator note.
+      await expect(note.locator("a[href^='mailto:']")).toHaveCount(0);
+      await expect(note.getByRole("link")).toHaveCount(path.endsWith("/about") ? 3 : 2);
       const portrait = note.locator("img");
       await expect(portrait).toHaveCount(1);
       await portrait.scrollIntoViewIfNeeded();
@@ -97,6 +99,34 @@ test.describe("support page with no payment details configured", () => {
     await expect(page.getByRole("heading", { level: 1, name: "ഒരു കാപ്പി വാങ്ങിത്തരാമോ?" })).toBeVisible();
     await expect(page.getByText("പിന്തുണ സ്വീകരിച്ചു തുടങ്ങിയിട്ടില്ല")).toBeVisible();
     await expect(page.getByRole("radio", { name: "മറ്റൊരു തുക" })).toBeDisabled();
+    await expect(page.locator("a[href^='upi:']")).toHaveCount(0);
+    expect(await audit(page)).toEqual([]);
+  });
+});
+
+test.describe("support page with bank details and no UPI address", () => {
+  test("says UPI is not set up, shows the bank details, and offers no UPI payment", async ({ page }) => {
+    await page.goto(`${SUPPORT_BANK_ONLY}/en/support`);
+    await expect(page.getByText("UPI is not set up yet")).toBeVisible();
+    // It must not say that nothing can be sent, because a bank transfer can.
+    await expect(page.getByText("Support is not open yet")).toHaveCount(0);
+    await expect(page.getByText("nothing can be sent")).toHaveCount(0);
+    for (const name of ["₹51", "₹101", "₹251", "Custom amount"]) await expect(page.getByRole("radio", { name, exact: true })).toBeDisabled();
+    await expect(page.locator("a[href^='upi:']")).toHaveCount(0);
+    await expect(page.getByRole("img", { name: /UPI payment code/ })).toHaveCount(0);
+    const bank = page.locator("section").filter({ has: page.getByRole("heading", { name: "Bank transfer" }) }).last();
+    await expect(bank).toContainText(TEST_BANK.holder);
+    await expect(bank).toContainText(TEST_BANK.account);
+    await expect(bank).toContainText(TEST_BANK.ifsc);
+    await expect(page.getByText("No tax receipt is issued and no tax benefit is offered.")).toBeVisible();
+    expect(await horizontalOverflow(page)).toBeLessThanOrEqual(0);
+    expect(await audit(page)).toEqual([]);
+  });
+
+  test("says the same in Malayalam", async ({ page }) => {
+    await page.goto(`${SUPPORT_BANK_ONLY}/ml/support`);
+    await expect(page.getByText("UPI ഇതുവരെ ക്രമീകരിച്ചിട്ടില്ല")).toBeVisible();
+    await expect(page.getByText("പിന്തുണ സ്വീകരിച്ചു തുടങ്ങിയിട്ടില്ല")).toHaveCount(0);
     await expect(page.locator("a[href^='upi:']")).toHaveCount(0);
     expect(await audit(page)).toEqual([]);
   });

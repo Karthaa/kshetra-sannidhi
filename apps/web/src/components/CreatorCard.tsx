@@ -24,7 +24,6 @@ export function CreatorCard({ dict }: { dict: Dictionary }) {
         <ul className="mt-1 flex flex-wrap gap-x-5 text-[0.93rem] text-ink-soft">
           <li><a href={creator.linkedin} target="_blank" rel="me noopener noreferrer" className={link} lang="en">LinkedIn</a></li>
           <li><a href={creator.github} target="_blank" rel="me noopener noreferrer" className={link} lang="en">GitHub</a></li>
-          <li><a href={`mailto:${creator.email}`} className={`${link} break-all`} lang="en" aria-label={`${t.email}: ${creator.email}`}>{creator.email}</a></li>
         </ul>
       </div>
     </div>

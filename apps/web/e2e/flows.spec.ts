@@ -122,7 +122,7 @@ test("filters stay out of the way until asked for, then narrow the list", async 
 
 test("the language switch keeps the reader on the same page and filters", async ({ page, isMobile }) => {
   await page.goto("/en/temples?district=kannur");
-  const other = page.getByRole("navigation", { name: "Language" }).getByRole("link", { name: "മലയാളം" });
+  const other = page.getByRole("navigation", { name: "Language", exact: true }).getByRole("link", { name: "മലയാളം" });
   // The filters join the link once the browser has read the address; before that it leads to the same page without them.
   await expect(other).toHaveAttribute("href", "/ml/temples?district=kannur");
   await other.click();

@@ -4,11 +4,12 @@ import { PageIntro } from "@/components/Section";
 import { JumpNav } from "@/components/StatementList";
 import { getDictionary } from "@/i18n";
 import { getLocale } from "@/lib/locale";
-import { languageAlternates } from "@/lib/meta";
+import { pageMeta } from "@/lib/meta";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = getDictionary(await getLocale());
-  return { title: dict.ui.about.policiesTitle, description: dict.ui.about.policiesLead, alternates: languageAlternates("/about/policies") };
+  const locale = await getLocale();
+  const dict = getDictionary(locale);
+  return pageMeta(locale, "/about/policies", { title: dict.ui.about.policiesTitle, description: dict.ui.about.policiesLead });
 }
 
 function Policy({ id, title, items, draft }: { id: string; title: string; items: string[]; draft?: string }) {
