@@ -103,7 +103,9 @@ def clean(s):
     return s or None
 
 # ---------------------------------------------------------------- load raw files
-files = sorted(glob.glob(os.path.join(RAW, "*.json")))
+# site_images.json is not a research group: it is merged by slug further down.
+IMAGES_FILE = os.path.join(RAW, "site_images.json")
+files = sorted(f for f in glob.glob(os.path.join(RAW, "*.json")) if os.path.abspath(f) != os.path.abspath(IMAGES_FILE))
 if not files:
     sys.exit("no raw research files found")
 
@@ -202,6 +204,39 @@ HOLD = {
         "Held for a human decision: sources describe this shrine as privately owned and report an ownership "
         "dispute. Not shown to visitors until an editor decides whether and how it may be published.",
 }
+
+# Photographs come from Wikimedia Commons only, and only with a recorded author and an open licence.
+# "No licence, no image" is also enforced by the database.
+OPEN_LICENCE = re.compile(r"^(CC0|Public domain|CC BY(-SA)? [1-4]\.0)$")
+# Photographs held back until a person decides. The reason is kept with the research notes.
+IMAGE_HOLD = {
+    "sabarimala-ayyappa-temple-sabarimala":
+        "Shows the sanctum with pilgrims in front of it. Held until an editor confirms that publishing it respects the temple's photography rules.",
+}
+images_by_slug: dict[str, dict] = {}
+if os.path.exists(IMAGES_FILE):
+    for img in json.load(open(IMAGES_FILE, encoding="utf-8")).get("images", []):
+        if img.get("slug"):
+            images_by_slug[img["slug"]] = img
+
+def usable_image(slug: str, img: dict) -> dict | None:
+    """A photograph record ready for import, or None with a note saying why it was left out."""
+    url, page = clean(img.get("image_url")), clean(img.get("file_page_url"))
+    author, licence = clean(img.get("author")), clean(img.get("licence"))
+    if slug in IMAGE_HOLD:
+        note(f"{slug}: photograph held back ({IMAGE_HOLD[slug]})")
+        return None
+    if not (url and page and author and licence):
+        note(f"{slug}: photograph dropped, it lacks an address, a file page, an author or a licence")
+        return None
+    if not (url.startswith("https://upload.wikimedia.org/") and page.startswith("https://commons.wikimedia.org/wiki/File:")):
+        note(f"{slug}: photograph dropped, it is not a Wikimedia Commons file")
+        return None
+    if not OPEN_LICENCE.match(licence):
+        note(f"{slug}: photograph dropped, licence '{licence}' is not on the open-licence list")
+        return None
+    return {"url": url, "page": page, "author": author, "licence": licence, "licence_url": clean(img.get("licence_url")),
+            "alt": clean(img.get("alt_en")), "source": None}
 
 # ---------------------------------------------------------------- build records
 sites: list[dict] = []
@@ -393,6 +428,8 @@ for fname, data in raw.items():
                                  "source": key_of(img.get("source"))}
             else:
                 note(f"{slug}: image is not from Wikimedia Commons, dropped")
+        if site["image"] is None and slug in images_by_slug:
+            site["image"] = usable_image(slug, images_by_slug[slug])
 
         publishable = [c for c in site["claims"] if c["status"] in PUBLIC_STATUSES]
         site["status"] = "source_supported" if publishable else "in_research"
@@ -499,7 +536,8 @@ for s in sites:
         w(f"insert into public.site_texts (site_id, language_code, kind, body, text_origin, content_origin) values ({q(s['id'])}, 'ml', 'summary', {q(s['summary_ml'])}, 'machine_translation', 'ai_assisted');")
     if s["image"]:
         im = s["image"]
-        w(f"insert into public.media_assets (site_id, url, source_page_url, author, licence, licence_url, is_primary, source_id) values ({q(s['id'])}, {q(im['url'])}, {q(im['page'])}, {q(im['author'])}, {q(im['licence'])}, {q(im['licence_url'])}, true, {sid(im['source'])});")
+        # moderation stays at its default, pending: visible in the research preview only, until an editor approves it
+        w(f"insert into public.media_assets (site_id, url, source_page_url, author, licence, licence_url, alt_text, is_primary, source_id) values ({q(s['id'])}, {q(im['url'])}, {q(im['page'])}, {q(im['author'])}, {q(im['licence'])}, {q(im['licence_url'])}, {q(im.get('alt'))}, true, {sid(im['source'])});")
 
 for c in candidates:
     detail = f"research-import group {c['group']} 2026-11-28"
@@ -507,6 +545,24 @@ for c in candidates:
     w(f"insert into public.site_names (site_id, language_code, script, name, kind, origin, as_found_in_source, source_id) values ({q(c['id'])}, 'en', 'Latn', {q(c['name'])}, 'primary', 'original', true, {sid(c['source'])});")
     if c["name_ml"]:
         w(f"insert into public.site_names (site_id, language_code, script, name, kind, origin, as_found_in_source, source_id) values ({q(c['id'])}, 'ml', 'Mlym', {q(c['name_ml'])}, 'primary', 'original', true, {sid(c['source'])});")
+
+# The opening picture on the home page: only photographs that were looked at and found to work as a wide
+# opening view (the whole building, no person as the subject). An editor can change the list later in app_settings.
+HERO_FIRST = [
+    "sree-padmanabhaswamy-temple-thiruvananthapuram",
+    "ambalappuzha-sree-krishna-swamy-temple",
+    "ananthapura-lake-temple-kasaragod",
+]
+# Fine on the record's own page, but not as the opening picture of the whole site.
+HERO_NEVER = {
+    "kottiyoor-mahadeva-temple-akkare-ikkare-kottiyoor": "Worshippers wading through the shrine are prominent in the picture.",
+}
+with_image = {s["slug"] for s in sites if s.get("image")}
+hero_ok = [slug for slug, img in images_by_slug.items() if img.get("suitable_for_hero") and slug in with_image and slug not in HERO_NEVER]
+hero_sites = [x for x in HERO_FIRST if x in hero_ok] + [x for x in hero_ok if x not in HERO_FIRST]
+w("insert into public.app_settings (key, value, description, is_public) values ('home_hero_sites', "
+  + qj(hero_sites) + ", 'Records whose main photograph may open the home page, in order of preference. The first one that has a photograph is used.', true) "
+  "on conflict (key) do update set value = excluded.value, description = excluded.description, is_public = true;")
 
 os.makedirs(os.path.dirname(OUT_SQL), exist_ok=True)
 open(OUT_SQL, "w", encoding="utf-8").write("\n".join(L) + "\n")
