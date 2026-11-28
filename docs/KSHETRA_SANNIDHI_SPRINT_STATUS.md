@@ -66,8 +66,8 @@ Only what actually ran is listed.
 | Lint (`npm run lint`) | Passed |
 | Database security rules (`npm run test:db`, 17 tests, as an anonymous visitor against staging) | 16 passed, 0 failed, 1 skipped. The skipped test stores a marked test row and runs only when asked |
 | Browser tests, first full run (182 tests: desktop and phone, both languages) | 138 passed, 40 failed, 4 skipped. All 40 failures were real: text contrast on a photo chip and a selected card, link names that did not match their visible text, and filter labels |
-| After fixing those | Accessibility file re-run: 68 passed of 68. Flow and width files re-run: 34 passed, 4 skipped by design (phone-only or desktop-only tests) |
-| Full browser suite after the last small changes | Runs on the founder's PC (the founder's choice for long runs). Result recorded in section 9 |
+| After fixing those, the whole browser suite again on the final build (182 tests) | 178 passed, 0 failed, 4 skipped. The 4 skipped are written for one screen size only: the phone menu test on desktop, and the desktop navigation test and the two width tests on phone |
+| Type check, lint and database rules again on the final state | Passed, passed, and 16 passed with 1 skipped |
 | Manual screenshots | Home, temple list, record, festivals, heritage on desktop and phone, English and Malayalam |
 
 Not tested: a person using a screen reader or keyboard only; real phones; slow networks; load; the contribution form storing a real row (the write test is skipped by default).
@@ -111,4 +111,4 @@ Decided on 28 November 2026: four evidence labels plus a "Tradition or belief" m
 
 ## 9. Full-suite result on the founder's PC
 
-Pending at the time of this commit. It will be added here when the run returns.
+Not run yet. The founder chose to run long test runs on their PC. On the first attempt the PC found one local change made by npm (two lines in `apps/web/package-lock.json`) and asked for the founder's own approval before setting it aside. The results in section 5 therefore come from the cloud workspace, run against the final build and the staging database. When the PC run happens, its numbers belong here.
