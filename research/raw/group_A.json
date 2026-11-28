@@ -1,0 +1,1822 @@
+{
+  "group": "A",
+  "researcher": "ai-research-agent",
+  "researched_on": "2026-11-28",
+  "districts": [
+    "Thiruvananthapuram",
+    "Kollam",
+    "Pathanamthitta"
+  ],
+  "sources": [
+    {
+      "ref": "A-S1",
+      "title": "Sree Padmanabhaswamy Temple, East Fort | Temples in Thiruvananthapuram | Kerala Temple Architecture",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/thiruvananthapuram/sree-padmanabhaswamy",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Padmanabhaswamy Temple, Thiruvananthapuram",
+      "usage_restrictions": "Footer states: All rights reserved (c) Kerala Tourism 2026",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. States coordinates and points readers to http://spst.in/ for timings."
+    },
+    {
+      "ref": "A-S2",
+      "title": "Sree Padmanabhaswamy Temple, Thiruvananthapuram",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/padmanabha-swamy-temple-thiruvananthapuram/13/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Padmanabhaswamy Temple, Thiruvananthapuram",
+      "usage_restrictions": "No copyright notice in the fetched content (same site as A-S1, whose footer reserves all rights)",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. Same organisation as A-S1 and A-S3, so the three count as one source for corroboration."
+    },
+    {
+      "ref": "A-S3",
+      "title": "ശ്രീ പത്മനാഭ സ്വാമി ക്ഷേത്രം, തിരുവനന്തപുരം, കേരള വിനോദ സഞ്ചാരം",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/malayalam/destination/padmanabha-swamy-temple-thiruvananthapuram/13/",
+      "bibliographic_reference": null,
+      "language": "ml",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Padmanabhaswamy Temple, Thiruvananthapuram",
+      "usage_restrictions": "Not stated in the fetched content",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. Malayalam edition of A-S2. Source of the Malayalam-script temple and deity names and of the spellings മുറജപം, ഭദ്രദീപം, പത്മതീര്‍ത്ഥം."
+    },
+    {
+      "ref": "A-S4",
+      "title": "Historical facts about Sree Padmanabhaswamy Temple, Trivandrum (wording from the URL slug; the page headline was not captured)",
+      "publisher": "Onmanorama (Malayala Manorama)",
+      "url": "https://www.onmanorama.com/travel/kerala/2020/07/14/historical-facts-about-sree-padmanabhaswamy-temple-trivandrum.html",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "news_media",
+      "reliability": "medium",
+      "reliability_reason": "English-language site of an established Kerala newspaper group; a feature article, not a primary record.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Padmanabhaswamy Temple, Thiruvananthapuram",
+      "usage_restrictions": "not stated",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. Headline, byline and date were not returned by the fetch; the URL path carries the date 2020/07/14. The extraction also included two items left out of this file as doubtful (Ay rulers in the first century AD; a 'King Marthanda Varma' taking control in 1335)."
+    },
+    {
+      "ref": "A-S5",
+      "title": "SC verdict: Padmanabhaswamy temple case (wording from the URL slug; the page headline was not captured)",
+      "publisher": "Onmanorama (Malayala Manorama)",
+      "url": "https://www.onmanorama.com/news/kerala/2020/07/13/sc-verdict-padmanabhaswamy-temple-case.html",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "news_media",
+      "reliability": "medium",
+      "reliability_reason": "English-language site of an established Kerala newspaper group; a news report of a court ruling.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Administration of Sree Padmanabhaswamy Temple",
+      "usage_restrictions": "not stated",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. Headline and date were not returned; the article says the ruling came 'on Monday' and the URL path carries 2020/07/13. The judgment itself was not read."
+    },
+    {
+      "ref": "A-S6",
+      "title": "Attukal Bhagavathy Temple | Temples in Thiruvananthapuram | Kerala Temple Architecture",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/thiruvananthapuram/attukal-bhagavathy",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Attukal Bhagavathy Temple, Thiruvananthapuram",
+      "usage_restrictions": "Footer states: All rights reserved (c) Kerala Tourism 2026",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. States coordinates."
+    },
+    {
+      "ref": "A-S7",
+      "title": "Attukal Bhagavathy Temple: a sacred abode of divine feminine power (wording from the URL slug; the page heading was not captured)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/attukal-bhagavathy-temple-a-sacred-abode-of-divine-feminine-power/720/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Attukal Bhagavathy Temple and Attukal Pongala",
+      "usage_restrictions": "Not stated in the fetched content",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. Same organisation as A-S6 and A-S8."
+    },
+    {
+      "ref": "A-S8",
+      "title": "ആറ്റുകാൽ പൊങ്കാല",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/malayalam/event/attukal-pongala-festival/30",
+      "bibliographic_reference": null,
+      "language": "ml",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Attukal Pongala festival",
+      "usage_restrictions": "Not stated in the fetched content",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. Source of the Malayalam-script names ആറ്റുകാൽ ഭഗവതി ക്ഷേത്രം and ആറ്റുകാൽ പൊങ്കാല. Gives no month or star for the festival."
+    },
+    {
+      "ref": "A-S9",
+      "title": "Kerala witnesses one of world's largest women gatherings for Attukal Pongala",
+      "publisher": "News On AIR (Akashvani News), newsonair.gov.in",
+      "url": "https://www.newsonair.gov.in/kerala-witnesses-one-of-worlds-largest-women-gatherings-for-attukal-pongala/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "news_media",
+      "reliability": "medium",
+      "reliability_reason": "News service of the public broadcaster on a gov.in domain; a news report, not a primary record.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Attukal Pongala, 13 March 2025",
+      "usage_restrictions": "not stated",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. Dated 13 March 2025."
+    },
+    {
+      "ref": "A-S10",
+      "title": "Sarkara Devi Temple, Chirayinkeezhu | Temples in Thiruvananthapuram | Kerala Temple Architecture",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/thiruvananthapuram/sarkara-chirayinkeezhu",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sarkara Devi Temple, Chirayinkeezhu",
+      "usage_restrictions": "Footer states: All rights reserved (c) Kerala Tourism 2026",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. States coordinates and links to sarkaradevi.org for further details (not opened)."
+    },
+    {
+      "ref": "A-S11",
+      "title": "Madavoorpara",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/madavoorpara/605",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Madavoorpara rock-cut temple, Thiruvananthapuram district",
+      "usage_restrictions": "Not stated in the fetched content",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer."
+    },
+    {
+      "ref": "A-S12",
+      "title": "Madavoorpara to get a facelift as a heritage site | Kerala Tourism",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://keralatourism.org/newsletter/news/2010/madavoorpara-heritage-site/1401",
+      "bibliographic_reference": "Kerala Tourism Newsletter, Issue No. 197, 1 January 2010",
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Madavoorpara heritage conservation project",
+      "usage_restrictions": "Not stated in the fetched content",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. Same organisation as A-S11. Describes a plan as announced in 2010; whether it was carried out was not checked."
+    },
+    {
+      "ref": "A-S13",
+      "title": "Vizhinjam Rock Cut Cave in Thiruvananthapuram | Kerala Tourism",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/vizhinjam-rock-cut-cave/237/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Vizhinjam rock-cut cave",
+      "usage_restrictions": "Not stated in the fetched content",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. Internally inconsistent on date: the meta description speaks of 18th-century sculptures while the body text says 8th century AD under the Ay dynasty. Used only for a candidate entry."
+    },
+    {
+      "ref": "A-S14",
+      "title": "Thiruvarattu Kavu Temple at Attingal | Temples in Kottayam | Kerala Temple Architecture",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/thiruvananthapuram/thiruvarattu-kavu",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thiru Arattu Kavu Temple, Kizhakkupuram near Attingal",
+      "usage_restrictions": "Not stated in the fetched content",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. The page title says 'Temples in Kottayam' although the body places the temple in Thiruvananthapuram district; the title looks like a site error. Used only for a candidate entry."
+    },
+    {
+      "ref": "A-S15",
+      "title": "Temples in Thiruvananthapuram (district listing page; exact page title not captured)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/thiruvananthapuram",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Nine temples of Thiruvananthapuram district",
+      "usage_restrictions": "Not stated in the fetched content",
+      "notes": "Read through the WebFetch tool, which returns a model-made extraction of the page, not the raw text; wording, figures and any Malayalam strings should be re-checked against the live page by a reviewer. Used for candidate names only."
+    },
+    {
+      "ref": "A-S16",
+      "title": "SPST | Sree Padmanabha Swami Temple",
+      "publisher": "Not stated in the fetched content",
+      "url": "http://spst.in/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "unassessed",
+      "reliability_reason": "A-S1 points readers to this address for temple timings, but the page is a JavaScript application and no content beyond its title could be read.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Sree Padmanabhaswamy Temple, Thiruvananthapuram",
+      "usage_restrictions": "not stated",
+      "notes": "Only the page title was returned. Used solely for the alternate spelling of the temple name. A reviewer with a browser should read this site."
+    },
+    {
+      "ref": "A-S17",
+      "title": "www.keralatourism.org (search-result title; URL path /temples/kollam)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/kollam",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Page not opened: the shared web-fetch budget ran out, so the content was never read.",
+      "accessed_on": null,
+      "fetched": false,
+      "coverage": "Temples of Kollam district (listing page)",
+      "usage_restrictions": "not checked",
+      "notes": "UNFETCHED LEAD. Seen only as a web-search result (title and URL). Nothing from this page has been used as evidence."
+    },
+    {
+      "ref": "A-S18",
+      "title": "kottukal rock cut cave temple (search-result title)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/kollam/kottukal-rock-cut-cave-temple",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Page not opened: the shared web-fetch budget ran out, so the content was never read.",
+      "accessed_on": null,
+      "fetched": false,
+      "coverage": "Kottukal rock-cut cave temple, Kollam district",
+      "usage_restrictions": "not checked",
+      "notes": "UNFETCHED LEAD. Seen only as a web-search result (title and URL). Nothing from this page has been used as evidence."
+    },
+    {
+      "ref": "A-S19",
+      "title": "www.keralatourism.org (search-result title; URL path /temples/kollam/oachira)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/kollam/oachira",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Page not opened: the shared web-fetch budget ran out, so the content was never read.",
+      "accessed_on": null,
+      "fetched": false,
+      "coverage": "Oachira, Kollam district",
+      "usage_restrictions": "not checked",
+      "notes": "UNFETCHED LEAD. Seen only as a web-search result (title and URL). Nothing from this page has been used as evidence."
+    },
+    {
+      "ref": "A-S20",
+      "title": "മറ്റു ഭാഷകള് (search-result title; URL slug achankovil-temple-kollam)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/malayalam/related-destinations/achankovil-temple-kollam/ds437",
+      "bibliographic_reference": null,
+      "language": "ml",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Page not opened: the shared web-fetch budget ran out, so the content was never read.",
+      "accessed_on": null,
+      "fetched": false,
+      "coverage": "Achankovil temple, Kollam district",
+      "usage_restrictions": "not checked",
+      "notes": "UNFETCHED LEAD. Seen only as a web-search result (title and URL). Nothing from this page has been used as evidence."
+    },
+    {
+      "ref": "A-S21",
+      "title": "keralatourism.org (search-result title; URL path /temples/pathanamthitta)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://keralatourism.org/temples/pathanamthitta",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Page not opened: the shared web-fetch budget ran out, so the content was never read.",
+      "accessed_on": null,
+      "fetched": false,
+      "coverage": "Temples of Pathanamthitta district (listing page)",
+      "usage_restrictions": "not checked",
+      "notes": "UNFETCHED LEAD. Seen only as a web-search result (title and URL). Nothing from this page has been used as evidence."
+    },
+    {
+      "ref": "A-S22",
+      "title": "aranmula parthasarathy (search-result title)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/pathanamthitta/aranmula-parthasarathy",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Page not opened: the shared web-fetch budget ran out, so the content was never read.",
+      "accessed_on": null,
+      "fetched": false,
+      "coverage": "Aranmula Parthasarathy temple, Pathanamthitta district",
+      "usage_restrictions": "not checked",
+      "notes": "UNFETCHED LEAD. Seen only as a web-search result (title and URL). Nothing from this page has been used as evidence."
+    },
+    {
+      "ref": "A-S23",
+      "title": "Kerala Tourism (search-result title; URL slug thekkekudi-cave-temple)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://keralatourism.org/destination/thekkekudi-cave-temple/315",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Page not opened: the shared web-fetch budget ran out, so the content was never read.",
+      "accessed_on": null,
+      "fetched": false,
+      "coverage": "Thekkekudi cave temple (returned for a Kaviyoor rock-cut temple search)",
+      "usage_restrictions": "not checked",
+      "notes": "UNFETCHED LEAD. Seen only as a web-search result (title and URL). Nothing from this page has been used as evidence."
+    },
+    {
+      "ref": "A-S24",
+      "title": "മറ്റു ഭാഷകള് (search-result title; URL slug sabarimala-temple)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/malayalam/related-destinations/sabarimala-temple/ds47",
+      "bibliographic_reference": null,
+      "language": "ml",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Page not opened: the shared web-fetch budget ran out, so the content was never read.",
+      "accessed_on": null,
+      "fetched": false,
+      "coverage": "Sabarimala temple",
+      "usage_restrictions": "not checked",
+      "notes": "UNFETCHED LEAD. Seen only as a web-search result (title and URL). Nothing from this page has been used as evidence."
+    },
+    {
+      "ref": "A-S25",
+      "title": "മറ്റു ഭാഷകള് (search-result title; URL slug kodumon-chilanthiyambalam)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/malayalam/related-destinations/kodumon-chilanthiyambalam/ds291",
+      "bibliographic_reference": null,
+      "language": "ml",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Page not opened: the shared web-fetch budget ran out, so the content was never read.",
+      "accessed_on": null,
+      "fetched": false,
+      "coverage": "Kodumon Chilanthiyambalam",
+      "usage_restrictions": "not checked",
+      "notes": "UNFETCHED LEAD. Seen only as a web-search result (title and URL). Nothing from this page has been used as evidence."
+    },
+    {
+      "ref": "A-S26",
+      "title": "kallely oorali appooppan kavu original sanctum 1711292 (search-result title, from the URL slug)",
+      "publisher": "Kerala Kaumudi",
+      "url": "https://keralakaumudi.com/news/spiritual/temple/kallely-oorali-appooppan-kavu-original-sanctum-1711292",
+      "bibliographic_reference": null,
+      "language": "ml",
+      "category": "news_media",
+      "reliability": "unassessed",
+      "reliability_reason": "Page not opened: the shared web-fetch budget ran out, so the content was never read.",
+      "accessed_on": null,
+      "fetched": false,
+      "coverage": "Kallely Oorali Appooppan Kavu",
+      "usage_restrictions": "not checked",
+      "notes": "UNFETCHED LEAD. Seen only as a web-search result (title and URL). Nothing from this page has been used as evidence."
+    }
+  ],
+  "sites": [
+    {
+      "slug_hint": "sree-padmanabhaswamy-temple-thiruvananthapuram",
+      "site_type": "temple",
+      "district": "Thiruvananthapuram",
+      "locality": "East Fort, Thiruvananthapuram",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Padmanabhaswamy Temple",
+          "kind": "primary",
+          "source": "A-S1",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "ml",
+          "script": "Mlym",
+          "name": "ശ്രീ പത്മനാഭ സ്വാമി ക്ഷേത്രം",
+          "kind": "primary",
+          "source": "A-S3",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Padmanabha Swami Temple",
+          "kind": "alternate",
+          "source": "A-S16",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Trust headed by the former royal family of Travancore",
+        "source": "A-S2"
+      },
+      "location": {
+        "lat": 8.482793,
+        "lng": 76.94361,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "A-S1"
+      },
+      "deities": [
+        {
+          "name_en": "Vishnu",
+          "local_name_en": "Sree Padmanabhaswamy",
+          "name_ml": "ശ്രീ പത്മനാഭ സ്വാമി",
+          "role": "presiding",
+          "source": "A-S3"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Alpashi Utsavam",
+          "name_ml": null,
+          "timing": "Malayalam month of Thulam (mid-October to mid-November)",
+          "source": "A-S1"
+        },
+        {
+          "name_en": "Painkuni Utsavam",
+          "name_ml": null,
+          "timing": "Malayalam month of Meenam (mid-March to mid-April); ten days",
+          "source": "A-S1"
+        },
+        {
+          "name_en": "Murajapam",
+          "name_ml": "മുറജപം",
+          "timing": "Once every six years",
+          "source": "A-S3"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple stands inside the East Fort area in the heart of Thiruvananthapuram, the capital city of Kerala.",
+          "statement_ml": "കേരളത്തിന്റെ തലസ്ഥാനമായ തിരുവനന്തപുരം നഗരത്തിന്റെ ഹൃദയഭാഗത്ത്, East Fort പ്രദേശത്തിനുള്ളിലാണ് ക്ഷേത്രം സ്ഥിതി ചെയ്യുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S1",
+              "locator": "Page body and location block",
+              "summary": "Places the temple at East Fort in the capital city and gives its coordinates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S2",
+              "locator": "Page body",
+              "summary": "Says the temple is in the heart of Thiruvananthapuram, inside the city's East Fort.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S3",
+              "locator": "Page body (Malayalam)",
+              "summary": "Places the temple in the East Fort area of Thiruvananthapuram.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Vishnu as Padmanabha, shown reclining on the serpent Anantha (the Anantha shayanam posture).",
+          "statement_ml": "അനന്തൻ എന്ന സർപ്പത്തിന്മേൽ ശയിക്കുന്ന (അനന്തശയനം) പത്മനാഭനായ മഹാവിഷ്ണുവാണ് പ്രധാന പ്രതിഷ്ഠ.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S1",
+              "locator": "Page body",
+              "summary": "Names Vishnu as the principal deity, in the Anantha shayanam posture on the serpent Adisheshan.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S2",
+              "locator": "Page body",
+              "summary": "Describes Padmanabhaswamy reclining on the hooded serpent Anantha.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S4",
+              "locator": "Passage on the idol",
+              "summary": "Says the present idol shows Padmanabha reclining on Anantha.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "other",
+          "statement": "The main image is about 18 feet long and is described as made with 12,008 salagrama stones brought from Nepal and the kadu sarkara compound.",
+          "statement_ml": "ഏകദേശം 18 അടി നീളമുള്ള പ്രധാന വിഗ്രഹം നേപ്പാളിൽ നിന്ന് കൊണ്ടുവന്ന 12,008 സാളഗ്രാമങ്ങളും കടുശർക്കര യോഗവും ഉപയോഗിച്ച് നിർമ്മിച്ചതാണെന്ന് സ്രോതസ്സുകൾ വിവരിക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S2",
+              "locator": "Page body",
+              "summary": "Gives the length as 18 ft and says the idol's composition includes 12,008 salagramams from the banks of the Gandaki in Nepal; adds that it is seen through three doors.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S3",
+              "locator": "Page body (Malayalam)",
+              "summary": "Says the idol is of kadusarkkara yogam and associates it with 12,008 salagramams from the Gandaki river in Nepal.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S4",
+              "locator": "Passage on the idol",
+              "summary": "Says the 18-foot idol was made from 12,008 salagrama stones from Nepal and kadu sarkara, replacing an earlier wooden idol.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism states that the temple's history goes back to the 8th century.",
+          "statement_ml": "ക്ഷേത്രത്തിന്റെ ചരിത്രം എട്ടാം നൂറ്റാണ്ടോളം പഴക്കമുള്ളതാണെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "disputed",
+          "conflict_note": "The two accounts are not flatly contradictory but give different pictures of the temple's age. Kerala Tourism (A-S2) puts its history back to the 8th century without saying on what evidence. Onmanorama (A-S4) says there is no clear record of when or by whom it was built and that the earliest historically confirmable references date from 1304. Both are recorded; neither is preferred.",
+          "evidence": [
+            {
+              "source": "A-S2",
+              "locator": "Page body, history passage",
+              "summary": "Says the history of the temple is said to date back to the 8th century.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S4",
+              "locator": "Opening passage on sources for the temple's history",
+              "summary": "Says there are no clear records of when or by whom the temple was built; earliest confirmable references are from 1304.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Onmanorama reports that there is no clear historical record of when or by whom the temple was built, and that the earliest historically confirmable references to it date from 1304.",
+          "statement_ml": "ക്ഷേത്രം എപ്പോൾ, ആര് നിർമ്മിച്ചു എന്നതിന് വ്യക്തമായ ചരിത്രരേഖകളില്ലെന്നും, ചരിത്രപരമായി സ്ഥിരീകരിക്കാവുന്ന ആദ്യ പരാമർശങ്ങൾ 1304-ലേതാണെന്നും ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്യുന്നു.",
+          "status": "disputed",
+          "conflict_note": "The two accounts are not flatly contradictory but give different pictures of the temple's age. Kerala Tourism (A-S2) puts its history back to the 8th century without saying on what evidence. Onmanorama (A-S4) says there is no clear record of when or by whom it was built and that the earliest historically confirmable references date from 1304. Both are recorded; neither is preferred.",
+          "evidence": [
+            {
+              "source": "A-S4",
+              "locator": "Opening passage on sources for the temple's history",
+              "summary": "Says the Mathilakam palm-leaf manuscripts are the main source and that the earliest historically confirmable references are from 1304.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S2",
+              "locator": "Page body, history passage",
+              "summary": "Says the temple's history is said to date back to the 8th century.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "The temple's palm-leaf archive, known as the Mathilakam records, reaches back to the 14th century and documents the administration and finances of the temple and of Travancore.",
+          "statement_ml": "Mathilakam രേഖകൾ എന്നറിയപ്പെടുന്ന ക്ഷേത്രത്തിലെ താളിയോല ശേഖരം പതിനാലാം നൂറ്റാണ്ടു മുതലുള്ളതാണ്; ക്ഷേത്രത്തിന്റെയും തിരുവിതാംകൂറിന്റെയും ഭരണ-സാമ്പത്തിക വിവരങ്ങൾ അവയിലുണ്ട്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S1",
+              "locator": "Page body",
+              "summary": "Says the temple holds around 3 million palm-leaf manuscripts from the 14th century CE onward, the Mathilakam records, with administrative and financial details over six centuries.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S4",
+              "locator": "Opening passage",
+              "summary": "Calls the Mathilakam palm-leaf manuscripts the main source for the temple's history, with the earliest confirmable references from 1304.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "The temple was rebuilt in its present form under Marthanda Varma, ruler of Travancore.",
+          "statement_ml": "തിരുവിതാംകൂർ ഭരണാധികാരിയായിരുന്ന മാർത്താണ്ഡവർമ്മയുടെ കാലത്താണ് ക്ഷേത്രം ഇന്നത്തെ രൂപത്തിൽ പുനർനിർമ്മിച്ചത്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S2",
+              "locator": "Page body, history passage",
+              "summary": "Says Marthanda Varma carried out the major renovations that gave the temple its present form.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S3",
+              "locator": "Page body (Malayalam)",
+              "summary": "Says Marthanda Varma Maharaja rebuilt the temple in its present form.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S4",
+              "locator": "Passage on the 18th-century rebuilding",
+              "summary": "Says Anizham Thirunal Marthanda Varma began rebuilding the temple in its present form in 1729.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Onmanorama dates this rebuilding to 1729, with the main renovation complete by 1733, including enlargement of the Padmatheertham tank.",
+          "statement_ml": "പുനർനിർമ്മാണം 1729-ൽ തുടങ്ങിയെന്നും 1733-ഓടെ പ്രധാന പണികൾ പൂർത്തിയായെന്നും, ഇതിന്റെ ഭാഗമായി പത്മതീര്‍ത്ഥം കുളം വലുതാക്കിയെന്നും ഓൺമനോരമ പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S4",
+              "locator": "Passage on the 18th-century rebuilding",
+              "summary": "Gives 1729 for the start, 1731 for the start of the Ottakkal Mandapam and 1733 for completion of major renovations, including expanding and deepening the Padmatheertham pond.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "In 1750 Marthanda Varma dedicated the kingdom of Travancore to the deity, an act known as the Thrippadidanam, and undertook to rule as the deity's servant.",
+          "statement_ml": "1750-ൽ മാർത്താണ്ഡവർമ്മ തിരുവിതാംകൂർ രാജ്യം ദേവന് സമർപ്പിച്ചു (Thrippadidanam); ദേവന്റെ ദാസനായി ഭരിക്കുമെന്ന് അദ്ദേഹം പ്രതിജ്ഞ ചെയ്തു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S2",
+              "locator": "Page body, history passage",
+              "summary": "Says he dedicated Travancore to Lord Padmanabha in 1750 and that later rulers took the title Padmanabha Dasa.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S3",
+              "locator": "Page body (Malayalam)",
+              "summary": "Says the kingdom was dedicated to the deity in 1750 (Thrippadidanam) and later rulers adopted the title Sree Padmanabha Dasa.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S4",
+              "locator": "Passage on 1750",
+              "summary": "Says the Thrippadidanam took place in 1750, the king surrendering his wealth and powers to the deity and serving as the god's servant.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Kerala Tourism describes the architecture as a blend of Kerala and Dravidian styles, with a gold-plated flag post about 80 feet high, an eastern corridor of carved granite pillars and murals of the reclining Vishnu, Narasimha, Ganapathy and Gaja Lakshmi.",
+          "statement_ml": "കേരള, ദ്രാവിഡ ശൈലികളുടെ സമന്വയമാണ് ക്ഷേത്രത്തിന്റെ വാസ്തുവിദ്യയെന്ന് കേരള ടൂറിസം വിവരിക്കുന്നു; സ്വർണ്ണം പൂശിയ ഏകദേശം 80 അടി ഉയരമുള്ള കൊടിമരം, കൊത്തുപണികളുള്ള കരിങ്കൽത്തൂണുകളുടെ കിഴക്കേ ഇടനാഴി, ശയിക്കുന്ന വിഷ്ണു, നരസിംഹം, ഗണപതി, ഗജലക്ഷ്മി എന്നിവരുടെ ചുവർചിത്രങ്ങൾ എന്നിവ ഇവിടെയുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S1",
+              "locator": "Page body",
+              "summary": "Calls the temple a blend of Kerala and Dravidian styles and lists the murals.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S2",
+              "locator": "Page body, architecture passage",
+              "summary": "Describes the flag post of about 80 ft covered with gold-plated copper sheets and the eastern corridor of 365 and one-quarter carved granite pillars.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The Ottakkal Mandapam in front of the sanctum is made from a single block of granite.",
+          "statement_ml": "ശ്രീകോവിലിനു മുന്നിലെ ഒറ്റക്കൽ മണ്ഡപം (Ottakkal Mandapam) ഒറ്റ കരിങ്കല്ലിൽ തീർത്തതാണ്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S2",
+              "locator": "Page body, architecture passage",
+              "summary": "Says the Ottakkal Mandapam in front of the sanctum is a single stone block from the Tirumala quarry.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S4",
+              "locator": "Passage on the 18th-century rebuilding",
+              "summary": "Describes the Ottakkal Mandapam as a platform made from a single granite stone, begun in 1731.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Two ten-day festivals are held each year: the Alpashi festival in the Malayalam month of Thulam and the Painkuni festival in Meenam. The Painkuni festival opens with a flag hoisting, includes the Pallivetta and arattu processions, and large figures of the Pandavas are set up at the eastern entrance.",
+          "statement_ml": "വർഷത്തിൽ പത്തു ദിവസം വീതമുള്ള രണ്ട് ഉത്സവങ്ങളുണ്ട്: തുലാം മാസത്തിൽ Alpashi ഉത്സവവും മീനം മാസത്തിൽ Painkuni ഉത്സവവും. Painkuni ഉത്സവം കൊടിയേറ്റോടെ തുടങ്ങുന്നു; പള്ളിവേട്ട, ആറാട്ട് ഘോഷയാത്രകൾ ഇതിന്റെ ഭാഗമാണ്; കിഴക്കേ നടയിൽ പാണ്ഡവരുടെ കൂറ്റൻ രൂപങ്ങൾ സ്ഥാപിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S1",
+              "locator": "Festivals passage",
+              "summary": "Names the Alpashi festival in Thulam and the Painkuni festival in Meenam, and describes the ten-day Painkuni festival with kodiyettu, Pallivetta, arattu and the Pandava figures.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S2",
+              "locator": "Page body",
+              "summary": "Says the annual ten-day festival is held in the months of Meenam and Thulam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "The Murajapam, a recitation of the Vedas, is held once every six years. Kerala Tourism credits Marthanda Varma with introducing both the Murajapam and the Bhadra Deepam.",
+          "statement_ml": "വേദങ്ങൾ ജപിക്കുന്ന മുറജപം ആറു വർഷത്തിലൊരിക്കൽ നടത്തുന്നു. മുറജപവും ഭദ്രദീപവും മാർത്താണ്ഡവർമ്മയാണ് ആരംഭിച്ചതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S2",
+              "locator": "Page body",
+              "summary": "Says Marthanda Varma introduced the Bhadra Deepam and Murajapam, and that Murajapam is held every six years.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S3",
+              "locator": "Page body (Malayalam)",
+              "summary": "Says the Murajapam, in which the three Vedas are recited, is held every six years.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The temple is run through a trust of the former royal family of Travancore, whose right to administer it was upheld by the Supreme Court of India.",
+          "statement_ml": "മുൻ തിരുവിതാംകൂർ രാജകുടുംബത്തിന്റെ ട്രസ്റ്റ് മുഖേനയാണ് ക്ഷേത്രഭരണം; ക്ഷേത്രം ഭരിക്കാനുള്ള രാജകുടുംബത്തിന്റെ അവകാശം സുപ്രീം കോടതി ശരിവച്ചു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S2",
+              "locator": "Page body",
+              "summary": "Says the shrine is run by a trust headed by the erstwhile royal family of Travancore.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S3",
+              "locator": "Page body (Malayalam)",
+              "summary": "Says the trust is headed by the senior-most member of the former royal family.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S5",
+              "locator": "News report",
+              "summary": "Reports that the Supreme Court upheld the royal family's right to administer the temple and that management remains with the trust of the Travancore ruler.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "Onmanorama reported that the Supreme Court set aside a Kerala High Court ruling of 31 January 2011, which had held that the temple vested in the state government, and directed that an administrative committee be headed by the District Judge of Thiruvananthapuram.",
+          "statement_ml": "ക്ഷേത്രം സംസ്ഥാന സർക്കാരിൽ നിക്ഷിപ്തമാണെന്ന കേരള ഹൈക്കോടതിയുടെ 2011 ജനുവരി 31-ലെ വിധി സുപ്രീം കോടതി റദ്ദാക്കിയെന്നും, തിരുവനന്തപുരം ജില്ലാ ജഡ്ജി അധ്യക്ഷനായ ഭരണസമിതി വേണമെന്ന് നിർദ്ദേശിച്ചെന്നും ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്തു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S5",
+              "locator": "News report",
+              "summary": "Gives the High Court date, the stay of 2 May 2011, the setting aside of that verdict and the committee headed by the District Judge, with all members to be Hindus. The article gives no calendar date for the ruling; its URL path is dated 2020/07/13.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Onmanorama records that the Temple Entry Proclamation of 12 November 1936 opened Travancore temples, including this one, to all Hindus, and that Mahatma Gandhi visited the temple on 13 January 1937.",
+          "statement_ml": "1936 നവംബർ 12-ലെ ക്ഷേത്രപ്രവേശന വിളംബരത്തോടെ ഈ ക്ഷേത്രം ഉൾപ്പെടെ തിരുവിതാംകൂറിലെ ക്ഷേത്രങ്ങളിൽ എല്ലാ ഹിന്ദുക്കൾക്കും പ്രവേശനം ലഭിച്ചുവെന്നും, 1937 ജനുവരി 13-ന് മഹാത്മാ ഗാന്ധി ക്ഷേത്രം സന്ദർശിച്ചുവെന്നും ഓൺമനോരമ രേഖപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S4",
+              "locator": "Passage on the 20th century",
+              "summary": "Gives both dates and attributes the proclamation to Sri Chithira Thirunal.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "visitor_info",
+          "statement": "Entry is restricted to Hindus and a dress code applies: men wear a mundu or dhoti without a shirt, and women wear a sari, set mundu or similar traditional dress.",
+          "statement_ml": "ഹിന്ദുക്കൾക്കു മാത്രമാണ് പ്രവേശനം; വസ്ത്രധാരണ നിബന്ധനയുണ്ട്: പുരുഷന്മാർ ഷർട്ട് ഇല്ലാതെ മുണ്ട് ധരിക്കണം, സ്ത്രീകൾ സാരി, സെറ്റ് മുണ്ട് തുടങ്ങിയ പരമ്പരാഗത വസ്ത്രങ്ങൾ ധരിക്കണം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S2",
+              "locator": "Entry and dress code passage",
+              "summary": "States that only Hindus are permitted and sets out the dress code, adding that dhotis can be rented at the entrance.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S3",
+              "locator": "Page body (Malayalam)",
+              "summary": "Repeats the entry restriction and dress code.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The temple is counted among the 108 Divya Desams, the Vishnu shrines praised in the hymns of the Tamil Alvars.",
+          "statement_ml": "ആഴ്‌വാർമാരുടെ തമിഴ് സ്തുതികളിൽ പ്രകീർത്തിക്കപ്പെടുന്ന 108 വൈഷ്ണവ ദിവ്യദേശങ്ങളിൽ ഒന്നായി ഈ ക്ഷേത്രം കണക്കാക്കപ്പെടുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S2",
+              "locator": "Page body",
+              "summary": "Says it is considered one of the Divya Desams, the 108 sacred Vishnu temples.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S3",
+              "locator": "Page body (Malayalam)",
+              "summary": "Counts it among the 108 Vaishnava shrines praised in the Alvar hymns.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Sree Padmanabhaswamy Temple stands inside the East Fort of Thiruvananthapuram and enshrines Vishnu as Padmanabha reclining on the serpent Anantha. It was rebuilt in its present form under Marthanda Varma of Travancore, who dedicated his kingdom to the deity in 1750; sources differ on how far back the temple's history can be traced. It is run through a trust of the former Travancore royal family and holds ten-day festivals in the months of Thulam and Meenam.",
+      "summary_ml": "തിരുവനന്തപുരത്തെ East Fort പ്രദേശത്തിനുള്ളിൽ സ്ഥിതി ചെയ്യുന്ന ശ്രീ പത്മനാഭ സ്വാമി ക്ഷേത്രത്തിൽ അനന്തന്റെ മേൽ ശയിക്കുന്ന പത്മനാഭനായ വിഷ്ണുവാണ് പ്രതിഷ്ഠ. തിരുവിതാംകൂറിലെ മാർത്താണ്ഡവർമ്മയുടെ കാലത്ത് ക്ഷേത്രം ഇന്നത്തെ രൂപത്തിൽ പുനർനിർമ്മിച്ചു; 1750-ൽ അദ്ദേഹം രാജ്യം ദേവന് സമർപ്പിച്ചു. ക്ഷേത്രചരിത്രം എത്ര പിന്നിലേക്ക് കണ്ടെത്താം എന്നതിൽ സ്രോതസ്സുകൾ വ്യത്യസ്തമാണ്. മുൻ തിരുവിതാംകൂർ രാജകുടുംബത്തിന്റെ ട്രസ്റ്റ് മുഖേനയാണ് ഭരണം; തുലാം, മീനം മാസങ്ങളിൽ പത്തു ദിവസത്തെ ഉത്സവങ്ങൾ നടക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Content of the temple's own website (spst.in is a JavaScript application the fetch tool could not read)",
+        "The gopuram: height, storeys and date (not in any fetched page)",
+        "Origin tradition of the temple (no fetched page told it)",
+        "The Supreme Court judgment itself and the present composition of the administrative and advisory committees",
+        "Lakshadeepam and the Malayalam-script names of the Alpashi and Painkuni festivals",
+        "Protected-monument status, if any",
+        "A Wikimedia Commons image (no file page was fetched)"
+      ],
+      "research_notes": "Three of the five sources are Kerala Tourism pages and count as one organisation; corroboration comes from two Onmanorama articles. Coordinates are as printed on A-S1 and were not checked on a map, hence 'approximate'. A-S2 also gives daily darshan timings, a statement that the temple is believed to be the world's richest, and a mention of the Skanda and Padma Puranas; these were left out as changeable or not checkable from what was read. The date of the Supreme Court ruling is inferred from the article URL (2020/07/13), not stated in the text returned."
+    },
+    {
+      "slug_hint": "attukal-bhagavathy-temple-thiruvananthapuram",
+      "site_type": "temple",
+      "district": "Thiruvananthapuram",
+      "locality": "Attukal, Thiruvananthapuram",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Attukal Bhagavathy Temple",
+          "kind": "primary",
+          "source": "A-S6",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "ml",
+          "script": "Mlym",
+          "name": "ആറ്റുകാൽ ഭഗവതി ക്ഷേത്രം",
+          "kind": "primary",
+          "source": "A-S8",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 8.4698611,
+        "lng": 76.9532956,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "A-S6"
+      },
+      "deities": [
+        {
+          "name_en": "Bhadrakali",
+          "local_name_en": "Attukal Bhagavathy",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "A-S6"
+        },
+        {
+          "name_en": "Ganesha",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "A-S7"
+        },
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "A-S7"
+        },
+        {
+          "name_en": "Serpent deities",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "A-S7"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Attukal Pongala",
+          "name_ml": "ആറ്റുകാൽ പൊങ്കാല",
+          "timing": "Malayalam month of Kumbham (February-March); ten-day festival with the Pongala offering on the ninth day",
+          "source": "A-S7"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Attukal in the city of Thiruvananthapuram.",
+          "statement_ml": "ക്ഷേത്രം തിരുവനന്തപുരം നഗരത്തിലെ ആറ്റുകാലിലാണ്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S6",
+              "locator": "Page body and location block",
+              "summary": "Places the temple at Attukal in the heart of Thiruvananthapuram city, about 3 km from the railway station, and gives coordinates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S9",
+              "locator": "News report",
+              "summary": "Reports the Pongala of the Attukal Bhagavathy Temple as held in Thiruvananthapuram.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is the goddess Bhadrakali, worshipped here as Attukal Bhagavathy.",
+          "statement_ml": "ഭദ്രകാളിയാണ് പ്രധാന പ്രതിഷ്ഠ; ദേവിയെ ഇവിടെ ആറ്റുകാൽ ഭഗവതി എന്ന പേരിൽ ആരാധിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S6",
+              "locator": "Page body",
+              "summary": "Names the main deity as Goddess Bhadrakali, also called Kannaki.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S7",
+              "locator": "Page body",
+              "summary": "Calls the goddess the Attukal Bhagavathy.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S9",
+              "locator": "News report",
+              "summary": "Names the deity as Attukal Bhagavathy without identifying her further.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, Attukal Bhagavathy is a manifestation of Kannaki, the heroine of the Tamil epic Silappathikaram, and the Thottampattu hymns sung at the annual festival tell her story.",
+          "statement_ml": "പാരമ്പര്യവിശ്വാസമനുസരിച്ച്, തമിഴ് കാവ്യമായ ചിലപ്പതികാരത്തിലെ നായിക കണ്ണകിയുടെ അവതാരമാണ് ആറ്റുകാൽ ഭഗവതി; വാർഷികോത്സവത്തിൽ പാടുന്ന തോറ്റംപാട്ട് കണ്ണകിയുടെ കഥ വിവരിക്കുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S7",
+              "locator": "Page body",
+              "summary": "Says the goddess is believed to be the divine manifestation of Kannaki of the Silappathikaram and that the temple's Thottampattu hymns narrate her story.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S6",
+              "locator": "Page body",
+              "summary": "Says the goddess is also called Kannaki.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Kerala Tourism describes the temple as combining Kerala and Tamil building styles, with sculptures of Kali, Parvati with Shiva, Mahishasuramardini and the ten incarnations of Vishnu, a southern gopuram showing the Dakshayaga story, and two images of the goddess in the sanctum.",
+          "statement_ml": "കേരള, തമിഴ് ശൈലികൾ ചേർന്നതാണ് ക്ഷേത്രനിർമ്മിതിയെന്ന് കേരള ടൂറിസം വിവരിക്കുന്നു; കാളി, ശിവനോടൊപ്പമുള്ള പാർവതി, മഹിഷാസുരമർദ്ദിനി, വിഷ്ണുവിന്റെ ദശാവതാരങ്ങൾ എന്നിവയുടെ ശിൽപങ്ങളും, ദക്ഷയാഗകഥ ചിത്രീകരിച്ച തെക്കേ ഗോപുരവും, ശ്രീകോവിലിൽ ദേവിയുടെ രണ്ടു വിഗ്രഹങ്ങളും ഇവിടെയുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S6",
+              "locator": "Page body",
+              "summary": "Describes the combination of Tamil and Kerala styles and carved figures of Kali, Parvathy, Shiva and the ten incarnations of Vishnu.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S7",
+              "locator": "Architecture passage",
+              "summary": "Lists the sculptures, the southern gopuram with the Dakshayaga legend, and the two idols in the sanctum, the original adorned with gold and gems and a second installed beside it.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual festival runs for ten days in the Malayalam month of Kumbham (February to March), and the Pongala offering is made on the ninth day.",
+          "statement_ml": "കുംഭമാസത്തിൽ (ഫെബ്രുവരി-മാർച്ച്) പത്തു ദിവസത്തെ വാർഷികോത്സവം നടക്കുന്നു; ഒമ്പതാം ദിവസമാണ് പൊങ്കാല അർപ്പിക്കുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S7",
+              "locator": "Festival passage",
+              "summary": "Gives the month of Kumbham, the ten-day span and the ninth day for the Pongala.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S9",
+              "locator": "News report",
+              "summary": "Reports the 2025 Pongala on 13 March 2025, which falls within that season; it does not state the month or day count.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S8",
+              "locator": "Page body (Malayalam)",
+              "summary": "Says only that the dates follow the Malayalam calendar and should be confirmed with the temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "For the Pongala, women cook an offering of rice, jaggery and coconut in pots over temporary brick hearths and present it to the goddess; only women take part in the offering.",
+          "statement_ml": "പൊങ്കാലയ്ക്ക് സ്ത്രീകൾ അരി, ശർക്കര, തേങ്ങ എന്നിവ ചേർത്ത നിവേദ്യം താൽക്കാലിക ഇഷ്ടിക അടുപ്പുകളിൽ കലങ്ങളിൽ പാകം ചെയ്ത് ദേവിക്ക് അർപ്പിക്കുന്നു; സ്ത്രീകൾ മാത്രമാണ് ഈ വഴിപാട് നടത്തുന്നത്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S8",
+              "locator": "Page body (Malayalam)",
+              "summary": "Describes a sweet offering of rice, coconut and jaggery made to the goddess at a festival for women only.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S6",
+              "locator": "Page body",
+              "summary": "Says the Pongala rituals are performed exclusively by women.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S9",
+              "locator": "News report",
+              "summary": "Describes women preparing rice, jaggery and scraped coconut in pots on makeshift brick stoves.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "other",
+          "statement": "Attukal Pongala is listed in Guinness World Records as the largest gathering of women.",
+          "statement_ml": "സ്ത്രീകളുടെ ഏറ്റവും വലിയ ഒത്തുചേരൽ എന്ന നിലയിൽ ആറ്റുകാൽ പൊങ്കാല ഗിന്നസ് ലോക റെക്കോർഡിൽ ഇടം നേടിയിട്ടുണ്ട്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S6",
+              "locator": "Page body",
+              "summary": "Says the festival entered the Guinness Book of World Records for the largest congregation of women at a single place.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S8",
+              "locator": "Page body (Malayalam)",
+              "summary": "Says the festival is listed in the Guinness World Records book.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S9",
+              "locator": "News report",
+              "summary": "Says the ritual entered the Guinness Book of World Records.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "other",
+          "statement": "News On AIR gives the year of the Guinness entry as 2009, for the largest religious gathering of women on a single day, with more than 2.5 million participants.",
+          "statement_ml": "ഒറ്റ ദിവസത്തെ സ്ത്രീകളുടെ ഏറ്റവും വലിയ മതപരമായ ഒത്തുചേരൽ എന്ന നിലയിൽ, 25 ലക്ഷത്തിലധികം പേരുടെ പങ്കാളിത്തത്തോടെ, 2009-ലാണ് ഗിന്നസ് റെക്കോർഡിൽ ഇടം നേടിയതെന്ന് ന്യൂസ് ഓൺ എയർ റിപ്പോർട്ട് ചെയ്യുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S9",
+              "locator": "News report",
+              "summary": "Gives the year 2009 and the figure of over 2.5 million. The Guinness World Records page for this record returned 'page not found', so the figure is not confirmed at source.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The temple is popularly called the 'women's Sabarimala'.",
+          "statement_ml": "ക്ഷേത്രം 'സ്ത്രീകളുടെ ശബരിമല' എന്ന് അറിയപ്പെടുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S9",
+              "locator": "News report",
+              "summary": "Says the temple is known as the women's Sabarimala.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Attukal Bhagavathy Temple, at Attukal in Thiruvananthapuram city, is dedicated to Bhadrakali, whom tradition identifies with Kannaki of the Silappathikaram. Its ten-day festival in the month of Kumbham includes the Attukal Pongala, when women cook an offering of rice, jaggery and coconut for the goddess. The Pongala is listed in Guinness World Records as the largest gathering of women.",
+      "summary_ml": "തിരുവനന്തപുരം നഗരത്തിലെ ആറ്റുകാലിലുള്ള ആറ്റുകാൽ ഭഗവതി ക്ഷേത്രത്തിൽ ഭദ്രകാളിയാണ് പ്രതിഷ്ഠ; ചിലപ്പതികാരത്തിലെ കണ്ണകിയാണ് ദേവി എന്നാണ് പാരമ്പര്യവിശ്വാസം. കുംഭമാസത്തിലെ പത്തു ദിവസത്തെ ഉത്സവത്തിന്റെ ഭാഗമായ ആറ്റുകാൽ പൊങ്കാലയിൽ സ്ത്രീകൾ അരി, ശർക്കര, തേങ്ങ എന്നിവ ചേർത്ത നിവേദ്യം പാകം ചെയ്ത് ദേവിക്ക് അർപ്പിക്കുന്നു. സ്ത്രീകളുടെ ഏറ്റവും വലിയ ഒത്തുചേരൽ എന്ന നിലയിൽ പൊങ്കാല ഗിന്നസ് ലോക റെക്കോർഡിൽ ഇടം നേടിയിട്ടുണ്ട്.",
+      "image": null,
+      "missing": [
+        "The managing body (no fetched page names the trust that runs the temple)",
+        "The temple's own website and its account of the origin legend",
+        "Any founding date or documented history",
+        "The star (nakshatra) on which the Pongala falls",
+        "Other festival rituals such as Kuthiyottam and Thalappoli",
+        "Confirmation of the record on the Guinness World Records site (the page returned 404)"
+      ],
+      "research_notes": "The Kerala Tourism pages (A-S6, A-S7, A-S8) count as one organisation; News On AIR (A-S9) is the only independent source. The Malayalam name of the festival in the festivals list was seen in A-S8, while its timing comes from A-S7. A-S7 also says Chattambi Swamikal 'is said to have meditated' on the temple premises; not recorded as a claim. A fetch of https://www.attukal.org/ (an address recalled, not found by search) was refused because the fetch budget had run out, so it is unconfirmed whether that is the temple's site. Coordinates are as printed on A-S6 and were not checked on a map."
+    },
+    {
+      "slug_hint": "sarkara-devi-temple-chirayinkeezhu",
+      "site_type": "temple",
+      "district": "Thiruvananthapuram",
+      "locality": "Chirayinkeezhu",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sarkara Devi Temple",
+          "kind": "primary",
+          "source": "A-S10",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sarkara Bhagavathy temple",
+          "kind": "alternate",
+          "source": "A-S10",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 8.654033,
+        "lng": 76.786034,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "A-S10"
+      },
+      "deities": [
+        {
+          "name_en": "Bhadrakali",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "A-S10"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Kaliyoottu",
+          "name_ml": null,
+          "timing": "February-March",
+          "source": "A-S10"
+        },
+        {
+          "name_en": "Meenabharani",
+          "name_ml": null,
+          "timing": "Ten days in March-April",
+          "source": "A-S10"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is in Chirayinkeezhu taluk of Thiruvananthapuram district, about 1 km from Chirayinkeezhu railway station.",
+          "statement_ml": "Sarkara Devi Temple തിരുവനന്തപുരം ജില്ലയിലെ Chirayinkeezhu താലൂക്കിലാണ്; Chirayinkeezhu റെയിൽവേ സ്റ്റേഷനിൽ നിന്ന് ഏകദേശം 1 കിലോമീറ്റർ അകലെ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S10",
+              "locator": "Page body and location block",
+              "summary": "Places the temple in Chirayinkeezhu taluk, gives coordinates and the distance to the railway station.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is the goddess Bhadrakali.",
+          "statement_ml": "ഭദ്രകാളിയാണ് പ്രധാന പ്രതിഷ്ഠ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S10",
+              "locator": "Page body",
+              "summary": "Names Goddess Bhadrakali as the presiding deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism says the temple grew in popularity after Anizham Thirunal Marthanda Varma introduced the Kaliyoottu festival there.",
+          "statement_ml": "അനിഴം തിരുനാൾ മാർത്താണ്ഡവർമ്മ Kaliyoottu ഉത്സവം ആരംഭിച്ചതിനു ശേഷമാണ് ക്ഷേത്രത്തിന്റെ പ്രശസ്തി വർധിച്ചതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S10",
+              "locator": "Page body",
+              "summary": "Links the temple's rise in popularity to the introduction of Kaliyoottu by Anizham Thirunal Marthanda Varma; no date is given.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The sanctum is a two-storeyed rectangular structure, and its upper storey carries sculptures of Krishna, Rama, Vishnu, Durga and other deities.",
+          "statement_ml": "ശ്രീകോവിൽ രണ്ടു നിലയുള്ള ദീർഘചതുരാകൃതിയിലുള്ള നിർമ്മിതിയാണ്; മുകൾനിലയിൽ കൃഷ്ണൻ, രാമൻ, വിഷ്ണു, ദുർഗ്ഗ തുടങ്ങിയ ദേവതകളുടെ ശിൽപങ്ങളുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S10",
+              "locator": "Page body",
+              "summary": "Describes the two-storeyed rectangular sanctum and the sculptures on the second storey.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The Kaliyoottu festival is held in February to March. Produce of the first harvest is offered to the goddess, and the story of Kali's origin and her conflict with the demon Darika is enacted.",
+          "statement_ml": "ഫെബ്രുവരി-മാർച്ചിലാണ് Kaliyoottu ഉത്സവം. ആദ്യ വിളവെടുപ്പിലെ ഉൽപ്പന്നങ്ങൾ ദേവിക്ക് സമർപ്പിക്കുന്നു; കാളിയുടെ ഉത്ഭവവും ദാരികനുമായുള്ള പോരാട്ടവും നാടകീയമായി അവതരിപ്പിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S10",
+              "locator": "Festivals passage",
+              "summary": "Gives the season, the first-harvest offering and the dramatic presentation of Kali's genesis and feud with Darika.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The Meenabharani festival is celebrated for ten days in March to April.",
+          "statement_ml": "മാർച്ച്-ഏപ്രിലിൽ പത്തു ദിവസം മീനഭരണി ഉത്സവം ആഘോഷിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S10",
+              "locator": "Festivals passage",
+              "summary": "Gives the ten-day Meenabharani festival in March-April.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Sarkara Devi Temple in Chirayinkeezhu taluk, Thiruvananthapuram district, is dedicated to Bhadrakali and has a two-storeyed rectangular sanctum. It is known for the Kaliyoottu festival in February to March, which Kerala Tourism says was introduced by Anizham Thirunal Marthanda Varma, and for the ten-day Meenabharani festival in March to April.",
+      "summary_ml": "തിരുവനന്തപുരം ജില്ലയിലെ Chirayinkeezhu താലൂക്കിലുള്ള Sarkara Devi Temple ഭദ്രകാളിക്ക് സമർപ്പിച്ചതാണ്; ശ്രീകോവിൽ രണ്ടു നിലയുള്ള ദീർഘചതുര നിർമ്മിതിയാണ്. അനിഴം തിരുനാൾ മാർത്താണ്ഡവർമ്മ ആരംഭിച്ചതായി കേരള ടൂറിസം പറയുന്ന, ഫെബ്രുവരി-മാർച്ചിലെ Kaliyoottu ഉത്സവത്തിനും മാർച്ച്-ഏപ്രിലിലെ പത്തു ദിവസത്തെ മീനഭരണി ഉത്സവത്തിനും ക്ഷേത്രം പ്രസിദ്ധമാണ്.",
+      "image": null,
+      "missing": [
+        "A second, independent source for anything on this page",
+        "Malayalam-script name of the temple and of the Kaliyoottu festival",
+        "Managing body",
+        "Origin tradition and any dated history",
+        "The Malayalam month and star of the festivals (the source gives only Gregorian months)"
+      ],
+      "research_notes": "Every claim rests on one Kerala Tourism page (A-S10). That page links to sarkaradevi.org for details; it was not opened because the fetch budget ran out. Coordinates are as printed on A-S10 and were not checked on a map. Proper names are left in Latin script in the Malayalam text because no Malayalam source was read."
+    },
+    {
+      "slug_hint": "madavoorpara-rock-cut-shiva-temple-thiruvananthapuram",
+      "site_type": "cave_temple",
+      "district": "Thiruvananthapuram",
+      "locality": "Madavoorpara",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Madavoorpara",
+          "kind": "primary",
+          "source": "A-S11",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Madavoorpara rock-cut Shiva temple",
+          "kind": "alternate",
+          "source": "A-S11",
+          "as_found_in_source": false
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "A-S11"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "Madavoorpara is a hilltop site about 300 feet above sea level, roughly 20 km from the city of Thiruvananthapuram.",
+          "statement_ml": "സമുദ്രനിരപ്പിൽ നിന്ന് ഏകദേശം 300 അടി ഉയരത്തിലുള്ള കുന്നിൻമുകളിലെ സ്ഥലമാണ് Madavoorpara; തിരുവനന്തപുരം നഗരത്തിൽ നിന്ന് ഏകദേശം 20 കിലോമീറ്റർ അകലെ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S11",
+              "locator": "Page body",
+              "summary": "Describes Madavoorpara as a hilltop destination in Thiruvananthapuram, 300 feet above sea level.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S12",
+              "locator": "Newsletter item",
+              "summary": "Gives the distance as about 20 km from the capital and the elevation as 300 feet.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The site has a rock-cut temple dedicated to Shiva.",
+          "statement_ml": "ഇവിടെ പാറ തുരന്നുണ്ടാക്കിയ ഒരു ശിവക്ഷേത്രമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S11",
+              "locator": "Page body",
+              "summary": "Refers to the rock-cut Shiva temple at Madavoorpara.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S12",
+              "locator": "Newsletter item",
+              "summary": "Calls it a rock temple and cave temple, without naming the deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism dates the rock-cut temple to the 9th century CE.",
+          "statement_ml": "ഈ ഗുഹാക്ഷേത്രം ക്രി.വ. ഒമ്പതാം നൂറ്റാണ്ടിലേതാണെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S11",
+              "locator": "Page body",
+              "summary": "Says the rock-cut Shiva temple dates to the 9th century CE; no basis for the date is given.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "inscription",
+          "statement": "The temple has a pillar bearing an inscription in the Vattezhuthu script.",
+          "statement_ml": "ക്ഷേത്രത്തിൽ വട്ടെഴുത്ത് ലിപിയിലുള്ള ലിഖിതമുള്ള ഒരു തൂണുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S11",
+              "locator": "Page body",
+              "summary": "Mentions a pillar with inscriptions in Vattezhuthu; the content and date of the inscription are not given.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "heritage_status",
+          "statement": "The temple is under the protection of the Department of Archaeology.",
+          "statement_ml": "ക്ഷേത്രം പുരാവസ്തു വകുപ്പിന്റെ സംരക്ഷണത്തിലാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S11",
+              "locator": "Page body",
+              "summary": "Says the temple is now under the protection of the Department of Archaeology; it does not say since when or under which notification.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "A-S12",
+              "locator": "Newsletter item",
+              "summary": "Refers to the Department of Archaeology, Kerala, taking up the site for heritage conservation.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "heritage_status",
+          "statement": "In 2010 Kerala Tourism reported that the state Department of Archaeology had chosen Madavoorpara for a heritage conservation project, to include restoration of the cave temple, a heritage park and a telescope for viewing the surroundings.",
+          "statement_ml": "കേരള പുരാവസ്തു വകുപ്പ് Madavoorpara-യെ പൈതൃക സംരക്ഷണ പദ്ധതിക്കായി തിരഞ്ഞെടുത്തതായി 2010-ൽ കേരള ടൂറിസം റിപ്പോർട്ട് ചെയ്തു; ഗുഹാക്ഷേത്രത്തിന്റെ പുനരുദ്ധാരണം, പൈതൃക ഉദ്യാനം, ചുറ്റുപാടുകൾ കാണാനുള്ള ദൂരദർശിനി എന്നിവ പദ്ധതിയിൽ ഉൾപ്പെട്ടിരുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "A-S12",
+              "locator": "Newsletter item, Issue No. 197, 1 January 2010",
+              "summary": "Announces the project and its three components. It reports a plan; completion was not checked.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Madavoorpara is a hilltop site about 20 km from Thiruvananthapuram city with a rock-cut temple of Shiva, which Kerala Tourism dates to the 9th century CE. The temple has a pillar with a Vattezhuthu inscription and is under the protection of the Department of Archaeology.",
+      "summary_ml": "തിരുവനന്തപുരം നഗരത്തിൽ നിന്ന് ഏകദേശം 20 കിലോമീറ്റർ അകലെയുള്ള കുന്നിൻമുകളിലെ Madavoorpara-യിൽ പാറ തുരന്നുണ്ടാക്കിയ ശിവക്ഷേത്രമുണ്ട്; ഇത് ക്രി.വ. ഒമ്പതാം നൂറ്റാണ്ടിലേതാണെന്ന് കേരള ടൂറിസം പറയുന്നു. വട്ടെഴുത്ത് ലിഖിതമുള്ള ഒരു തൂൺ ഇവിടെയുണ്ട്; ക്ഷേത്രം പുരാവസ്തു വകുപ്പിന്റെ സംരക്ഷണത്തിലാണ്.",
+      "image": null,
+      "missing": [
+        "A source independent of Kerala Tourism, in particular the Kerala State Department of Archaeology's own list of protected monuments",
+        "Who conducts worship or owns the temple, and whether it is in worship",
+        "Festivals and rituals",
+        "Text, date and publication of the Vattezhuthu inscription",
+        "Panchayat or village, and coordinates",
+        "Malayalam-script name"
+      ],
+      "research_notes": "Both sources are Kerala Tourism pages, so every claim is single-source. The second name is a descriptive label built from the source's wording, not a name printed there, and is marked as_found_in_source false. managing_body is left null because 'under the protection of the Department of Archaeology' describes monument protection, not who runs worship. Unfetched leads seen in search: a Kerala Kaumudi article (keralakaumudi.com/en/kerala/general/thiruvananthapurams-tourist-hotspot-madavoorpara-sinking-into-oblivion-1482954), an Onmanorama article (onmanorama.com/travel/travel-news/2018/01/18/madavoorpara-cave-temple-thiruvananthapuram.html) and a Kerala Tourism video page titled 'Madavoorpara Rock Cut Temple'."
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Vizhinjam Rock Cut Cave",
+      "name_ml": null,
+      "district": "Thiruvananthapuram",
+      "locality": "Vizhinjam",
+      "site_type": "cave_temple",
+      "seen_in": "A-S13",
+      "note": "Page was fetched but the site is left as a candidate: one source only, and it contradicts itself on date (18th century in the meta description, 8th century AD under the Ay dynasty in the body). The body mentions a Dakshinamurthy sculpture of Shiva, Parvati, Ganesh and Vattezhuthu inscriptions; these and any ASI protection need a second source."
+    },
+    {
+      "name": "Thiru Arattu Kavu Temple",
+      "name_ml": null,
+      "district": "Thiruvananthapuram",
+      "locality": "Kizhakkupuram, near Attingal",
+      "site_type": "temple",
+      "seen_in": "A-S14",
+      "note": "Page was fetched but too thin for a record: no deity is named. It gives coordinates 8.6908605, 76.8000212, lists the temple under Devi temples, and says the Ariyittu Vaazhcha on the ninth day of Makaram is performed by members of the Travancore royal family. The name suggests a kavu; the nature of the site was not verified."
+    },
+    {
+      "name": "Malayinkeezhu Sree Krishna Swamy Temple",
+      "name_ml": null,
+      "district": "Thiruvananthapuram",
+      "locality": "Malayinkeezhu",
+      "site_type": "temple",
+      "seen_in": "A-S15",
+      "note": "Listed on the Kerala Tourism temples page for the district; about 15 km from the city."
+    },
+    {
+      "name": "Parasurama Temple, Thiruvallam",
+      "name_ml": null,
+      "district": "Thiruvananthapuram",
+      "locality": "Thiruvallam",
+      "site_type": "temple",
+      "seen_in": "A-S15",
+      "note": "Listed on the Kerala Tourism temples page for the district."
+    },
+    {
+      "name": "Thrivikramangalam Mahavishnu Temple",
+      "name_ml": null,
+      "district": "Thiruvananthapuram",
+      "locality": "Thamalam",
+      "site_type": "temple",
+      "seen_in": "A-S15",
+      "note": "Listed on the Kerala Tourism temples page for the district."
+    },
+    {
+      "name": "Valiyasala Mahadeva Temple, Thiruvananthapuram",
+      "name_ml": null,
+      "district": "Thiruvananthapuram",
+      "locality": null,
+      "site_type": "temple",
+      "seen_in": "A-S15",
+      "note": "Listed on the Kerala Tourism temples page for the district; the page URL slug reads kanthalloor-valiyasala-mahadeva."
+    },
+    {
+      "name": "Janardhanaswamy Temple, Varkala",
+      "name_ml": null,
+      "district": "Thiruvananthapuram",
+      "locality": "Varkala",
+      "site_type": "temple",
+      "seen_in": "A-S15",
+      "note": "Listed on the Kerala Tourism temples page for the district."
+    },
+    {
+      "name": "Kottukal Rock Cut Cave Temple",
+      "name_ml": null,
+      "district": "Kollam",
+      "locality": null,
+      "site_type": "cave_temple",
+      "seen_in": "A-S18",
+      "note": "UNFETCHED LEAD, name taken from a search-result title or URL slug only; the page was not opened because the shared fetch budget ran out. URL sits under /temples/kollam/. Other unopened leads: dtpckollam.com/destination/kottukal-cave-temple-ittiva-panchayat and keralatourism.org/destination/cave-temple-kollam/337."
+    },
+    {
+      "name": "Oachira",
+      "name_ml": null,
+      "district": "Kollam",
+      "locality": null,
+      "site_type": "other",
+      "seen_in": "A-S19",
+      "note": "UNFETCHED LEAD, name taken from a search-result title or URL slug only; the page was not opened because the shared fetch budget ran out. URL sits under /temples/kollam/; the site type is not known from what was seen."
+    },
+    {
+      "name": "Achankovil Temple",
+      "name_ml": null,
+      "district": "Kollam",
+      "locality": null,
+      "site_type": "temple",
+      "seen_in": "A-S20",
+      "note": "UNFETCHED LEAD, name taken from a search-result title or URL slug only; the page was not opened because the shared fetch budget ran out. District taken from the URL slug achankovil-temple-kollam."
+    },
+    {
+      "name": "Aranmula Parthasarathy",
+      "name_ml": null,
+      "district": "Pathanamthitta",
+      "locality": null,
+      "site_type": "temple",
+      "seen_in": "A-S22",
+      "note": "UNFETCHED LEAD, name taken from a search-result title or URL slug only; the page was not opened because the shared fetch budget ran out. URL sits under /temples/pathanamthitta/. A second unopened Kerala Tourism page: keralatourism.org/destination/aranmula-parthasarathy-temple/564."
+    },
+    {
+      "name": "Thekkekudi Cave Temple",
+      "name_ml": null,
+      "district": "Pathanamthitta",
+      "locality": null,
+      "site_type": "cave_temple",
+      "seen_in": "A-S23",
+      "note": "UNFETCHED LEAD, name taken from a search-result title or URL slug only; the page was not opened because the shared fetch budget ran out. Returned for a search on the Kaviyoor rock-cut temple; district not confirmed from the page. Other unopened leads: keralatourism.org/photo-gallery/kaviyoor-rock-cut-temple-pathanamthitta/2587 and onmanorama.com/travel/kerala/2018/06/30/kaviyoor-rock-cut-cave.html."
+    },
+    {
+      "name": "Sabarimala Temple",
+      "name_ml": null,
+      "district": "Pathanamthitta",
+      "locality": null,
+      "site_type": "temple",
+      "seen_in": "A-S24",
+      "note": "UNFETCHED LEAD, name taken from a search-result title or URL slug only; the page was not opened because the shared fetch budget ran out. District assumed from the search context and not confirmed from the page."
+    },
+    {
+      "name": "Kodumon Chilanthiyambalam",
+      "name_ml": null,
+      "district": "Pathanamthitta",
+      "locality": null,
+      "site_type": "temple",
+      "seen_in": "A-S25",
+      "note": "UNFETCHED LEAD, name taken from a search-result title or URL slug only; the page was not opened because the shared fetch budget ran out. District assumed from the search context and not confirmed from the page."
+    },
+    {
+      "name": "Kallely Oorali Appooppan Kavu",
+      "name_ml": null,
+      "district": "Pathanamthitta",
+      "locality": null,
+      "site_type": "kavu",
+      "seen_in": "A-S26",
+      "note": "UNFETCHED LEAD, name taken from a search-result title or URL slug only; the page was not opened because the shared fetch budget ran out. Kerala Kaumudi article found by a Malayalam search; district and locality not confirmed from the page. A possible kavu record for Pathanamthitta."
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "http://spst.in/",
+      "reason": "Page is a JavaScript application; the fetch returned only the title and the message that JavaScript must be enabled"
+    },
+    {
+      "url": "https://www.guinnessworldrecords.com/world-records/largest-annual-gathering-of-women",
+      "reason": "404 page not found"
+    },
+    {
+      "url": "https://www.attukal.org/",
+      "reason": "Refused by the proxy (403): shared web-fetch budget exhausted. The address was recalled, not found by search, and is unconfirmed"
+    },
+    {
+      "url": "https://prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/thiruvananthapuram/vizhinjam-rock-cut-cave.html",
+      "reason": "Refused by the proxy (403): shared web-fetch budget exhausted"
+    },
+    {
+      "url": "https://ecoheritage.cpreec.org/vizhinjam-rock-cut-cave-temple/",
+      "reason": "Refused by the proxy (403): shared web-fetch budget exhausted"
+    }
+  ],
+  "worker_notes": "INCOMPLETE. Only Thiruvananthapuram was researched (4 sites). Kollam and Pathanamthitta have no researched sites. After 15 page fetches the proxy refused further WebFetch calls: the session's web-fetch budget (100 per hour, shared by every agent) was exhausted, and its message said not to retry and to report with what was in hand. I stopped fetching at that point and did not use any other route to read pages. For Kollam and Pathanamthitta the file holds only unfetched leads, entered as candidates whose notes begin 'UNFETCHED LEAD' and whose sources (A-S17 to A-S26) are marked fetched=false; these names come from search-result titles and URL slugs and must not be treated as seen in a source. Limits on what was researched: (1) WebFetch returns a model-made extraction of each page, not the raw text, so no quotations are recorded and Malayalam strings should be re-checked against the live pages. (2) Kerala Tourism is the backbone of every record; Sarkara Devi Temple and Madavoorpara rest on that one organisation alone. (3) No Travancore Devaswom Board page, district nic.in page, State Archaeology or ASI page was reached; searches did not surface them before the budget ran out. (4) No kavu could be delivered as a record; Thiru Arattu Kavu is a candidate because its page names no deity. (5) No images, since no Wikimedia Commons file page was fetched. Malayalam statements are my own unreviewed translations; names of temples, places and festivals that I did not see in Malayalam script in a fetched page are left in Latin script inside the Malayalam text rather than transliterated. Surprises: the Kerala Tourism Vizhinjam page contradicts itself on date (18th versus 8th century); its Thiru Arattu Kavu page is titled 'Temples in Kottayam'; the Guinness page for the Pongala record is gone."
+}

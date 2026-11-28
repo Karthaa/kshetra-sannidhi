@@ -1,0 +1,2928 @@
+{
+  "group": "D",
+  "researcher": "ai-research-agent",
+  "researched_on": "2026-11-28",
+  "districts": [
+    "Malappuram",
+    "Kozhikode",
+    "Wayanad"
+  ],
+  "sources": [
+    {
+      "ref": "D-S1",
+      "title": "Thirunavaya Navamukunda Temple (Temples of Kerala: Malappuram)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/malappuram/thirunavaya-navamukunda",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thirunavaya Navamukunda Temple, Malappuram",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Short page. States coordinates. Its statement that the Vettath Raja renovated the present structure 'around 1300 years ago' is not corroborated elsewhere. The page links to thirunavayatemple.org as the temple website, but that domain now redirects to a third-party platform (see D-S6)."
+    },
+    {
+      "ref": "D-S2",
+      "title": "Thirunavaya, Malappuram (destination page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/thirunavaya-malappuram/27",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thirunavaya village, Mamankam sites and the Navamukunda temple",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Describes the temple as 6,000 years old without qualification; treated here as a traditional belief, not a date."
+    },
+    {
+      "ref": "D-S3",
+      "title": "Thirunavaya (Kerala, Malappuram)",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://www.incredibleindia.gov.in/en/kerala/malappuram/thirunavaya",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Ministry of Tourism, Government of India.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thirunavaya village, Mamankam sites and the Navamukunda temple",
+      "usage_restrictions": "Footer states '© Ministry of Tourism, Government of India'.",
+      "notes": "Text closely parallels Kerala Tourism's destination page (D-S2) and is probably derived from it, so it has NOT been counted as an independent second source for multi_source status."
+    },
+    {
+      "ref": "D-S4",
+      "title": "Karkidaka Vavu, Thirunavaya Nava Mukunda Temple (festival record PDF, '1000 festivals' series)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1513165781-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Festival data sheet published by the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Karkidaka Vavu at Thirunavaya Navamukunda Temple",
+      "usage_restrictions": "not stated",
+      "notes": "PDF data sheet. Gives legend, daily offerings, the 1793 transfer to the Zamorin as ooralan, and a temple office address (Thirunavaya 676505)."
+    },
+    {
+      "ref": "D-S5",
+      "title": "പിതൃസ്‌മരണയിൽ ആയിരങ്ങൾ; ബലിതർപ്പണ കേന്ദ്രങ്ങളിൽ വൻതിരക്ക്",
+      "publisher": "Kerala Kaumudi (Web Desk)",
+      "url": "https://keralakaumudi.com/kerala/general/karkidaka-vavu-bali-kerala-pithru-tharpanam-1790926",
+      "bibliographic_reference": null,
+      "language": "ml",
+      "category": "news_media",
+      "reliability": "medium",
+      "reliability_reason": "Established Malayalam daily newspaper; news report dated 12 August 2026.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Karkidaka Vavu bali tharpanam centres in Kerala, including Thirunavaya",
+      "usage_restrictions": "not stated",
+      "notes": "Photo caption reads 'തിരുനാവായ നാവാമുകുന്ദ ക്ഷേത്രക്കടവിൽ നടന്ന ബലിതർപ്പണം'. Used for the Malayalam form of the temple name and for the Karkidaka Vavu observance."
+    },
+    {
+      "ref": "D-S6",
+      "title": "Thirunavaya Navamukunda Temple",
+      "publisher": "DivineGuide.com",
+      "url": "https://divineguide.com/temples/thirunavaya-navamukunda-temple",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "community",
+      "reliability": "low",
+      "reliability_reason": "Third-party temple listing platform; the page itself tells readers to confirm details with the Devaswom office.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thirunavaya Navamukunda Temple",
+      "usage_restrictions": "Footer states '© 2026 DivineGuide.com'.",
+      "notes": "LEAD ONLY. Reached because http://www.thirunavayatemple.org/ (given by Kerala Tourism as the temple website) now 302-redirects here. Mentions Malabar Devaswom Board, Divya Desam status and a Lakshmi shrine; none of this was confirmed in an accountable source."
+    },
+    {
+      "ref": "D-S7",
+      "title": "Temples of Kerala: Malappuram (district list)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/malappuram",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "List of six temples in Malappuram district",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Lists Kadampuzha, Thirumandhamkunnu, Triprangode Shiva, Sukapuram Dakshinamoorthy, Neerputhoor Shiva (Puthoor) and Thirunavaya Navamukunda. Used for candidates."
+    },
+    {
+      "ref": "D-S8",
+      "title": "Sree Kadampuzha Bhagavathy Temple, Malappuram (Temples of Kerala)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/malappuram/kadampuzha",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Kadampuzha Bhagavathy Temple",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Short page. States coordinates and the nearest railway station."
+    },
+    {
+      "ref": "D-S9",
+      "title": "Kadampuzha Bhagavathy Temple (official website, home page)",
+      "publisher": "Kadampuzha Devaswom",
+      "url": "https://www.kadampuzhadevaswom.com",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kadampuzha Devaswom, the temple's administering body.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Kadampuzha Bhagavathy Temple",
+      "usage_restrictions": "Footer states 'Copy right © Kadampuzha Temple. All rights reserved.'",
+      "notes": "Home page gives the festival day, darshan timings and the Devaswom address. A Malayalam version exists but was not fetched."
+    },
+    {
+      "ref": "D-S10",
+      "title": "Trust & Trustees (Kadampuzha Devaswom official website)",
+      "publisher": "Kadampuzha Devaswom",
+      "url": "https://kadampuzhadevaswom.com/index.php/welcome/trustee",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kadampuzha Devaswom.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Administration of Kadampuzha Bhagavathy Temple",
+      "usage_restrictions": "Footer states 'Copy right © Kadampuzha Temple. All rights reserved.'",
+      "notes": "Source for HR&CE scheme of 1987, Malabar Devaswom Board, trusteeship and tantri office."
+    },
+    {
+      "ref": "D-S11",
+      "title": "Legend - Concise (Kadampuzha Devaswom official website)",
+      "publisher": "Kadampuzha Devaswom",
+      "url": "https://kadampuzhadevaswom.com/index.php/welcome/concise",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kadampuzha Devaswom; the content is the temple's own origin legend.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Legend and mode of worship of Kadampuzha Bhagavathy Temple",
+      "usage_restrictions": "Footer states 'Copy right © Kadampuzha Temple. All rights reserved.'",
+      "notes": "Legendary material; used only for traditional_account claims and for the description of the object of worship."
+    },
+    {
+      "ref": "D-S12",
+      "title": "The Temple / Temple Customs (Kadampuzha Devaswom official website)",
+      "publisher": "Kadampuzha Devaswom",
+      "url": "https://kadampuzhadevaswom.com/index.php/welcome/temple",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kadampuzha Devaswom.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Customs and rules for visitors at Kadampuzha Bhagavathy Temple",
+      "usage_restrictions": "Footer states 'Copy right © Kadampuzha Temple. All rights reserved.'",
+      "notes": "Spells the coconut offering 'Muttarakkal'."
+    },
+    {
+      "ref": "D-S13",
+      "title": "Poojas (Kadampuzha Devaswom official website)",
+      "publisher": "Kadampuzha Devaswom",
+      "url": "https://kadampuzhadevaswom.com/index.php/welcome/poojas",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kadampuzha Devaswom.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Offerings list and darshan timings of Kadampuzha Bhagavathy Temple",
+      "usage_restrictions": "Footer states 'Copy right © Kadampuzha Temple. All rights reserved.'",
+      "notes": "Lists Muttarukkal, Deha Pushpanjali and other offerings with rates but no descriptions. Gives darshan from 4:30 AM, whereas the home page says 5:00 AM."
+    },
+    {
+      "ref": "D-S14",
+      "title": "Thirumandhamkunnu Bhagavathy Temple (Temples of Kerala: Malappuram)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/malappuram/thirumandhamkunnu",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thirumandhamkunnu Bhagavathy Temple, Angadipuram",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Short page. States coordinates. Links to thirumandhamkunnutemple.com, whose pages returned no readable text to the fetch tool."
+    },
+    {
+      "ref": "D-S15",
+      "title": "Thirumandhamkunnu Temple, Angadipuram (destination page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/thirumandhamkunnu-temple-angadipuram/28/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thirumandhamkunnu Temple and its Pooram festival",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Describes the Pooram but gives no month for it."
+    },
+    {
+      "ref": "D-S16",
+      "title": "Aarattu Mahotsavam, Valliyoorkavu Bhagavathy Temple (festival record PDF, '1000 festivals' series)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1516018230-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Festival data sheet published by the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Valliyoorkavu Bhagavathy Temple, Mananthavady, and its annual festival",
+      "usage_restrictions": "not stated",
+      "notes": "PDF data sheet. Dates the temple's origin to the 14th century without giving a basis. Spells the Adiya community 'Adiyaras'. Lists a named Devaswom contact person and phone number, deliberately not recorded here."
+    },
+    {
+      "ref": "D-S17",
+      "title": "Pilgrim tourism in Wayanad (index page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/wayanad/pilgrim-tourism.php",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Index of 13 pilgrim sites in Wayanad district",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Index only: names and links, no descriptions. Used for candidates. Sub-pages were not fetched (budget)."
+    },
+    {
+      "ref": "D-S19",
+      "title": "Bali Tharpana, Tirunelli Temple (festival record PDF, '1000 festivals' series)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/1000festivals/assets/uploads/pdf/1516017386-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Festival data sheet published by the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Karkidaka Vavu bali tharpanam at Thirunelli temple, Wayanad",
+      "usage_restrictions": "not stated",
+      "notes": "PDF data sheet. Does not name the presiding deity or the managing body. Gives a temple website (www.thirunellitemple.com) that was not fetched."
+    },
+    {
+      "ref": "D-S18",
+      "title": "Lokanarkavu Temple in Vadakara, Kozhikode (destination page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/lokanarkavu-temple-vadakara/274",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Lokanarkavu Temple, Memunda, near Vadakara",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Gives festival seasons in Gregorian months only; no founding date, coordinates or managing body."
+    },
+    {
+      "ref": "D-S20",
+      "title": "Tali Shiva Temple, Kozhikode (destination page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/tali-temple-kozhikode/281",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Tali Shiva Temple, Kozhikode city",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Mixes legend (Dwapara Yuga, Parasurama) with dated statements (14th-century structure, 18th-century damage, 1964 restoration) without citing evidence. One sentence about a separate Vishnu temple 'housing the idol of Sree Valayanad Bhagavati' is unclear and was not used."
+    },
+    {
+      "ref": "D-S21",
+      "title": "Pisharikavu temple, Kozhikode (destination page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://keralatourism.org/destination/pishakarikavu-kozhikode/528",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Pisharikavu temple, Kollam near Koyilandy",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "The page title adds 'at East Hill, Kozhikode' while the body places the temple at Kollam near Koyilandy; the body text is followed here. The URL spells the name 'pishakarikavu'."
+    },
+    {
+      "ref": "D-S22",
+      "title": "Temples of Kerala: Kozhikode (district list)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/kozhikode",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "List of five temples in Kozhikode district",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Lists Tali Shiva, Azhakodi Devi, Sree Balussery Vettakkorumakan, Lokanarkavu (Vadakara) and Puthur Durga Devi (Puthiyangadi) with truncated teasers. Used for candidates."
+    },
+    {
+      "ref": "D-S23",
+      "title": "Thirunelli Temple (destination page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/thirunelly-temple/573",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thirunelli temple, Brahmagiri hills, Wayanad",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Says the temple is 'in Mananthavady town', which conflicts with Kerala Tourism's own festival record (D-S19) placing Mananthavady town 31 km away. Describes Papanasini both as a pond in the complex and as a stream from the Brahmagiri hills."
+    },
+    {
+      "ref": "D-S24",
+      "title": "Bathery Jain Temple, Sulthan Bathery (destination page, 'unexplored' series)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/bathery-jain-temple-sulthan-bathery-unexplored/778/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Bathery Jain Temple, Sulthan Bathery, Wayanad",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "States ASI protection. Does not name the Tirthankara to whom the temple was dedicated, and does not use the name 'Kidanganad Basti' found in lead sources."
+    },
+    {
+      "ref": "D-S25",
+      "title": "Unique Kerala | Kaliyattakkavu, a temple of religious harmony in Malappuram",
+      "publisher": "Onmanorama (Malayala Manorama)",
+      "url": "https://www.onmanorama.com/news/kerala/2018/12/20/kaliyattakkavu-a-temple-of-religious-harmony-in-malappuram.html",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "news_media",
+      "reliability": "medium",
+      "reliability_reason": "Feature report in the English online edition of Malayala Manorama, an established newspaper; quotes trustees, two published books and a college historian.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Kaliyattakkavu temple, Thalappara (Moonniyur), Malappuram, and the Kozhikkaliyattam",
+      "usage_restrictions": "not stated",
+      "notes": "No date or byline in the fetched text; the URL path indicates 20 December 2018. The report names the owning family and living trustees/committee members; those names are deliberately not recorded. Administration details are as of the report and may have changed."
+    },
+    {
+      "ref": "D-S26",
+      "title": "Kaliyattakavu Bhagavathi Temple Festival (Monsoon Festivals)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/monsoon-festivals/festival.php?id=6",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Kaliyattakavu Bhagavathi Temple, Moonniyur, Malappuram, and its Edavam festival",
+      "usage_restrictions": "Page footer states 'All rights reserved © Kerala Tourism 2026' (Department of Tourism, Government of Kerala).",
+      "notes": "Gives address, coordinates, deity name 'Ammancherry Bhagavathi', the 57 open days and a list of hereditary ritual roles. Lists the 2026 date as about 18 May (Edavam 4), with a warning that dates may change. Names the owning family and gives contact phone numbers, not recorded here. Does not mention the horse effigies or Kozhikkaliyattam by name."
+    }
+  ],
+  "sites": [
+    {
+      "slug_hint": "thirunavaya-navamukunda-temple",
+      "site_type": "temple",
+      "district": "Malappuram",
+      "locality": "Thirunavaya",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thirunavaya Navamukunda Temple",
+          "kind": "primary",
+          "source": "D-S1",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "ml",
+          "script": "Mlym",
+          "name": "തിരുനാവായ നാവാമുകുന്ദ ക്ഷേത്രം",
+          "kind": "primary",
+          "source": "D-S5",
+          "as_found_in_source": false
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thirunavaya Nava Mukunda Temple",
+          "kind": "alternate",
+          "source": "D-S4",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.863728,
+        "lng": 75.98176,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "D-S1"
+      },
+      "deities": [
+        {
+          "name_en": "Vishnu",
+          "local_name_en": "Navamukunda (Mukunda)",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "D-S4"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Karkidaka Vavu (Vavu Bali)",
+          "name_ml": null,
+          "timing": "New-moon day of the Malayalam month of Karkidakam (July-August); one day, annual",
+          "source": "D-S4"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple stands on the bank of the Bharathapuzha river at Thirunavaya in Malappuram district, about 8 km south of Tirur town.",
+          "statement_ml": "മലപ്പുറം ജില്ലയിലെ തിരുനാവായയിൽ ഭാരതപ്പുഴയുടെ തീരത്താണ് ക്ഷേത്രം സ്ഥിതി ചെയ്യുന്നത്; തിരൂർ പട്ടണത്തിൽ നിന്ന് ഏകദേശം 8 കിലോമീറ്റർ തെക്കാണ് ഈ സ്ഥലം.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S1",
+              "locator": "Main description",
+              "summary": "Places the temple on the banks of the Bharathapuzha in Malappuram district, near Tirur.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S2",
+              "locator": "Main description",
+              "summary": "Says Thirunavaya lies on the Bharathapuzha about 8 km south of Tirur.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S5",
+              "locator": "Photo caption and body",
+              "summary": "Reports ancestral rites at the Thirunavaya Navamukunda temple's river ghat, confirming the riverside setting.",
+              "supports": true,
+              "quote": "തിരുനാവായ നാവാമുകുന്ദ ക്ഷേത്രക്കടവിൽ നടന്ന ബലിതർപ്പണം",
+              "quote_lang": "ml"
+            },
+            {
+              "source": "D-S3",
+              "locator": "Overview",
+              "summary": "Gives the same location on the Bharathapuzha (Nila), about 8 km south of Tirur.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The temple is dedicated to Vishnu, who is worshipped here as Navamukunda (Mukunda).",
+          "statement_ml": "വിഷ്ണുവിനാണ് ക്ഷേത്രം സമർപ്പിച്ചിരിക്കുന്നത്; ഇവിടെ നാവാമുകുന്ദൻ (മുകുന്ദൻ) എന്ന പേരിലാണ് ആരാധന.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S4",
+              "locator": "Deity field of the festival record",
+              "summary": "Names the deity as Vishnu, worshipped as Mukunda.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S1",
+              "locator": "Main description",
+              "summary": "Classes it as a Vishnu temple and calls it one of the oldest Vishnu temples in Kerala.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S3",
+              "locator": "Navamukunda Temple section",
+              "summary": "Says the temple is dedicated to Lord Vishnu (text parallels Kerala Tourism, so not counted as independent).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism states that the present structure was renovated by the Vettath Raja, and that after the last Vettathu Raja died in 1793 the British East India Company entrusted the temple to the Zamorin (Samoothiri) of Kozhikode as its ooralan (trustee).",
+          "statement_ml": "ഇപ്പോഴത്തെ ക്ഷേത്രഘടന വെട്ടത്ത് രാജാവ് പുതുക്കിപ്പണിതതാണെന്നും, 1793-ൽ അവസാനത്തെ വെട്ടത്ത് രാജാവ് അന്തരിച്ചശേഷം ബ്രിട്ടീഷ് ഈസ്റ്റ് ഇന്ത്യാ കമ്പനി ക്ഷേത്രം ഊരാളൻ എന്ന നിലയിൽ കോഴിക്കോട് സാമൂതിരി രാജാവിനെ ഏൽപ്പിച്ചുവെന്നും കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S1",
+              "locator": "Main description",
+              "summary": "Says the temple was renovated several times and that the current structure was renovated by the Vettath Raja; the page dates this to 'around 1300 years ago', a figure not corroborated in other pages consulted.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S4",
+              "locator": "Historical background",
+              "summary": "Says that after the last Vettathu Raja died in 1793 the East India Company handed the temple to the Kozhikode Samoothiri Raja to administer as ooralan.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "According to tradition the temple is of very great antiquity: tourism publications repeat beliefs that it is over 6,000 years old or that it dates from the end of the Dwapara Yuga. These are beliefs, not historical dates.",
+          "statement_ml": "പാരമ്പര്യവിശ്വാസമനുസരിച്ച് ക്ഷേത്രം അതിപുരാതനമാണ്: ഇതിന് 6,000 വർഷത്തിലേറെ പഴക്കമുണ്ടെന്നും ദ്വാപരയുഗത്തിന്റെ അവസാനകാലത്തേതാണെന്നുമുള്ള വിശ്വാസങ്ങൾ ടൂറിസം പ്രസിദ്ധീകരണങ്ങൾ ആവർത്തിക്കുന്നു. ഇവ വിശ്വാസങ്ങളാണ്; ചരിത്രപരമായ കാലനിർണയമല്ല.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S2",
+              "locator": "Navamukunda temple paragraph",
+              "summary": "Describes the temple as 6,000 years old.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S3",
+              "locator": "Navamukunda Temple section",
+              "summary": "Says it is believed to be over 6,000 years old.",
+              "supports": true,
+              "quote": "believed to be over 6,000 years old",
+              "quote_lang": "en"
+            },
+            {
+              "source": "D-S4",
+              "locator": "Historical and legendary background",
+              "summary": "Says the temple is said to date from the last period of the Dwapara Yuga.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the nine sons of a king of Ayodhya, known as the Navayogis, tried in turn to install an image of Vishnu here; the youngest, Karabhajana, finally succeeded in installing a salagrama, and the place name is said to derive from the nine yogis.",
+          "statement_ml": "പാരമ്പര്യകഥയനുസരിച്ച്, അയോധ്യയിലെ ഒരു രാജാവിന്റെ ഒൻപത് പുത്രന്മാരായ നവയോഗികൾ ഓരോരുത്തരായി ഇവിടെ വിഷ്ണുവിഗ്രഹം പ്രതിഷ്ഠിക്കാൻ ശ്രമിച്ചു; ഏറ്റവും ഇളയവനായ കരഭാജനനാണ് ഒടുവിൽ സാളഗ്രാമം പ്രതിഷ്ഠിക്കുന്നതിൽ വിജയിച്ചത്. ഒൻപത് യോഗികളിൽ നിന്നാണ് സ്ഥലനാമം ഉണ്ടായതെന്നും പറയപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S4",
+              "locator": "Historical and legendary background",
+              "summary": "Relates the Navayogi legend: nine sons of King Hrishabha of Ayodhya; the youngest, Karabhajanan, installed a salagrama; the name Tirunavayogi became Thirunavaya.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S6",
+              "locator": "Legend section",
+              "summary": "Lead-only platform gives a variant in which the first eight images sank into the earth and the ninth was stopped while sinking.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Thirunavaya was the venue of Mamankam, a medieval assembly and festival held once every twelve years on the Bharathapuzha bank. A structure called the Pazhukka mandapam, in the south-east corner of the temple, is described as the gallery from which the Zamorin's family watched the event.",
+          "statement_ml": "പന്ത്രണ്ട് വർഷത്തിലൊരിക്കൽ ഭാരതപ്പുഴയുടെ തീരത്ത് നടന്നിരുന്ന മധ്യകാല മഹോത്സവമായ മാമാങ്കത്തിന്റെ വേദിയായിരുന്നു തിരുനാവായ. ക്ഷേത്രത്തിന്റെ തെക്കുകിഴക്കേ മൂലയിലുള്ള പഴുക്കാമണ്ഡപം, സാമൂതിരി കുടുംബാംഗങ്ങൾ മാമാങ്കം വീക്ഷിച്ചിരുന്ന ഇടമായി വിവരിക്കപ്പെടുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S1",
+              "locator": "Main description",
+              "summary": "Says the temple is famed for Mamankam, held once in twelve years, and that the Pazhukka mandapam in the south-east corner was where the Zamorin's family watched it.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S2",
+              "locator": "Mamankam section",
+              "summary": "Describes Mamankam as a 28-day medieval event held every 12 years and lists Pazhukkamandapam as the viewing gallery for royalty.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S3",
+              "locator": "Mamankam section",
+              "summary": "Gives a parallel account (not counted as independent of Kerala Tourism).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "On Karkidaka Vavu, the new-moon day of the Malayalam month of Karkidakam (July-August), thousands of people perform bali tharpanam, rites for their ancestors, at the temple's river ghat.",
+          "statement_ml": "മലയാളമാസമായ കർക്കടകത്തിലെ അമാവാസി ദിവസമായ കർക്കടക വാവിന് (ജൂലൈ-ഓഗസ്റ്റ്) ആയിരക്കണക്കിന് ആളുകൾ ക്ഷേത്രക്കടവിൽ പിതൃക്കൾക്കായി ബലിതർപ്പണം നടത്തുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S4",
+              "locator": "Festival record",
+              "summary": "Records Karkidaka Vavu (Vavu Bali) on the no-moon day of Karkidakam, with bali tharpanam performed in large numbers; about 10,000 participants.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S2",
+              "locator": "Navamukunda temple paragraph",
+              "summary": "Says thousands gather during Karkidaka Vavu to perform rites for deceased relatives.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S5",
+              "locator": "Photo caption and body",
+              "summary": "News report of 12 August 2026 lists Thirunavaya among the major bali tharpanam centres where thousands gathered.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S3",
+              "locator": "Festivals",
+              "summary": "Places Karkidaka Vavu in July-August with thousands gathering on the riverbank and temple premises.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "Kerala Tourism's festival record lists ghee lamps (ney vilakku), lotus garlands (thamara mala) and milk payasam (pal payasam) as the temple's daily offerings.",
+          "statement_ml": "നെയ്‌വിളക്ക്, താമരമാല, പാൽപ്പായസം എന്നിവയാണ് ക്ഷേത്രത്തിലെ നിത്യ വഴിപാടുകളെന്ന് കേരള ടൂറിസത്തിന്റെ ഉത്സവരേഖ പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S4",
+              "locator": "Daily offerings",
+              "summary": "Lists Ney Vilakku, Thaamara maala and Paal paayasam as daily offerings.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Kerala Tourism notes that the temple has sculptures, including depictions of the ten avatars of Vishnu.",
+          "statement_ml": "വിഷ്ണുവിന്റെ ദശാവതാരങ്ങൾ ഉൾപ്പെടെയുള്ള ശില്പങ്ങൾ ക്ഷേത്രത്തിലുണ്ടെന്ന് കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S2",
+              "locator": "Navamukunda temple paragraph",
+              "summary": "Mentions sculptures including the ten avatars of Vishnu; the heading also credits the temple's sanctity to the legendary builder Perumthachan.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S3",
+              "locator": "Navamukunda Temple section",
+              "summary": "Repeats the Dashavatara sculptures and the Perumthachan association (parallel text).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Thirunavaya Navamukunda Temple is a Vishnu temple on the bank of the Bharathapuzha at Thirunavaya, Malappuram district, about 8 km south of Tirur. Thirunavaya was the venue of the medieval Mamankam assembly, and the temple is today a major centre for Karkidaka Vavu ancestral rites. Tradition credits its foundation to nine yogis (the Navayogis) and holds it to be of very great antiquity.",
+      "summary_ml": "മലപ്പുറം ജില്ലയിലെ തിരുനാവായയിൽ, തിരൂരിൽ നിന്ന് ഏകദേശം 8 കിലോമീറ്റർ തെക്ക്, ഭാരതപ്പുഴയുടെ തീരത്തുള്ള വിഷ്ണുക്ഷേത്രമാണ് തിരുനാവായ നാവാമുകുന്ദ ക്ഷേത്രം. മധ്യകാലത്തെ മാമാങ്കത്തിന്റെ വേദിയായിരുന്നു തിരുനാവായ; ഇന്ന് കർക്കടക വാവ് ബലിതർപ്പണത്തിന്റെ പ്രധാന കേന്ദ്രങ്ങളിലൊന്നാണ് ഈ ക്ഷേത്രം. നവയോഗികൾ എന്ന ഒൻപത് യോഗികളാണ് പ്രതിഷ്ഠ നടത്തിയതെന്നും ക്ഷേത്രം അതിപുരാതനമാണെന്നും പാരമ്പര്യം പറയുന്നു.",
+      "image": null,
+      "missing": [
+        "Current managing body: Malabar Devaswom Board is named only by a lead-only platform (D-S6); no accountable source confirming present-day administration was fetched.",
+        "Divya Desam status and the Lakshmi (Malarmangai Nachiyar) shrine: seen only in the lead-only source D-S6.",
+        "Annual temple utsavam (name and timing).",
+        "Any epigraphic or archaeological dating of the structure.",
+        "An official temple website: thirunavayatemple.org now redirects to a third-party platform."
+      ],
+      "research_notes": "Malayalam name: the fetched Kerala Kaumudi report (D-S5) has the name inside the compound 'തിരുനാവായ നാവാമുകുന്ദ ക്ഷേത്രക്കടവിൽ' (at the temple ghat); the nominative 'ക്ഷേത്രം' form recorded here is normalised from that, hence as_found_in_source is false. Coordinates are as stated by Kerala Tourism and were not checked against a map. Incredible India (D-S3) text parallels Kerala Tourism, so claims resting only on those two are marked single_source. Kerala Tourism pages give inconsistent antiquity figures (renovation '1300 years ago', '6,000 years old', 'Dwapara Yuga'); none is a historical date."
+    },
+    {
+      "slug_hint": "kadampuzha-bhagavathy-temple",
+      "site_type": "temple",
+      "district": "Malappuram",
+      "locality": "Kadampuzha",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Kadampuzha Bhagavathy Temple",
+          "kind": "primary",
+          "source": "D-S8",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Kadampuzha Bhagavathi Temple",
+          "kind": "alternate",
+          "source": "D-S9",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Kadampuzha Devaswom (Special Grade Devaswom under the Malabar Devaswom Board)",
+        "source": "D-S10"
+      },
+      "location": {
+        "lat": 10.94374,
+        "lng": 76.043294,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "D-S8"
+      },
+      "deities": [
+        {
+          "name_en": "Parvathy (Bhagavathy)",
+          "local_name_en": "Kiratha Parvathy; Twaritha",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "D-S8"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Karthika festival day",
+          "name_ml": null,
+          "timing": "Karthika day in the Malayalam month of Vrischikam (November-December)",
+          "source": "D-S9"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Kadampuzha in Malappuram district; Kerala Tourism gives Tirur, about 19 km away, as the nearest railway station.",
+          "statement_ml": "മലപ്പുറം ജില്ലയിലെ കാടാമ്പുഴയിലാണ് ക്ഷേത്രം; ഏറ്റവും അടുത്ത റെയിൽവേ സ്റ്റേഷൻ ഏകദേശം 19 കിലോമീറ്റർ അകലെയുള്ള തിരൂർ ആണെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S9",
+              "locator": "Address block",
+              "summary": "Gives the Devaswom address as P.O. Kadampuzha, Malappuram district, PIN 676553.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S8",
+              "locator": "Getting there",
+              "summary": "Places the temple in Malappuram district with Tirur railway station about 19 km away.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is the Goddess (Bhagavathy), identified as Parvathy in her form as a Kirata huntress.",
+          "statement_ml": "ദേവി (ഭഗവതി) ആണ് പ്രധാന പ്രതിഷ്ഠ; കിരാതരൂപം ധരിച്ച പാർവതിയായാണ് ദേവിയെ സങ്കല്പിക്കുന്നത്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S8",
+              "locator": "Main description",
+              "summary": "Names the deity as Goddess Kiratha Parvathy.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S11",
+              "locator": "Legend",
+              "summary": "The temple's own account presents the Goddess as Parvathy who accompanied Shiva as a huntress, worshipped here as Twaritha, 'quick to bless'.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The temple's own account says the Goddess is worshipped in three aspects in the course of the day: as Vidya Durga in the morning, as Vanadurga in her Twaritha form at noon, and as Aadi Durga (Mooladurga) in the evening.",
+          "statement_ml": "ദേവിയെ ദിവസത്തിൽ മൂന്ന് ഭാവങ്ങളിൽ ആരാധിക്കുന്നുവെന്ന് ക്ഷേത്രത്തിന്റെ സ്വന്തം വിവരണം പറയുന്നു: രാവിലെ വിദ്യാദുർഗയായും, ഉച്ചയ്ക്ക് ത്വരിതാഭാവത്തിലുള്ള വനദുർഗയായും, വൈകുന്നേരം ആദിദുർഗയായും (മൂലദുർഗ).",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S11",
+              "locator": "Deity and worship",
+              "summary": "Sets out the three forms by time of day and the blessings associated with each.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "There is no idol in the sanctum: worship is offered to a hole in the floor of the sreekovil, which is regarded as the seat of the Goddess.",
+          "statement_ml": "ശ്രീകോവിലിൽ വിഗ്രഹമില്ല; ശ്രീകോവിലിന്റെ തറയിലുള്ള ഒരു ദ്വാരത്തെ ദേവീസാന്നിധ്യമായി കണ്ട് അതിലാണ് പൂജ നടത്തുന്നത്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S8",
+              "locator": "Main description",
+              "summary": "Says the temple has no idol and the daily poojas are performed into a hole.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S11",
+              "locator": "Deity and worship",
+              "summary": "Says there is no carved idol and the object of worship is the hole in the sreekovil.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "The temple's own account links its origin to the Mahabharata episode in which Shiva and Parvathy, disguised as Kirata hunters, tested Arjuna before granting him the Pasupata weapon. Arjuna's arrows are said to have turned into thechi flowers through Parvathy's will, and the place name is traced to Shiva drawing Ganga water with an arrow to quench her thirst.",
+          "statement_ml": "ശിവനും പാർവതിയും കിരാതവേഷത്തിൽ വന്ന് അർജുനനെ പരീക്ഷിച്ച് പാശുപതാസ്ത്രം നൽകിയ മഹാഭാരതകഥയുമായാണ് ക്ഷേത്രത്തിന്റെ സ്വന്തം വിവരണം അതിന്റെ ഉത്ഭവത്തെ ബന്ധിപ്പിക്കുന്നത്. പാർവതിയുടെ ഇച്ഛയാൽ അർജുനന്റെ അമ്പുകൾ തെച്ചിപ്പൂക്കളായി മാറിയെന്നും, ദേവിയുടെ ദാഹം തീർക്കാൻ ശിവൻ അമ്പെയ്ത് ഗംഗാജലം വരുത്തിയതിൽ നിന്നാണ് സ്ഥലനാമം ഉണ്ടായതെന്നും പറയപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S11",
+              "locator": "Legend",
+              "summary": "Narrates the Kirata-Arjuna episode, the arrows turning into thechi flowers, and the derivation of the name Kadampuzha.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S9",
+              "locator": "History and legend",
+              "summary": "Says the temple's origin is associated with the Mahabharata.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "founding",
+          "statement": "According to tradition, Adi Sankaracharya perceived a divine radiance here which withdrew into a hole in the ground; he is believed to have consecrated the spot as a temple and laid down its mode of worship.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, ആദിശങ്കരാചാര്യർ ഇവിടെ ഒരു ദിവ്യതേജസ്സ് ദർശിച്ചു; അത് നിലത്തെ ഒരു ദ്വാരത്തിലേക്ക് മറഞ്ഞു. അദ്ദേഹം ആ സ്ഥാനം ക്ഷേത്രമായി പ്രതിഷ്ഠിക്കുകയും പൂജാവിധികൾ നിശ്ചയിക്കുകയും ചെയ്തുവെന്നാണ് വിശ്വാസം.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S11",
+              "locator": "Shankaracharya's role",
+              "summary": "Says Shankaracharya sensed a radiance, which sank into a hole; he consecrated the site and prescribed the worship.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S8",
+              "locator": "Main description",
+              "summary": "Says Adi Sankaracharya is believed to have founded the temple and that the Goddess disappeared after showing her presence to him.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S9",
+              "locator": "History and legend",
+              "summary": "Says the temple was founded and consecrated by Shankaracharya.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The temple's official site identifies the Karthika day in the Malayalam month of Vrischikam (November-December) as the most auspicious day, observed as the temple's festival day.",
+          "statement_ml": "മലയാളമാസമായ വൃശ്ചികത്തിലെ (നവംബർ-ഡിസംബർ) കാർത്തിക നാളാണ് ഏറ്റവും വിശേഷപ്പെട്ട ദിവസമെന്നും അത് ക്ഷേത്രത്തിന്റെ ഉത്സവദിനമായി ആചരിക്കുന്നുവെന്നും ക്ഷേത്രത്തിന്റെ ഔദ്യോഗിക വെബ്സൈറ്റ് പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S9",
+              "locator": "Home page text",
+              "summary": "Calls Karthika day in Vrischikam (November-December) the most auspicious day, celebrated as the festival day.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "The best-known offerings are Poomoodal, in which thechi (ixora) flowers are offered to the Goddess, and Muttarukkal, in which coconuts are broken. The Devaswom asks devotees to wash coconuts for Muttarukkal in a separate tank and not in the temple tank.",
+          "statement_ml": "ദേവിക്ക് തെച്ചിപ്പൂക്കൾ അർപ്പിക്കുന്ന പൂമൂടൽ, നാളികേരം ഉടയ്ക്കുന്ന മുട്ടറുക്കൽ എന്നിവയാണ് ഏറ്റവും പ്രസിദ്ധമായ വഴിപാടുകൾ. മുട്ടറുക്കലിനുള്ള നാളികേരം ക്ഷേത്രക്കുളത്തിൽ മുക്കരുതെന്നും അതിനായുള്ള പ്രത്യേക ജലസംഭരണി ഉപയോഗിക്കണമെന്നും ദേവസ്വം നിർദേശിക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S8",
+              "locator": "Main description",
+              "summary": "Describes Poomoodal as an offering of wild thechi flowers and Muttarukkal as an offering made by breaking coconuts.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S12",
+              "locator": "Temple customs",
+              "summary": "Rule that the coconut for 'Muttarakkal' must not be dipped in the temple tank; a separate tank is provided.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S13",
+              "locator": "Offerings list",
+              "summary": "Lists Muttarukkal among the offerings (no description).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S11",
+              "locator": "Deity and worship",
+              "summary": "Connects the prominence of Poomoodal with the shower of flowers in the legend.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The temple is a public religious institution. The HR&CE Department framed a scheme of administration in 1987 and appointed an Executive Officer; since the Malabar Devaswom Board came into existence on 2 October 2008 the temple has come under that Board as a Special Grade Devaswom. Trusteeship vests in the senior-most member of the Manemangalathu Variam, and the office of tantri in the Andaladi mana of Pattambi.",
+          "statement_ml": "ക്ഷേത്രം ഒരു പൊതു മതസ്ഥാപനമാണ്. എച്ച്.ആർ & സി.ഇ വകുപ്പ് 1987-ൽ ഭരണപദ്ധതി തയ്യാറാക്കി എക്സിക്യൂട്ടീവ് ഓഫീസറെ നിയമിച്ചു; 2008 ഒക്ടോബർ 2-ന് മലബാർ ദേവസ്വം ബോർഡ് നിലവിൽ വന്നതു മുതൽ സ്പെഷ്യൽ ഗ്രേഡ് ദേവസ്വമായി ക്ഷേത്രം ആ ബോർഡിന്റെ കീഴിലാണ്. ട്രസ്റ്റി സ്ഥാനം മാനേമംഗലത്ത് വാരിയത്തെ ഏറ്റവും മുതിർന്ന അംഗത്തിനും, തന്ത്രി സ്ഥാനം പട്ടാമ്പിയിലെ അണ്ടലാടി മനയ്ക്കുമാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S10",
+              "locator": "Trust & Trustees",
+              "summary": "States the status under the Madras HR&CE Act XIX of 1951, the 1987 scheme and Executive Officer, the Malabar Devaswom Board from 2 October 2008, Special Grade status, trusteeship of the Manemangalathu Variam and tantri office of the Andaladi mana.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "visitor_info",
+          "statement": "The Devaswom's published customs say that only Hindus may enter the temple, that shirts, trousers, lungis and footwear are not allowed inside the nalambalam, and that cameras and mobile phones are not permitted.",
+          "statement_ml": "ഹിന്ദുക്കൾക്ക് മാത്രമേ ക്ഷേത്രത്തിനകത്ത് പ്രവേശനമുള്ളൂവെന്നും, ഷർട്ട്, പാന്റ്സ്, ലുങ്കി, പാദരക്ഷ എന്നിവ ധരിച്ച് നാലമ്പലത്തിൽ കയറരുതെന്നും, ക്യാമറയും മൊബൈൽ ഫോണും അനുവദനീയമല്ലെന്നും ദേവസ്വം പ്രസിദ്ധീകരിച്ച ആചാരനിർദേശങ്ങൾ പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S12",
+              "locator": "Temple customs",
+              "summary": "Lists entry, dress and equipment rules for devotees.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Sree Kadampuzha Bhagavathy Temple at Kadampuzha, Malappuram district, is a Goddess temple in which there is no idol; worship is offered to a hole in the sanctum floor. Its best-known offerings are Poomoodal (thechi flowers) and Muttarukkal (breaking coconuts), and the Karthika day of Vrischikam is its festival day. It is a Special Grade Devaswom under the Malabar Devaswom Board; tradition links its origin to the Kirata-Arjuna episode and its consecration to Adi Sankaracharya.",
+      "summary_ml": "മലപ്പുറം ജില്ലയിലെ കാടാമ്പുഴയിലുള്ള ശ്രീ കാടാമ്പുഴ ഭഗവതി ക്ഷേത്രം വിഗ്രഹമില്ലാത്ത ദേവീക്ഷേത്രമാണ്; ശ്രീകോവിലിന്റെ തറയിലെ ഒരു ദ്വാരത്തിലാണ് പൂജ. പൂമൂടലും (തെച്ചിപ്പൂക്കൾ) മുട്ടറുക്കലും (നാളികേരം ഉടയ്ക്കൽ) ആണ് പ്രസിദ്ധ വഴിപാടുകൾ; വൃശ്ചികത്തിലെ കാർത്തികയാണ് ഉത്സവദിനം. മലബാർ ദേവസ്വം ബോർഡിന് കീഴിലുള്ള സ്പെഷ്യൽ ഗ്രേഡ് ദേവസ്വമാണിത്; കിരാതാർജുന കഥയുമായും ആദിശങ്കരാചാര്യരുടെ പ്രതിഷ്ഠയുമായും പാരമ്പര്യം ക്ഷേത്രോത്പത്തിയെ ബന്ധിപ്പിക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source (the official site's Malayalam version was not fetched).",
+        "A detailed description of how Poomoodal and Muttarukkal are performed from the Devaswom itself (the official offerings page lists names and rates only).",
+        "Subsidiary deities (the official 'Upa Devas' page was not fetched).",
+        "Architecture (official 'Architecture' page not fetched).",
+        "Any historical (non-legendary) date for the temple."
+      ],
+      "research_notes": "The official site's Festivals page displayed only 'No festivals Available'. The official home page and the Poojas page give different opening times (5:00 AM and 4:30 AM), so timings were not recorded. Coordinates are as stated by Kerala Tourism and were not checked against a map. The fetch tool reported no Malayalam script on the English pages; the Malayalam place name used in statement_ml is the translator's own rendering."
+    },
+    {
+      "slug_hint": "thirumandhamkunnu-bhagavathy-temple-angadipuram",
+      "site_type": "temple",
+      "district": "Malappuram",
+      "locality": "Angadipuram",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thirumandhamkunnu Bhagavathy Temple",
+          "kind": "primary",
+          "source": "D-S14",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thirumandhamkunnu Temple",
+          "kind": "alternate",
+          "source": "D-S15",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.980162,
+        "lng": 76.201643,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "D-S14"
+      },
+      "deities": [
+        {
+          "name_en": "Bhadrakali (Bhagavathy)",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "D-S14"
+        },
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "D-S14"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Pooram",
+          "name_ml": null,
+          "timing": "Annual, eleven days; the Kerala Tourism pages fetched do not state the month",
+          "source": "D-S15"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple stands on a hillock at Angadipuram village in Malappuram district.",
+          "statement_ml": "മലപ്പുറം ജില്ലയിലെ അങ്ങാടിപ്പുറം ഗ്രാമത്തിൽ ഒരു കുന്നിൻമുകളിലാണ് ക്ഷേത്രം സ്ഥിതി ചെയ്യുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S15",
+              "locator": "Main description",
+              "summary": "Places the temple on a scenic hillock at Angadipuram, Malappuram district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S14",
+              "locator": "Main description",
+              "summary": "Gives the location as Angadipuram village, Malappuram district, with coordinates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "Kerala Tourism describes the temple as famous for the worship of the Goddess as Bhadrakali, and says that Shiva is also worshipped here as presiding deity.",
+          "statement_ml": "ഭദ്രകാളീഭാവത്തിലുള്ള ദേവിയുടെ ആരാധനയ്ക്ക് പ്രസിദ്ധമാണ് ഈ ക്ഷേത്രമെന്നും ശിവനെയും ഇവിടെ പ്രധാന ദേവനായി ആരാധിക്കുന്നുവെന്നും കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S14",
+              "locator": "Main description",
+              "summary": "Says the temple is famous for the worship of Goddess Bhadrakali and that Lord Shiva is the presiding deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S15",
+              "locator": "Main description",
+              "summary": "Says the temple is dedicated to Durga worshipped as Bhadrakali, with Shiva also worshipped as presiding deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism reports that the temple's poojas are said to go back to the 16th century.",
+          "statement_ml": "ക്ഷേത്രത്തിലെ പൂജകൾക്ക് പതിനാറാം നൂറ്റാണ്ടോളം പഴക്കമുണ്ടെന്ന് പറയപ്പെടുന്നതായി കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S15",
+              "locator": "Main description",
+              "summary": "States that the poojas are said to date back to the 16th century; no basis for the date is given.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual Pooram festival lasts eleven days. Kerala Tourism describes an opening procession led by a caparisoned elephant and a ceremony in which the Vellathiri (the Valluvanad ruler) comes to the Pooram ground to give audience to the Malayankutty, headman of the Pana community.",
+          "statement_ml": "വാർഷിക പൂരം ഉത്സവം പതിനൊന്ന് ദിവസം നീണ്ടുനിൽക്കുന്നു. നെറ്റിപ്പട്ടം കെട്ടിയ ആന നയിക്കുന്ന എഴുന്നള്ളത്തോടെയുള്ള തുടക്കവും, വെള്ളാട്ടിരി (വള്ളുവനാട് രാജാവ്) പൂരപ്പറമ്പിലെത്തി പാണ സമുദായത്തിന്റെ തലവനായ മലയൻകുട്ടിക്ക് ദർശനം നൽകുന്ന ചടങ്ങും കേരള ടൂറിസം വിവരിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S15",
+              "locator": "Pooram festival",
+              "summary": "Describes an 11-day Pooram with a tusker-led procession, costumed devotees going to the river, and the Vellathiri giving audience to the Malayankutty of the Pana community.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S14",
+              "locator": "Main description",
+              "summary": "Confirms an annual Pooram celebrated with pageantry, without dates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "The temple is known for Mangalya Puja, an offering made by devotees who believe it removes obstacles to marriage.",
+          "statement_ml": "വിവാഹതടസ്സങ്ങൾ നീങ്ങുമെന്ന വിശ്വാസത്തിൽ ഭക്തർ നടത്തുന്ന മംഗല്യപൂജയ്ക്ക് ക്ഷേത്രം പ്രസിദ്ധമാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S14",
+              "locator": "Main description",
+              "summary": "Says the temple is known for Mangalya Puja, believed to remove obstacles and ensure matrimonial bliss.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S15",
+              "locator": "Rituals",
+              "summary": "Gives the same description of Mangalya Puja.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is built in the traditional Kerala style of temple architecture.",
+          "statement_ml": "പരമ്പരാഗത കേരളീയ ക്ഷേത്രവാസ്തുശൈലിയിലാണ് ക്ഷേത്രം നിർമ്മിച്ചിരിക്കുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S14",
+              "locator": "Main description",
+              "summary": "Notes traditional Kerala-style architecture.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S15",
+              "locator": "Main description",
+              "summary": "Notes traditional Kerala style; page keywords also mention mural paintings, which the text does not describe.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Thirumandhamkunnu Bhagavathy Temple stands on a hillock at Angadipuram in Malappuram district. Kerala Tourism describes it as a centre of Bhadrakali worship where Shiva is also worshipped, known for the Mangalya Puja offering and for an eleven-day annual Pooram. All claims here rest on Kerala Tourism alone.",
+      "summary_ml": "മലപ്പുറം ജില്ലയിലെ അങ്ങാടിപ്പുറത്ത് ഒരു കുന്നിൻമുകളിലാണ് തിരുമാന്ധാംകുന്ന് ഭഗവതി ക്ഷേത്രം. ഭദ്രകാളി ആരാധനയുടെ കേന്ദ്രമായും ശിവനെയും ആരാധിക്കുന്ന ഇടമായും കേരള ടൂറിസം ഇതിനെ വിവരിക്കുന്നു; മംഗല്യപൂജയ്ക്കും പതിനൊന്ന് ദിവസത്തെ വാർഷിക പൂരത്തിനും ക്ഷേത്രം പ്രസിദ്ധമാണ്. ഇവിടത്തെ എല്ലാ വിവരങ്ങളും കേരള ടൂറിസത്തെ മാത്രം ആശ്രയിച്ചുള്ളതാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source.",
+        "Month and star of the Pooram (not stated on the Kerala Tourism pages fetched).",
+        "Managing body (Devaswom / trustee) from an accountable source.",
+        "Origin tradition as told by the temple itself.",
+        "A second independent accountable source: every claim is single_source (Kerala Tourism)."
+      ],
+      "research_notes": "The official site http://www.thirumandhamkunnutemple.com/ returned only page metadata (script-rendered page, title 'Thirumandankunnu-Temple') and could not be read. A Kerala Tourism '1000 festivals' PDF for the Pooram (https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507875993-0.pdf) could not be fetched because the shared fetch budget ran out. Coordinates are as stated by Kerala Tourism and were not checked against a map."
+    },
+    {
+      "slug_hint": "kaliyattakkavu-moonniyur-thalappara",
+      "site_type": "kavu",
+      "district": "Malappuram",
+      "locality": "Thalappara (Moonniyur), near Chemmad",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Kaliyattakkavu",
+          "kind": "primary",
+          "source": "D-S25",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Kaliyattakavu Bhagavathi Temple",
+          "kind": "alternate",
+          "source": "D-S26",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Privately owned (family trust); reported in 2018 to be administered by a High Court-appointed ad hoc committee, with ownership under litigation",
+        "source": "D-S25"
+      },
+      "location": {
+        "lat": 11.068398,
+        "lng": 75.884986,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "D-S26"
+      },
+      "deities": [
+        {
+          "name_en": "Bhagavathy (Mother Goddess)",
+          "local_name_en": "Ammancherry Bhagavathi; Kaliyattakkavilamma",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "D-S26"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Kaliyattam festival, including Kozhikkaliyattam",
+          "name_ml": null,
+          "timing": "Malayalam month of Edavam: Onmanorama says seventeen days beginning on the first Monday of Edavam, with Kozhikkaliyattam on the twelfth day in the daytime; Kerala Tourism lists the 2026 festival date as about 18 May (Edavam 4)",
+          "source": "D-S25"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "Kaliyattakkavu is at Thalappara in the Moonniyur area, near Chemmad and Tirurangadi, in Malappuram district.",
+          "statement_ml": "മലപ്പുറം ജില്ലയിൽ ചെമ്മാടിനും തിരൂരങ്ങാടിക്കും സമീപം, മൂന്നിയൂർ പ്രദേശത്തെ തലപ്പാറയിലാണ് കളിയാട്ടക്കാവ്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S25",
+              "locator": "Opening paragraphs",
+              "summary": "Places the Kaliyattakkavu temple in Thalappara, a village near Chemmad in Malappuram district, and connects it with Moonniyur.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S26",
+              "locator": "Address and getting there",
+              "summary": "Gives the address as Moonniyur P.O., Thirurangadi, Malappuram 676311, with a route via Chemmad and Thalappara, and states coordinates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is the Goddess (Bhagavathy), named Ammancherry Bhagavathi by Kerala Tourism and referred to locally as Kaliyattakkavilamma.",
+          "statement_ml": "ദേവി (ഭഗവതി) ആണ് പ്രധാന പ്രതിഷ്ഠ; കേരള ടൂറിസം അമ്മാഞ്ചേരി ഭഗവതി എന്ന പേര് നൽകുന്നു, നാട്ടിൽ കളിയാട്ടക്കാവിലമ്മ എന്നും വിളിക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S26",
+              "locator": "Primary deity",
+              "summary": "Names the primary deity as Ammancherry Bhagavathi of the Kaliyattakavu Bhagavathi Temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S25",
+              "locator": "Deity and worship",
+              "summary": "Names the presiding deity as Kaliyattakkavilamma.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "The shrine has no daily worship throughout the year: it is open for worship only in two seasons, the festival season in Edavam and the Mandala season.",
+          "statement_ml": "ഈ ക്ഷേത്രത്തിൽ വർഷം മുഴുവൻ നിത്യപൂജയില്ല; ഇടവത്തിലെ ഉത്സവകാലത്തും മണ്ഡലകാലത്തും, അതായത് രണ്ട് കാലയളവുകളിൽ, മാത്രമാണ് ആരാധനയ്ക്കായി തുറക്കുന്നത്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S25",
+              "locator": "Deity and worship",
+              "summary": "Says daily pujas are not part of the rituals and that special pujas are held in the Mandalam season and during the Kaliyattom festival.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S26",
+              "locator": "Temple opening",
+              "summary": "Says the temple is open only for part of the year, in two phases, the second falling at Mandala Pooja time.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "Onmanorama reports that special pujas are held during a thirty-day Mandalam season and a seventeen-day Kaliyattam festival.",
+          "statement_ml": "മുപ്പത് ദിവസത്തെ മണ്ഡലകാലത്തും പതിനേഴ് ദിവസത്തെ കളിയാട്ട ഉത്സവകാലത്തുമാണ് വിശേഷാൽ പൂജകൾ നടക്കുന്നതെന്ന് ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്യുന്നു.",
+          "status": "disputed",
+          "conflict_note": "Onmanorama gives a thirty-day Mandalam season plus a seventeen-day festival (47 days in all); Kerala Tourism says the temple is open for 57 days a year in two phases. The two figures may not be counting exactly the same thing; neither is preferred here.",
+          "evidence": [
+            {
+              "source": "D-S25",
+              "locator": "Deity and worship",
+              "summary": "Gives a 30-day Mandalam season and a 17-day Kaliyattom festival as the periods of special pujas.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S26",
+              "locator": "Temple opening",
+              "summary": "Gives a different total: 57 open days a year in two phases.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "Kerala Tourism states that the temple is open for 57 days a year, in two phases.",
+          "statement_ml": "വർഷത്തിൽ 57 ദിവസം, രണ്ട് ഘട്ടങ്ങളിലായി, ക്ഷേത്രം തുറക്കുമെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "disputed",
+          "conflict_note": "Onmanorama gives a thirty-day Mandalam season plus a seventeen-day festival (47 days in all); Kerala Tourism says the temple is open for 57 days a year in two phases. The two figures may not be counting exactly the same thing; neither is preferred here.",
+          "evidence": [
+            {
+              "source": "D-S26",
+              "locator": "Temple opening",
+              "summary": "Says the temple is open for 57 days a year in two phases, the second at Mandala Pooja time.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S25",
+              "locator": "Deity and worship",
+              "summary": "Gives periods that add up to 47 days (30-day Mandalam season and 17-day festival).",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The festival begins on the first Monday of the Malayalam month of Edavam, and the Kozhikkaliyattam falls on its twelfth day. Unlike the other rites, it is held in the daytime: devotees carry decorated horse effigies made of palm leaves in drum-accompanied processions, visit houses, circumambulate the shrine and then destroy the effigies in the temple grounds, as custom requires.",
+          "statement_ml": "മലയാളമാസമായ ഇടവത്തിലെ ആദ്യ തിങ്കളാഴ്ചയാണ് ഉത്സവം തുടങ്ങുന്നത്; അതിന്റെ പന്ത്രണ്ടാം ദിവസമാണ് കോഴിക്കളിയാട്ടം. മറ്റ് ചടങ്ങുകളിൽ നിന്ന് വ്യത്യസ്തമായി ഇത് പകൽസമയത്താണ് നടക്കുന്നത്: കുരുത്തോല കൊണ്ട് നിർമ്മിച്ച് അലങ്കരിച്ച കുതിരക്കോലങ്ങളുമായി ഭക്തർ വാദ്യമേളത്തോടെ ഘോഷയാത്രയായി വീടുകൾ സന്ദർശിക്കുകയും ക്ഷേത്രം പ്രദക്ഷിണം ചെയ്യുകയും, തുടർന്ന് ആചാരപ്രകാരം ക്ഷേത്രപരിസരത്തുവച്ച് കോലങ്ങൾ നശിപ്പിക്കുകയും ചെയ്യുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S25",
+              "locator": "The Kozhikkaliyattom festival",
+              "summary": "Describes the timing (twelfth day of the festival beginning on the first Monday of Edavam), the opening 'Kappolikkal' rite, the palm-leaf horse effigies carried in drum processions to houses and around the temple, their destruction on the premises, and the daytime 'Pakal Kaliyattom'.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S26",
+              "locator": "Date",
+              "summary": "Lists the festival in the Malayalam month of Edavam (2026 date about 18 May, Edavam 4); does not describe the horse effigies or name the Kozhikkaliyattam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The temple's festival is held in the Malayalam month of Edavam (May-June), during the monsoon, with large public participation.",
+          "statement_ml": "മലയാളമാസമായ ഇടവത്തിൽ (മേയ്-ജൂൺ), കാലവർഷക്കാലത്ത്, വലിയ ജനപങ്കാളിത്തത്തോടെയാണ് ക്ഷേത്രോത്സവം നടക്കുന്നത്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S25",
+              "locator": "Opening paragraphs",
+              "summary": "Says the event takes place every year in the Malayalam month of Edavam, in the season of incessant rain.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S26",
+              "locator": "Date and participation",
+              "summary": "Lists the festival under Kerala Tourism's monsoon festivals, dated to Edavam (about 18 May in 2026), celebrated with huge public participation.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Before the procession that opens the rites, the priest and devotees seek blessings at the Mamburam Dargah, the shrine of a Sufi saint. People of all religions attend the daytime Kaliyattam, and Muslim families of the locality take an active part in the festival.",
+          "statement_ml": "ചടങ്ങുകൾക്ക് തുടക്കമിടുന്ന ഘോഷയാത്രയ്ക്കു മുമ്പ് പൂജാരിയും ഭക്തരും സൂഫി സന്യാസിയുടെ മഖ്ബറയായ മമ്പുറം ദർഗയിലെത്തി അനുഗ്രഹം തേടുന്നു. പകൽ കളിയാട്ടത്തിൽ എല്ലാ മതവിഭാഗക്കാരും പങ്കെടുക്കുന്നു; പ്രദേശത്തെ മുസ്ലിം കുടുംബങ്ങൾ ഉത്സവത്തിൽ സജീവമായി പങ്കുചേരുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S25",
+              "locator": "Festival and interfaith harmony sections",
+              "summary": "Reports the visit to Mamburam Dargah before the procession, attendance by people of all religions, and the active role of local Muslim families.",
+              "supports": true,
+              "quote": "The ritual is the manifestation of the religious harmony that exists among different communities.",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Thousands of members of Dalit communities from across Malabar take part in the Kozhikkaliyattam, which is attended by people of all castes.",
+          "statement_ml": "മലബാറിന്റെ വിവിധ ഭാഗങ്ങളിൽ നിന്നുള്ള ആയിരക്കണക്കിന് ദളിത് സമുദായാംഗങ്ങൾ കോഴിക്കളിയാട്ടത്തിൽ പങ്കെടുക്കുന്നു; എല്ലാ ജാതിവിഭാഗങ്ങളിൽപ്പെട്ടവരും ഇതിൽ സംബന്ധിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S25",
+              "locator": "Community participation",
+              "summary": "Says thousands of Dalit community members from across Malabar take part and that people of all castes and classes participate.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "Accounts of how the custom began vary locally. Two books cited by Onmanorama connect it with Mamburam Thangal: one says he built a consensus among the temple's stakeholders that allowed the Dalit community to host the Kozhikkaliyattam on the twelfth day, the other that the horse effigies are brought as a mark of respect to him. A college historian quoted in the report places the temple's history in the 19th century and calls the story a combination of myth and reality.",
+          "statement_ml": "ഈ ആചാരം എങ്ങനെ തുടങ്ങി എന്നതിനെക്കുറിച്ച് നാട്ടിൽ പല ഭാഷ്യങ്ങളുണ്ട്. ഓൺമനോരമ ഉദ്ധരിക്കുന്ന രണ്ട് പുസ്തകങ്ങൾ ഇതിനെ മമ്പുറം തങ്ങളുമായി ബന്ധിപ്പിക്കുന്നു: ക്ഷേത്രവുമായി ബന്ധപ്പെട്ടവർക്കിടയിൽ അദ്ദേഹം ഉണ്ടാക്കിയ സമവായമാണ് പന്ത്രണ്ടാം ദിവസം കോഴിക്കളിയാട്ടം നടത്താൻ ദളിത് സമുദായത്തിന് അവസരം നൽകിയതെന്ന് ഒന്ന് പറയുന്നു; അദ്ദേഹത്തോടുള്ള ആദരസൂചകമായാണ് കുതിരക്കോലങ്ങൾ കൊണ്ടുവരുന്നതെന്ന് മറ്റൊന്ന്. റിപ്പോർട്ടിൽ ഉദ്ധരിക്കപ്പെടുന്ന ഒരു കോളേജ് ചരിത്രാധ്യാപകൻ ക്ഷേത്രചരിത്രത്തെ പത്തൊൻപതാം നൂറ്റാണ്ടിൽ സ്ഥാപിക്കുകയും ഈ കഥയെ മിത്തും യാഥാർത്ഥ്യവും ചേർന്നതെന്ന് വിശേഷിപ്പിക്കുകയും ചെയ്യുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S25",
+              "locator": "Origin and legends",
+              "summary": "Notes several local versions; cites 'Malabarile Rathnangal' (K. K. Muhammed Abdul Kareem) and 'Mappila Malabar' (Dr Hussain Randathani) on Mamburam Thangal's role, and a college historian who dates the temple's history to the 19th century.",
+              "supports": true,
+              "quote": "a combination of myth and reality",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Kerala Tourism records that the eldest male member of the owning family holds the ritual rights and lists hereditary roles in the festival involving several communities, among them Velan, Mannan and Ezhava, together with items named Kuthira (horse) and Kavutheendal.",
+          "statement_ml": "ഉടമസ്ഥ കുടുംബത്തിലെ ഏറ്റവും മുതിർന്ന പുരുഷാംഗത്തിനാണ് ആചാരപരമായ അവകാശങ്ങളെന്ന് കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു; വേലൻ, മണ്ണാൻ, ഈഴവർ തുടങ്ങിയ പല സമുദായങ്ങൾക്കും ഉത്സവത്തിലുള്ള പരമ്പരാഗത അവകാശങ്ങളും, കുതിര, കാവുതീണ്ടൽ എന്നീ ഇനങ്ങളും അത് പട്ടികപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S26",
+              "locator": "Rituals",
+              "summary": "Says the eldest male member of the tharavadu holds ritual rights and lists: Velan, Makomaram, Mannaan, Kottum Paattum, Eezhavan, Kalasam, Ayngudikkar, Alavu, Harijanangal, Kuthira, Kaavutheendal and Perumbarayan; also says 'virtuous' rites are done inside the sanctum and Shakti rites outside.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The temple is privately owned: both sources say it belongs to a Nair family of Moonniyur.",
+          "statement_ml": "ക്ഷേത്രം സ്വകാര്യ ഉടമസ്ഥതയിലുള്ളതാണ്: മൂന്നിയൂരിലെ ഒരു നായർ കുടുംബത്തിന്റേതാണ് ഇതെന്ന് രണ്ട് ഉറവിടങ്ങളും പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S25",
+              "locator": "Location and temple",
+              "summary": "Reports that the temple is privately owned and belongs to a Nair tharavadu of Moonniyur (family name not recorded here).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S26",
+              "locator": "Temple ownership",
+              "summary": "States that the temple belongs to a named Nair family (family name not recorded here).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "Onmanorama reported in 2018 that the temple was managed by a family trust in which fifteen families of the Nair, Thandan, Mannan and Velan communities hold a stake, that its ownership was the subject of a pending court case, and that an ad hoc committee appointed by the High Court was administering it.",
+          "statement_ml": "നായർ, തണ്ടാൻ, മണ്ണാൻ, വേലൻ സമുദായങ്ങളിലെ പതിനഞ്ച് കുടുംബങ്ങൾക്ക് അവകാശമുള്ള ഒരു കുടുംബ ട്രസ്റ്റാണ് ക്ഷേത്രം നടത്തിപ്പോരുന്നതെന്നും, ഉടമസ്ഥതയെക്കുറിച്ചുള്ള കേസ് കോടതിയുടെ പരിഗണനയിലാണെന്നും, ഹൈക്കോടതി നിയോഗിച്ച അഡ്ഹോക് കമ്മിറ്റിയാണ് ഭരണം നടത്തുന്നതെന്നും 2018-ൽ ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്തു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S25",
+              "locator": "Location and temple",
+              "summary": "Reports management through a family trust, the stake of fifteen families from four communities, the pending ownership litigation and the High Court-appointed ad hoc committee; the situation may have changed since the report.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Kaliyattakkavu at Thalappara in the Moonniyur area of Malappuram district is a privately owned Bhagavathy shrine, open for worship only in two seasons of the year. Its festival in the monsoon month of Edavam includes the Kozhikkaliyattam, when devotees, among them thousands from Dalit communities, bring palm-leaf horse effigies in procession. Onmanorama reports that the rites begin with a visit to the Mamburam Dargah and are attended by people of all faiths.",
+      "summary_ml": "മലപ്പുറം ജില്ലയിലെ മൂന്നിയൂർ പ്രദേശത്ത് തലപ്പാറയിലുള്ള കളിയാട്ടക്കാവ് സ്വകാര്യ ഉടമസ്ഥതയിലുള്ള ഒരു ഭഗവതിസ്ഥാനമാണ്; വർഷത്തിൽ രണ്ട് കാലയളവുകളിൽ മാത്രമാണ് ഇവിടെ ആരാധന. കാലവർഷമാസമായ ഇടവത്തിലെ ഉത്സവത്തിന്റെ ഭാഗമായ കോഴിക്കളിയാട്ടത്തിൽ ആയിരക്കണക്കിന് ദളിത് സമുദായാംഗങ്ങൾ ഉൾപ്പെടെയുള്ള ഭക്തർ കുരുത്തോലക്കുതിരകളുമായി ഘോഷയാത്രയായി എത്തുന്നു. മമ്പുറം ദർഗ സന്ദർശനത്തോടെയാണ് ചടങ്ങുകൾ തുടങ്ങുന്നതെന്നും എല്ലാ മതവിഭാഗക്കാരും പങ്കെടുക്കുന്നുവെന്നും ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്യുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source.",
+        "Current state of the ownership litigation and present administration (the Onmanorama report is from 2018).",
+        "A second source for the Kozhikkaliyattam details, the horse effigies and the Mamburam Dargah custom (Kerala Tourism's page does not describe them).",
+        "The role of roosters in the offerings (Onmanorama only says the name indicates it).",
+        "Any historical dating beyond the 19th-century estimate of a historian quoted by Onmanorama."
+      ],
+      "research_notes": "Both sources name the owning family, and Onmanorama names several living individuals (trustees, committee members, a college teacher); these are omitted for privacy, except the authors of two published books cited bibliographically in the evidence. Kerala Tourism spells the temple 'Kaliyattakavu' and Onmanorama 'Kaliyattakkavu'; the festival is spelt 'Kozhikkaliyattom'/'Kaliyattom' by Onmanorama. Classified as 'kavu' from the name and the seasonal worship. Coordinates are as stated by Kerala Tourism and were not checked against a map. Kerala Tourism's list of ritual roles uses the dated term 'Harijanangal'; it is quoted only in the evidence summary."
+    },
+    {
+      "slug_hint": "lokanarkavu-temple-memunda-vadakara",
+      "site_type": "kavu",
+      "district": "Kozhikode",
+      "locality": "Memunda, near Vadakara",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Lokanarkavu Temple",
+          "kind": "primary",
+          "source": "D-S18",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Durga",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "D-S18"
+        },
+        {
+          "name_en": "Vishnu",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "D-S18"
+        },
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "D-S18"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Lokanarkavu Utsavam",
+          "name_ml": null,
+          "timing": "November-December and March-April (the source gives Gregorian months only)",
+          "source": "D-S18"
+        },
+        {
+          "name_en": "Pooram",
+          "name_ml": null,
+          "timing": "Not stated in the source",
+          "source": "D-S18"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "Lokanarkavu is in the village of Memunda, near Vadakara (Vatakara) in Kozhikode district.",
+          "statement_ml": "കോഴിക്കോട് ജില്ലയിൽ വടകരയ്ക്കടുത്തുള്ള മേമുണ്ട ഗ്രാമത്തിലാണ് ലോകനാർകാവ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S18",
+              "locator": "Main description",
+              "summary": "Places the temple in Memunda village near Vatakara, Kozhikode district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The principal shrine is dedicated to the Goddess Durga; the complex also has shrines of Vishnu and Shiva.",
+          "statement_ml": "പ്രധാന ശ്രീകോവിൽ ദുർഗാദേവിക്കുള്ളതാണ്; ക്ഷേത്രസമുച്ചയത്തിൽ വിഷ്ണുവിനും ശിവനും ശ്രീകോവിലുകളുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S18",
+              "locator": "Deity and shrines",
+              "summary": "Says the temple is dedicated to Goddess Durga, the most prominent shrine, and that the complex includes shrines to Vishnu and Shiva.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The temple is closely associated with Kalaripayattu, the martial art of Kerala, and figures in the Vadakkan Pattukal (Northern Ballads). According to tradition the ballad hero Thacholi Othenan worshipped here.",
+          "statement_ml": "കേരളത്തിന്റെ ആയോധനകലയായ കളരിപ്പയറ്റുമായി ക്ഷേത്രത്തിന് അടുത്ത ബന്ധമുണ്ട്; വടക്കൻ പാട്ടുകളിൽ ക്ഷേത്രം പരാമർശിക്കപ്പെടുന്നു. വടക്കൻ പാട്ടുകളിലെ വീരനായ തച്ചോളി ഒതേനൻ ഇവിടെ ആരാധന നടത്തിയിരുന്നുവെന്നാണ് പാരമ്പര്യം.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S18",
+              "locator": "History and associations; legend",
+              "summary": "Links the temple's history with Kalaripayattu and the Vadakkan Pattukal, and says Thacholi Othenan is believed to have worshipped at the temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is built in the traditional Kerala style and has wood carvings, murals and sculptures depicting mythological subjects.",
+          "statement_ml": "പരമ്പരാഗത കേരളീയ ശൈലിയിലാണ് ക്ഷേത്രനിർമ്മിതി; പുരാണകഥകൾ ചിത്രീകരിക്കുന്ന ദാരുശില്പങ്ങളും ചുവർചിത്രങ്ങളും ശില്പങ്ങളും ഇവിടെയുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S18",
+              "locator": "Architecture and art",
+              "summary": "Describes traditional Kerala temple design with intricate wood carvings, murals and sculptures of mythological stories and deities.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Kerala Tourism records the Lokanarkavu Utsavam in November-December and March-April, with folk arts such as Theyyam and Thira, and a Pooram with caparisoned elephants and percussion. A folk dance called Thacholikali, recalling the martial feats of warriors such as Thacholi Othenan, is described as the highlight.",
+          "statement_ml": "നവംബർ-ഡിസംബർ, മാർച്ച്-ഏപ്രിൽ മാസങ്ങളിൽ ലോകനാർകാവ് ഉത്സവം നടക്കുന്നതായി കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു; തെയ്യം, തിറ തുടങ്ങിയ നാടൻകലകളും, നെറ്റിപ്പട്ടം കെട്ടിയ ആനകളും വാദ്യമേളവുമുള്ള പൂരവും ഇതിന്റെ ഭാഗമാണ്. തച്ചോളി ഒതേനനെപ്പോലുള്ള യോദ്ധാക്കളുടെ വീരകൃത്യങ്ങൾ അനുസ്മരിപ്പിക്കുന്ന തച്ചോളിക്കളി എന്ന നാടൻനൃത്തമാണ് മുഖ്യ ആകർഷണം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S18",
+              "locator": "Festivals",
+              "summary": "Lists the Lokanarkavu Utsavam (November-December and March-April) with Theyyam and Thira, Thacholikali as its highlight, and a Pooram with processions of caparisoned elephants.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Lokanarkavu at Memunda near Vadakara, Kozhikode district, is a Durga shrine whose complex also includes shrines of Vishnu and Shiva. It is closely associated with Kalaripayattu and the Northern Ballads, and tradition says the ballad hero Thacholi Othenan worshipped here. Kerala Tourism records festivals in November-December and March-April. All claims here rest on a single Kerala Tourism page.",
+      "summary_ml": "കോഴിക്കോട് ജില്ലയിൽ വടകരയ്ക്കടുത്ത് മേമുണ്ടയിലുള്ള ലോകനാർകാവ് ദുർഗാദേവിയുടെ ക്ഷേത്രമാണ്; സമുച്ചയത്തിൽ വിഷ്ണുവിനും ശിവനും ശ്രീകോവിലുകളുണ്ട്. കളരിപ്പയറ്റുമായും വടക്കൻ പാട്ടുകളുമായും ക്ഷേത്രത്തിന് അടുത്ത ബന്ധമുണ്ട്; തച്ചോളി ഒതേനൻ ഇവിടെ ആരാധന നടത്തിയിരുന്നുവെന്നാണ് പാരമ്പര്യം. നവംബർ-ഡിസംബർ, മാർച്ച്-ഏപ്രിൽ മാസങ്ങളിൽ ഉത്സവങ്ങൾ നടക്കുന്നതായി കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു. ഇവിടത്തെ എല്ലാ വിവരങ്ങളും കേരള ടൂറിസത്തിന്റെ ഒരൊറ്റ പേജിനെ ആശ്രയിച്ചുള്ളതാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source.",
+        "A second independent accountable source (every claim is single_source or traditional_account).",
+        "Malayalam months and stars of the festivals (lead sources mention Vrischikam and Meenam; not confirmed).",
+        "Founding period and founding community.",
+        "Managing body.",
+        "Coordinates: Kerala Tourism's temple page (https://www.keralatourism.org/temples/kozhikode/lokanarkavu-vadakara) may state them but was not fetched."
+      ],
+      "research_notes": "Classified as 'kavu' on the strength of the name; the source calls it a temple. Unfetched accountable leads: Kerala Tourism temple page (keralatourism.org/temples/kozhikode/lokanarkavu-vadakara), Kerala Tourism Thalassery folklore circuit page (keralatourism.org/thalassery/folklore/lokanarkavu-temple) and a '1000 festivals' PDF that a search associated with Lokanarkavu (keralatourism.org/1000festivals/assets/uploads/pdf/1530870083-0.pdf)."
+    },
+    {
+      "slug_hint": "tali-shiva-temple-kozhikode",
+      "site_type": "temple",
+      "district": "Kozhikode",
+      "locality": "Kozhikode city",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Tali Shiva Temple",
+          "kind": "primary",
+          "source": "D-S20",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Tali Temple",
+          "kind": "alternate",
+          "source": "D-S20",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Umamaheswara",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "D-S20"
+        },
+        {
+          "name_en": "Vishnu",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "D-S20"
+        },
+        {
+          "name_en": "Narasimha",
+          "local_name_en": "Narasimhamoorthy",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "D-S20"
+        },
+        {
+          "name_en": "Ganapathy",
+          "local_name_en": "Tali Ganapathy; Thevarathil Ganapathy",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "D-S20"
+        },
+        {
+          "name_en": "Bhagavathy",
+          "local_name_en": "Tirumanthamkunnu Bhagavathy",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "D-S20"
+        },
+        {
+          "name_en": "Ayyappa",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "D-S20"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Revathi Pattathanam",
+          "name_ml": null,
+          "timing": "Annual, seven days, in October or November (the source gives Gregorian months only)",
+          "source": "D-S20"
+        },
+        {
+          "name_en": "Annual festival (eight days, ending with Arattu)",
+          "name_ml": null,
+          "timing": "April",
+          "source": "D-S20"
+        },
+        {
+          "name_en": "Prathishta festival",
+          "name_ml": null,
+          "timing": "June-July",
+          "source": "D-S20"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The Tali temple stands in the heart of Kozhikode city.",
+          "statement_ml": "കോഴിക്കോട് നഗരഹൃദയത്തിലാണ് തളി ക്ഷേത്രം സ്ഥിതി ചെയ്യുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S20",
+              "locator": "Main description",
+              "summary": "Places the temple in the heart of Kozhikode.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The temple is dedicated primarily to Shiva, whose sanctum holds a lingam and an image of Shiva as Umamaheswara. The complex also contains a Vishnu shrine, a small Narasimha shrine, and shrines of Tali Ganapathy, Thevarathil Ganapathy, Tirumanthamkunnu Bhagavathy and Ayyappa.",
+          "statement_ml": "ക്ഷേത്രം പ്രധാനമായും ശിവനുള്ളതാണ്; ശ്രീകോവിലിൽ ശിവലിംഗവും ഉമാമഹേശ്വര രൂപത്തിലുള്ള ശിവബിംബവുമുണ്ട്. സമുച്ചയത്തിൽ വിഷ്ണുക്ഷേത്രവും ചെറിയ നരസിംഹ ശ്രീകോവിലും, തളി ഗണപതി, തേവാരത്തിൽ ഗണപതി, തിരുമാന്ധാംകുന്ന് ഭഗവതി, അയ്യപ്പൻ എന്നിവരുടെ ഉപദേവാലയങ്ങളുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S20",
+              "locator": "Deities and shrines",
+              "summary": "Names Shiva as the main deity with Vishnu, Narasimhamoorthy and Bhagavathy in the complex, and lists the Ganapathy, Tirumanthamkunnu Bhagavathy and Ayyappa shrines; says the sanctum has a 'Jyotirlingam' and the idol of Shiva as Umamaheswara.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition the temple goes back to the Dwapara Yuga and was established by Parasurama, who is believed to have installed the lingam in the sanctum.",
+          "statement_ml": "പാരമ്പര്യവിശ്വാസമനുസരിച്ച് ക്ഷേത്രത്തിന് ദ്വാപരയുഗത്തോളം പഴക്കമുണ്ട്; പരശുരാമനാണ് ക്ഷേത്രം സ്ഥാപിച്ചതെന്നും ശ്രീകോവിലിലെ ലിംഗം പ്രതിഷ്ഠിച്ചത് അദ്ദേഹമാണെന്നും വിശ്വസിക്കപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S20",
+              "locator": "History and origins",
+              "summary": "Says the temple is believed to have origins in the Dwapara Yuga, is said to have been established by Parasurama, and that the lingam is believed to have been installed by him.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism states that the present structure was built in the 14th century, that the temple reached its height under the Zamorins of Calicut, that it was damaged during Tipu Sultan's invasion in the 18th century, and that it underwent a major restoration in 1964.",
+          "statement_ml": "ഇപ്പോഴത്തെ ക്ഷേത്രഘടന പതിനാലാം നൂറ്റാണ്ടിൽ നിർമ്മിച്ചതാണെന്നും, കോഴിക്കോട് സാമൂതിരിമാരുടെ കാലത്ത് ക്ഷേത്രം അതിന്റെ പ്രതാപത്തിലെത്തിയെന്നും, പതിനെട്ടാം നൂറ്റാണ്ടിലെ ടിപ്പു സുൽത്താന്റെ ആക്രമണകാലത്ത് കേടുപാടുകൾ സംഭവിച്ചുവെന്നും, 1964-ൽ വലിയ പുനരുദ്ധാരണം നടന്നുവെന്നും കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S20",
+              "locator": "History and origins",
+              "summary": "Gives the 14th-century date for the present structure, the Zamorin patronage, the 18th-century damage and the 1964 restoration; also says, without evidence, that the temple gained prominence about 1,500 years ago.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is in the Kerala style, with a two-storeyed sanctum described as chariot-shaped, mural paintings and granite sculptures of Puranic subjects, and a flagstaff (dwajastambham), elephant pavilion (anakkottil) and lamp pillar (deepasthambham).",
+          "statement_ml": "കേരളീയ ശൈലിയിലാണ് ക്ഷേത്രം; രഥാകൃതിയിലെന്ന് വിവരിക്കപ്പെടുന്ന ഇരുനില ശ്രീകോവിൽ, പുരാണകഥകൾ ചിത്രീകരിക്കുന്ന ചുവർചിത്രങ്ങളും കരിങ്കൽ ശില്പങ്ങളും, കൊടിമരം (ധ്വജസ്തംഭം), ആനക്കൊട്ടിൽ, ദീപസ്തംഭം എന്നിവ ഇവിടെയുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S20",
+              "locator": "Architecture",
+              "summary": "Describes a two-storey chariot-shaped sanctum, walls shaped like an elephant's belly, murals and granite sculptures of Puranic stories, and the dwajastambam, anakottil and deepasthambam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Revathi Pattathanam, an annual seven-day assembly of scholars held at the temple in October or November, was instituted by the Zamorins as an act of penance; scholars are honoured with the title Bhatta and a monetary award.",
+          "statement_ml": "ഒക്ടോബറിലോ നവംബറിലോ ക്ഷേത്രത്തിൽ നടക്കുന്ന ഏഴ് ദിവസത്തെ വാർഷിക പണ്ഡിതസദസ്സായ രേവതി പട്ടത്താനം സാമൂതിരിമാർ പ്രായശ്ചിത്തമായി ആരംഭിച്ചതാണ്; പണ്ഡിതരെ ഭട്ട ബിരുദവും ധനസമ്മാനവും നൽകി ആദരിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S20",
+              "locator": "Revathi Pattathanam",
+              "summary": "Describes an annual seven-day cultural and intellectual event in October or November, started by the Zamorins as a penance, honouring scholars with the title Bhatta and monetary rewards.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The temple holds an eight-day festival in April, which begins with the hoisting of the flag and ends with an arattu (ceremonial bath), and a Prathishta (consecration day) festival in June-July.",
+          "statement_ml": "ഏപ്രിലിൽ കൊടിയേറ്റത്തോടെ തുടങ്ങി ആറാട്ടോടെ സമാപിക്കുന്ന എട്ട് ദിവസത്തെ ഉത്സവവും, ജൂൺ-ജൂലൈ മാസങ്ങളിൽ പ്രതിഷ്ഠാദിന ഉത്സവവും ക്ഷേത്രത്തിൽ നടക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S20",
+              "locator": "Other festivals",
+              "summary": "Lists an eight-day April festival from flag hoisting to Arattu and a Prathishta festival in June-July.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "visitor_info",
+          "statement": "Visitors are expected to follow the traditional dress code; men wear a mundu (veshti) and do not wear shirts inside the temple.",
+          "statement_ml": "സന്ദർശകർ പരമ്പരാഗത വസ്ത്രധാരണരീതി പാലിക്കണം; പുരുഷന്മാർ മുണ്ട് ധരിക്കണം, ക്ഷേത്രത്തിനകത്ത് ഷർട്ട് ധരിക്കാൻ പാടില്ല.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S20",
+              "locator": "Rituals and visitor rules",
+              "summary": "States the dress code: men wear a veshti and no shirt inside the premises.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Tali temple in the heart of Kozhikode city is dedicated primarily to Shiva, with shrines of Vishnu, Narasimha, Ganapathy, Bhagavathy and Ayyappa in the same complex. Kerala Tourism dates the present structure to the 14th century and links the temple with the Zamorins of Calicut, who instituted the annual Revathi Pattathanam assembly of scholars. Tradition attributes its foundation to Parasurama. All claims here rest on a single Kerala Tourism page.",
+      "summary_ml": "കോഴിക്കോട് നഗരഹൃദയത്തിലുള്ള തളി ക്ഷേത്രം പ്രധാനമായും ശിവനുള്ളതാണ്; ഇതേ സമുച്ചയത്തിൽ വിഷ്ണു, നരസിംഹം, ഗണപതി, ഭഗവതി, അയ്യപ്പൻ എന്നിവരുടെ ശ്രീകോവിലുകളുമുണ്ട്. ഇപ്പോഴത്തെ ഘടന പതിനാലാം നൂറ്റാണ്ടിലേതാണെന്ന് കേരള ടൂറിസം പറയുന്നു; വാർഷിക പണ്ഡിതസദസ്സായ രേവതി പട്ടത്താനം ആരംഭിച്ച കോഴിക്കോട് സാമൂതിരിമാരുമായി ക്ഷേത്രത്തിന് ബന്ധമുണ്ട്. പരശുരാമനാണ് ക്ഷേത്രം സ്ഥാപിച്ചതെന്നാണ് പാരമ്പര്യം. ഇവിടത്തെ എല്ലാ വിവരങ്ങളും കേരള ടൂറിസത്തിന്റെ ഒരൊറ്റ പേജിനെ ആശ്രയിച്ചുള്ളതാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source.",
+        "A second independent accountable source (every claim is single_source or traditional_account).",
+        "Managing body (lead sources point to the Zamorin's trusteeship; not confirmed in a fetched accountable page).",
+        "Malayalam months and stars for the festivals and for Revathi Pattathanam.",
+        "Epigraphic or scholarly basis for the 14th-century date.",
+        "Coordinates: Kerala Tourism's temple page (https://www.keralatourism.org/temples/kozhikode/tali) may state them but was not fetched."
+      ],
+      "research_notes": "Unfetched accountable leads: Kerala Tourism temple page (keralatourism.org/temples/kozhikode/tali), Kerala Tourism event page for Revathi Pattathanam (keralatourism.org/event/revathi-pattathanam/90) and the Malabar tourism page (keralatourism.org/malabar/tali-temple/83). The source's wording that the walls are 'shaped like an elephant's belly' was noted in evidence but not turned into a claim because the architectural meaning is unclear."
+    },
+    {
+      "slug_hint": "pisharikavu-temple-kollam-koyilandy",
+      "site_type": "kavu",
+      "district": "Kozhikode",
+      "locality": "Kollam, near Koyilandy",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Pisharikavu temple",
+          "kind": "primary",
+          "source": "D-S21",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Bhadrakali (Bhagavathy)",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "D-S21"
+        },
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "D-S21"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Meenam Utsavam (with Valiya Vilakku and Kaliyattam)",
+          "name_ml": null,
+          "timing": "Malayalam month of Meenam; eight days, Valiya Vilakku on the seventh day and Kaliyattam on the eighth",
+          "source": "D-S21"
+        },
+        {
+          "name_en": "Navarathri",
+          "name_ml": null,
+          "timing": "Nine days (month not stated in the source)",
+          "source": "D-S21"
+        },
+        {
+          "name_en": "Makara Vilakku",
+          "name_ml": null,
+          "timing": "Malayalam month of Makaram",
+          "source": "D-S21"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "Pisharikavu is in the village of Kollam, near Koyilandy, in Kozhikode district.",
+          "statement_ml": "കോഴിക്കോട് ജില്ലയിൽ കൊയിലാണ്ടിക്കടുത്തുള്ള കൊല്ലം ഗ്രാമത്തിലാണ് പിഷാരികാവ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S21",
+              "locator": "Main description",
+              "summary": "Places the temple in the village of Kollam near Koyilandy, Kozhikode district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The temple is dedicated to the Goddess Bhadrakali (Bhagavathy). It has two sreekovils, one of which is dedicated to Shiva.",
+          "statement_ml": "ഭദ്രകാളിക്ക് (ഭഗവതി) സമർപ്പിച്ചതാണ് ക്ഷേത്രം. ഇവിടെ രണ്ട് ശ്രീകോവിലുകളുണ്ട്; അവയിലൊന്ന് ശിവനുള്ളതാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S21",
+              "locator": "Deity",
+              "summary": "Says the temple is dedicated to Goddess Bhadrakali and has two shreekovils, one dedicated to Lord Shiva.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The Ravari community is described as ancestrally connected with the temple and its builders, and holds special rights in the conduct of the Kaliyattam festival. The source explains 'Ravari' as a colloquial form of 'vyapari', merchant.",
+          "statement_ml": "രാവാരി സമുദായത്തിന് ക്ഷേത്രവുമായും അതിന്റെ നിർമ്മാതാക്കളുമായും പരമ്പരാഗത ബന്ധമുണ്ടെന്നും കളിയാട്ടം നടത്തിപ്പിൽ അവർക്ക് പ്രത്യേക അവകാശങ്ങളുണ്ടെന്നും വിവരിക്കപ്പെടുന്നു. 'വ്യാപാരി' എന്ന വാക്കിന്റെ നാട്ടുരൂപമാണ് 'രാവാരി' എന്ന് ഉറവിടം വിശദീകരിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S21",
+              "locator": "History and community",
+              "summary": "Says the Ravari community is ancestrally connected with the temple and its builders, has special rights to conduct the Kaliyattam, and that 'Ravari' is a colloquial form of 'vyaapari'.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the Goddess in her form as Porkali appeared in a dream to an ancestor of a family of gem merchants, gave him a sword called the Nandakam and told him to build a temple in his home town with the sword, as her embodiment, as the object of worship.",
+          "statement_ml": "പാരമ്പര്യകഥയനുസരിച്ച്, പോർക്കലീഭാവത്തിലുള്ള ദേവി രത്നവ്യാപാരികളുടെ ഒരു കുടുംബത്തിലെ പൂർവികന് സ്വപ്നത്തിൽ പ്രത്യക്ഷപ്പെട്ട് നാന്ദകം എന്ന വാൾ നൽകി; ദേവിയുടെ പ്രതിരൂപമായ ആ വാൾ പ്രതിഷ്ഠയാക്കി സ്വന്തം നാട്ടിൽ ക്ഷേത്രം പണിയാൻ കല്പിക്കുകയും ചെയ്തു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S21",
+              "locator": "Legend",
+              "summary": "Relates that the goddess as Porkali appeared in a dream to an ancestor of the Ettuveettil family of diamond merchants, gave him the sword Nandakam and told him to build a temple with the sword as the deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual festival in the Malayalam month of Meenam lasts eight days. On the seventh day (Valiya Vilakku) and the eighth day (Kaliyattam) the Nandakam sword is carried in procession around the temple on a caparisoned female elephant; many theyyams are performed during the festival.",
+          "statement_ml": "മലയാളമാസമായ മീനത്തിലെ വാർഷികോത്സവം എട്ട് ദിവസം നീണ്ടുനിൽക്കുന്നു. ഏഴാം ദിവസവും (വലിയ വിളക്ക്) എട്ടാം ദിവസവും (കളിയാട്ടം) അലങ്കരിച്ച പിടിയാനപ്പുറത്ത് നാന്ദകം വാൾ ക്ഷേത്രത്തിനു ചുറ്റും എഴുന്നള്ളിക്കുന്നു; ഉത്സവകാലത്ത് നിരവധി തെയ്യങ്ങൾ കെട്ടിയാടുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S21",
+              "locator": "Festivals: Meenam Utsavam",
+              "summary": "Describes the eight-day Meenam festival, with the Nandakam paraded on a decorated female elephant on the seventh (Valiya Vilakku) and eighth (Kaliyattom) days, and theyyam performances.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Navarathri is celebrated for nine days, and in the month of Makaram the temple observes Makara Vilakku together with a purification rite (shuddhi kriya).",
+          "statement_ml": "നവരാത്രി ഒൻപത് ദിവസം ആഘോഷിക്കുന്നു; മകരമാസത്തിൽ മകരവിളക്കും ശുദ്ധിക്രിയയും ക്ഷേത്രത്തിൽ നടത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S21",
+              "locator": "Festivals",
+              "summary": "Lists a nine-day Navarathri festival and, in Makaram, Makara Vilakku with the Shuddhi Kriya cleansing ritual.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple has traditional wood carvings and old murals, and is surrounded by sacred groves that the local community protects.",
+          "statement_ml": "പരമ്പരാഗത ദാരുശില്പങ്ങളും പഴയ ചുവർചിത്രങ്ങളും ക്ഷേത്രത്തിലുണ്ട്; ചുറ്റുമുള്ള കാവുകൾ നാട്ടുകാർ സംരക്ഷിച്ചുപോരുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S21",
+              "locator": "Architecture",
+              "summary": "Mentions intricate traditional wooden carvings, ancient murals, and surrounding sacred groves protected and conserved by the local community.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Pisharikavu at Kollam near Koyilandy, Kozhikode district, is a Bhadrakali shrine with a second sreekovil for Shiva, set among sacred groves. Its eight-day festival in Meenam culminates in the Valiya Vilakku and Kaliyattam, when the Nandakam sword is taken in procession on a female elephant. Tradition says the Goddess gave the sword in a dream to an ancestor of a merchant family. All claims here rest on a single Kerala Tourism page.",
+      "summary_ml": "കോഴിക്കോട് ജില്ലയിൽ കൊയിലാണ്ടിക്കടുത്ത് കൊല്ലത്തുള്ള പിഷാരികാവ് ഭദ്രകാളീക്ഷേത്രമാണ്; ശിവനായി രണ്ടാമതൊരു ശ്രീകോവിലുമുണ്ട്. കാവുകളാൽ ചുറ്റപ്പെട്ടതാണ് ക്ഷേത്രം. മീനമാസത്തിലെ എട്ട് ദിവസത്തെ ഉത്സവം വലിയ വിളക്കോടും കളിയാട്ടത്തോടും കൂടി സമാപിക്കുന്നു; അന്ന് നാന്ദകം വാൾ പിടിയാനപ്പുറത്ത് എഴുന്നള്ളിക്കുന്നു. ഒരു വ്യാപാരികുടുംബത്തിലെ പൂർവികന് ദേവി സ്വപ്നത്തിൽ വാൾ നൽകിയെന്നാണ് പാരമ്പര്യം. ഇവിടത്തെ എല്ലാ വിവരങ്ങളും കേരള ടൂറിസത്തിന്റെ ഒരൊറ്റ പേജിനെ ആശ്രയിച്ചുള്ളതാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source.",
+        "A second independent accountable source (every claim is single_source or traditional_account).",
+        "Managing body (lead sources mention the Malabar Devaswom Board; not confirmed).",
+        "Founding period.",
+        "Coordinates."
+      ],
+      "research_notes": "The Kerala Tourism page title says 'at East Hill, Kozhikode', which conflicts with its own body text (Kollam near Koyilandy); a reviewer should confirm the locality from a second source. The source names the merchant family of the legend ('Ettuveettil'); this is kept only in the evidence summary. No official temple website was found in searches; search results were dominated by Wikipedia mirrors and listing sites."
+    },
+    {
+      "slug_hint": "valliyoorkavu-bhagavathy-temple-mananthavady",
+      "site_type": "kavu",
+      "district": "Wayanad",
+      "locality": "Valliyoorkavu, Mananthavady",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Valliyoorkavu Bhagavathy Temple",
+          "kind": "primary",
+          "source": "D-S16",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Valliyoor Temple",
+          "kind": "alternate",
+          "source": "D-S17",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Durga (Bhagavathy)",
+          "local_name_en": "Vana Durga, Bhadrakali and Jala Durga (three forms)",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "D-S16"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Aarattu Mahotsavam",
+          "name_ml": null,
+          "timing": "March-April, annual, 14 days (the source does not state the Malayalam month)",
+          "source": "D-S16"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Valliyoorkavu on the Mananthavady bypass road, within Mananthavady municipality in Wayanad district, about 2.8 km from the Mananthavady bus station.",
+          "statement_ml": "വയനാട് ജില്ലയിലെ മാനന്തവാടി നഗരസഭയിൽ, മാനന്തവാടി ബൈപ്പാസ് റോഡിലുള്ള വള്ളിയൂർക്കാവിലാണ് ക്ഷേത്രം; മാനന്തവാടി ബസ് സ്റ്റേഷനിൽ നിന്ന് ഏകദേശം 2.8 കിലോമീറ്റർ അകലെ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S16",
+              "locator": "Address and accessibility",
+              "summary": "Gives the address as Mananthavady Bypass Road, Valliyoorkavu, Mananthavady (Mananthavadi Municipality, Wayanad) and the bus station distance as 2.8 km.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is the Goddess Durga, who is held to be present in three forms: Vana Durga, Bhadrakali and Jala Durga. The image is believed to be self-manifested.",
+          "statement_ml": "ദുർഗാദേവിയാണ് പ്രധാന പ്രതിഷ്ഠ; വനദുർഗ, ഭദ്രകാളി, ജലദുർഗ എന്നീ മൂന്ന് ഭാവങ്ങളിൽ ദേവി ഇവിടെ സാന്നിധ്യം ചെയ്യുന്നുവെന്നാണ് സങ്കല്പം. വിഗ്രഹം സ്വയംഭൂവാണെന്ന് വിശ്വസിക്കപ്പെടുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S16",
+              "locator": "Deity",
+              "summary": "Names Goddess Durga manifesting as Vana Durga, Bhadrakali and Jala Durga, with an idol believed to be self-manifested.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism's festival record dates the origin of the temple to the 14th century; it gives no evidence for the date.",
+          "statement_ml": "ക്ഷേത്രത്തിന്റെ ഉത്ഭവം പതിനാലാം നൂറ്റാണ്ടിലാണെന്ന് കേരള ടൂറിസത്തിന്റെ ഉത്സവരേഖ പറയുന്നു; ഈ കാലനിർണയത്തിന് തെളിവൊന്നും അതിൽ നൽകിയിട്ടില്ല.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S16",
+              "locator": "History and legend",
+              "summary": "States that the temple's origin is dated to the 14th century.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, an oracle of the Kodungallur temple lost the Goddess's sword and anklet while resting near the Kabani river; a man of the Paniya community showed him that they were hanging from a creeper on a peepul tree on a hilltop, and a divine voice announced the Goddess's presence there in three forms. The Kottayam Raja, then camping at Mananthavady, is said to have had the temple built.",
+          "statement_ml": "പാരമ്പര്യകഥയനുസരിച്ച്, കൊടുങ്ങല്ലൂർ ക്ഷേത്രത്തിലെ ഒരു വെളിച്ചപ്പാട് കബനീനദിക്കരയിൽ വിശ്രമിക്കുമ്പോൾ ദേവിയുടെ വാളും ചിലമ്പും നഷ്ടപ്പെട്ടു; അവ കുന്നിൻമുകളിലെ ഒരു അരയാലിലെ വള്ളിയിൽ തൂങ്ങിക്കിടക്കുന്നത് പണിയ സമുദായത്തിൽപ്പെട്ട ഒരാൾ കാണിച്ചുകൊടുത്തു. താൻ മൂന്ന് ഭാവങ്ങളിൽ അവിടെ സാന്നിധ്യം ചെയ്യുന്നുവെന്ന് അശരീരി ഉണ്ടായി. അന്ന് മാനന്തവാടിയിൽ തമ്പടിച്ചിരുന്ന കോട്ടയം രാജാവ് ക്ഷേത്രം പണികഴിപ്പിച്ചുവെന്നും പറയപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S16",
+              "locator": "History and legend",
+              "summary": "Relates the story of the Kodungallur oracle, the lost sword and anklet, the Paniya tribesman, the divine voice naming three forms, and the Kottayam Raja building the temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual Aarattu Mahotsavam lasts fourteen days in March-April. The temple's sacred sword is brought from the Palliyara Bhagavathy temple at Pandikkadavu, the flag is hoisted only on the seventh day, and a procession called Oppana Varavu comes from the Cheramkode Bhagavathy temple; the festival closes after the Rudhirakkolam, an enactment of the Goddess defeating Darika.",
+          "statement_ml": "വാർഷിക ആറാട്ട് മഹോത്സവം മാർച്ച്-ഏപ്രിൽ മാസങ്ങളിൽ പതിനാല് ദിവസം നീണ്ടുനിൽക്കുന്നു. പാണ്ടിക്കടവിലെ പള്ളിയറ ഭഗവതി ക്ഷേത്രത്തിൽ നിന്ന് ക്ഷേത്രത്തിലെ തിരുവാൾ എഴുന്നള്ളിക്കുന്നു; കൊടിയേറ്റ് ഏഴാം ദിവസം മാത്രമാണ്; ചേരാംകോട് ഭഗവതി ക്ഷേത്രത്തിൽ നിന്ന് ഒപ്പന വരവ് എന്ന എഴുന്നള്ളത്ത് എത്തുന്നു. ദേവി ദാരികനെ വധിക്കുന്നതിന്റെ ആവിഷ്കാരമായ രുധിരക്കോലത്തിനു ശേഷമാണ് ഉത്സവം സമാപിക്കുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S16",
+              "locator": "Festival description",
+              "summary": "Describes the 14-day festival in March-April: sword from Palliyara Bhagavathy Temple at Pandikkadavu, kodiyettu on the seventh day, Oppana Varavu from Cheramkode Bhagavathy Temple to Thazhekkavu, and the conclusion after Rudhirakkolam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The temple is a prominent place of worship for the tribal communities of Wayanad, many of whom attend the festival; members of the Adiya community come from across the taluk bringing tender coconuts for the abhishekam.",
+          "statement_ml": "വയനാട്ടിലെ ഗോത്രസമൂഹങ്ങളുടെ പ്രധാന ആരാധനാകേന്ദ്രമാണ് ഈ ക്ഷേത്രം; അവരിൽ പലരും ഉത്സവത്തിൽ പങ്കെടുക്കുന്നു. താലൂക്കിന്റെ വിവിധ ഭാഗങ്ങളിൽ നിന്ന് അടിയ സമുദായാംഗങ്ങൾ അഭിഷേകത്തിനുള്ള ഇളനീരുമായി എത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S16",
+              "locator": "Festival description and tribal participation",
+              "summary": "Calls the temple a prominent place of worship for tribal communities and says 'Adiyaras' arrive from across the taluk with tender coconuts for abhishekam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "Rituals and events during the festival include Kalamezhuthum Pattum, Eedum Koorum and Sopana Nrutham, together with a trade fair, folk arts, percussion, an elephant procession and a free feast (annadanam) on all festival days.",
+          "statement_ml": "കളമെഴുത്തും പാട്ടും, ഈടും കൂറും, സോപാനനൃത്തം എന്നിവ ഉത്സവകാലത്തെ ചടങ്ങുകളിൽപ്പെടുന്നു; ഇതോടൊപ്പം വ്യാപാരമേള, നാടൻകലകൾ, വാദ്യമേളം, ആനയെഴുന്നള്ളത്ത്, എല്ലാ ഉത്സവദിവസങ്ങളിലും അന്നദാനം എന്നിവയുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S16",
+              "locator": "Festival description",
+              "summary": "Lists Kalamezhuthum Pattum, Eedum Koorum, Sopananrutham, a trade fair, folk arts, percussion music, elephant procession and annadanam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Valliyoorkavu Bhagavathy Temple at Mananthavady in Wayanad is a Goddess shrine where Durga is held to be present in three forms, Vana Durga, Bhadrakali and Jala Durga. Kerala Tourism describes it as a prominent place of worship for Wayanad's tribal communities, with a fourteen-day Aarattu festival in March-April. Its origin story, a traditional account, involves a Kodungallur oracle and a man of the Paniya community. All claims here rest on a single Kerala Tourism record.",
+      "summary_ml": "വയനാട്ടിലെ മാനന്തവാടിയിലുള്ള വള്ളിയൂർക്കാവ് ഭഗവതി ക്ഷേത്രത്തിൽ ദുർഗാദേവി വനദുർഗ, ഭദ്രകാളി, ജലദുർഗ എന്നീ മൂന്ന് ഭാവങ്ങളിൽ സാന്നിധ്യം ചെയ്യുന്നുവെന്നാണ് സങ്കല്പം. വയനാട്ടിലെ ഗോത്രസമൂഹങ്ങളുടെ പ്രധാന ആരാധനാകേന്ദ്രമായി കേരള ടൂറിസം ഇതിനെ വിവരിക്കുന്നു; മാർച്ച്-ഏപ്രിൽ മാസങ്ങളിൽ പതിനാല് ദിവസത്തെ ആറാട്ട് മഹോത്സവം നടക്കുന്നു. കൊടുങ്ങല്ലൂരിലെ ഒരു വെളിച്ചപ്പാടും പണിയ സമുദായത്തിലെ ഒരാളും ഉൾപ്പെടുന്നതാണ് പാരമ്പര്യമായി പറയുന്ന ഉത്ഭവകഥ. ഇവിടത്തെ എല്ലാ വിവരങ്ങളും കേരള ടൂറിസത്തിന്റെ ഒരൊറ്റ രേഖയെ ആശ്രയിച്ചുള്ളതാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source.",
+        "A second independent accountable source (every claim is single_source).",
+        "Managing body: the record refers only to a 'Devaswom' contact without naming the body.",
+        "Malayalam month and star of the festival.",
+        "Coordinates: a Kerala Tourism temple page (https://keralatourism.org/temples/wayanad/valliyoorkkavu) appears to state them but was not fetched.",
+        "Any independent basis for the 14th-century date."
+      ],
+      "research_notes": "Only one page could be fetched for this site because the shared fetch budget ran out. Unfetched leads: Kerala Tourism temple page (keralatourism.org/temples/wayanad/valliyoorkkavu), Kerala Tourism Pazhassi circuit page (keralatourism.org/thalassery/tourist-circuits/pazhassi/valliyoor-kavu), a second festival PDF (keralatourism.org/1000festivals//assets/uploads/pdf/1516079635-0.pdf) and the Wayanad district site (wayanad.gov.in/en/culture-heritage/). Classified as 'kavu' on the strength of the name; the source itself calls it a temple. The source's community name 'Adiyaras' is rendered here as Adiya."
+    },
+    {
+      "slug_hint": "thirunelli-temple-wayanad",
+      "site_type": "temple",
+      "district": "Wayanad",
+      "locality": "Thirunelli",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Tirunelli Temple",
+          "kind": "primary",
+          "source": "D-S19",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thirunelli Temple",
+          "kind": "alternate",
+          "source": "D-S23",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thirunelli temple",
+          "kind": "alternate",
+          "source": "D-S17",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thirunelly Temple",
+          "kind": "alternate",
+          "source": "D-S23",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Vishnu",
+          "local_name_en": "Chaturbhuja (four-armed) Vishnu",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "D-S23"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Bali Tharpanam on Karkidaka Vavu",
+          "name_ml": null,
+          "timing": "New-moon day of the Malayalam month of Karkidakam (July-August); one day, annual",
+          "source": "D-S19"
+        },
+        {
+          "name_en": "Vishu",
+          "name_ml": null,
+          "timing": "Malayalam New Year (date not stated in the source)",
+          "source": "D-S23"
+        },
+        {
+          "name_en": "Navaratri",
+          "name_ml": null,
+          "timing": "Not stated in the source",
+          "source": "D-S23"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple lies among forests in the Brahmagiri hills of the Western Ghats, in Thirunelli panchayat of Wayanad district, about 31 km from Mananthavady town.",
+          "statement_ml": "പശ്ചിമഘട്ടത്തിലെ ബ്രഹ്മഗിരി മലനിരകളിൽ, വനങ്ങൾക്കു നടുവിൽ, വയനാട് ജില്ലയിലെ തിരുനെല്ലി പഞ്ചായത്തിലാണ് ക്ഷേത്രം; മാനന്തവാടി പട്ടണത്തിൽ നിന്ന് ഏകദേശം 31 കിലോമീറ്റർ അകലെ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S19",
+              "locator": "Address and accessibility",
+              "summary": "Gives Thirunelli Panchayat, Wayanad, with Mananthavady town 31 km and Thirunelli bus station 400 m away.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S23",
+              "locator": "Location",
+              "summary": "Places the temple in the Brahmagiri hills of Wayanad amid dense forest in the Western Ghats; its phrase 'in Mananthavady town' conflicts with the 31 km figure in D-S19 (same publisher).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Vishnu, represented in four-armed (Chaturbhuja) form holding conch, discus, mace and lotus.",
+          "statement_ml": "വിഷ്ണുവാണ് പ്രധാന പ്രതിഷ്ഠ; ശംഖ്, ചക്രം, ഗദ, പത്മം എന്നിവ ധരിച്ച ചതുർബാഹു രൂപത്തിലാണ് വിഗ്രഹം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S23",
+              "locator": "Deity",
+              "summary": "Names Lord Vishnu as the deity, shown as Chaturbhuja Vishnu with conch, discus, mace and lotus.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to legend, Brahma built the temple and installed the image of Vishnu beneath a gooseberry (nelli) tree, from which the name Thirunelli is derived.",
+          "statement_ml": "ഐതിഹ്യമനുസരിച്ച്, ബ്രഹ്മാവാണ് ക്ഷേത്രം നിർമ്മിച്ച് ഒരു നെല്ലിമരച്ചുവട്ടിൽ വിഷ്ണുവിഗ്രഹം പ്രതിഷ്ഠിച്ചത്; തിരുനെല്ലി എന്ന പേര് ആ നെല്ലിമരത്തിൽ നിന്നാണ് ഉണ്ടായതെന്നും പറയപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S23",
+              "locator": "Legend",
+              "summary": "Says that according to legend Brahma built the temple and installed the Vishnu idol under an amla tree, and links the name to 'nelly'.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism says the temple is believed to be over a thousand years old; it cites no inscription or other evidence.",
+          "statement_ml": "ക്ഷേത്രത്തിന് ആയിരം വർഷത്തിലേറെ പഴക്കമുണ്ടെന്ന് വിശ്വസിക്കപ്പെടുന്നതായി കേരള ടൂറിസം പറയുന്നു; ശിലാലിഖിതമോ മറ്റ് തെളിവോ അത് ഉദ്ധരിക്കുന്നില്ല.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S23",
+              "locator": "History",
+              "summary": "States that the temple is believed to be over a thousand years old, with references in ancient texts, without specifics.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is built in the traditional Kerala style, with granite pillars, carvings and a sloping tiled roof.",
+          "statement_ml": "കരിങ്കൽത്തൂണുകളും കൊത്തുപണികളും ചരിഞ്ഞ ഓടുമേഞ്ഞ മേൽക്കൂരയുമുള്ള പരമ്പരാഗത കേരളീയ ശൈലിയിലാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S23",
+              "locator": "Architecture",
+              "summary": "Describes traditional Kerala style with intricate carvings, granite pillars and a sloping tiled roof.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "On Karkidaka Vavu, the new-moon day of the Malayalam month of Karkidakam (July-August), very large numbers of people come to the temple to perform bali tharpanam for their ancestors; Kerala Tourism puts participation at over 100,000.",
+          "statement_ml": "മലയാളമാസമായ കർക്കടകത്തിലെ അമാവാസിയായ കർക്കടക വാവിന് (ജൂലൈ-ഓഗസ്റ്റ്) പിതൃക്കൾക്ക് ബലിതർപ്പണം നടത്താൻ വൻ ജനാവലി ക്ഷേത്രത്തിലെത്തുന്നു; ഒരു ലക്ഷത്തിലേറെ പേർ പങ്കെടുക്കുന്നുവെന്നാണ് കേരള ടൂറിസത്തിന്റെ കണക്ക്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S19",
+              "locator": "Festival record",
+              "summary": "Records Bali Tharpana on Karkadaka Vavu in Karkidakam (July-August), one day, with over 100,000 participants.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "The rite begins with prayer at the temple; participants then go in batches to the Papanasini stream, where, standing in the water and guided by priests, they offer cooked rice and prayers, bathe, and return to the temple to pray.",
+          "statement_ml": "ക്ഷേത്രത്തിലെ പ്രാർത്ഥനയോടെയാണ് ചടങ്ങ് തുടങ്ങുന്നത്; തുടർന്ന് സംഘങ്ങളായി പാപനാശിനിയിലേക്ക് പോയി, വെള്ളത്തിൽ നിന്നുകൊണ്ട് കർമ്മികളുടെ നിർദേശപ്രകാരം അന്നവും പ്രാർത്ഥനയും അർപ്പിച്ച്, മുങ്ങിക്കുളിച്ച ശേഷം ക്ഷേത്രത്തിൽ മടങ്ങിയെത്തി പ്രാർത്ഥിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S19",
+              "locator": "Description",
+              "summary": "Describes the sequence: prayer at the temple, procession to Papanasini with the materials, offerings of boiled rice under priests' guidance while standing in water, a dip, and return to the temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "D-S23",
+              "locator": "Papanasini and rituals",
+              "summary": "Says the Papanasini stream rises in the Brahmagiri hills and flows near the temple, and that the temple is especially known for bali tharpanam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, Rama and Lakshmana performed the funeral rites of their father Dasaratha standing on a rock here, and rites performed at this place are believed to bring peace to departed souls.",
+          "statement_ml": "പാരമ്പര്യവിശ്വാസമനുസരിച്ച്, ശ്രീരാമനും ലക്ഷ്മണനും ഇവിടെയുള്ള ഒരു പാറയിൽ നിന്നുകൊണ്ട് പിതാവായ ദശരഥന്റെ പിതൃകർമ്മം നടത്തി; ഇവിടെ ചെയ്യുന്ന കർമ്മങ്ങൾ പരേതാത്മാക്കൾക്ക് ശാന്തി നൽകുമെന്നാണ് വിശ്വാസം.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S19",
+              "locator": "Legend/belief",
+              "summary": "Says Rama and Lakshmana are said to have performed Dasaratha's funeral rites standing on a rock at this temple, and that worship here is believed to liberate departed souls.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Thirunelli temple is a Vishnu temple set among forests in the Brahmagiri hills of Wayanad, about 31 km from Mananthavady. It is known above all for bali tharpanam, rites for ancestors performed at the Papanasini stream, especially on Karkidaka Vavu. Legend says Brahma installed the image beneath a gooseberry tree, and that Rama and Lakshmana performed their father's funeral rites here. All claims rest on Kerala Tourism pages.",
+      "summary_ml": "വയനാട്ടിലെ ബ്രഹ്മഗിരി മലനിരകളിൽ, വനങ്ങൾക്കു നടുവിൽ, മാനന്തവാടിയിൽ നിന്ന് ഏകദേശം 31 കിലോമീറ്റർ അകലെയുള്ള വിഷ്ണുക്ഷേത്രമാണ് തിരുനെല്ലി ക്ഷേത്രം. പാപനാശിനിയിൽ നടത്തുന്ന പിതൃബലിതർപ്പണത്തിന്, പ്രത്യേകിച്ച് കർക്കടക വാവിന്, ക്ഷേത്രം ഏറെ പ്രസിദ്ധമാണ്. ബ്രഹ്മാവ് നെല്ലിമരച്ചുവട്ടിൽ വിഗ്രഹം പ്രതിഷ്ഠിച്ചുവെന്നും ശ്രീരാമനും ലക്ഷ്മണനും പിതാവിന്റെ പിതൃകർമ്മം ഇവിടെ നടത്തിയെന്നുമാണ് ഐതിഹ്യം. എല്ലാ വിവരങ്ങളും കേരള ടൂറിസം പേജുകളെ ആശ്രയിച്ചുള്ളതാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source.",
+        "A second independent accountable source (both pages fetched are Kerala Tourism, so every claim is single_source or traditional_account).",
+        "Inscriptions, copper plates or scholarly dating; the stone aqueduct, Panchatheertham and Gundika cave shrine mentioned in lead sources.",
+        "Managing body.",
+        "Annual utsavam and its timing.",
+        "Coordinates: Kerala Tourism's temple page (https://keralatourism.org/temples/wayanad/thirunelli) appears to state them but was not fetched."
+      ],
+      "research_notes": "Two Kerala Tourism pages were fetched; they disagree on distance from Mananthavady (D-S23 says 'in Mananthavady town', D-S19 says 31 km), and the 31 km figure is used. Unfetched accountable leads: Thirunelly Grama Panchayat page (thirunellypanchayat.lsgkerala.gov.in/en/node/28), Onmanorama reports (onmanorama.com/news/kerala/2023/07/12/thirunelly-temple-ready-welcome-devotees-karkidaka-vavu-bali.html and onmanorama.com/travel/kerala/2023/05/18/wayanad-thirunelli-temple-an-enigma.html), Kerala Tourism Wayanad page (keralatourism.org/wayanad/thirunelli-temple-mananthavady.php) and the temple website named in D-S19 (www.thirunellitemple.com). D-S19's address line reads 'Mananthavady, Kalpetta, Wayanad - 673121'."
+    },
+    {
+      "slug_hint": "bathery-jain-temple-sulthan-bathery",
+      "site_type": "temple",
+      "district": "Wayanad",
+      "locality": "Sulthan Bathery",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Bathery Jain Temple",
+          "kind": "primary",
+          "source": "D-S24",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Jain Temples in Sultan Bathery",
+          "kind": "alternate",
+          "source": "D-S17",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Archaeological Survey of India (protected monument)",
+        "source": "D-S24"
+      },
+      "location": null,
+      "deities": [],
+      "festivals": [
+        {
+          "name_en": "Mahavir Jayanti",
+          "name_ml": null,
+          "timing": "Mahavir Jayanti (date not stated in the source)",
+          "source": "D-S24"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The Jain temple stands within the town limits of Sulthan Bathery in Wayanad district, about 2.5 km from the town centre. The surrounding area was formerly known as Ganapathi Vattam.",
+          "statement_ml": "വയനാട് ജില്ലയിലെ സുൽത്താൻ ബത്തേരി നഗരപരിധിക്കുള്ളിൽ, നഗരകേന്ദ്രത്തിൽ നിന്ന് ഏകദേശം 2.5 കിലോമീറ്റർ അകലെയാണ് ജൈനക്ഷേത്രം. ചുറ്റുമുള്ള പ്രദേശം മുമ്പ് ഗണപതിവട്ടം എന്നാണ് അറിയപ്പെട്ടിരുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S24",
+              "locator": "Names; location and access",
+              "summary": "Places the temple within Sulthan Bathery town limits, about 2.5 km from the centre, and says the area was earlier called Ganapathi Vattam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "The temple is believed to have been built in the 13th century and is described as one of the oldest surviving Jain monuments in Kerala; historians often associate its construction with the Vijayanagara rulers. The locality is said to have once had twelve Jain streets.",
+          "statement_ml": "പതിമൂന്നാം നൂറ്റാണ്ടിൽ നിർമ്മിച്ചതാണെന്ന് കരുതപ്പെടുന്ന ഈ ക്ഷേത്രം കേരളത്തിൽ ശേഷിക്കുന്ന ഏറ്റവും പഴക്കമുള്ള ജൈനസ്മാരകങ്ങളിലൊന്നായി വിവരിക്കപ്പെടുന്നു; ഇതിന്റെ നിർമ്മാണത്തെ ചരിത്രകാരന്മാർ പലപ്പോഴും വിജയനഗര ഭരണാധികാരികളുമായി ബന്ധപ്പെടുത്തുന്നു. ഈ പ്രദേശത്ത് ഒരുകാലത്ത് പന്ത്രണ്ട് ജൈനത്തെരുവുകൾ ഉണ്ടായിരുന്നുവെന്നും പറയപ്പെടുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S24",
+              "locator": "Period and significance",
+              "summary": "Says the temple is believed to date from the 13th century, is among the oldest surviving Jain monuments in Kerala, is linked by historians to Vijayanagara rulers, and that the area once had twelve traditional Jain streets.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is built of large granite blocks in a plain, sturdy manner with little ornament; its stone-pillared hall and sanctum survive largely intact.",
+          "statement_ml": "വലിയ കരിങ്കൽപ്പാളികൾ കൊണ്ട്, അലങ്കാരങ്ങൾ കുറഞ്ഞ ലളിതവും ഉറപ്പുള്ളതുമായ രീതിയിലാണ് നിർമ്മിതി; കൽത്തൂണുകളുള്ള മണ്ഡപവും ശ്രീകോവിലും ഏറെക്കുറെ കേടുകൂടാതെ നിലനിൽക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S24",
+              "locator": "Architecture",
+              "summary": "Describes construction in large granite blocks, simple and sturdy with minimal ornamentation, with the pillared hall and sanctum largely intact.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "It is believed that Tipu Sultan used the temple premises as an ammunition store during the Mysorean campaigns, and the town's name is said to derive from the 'battery' of artillery stationed here. After the Mysorean period the temple lay disused for about 150 years.",
+          "statement_ml": "മൈസൂർ പടയോട്ടക്കാലത്ത് ടിപ്പു സുൽത്താൻ ക്ഷേത്രപരിസരം വെടിക്കോപ്പ് സംഭരണശാലയായി ഉപയോഗിച്ചുവെന്ന് കരുതപ്പെടുന്നു; ഇവിടെ നിലയുറപ്പിച്ചിരുന്ന പീരങ്കിപ്പടയെ ('ബാറ്ററി') സൂചിപ്പിക്കുന്ന വാക്കിൽ നിന്നാണ് പട്ടണത്തിന്റെ പേര് ഉണ്ടായതെന്നും പറയപ്പെടുന്നു. മൈസൂർ കാലത്തിനു ശേഷം ഏകദേശം 150 വർഷം ക്ഷേത്രം ഉപയോഗിക്കപ്പെടാതെ കിടന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S24",
+              "locator": "History",
+              "summary": "Says it is believed Tipu Sultan used the premises as an ammunition store, that the town's name is said to have evolved from 'Battery', and that the temple fell into disuse for nearly 150 years.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "heritage_status",
+          "statement": "Kerala Tourism states that the temple is a protected monument under the Archaeological Survey of India.",
+          "statement_ml": "ഈ ക്ഷേത്രം ആർക്കിയോളജിക്കൽ സർവേ ഓഫ് ഇന്ത്യയുടെ കീഴിലുള്ള സംരക്ഷിത സ്മാരകമാണെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S24",
+              "locator": "Protection and condition",
+              "summary": "States that it is a protected monument under the ASI.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "Regular worship is not conducted in the temple. On Mahavir Jayanti the image of the presiding deity, now kept at the Ananthanatha temple in Kalpetta, is ceremonially brought to Sulthan Bathery so that devotees can worship.",
+          "statement_ml": "ക്ഷേത്രത്തിൽ നിത്യപൂജയില്ല. മഹാവീര ജയന്തി ദിനത്തിൽ, ഇപ്പോൾ കൽപ്പറ്റയിലെ അനന്തനാഥ ക്ഷേത്രത്തിൽ സൂക്ഷിച്ചിരിക്കുന്ന മൂലവിഗ്രഹം ഭക്തർക്ക് ആരാധിക്കാനായി ആചാരപൂർവം സുൽത്താൻ ബത്തേരിയിലേക്ക് കൊണ്ടുവരുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S24",
+              "locator": "Worship and festivals",
+              "summary": "Says regular worship is not conducted and that on Mahavir Jayanti the presiding deity's idol, housed at the Ananthanatha Temple in Kalpetta, is brought back for devotees.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "visitor_info",
+          "statement": "Kerala Tourism gives the visiting hours as 8 am to 12 noon and 2 pm to 6 pm.",
+          "statement_ml": "രാവിലെ 8 മുതൽ ഉച്ചയ്ക്ക് 12 വരെയും ഉച്ചകഴിഞ്ഞ് 2 മുതൽ വൈകുന്നേരം 6 വരെയുമാണ് സന്ദർശനസമയമെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "D-S24",
+              "locator": "Visiting hours",
+              "summary": "Lists 08:00 AM to 12:00 PM and 02:00 PM to 06:00 PM.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Bathery Jain Temple at Sulthan Bathery in Wayanad is a plain granite Jain temple believed to date from the 13th century and described as one of the oldest surviving Jain monuments in Kerala. It is believed to have been used by Tipu Sultan as an ammunition store, and Kerala Tourism states that it is a protected monument under the Archaeological Survey of India. Regular worship is not conducted, but the presiding image is brought here on Mahavir Jayanti. All claims here rest on a single Kerala Tourism page.",
+      "summary_ml": "വയനാട്ടിലെ സുൽത്താൻ ബത്തേരിയിലുള്ള ബത്തേരി ജൈനക്ഷേത്രം പതിമൂന്നാം നൂറ്റാണ്ടിലേതെന്ന് കരുതപ്പെടുന്ന, അലങ്കാരങ്ങൾ കുറഞ്ഞ കരിങ്കൽ നിർമ്മിതിയാണ്; കേരളത്തിൽ ശേഷിക്കുന്ന ഏറ്റവും പഴക്കമുള്ള ജൈനസ്മാരകങ്ങളിലൊന്നായി ഇത് വിവരിക്കപ്പെടുന്നു. ടിപ്പു സുൽത്താൻ ഇത് വെടിക്കോപ്പ് സംഭരണശാലയായി ഉപയോഗിച്ചുവെന്ന് കരുതപ്പെടുന്നു; ആർക്കിയോളജിക്കൽ സർവേ ഓഫ് ഇന്ത്യയുടെ സംരക്ഷിത സ്മാരകമാണിതെന്ന് കേരള ടൂറിസം പറയുന്നു. നിത്യപൂജയില്ലെങ്കിലും മഹാവീര ജയന്തിക്ക് മൂലവിഗ്രഹം ഇവിടെ കൊണ്ടുവരുന്നു. ഇവിടത്തെ എല്ലാ വിവരങ്ങളും കേരള ടൂറിസത്തിന്റെ ഒരൊറ്റ പേജിനെ ആശ്രയിച്ചുള്ളതാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source.",
+        "The Tirthankara to whom the temple is dedicated.",
+        "Confirmation of protected-monument status from the Archaeological Survey of India itself (ASI Thrissur Circle list or asi.nic.in CPM list not fetched).",
+        "A second independent accountable source (every claim is single_source).",
+        "Coordinates."
+      ],
+      "research_notes": "managing_body records ASI only in the sense of the protecting authority stated by Kerala Tourism; no page on day-to-day custody was fetched. Unfetched accountable leads: ASI list of centrally protected monuments (asi.nic.in/pdf/CPM_List.pdf), Kerala Tourism Wayanad page (keralatourism.org/wayanad/jain-temples-sultan-bathery.php), Ministry of Tourism rural tourism page (rural.tourism.gov.in/Bathery-Jain-Temple-attraction.html), Onmanorama feature on Jain heritage temples of Palakkad and Wayanad (onmanorama.com/lifestyle/keralaspora/2021/07/26/kerala-jain-heritage-temples-palakkad-wayanad.html) and The Hindu reports syndicated on inkl.com about ASI Jain sites in Wayanad. The Tipu Sultan and place-name statements are worded by the source as belief ('it is believed', 'is said to')."
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Triprangode Shiva Temple",
+      "name_ml": null,
+      "district": "Malappuram",
+      "locality": "Triprangode",
+      "site_type": "temple",
+      "seen_in": "D-S7",
+      "note": "Listed in Kerala Tourism's Temples of Kerala list for Malappuram; not researched."
+    },
+    {
+      "name": "Sukapuram Sree Dakshinamoorthy Temple",
+      "name_ml": null,
+      "district": "Malappuram",
+      "locality": null,
+      "site_type": "temple",
+      "seen_in": "D-S7",
+      "note": "Listed in Kerala Tourism's Temples of Kerala list for Malappuram; not researched."
+    },
+    {
+      "name": "Sree Neerputhoor Shiva Temple, Puthoor",
+      "name_ml": null,
+      "district": "Malappuram",
+      "locality": "Puthoor",
+      "site_type": "temple",
+      "seen_in": "D-S7",
+      "note": "Listed in Kerala Tourism's Temples of Kerala list for Malappuram; lesser-known temple, not researched."
+    },
+    {
+      "name": "Sree Balussery Vettakkorumakan Temple, Kozhikode",
+      "name_ml": null,
+      "district": "Kozhikode",
+      "locality": "Balussery (within the ruins of Balussery Kotta)",
+      "site_type": "temple",
+      "seen_in": "D-S22",
+      "note": "Listed in Kerala Tourism's Temples of Kerala list for Kozhikode as an ancient shrine inside the ruins of Balussery fort; lesser-known, not researched."
+    },
+    {
+      "name": "Azhakodi Devi Temple",
+      "name_ml": null,
+      "district": "Kozhikode",
+      "locality": null,
+      "site_type": "temple",
+      "seen_in": "D-S22",
+      "note": "Listed in Kerala Tourism's Temples of Kerala list for Kozhikode; not researched."
+    },
+    {
+      "name": "Puthur Durga Devi Temple, Puthiyangadi",
+      "name_ml": null,
+      "district": "Kozhikode",
+      "locality": "Puthiyangadi",
+      "site_type": "temple",
+      "seen_in": "D-S22",
+      "note": "Listed in Kerala Tourism's Temples of Kerala list for Kozhikode; not researched."
+    },
+    {
+      "name": "Ananthanatha Swami Temple",
+      "name_ml": null,
+      "district": "Wayanad",
+      "locality": "Near Kalpetta (per page URL)",
+      "site_type": "temple",
+      "seen_in": "D-S17",
+      "note": "Listed on Kerala Tourism's Wayanad pilgrim tourism index (Jain temple by name; not researched)."
+    },
+    {
+      "name": "Glass temple of Koottamunda",
+      "name_ml": null,
+      "district": "Wayanad",
+      "locality": "Koottamunda",
+      "site_type": "temple",
+      "seen_in": "D-S17",
+      "note": "Listed on Kerala Tourism's Wayanad pilgrim tourism index; not researched."
+    },
+    {
+      "name": "Thrissilery Shiva Temple",
+      "name_ml": null,
+      "district": "Wayanad",
+      "locality": null,
+      "site_type": "temple",
+      "seen_in": "D-S17",
+      "note": "Listed on Kerala Tourism's Wayanad pilgrim tourism index; not researched."
+    },
+    {
+      "name": "Pulpalli Sitadevi Temple",
+      "name_ml": null,
+      "district": "Wayanad",
+      "locality": "Pulpally",
+      "site_type": "temple",
+      "seen_in": "D-S17",
+      "note": "Listed on Kerala Tourism's Wayanad pilgrim tourism index; not researched."
+    },
+    {
+      "name": "Batheri Mahaganapthy Temple",
+      "name_ml": null,
+      "district": "Wayanad",
+      "locality": "Sultan Bathery",
+      "site_type": "temple",
+      "seen_in": "D-S17",
+      "note": "Name as spelt on Kerala Tourism's Wayanad pilgrim tourism index; not researched."
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "http://www.thirunavayatemple.org/",
+      "reason": "302 redirect to third-party platform divineguide.com (no official temple site at this address any more)"
+    },
+    {
+      "url": "http://www.thirumandhamkunnutemple.com/",
+      "reason": "script-rendered page; fetch returned metadata only, no readable content"
+    },
+    {
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507875993-0.pdf",
+      "reason": "403 from fetch proxy: shared web-fetch budget exhausted (100 per hour across all agents)"
+    },
+    {
+      "url": "https://wayanad.gov.in/en/culture-heritage/",
+      "reason": "403 from fetch proxy: shared web-fetch budget exhausted"
+    },
+    {
+      "url": "https://www.sahapedia.org/jain-temples-wayanad-vishnugudi-and-janardhanagudi",
+      "reason": "403 from fetch proxy: shared web-fetch budget exhausted (tried three times, spaced); never opened"
+    }
+  ],
+  "worker_notes": "COVERAGE: 10 researched sites (Malappuram 4, Kozhikode 3, Wayanad 3) and 11 candidates (Malappuram 3, Kozhikode 3, Wayanad 5). Research was cut short: the shared web-fetch budget (100 fetches per hour across all agents) ran out after about 20 fetches, later pages were obtained one at a time as the budget refilled, and the coordinator then asked group D to stop fetching and wrap up. In total 26 pages are cited as sources, all opened in this session. EVIDENCE QUALITY: only Thirunavaya, Kadampuzha and Kaliyattakkavu have claims supported by two independent accountable sources. Thirumandhamkunnu, all three Kozhikode sites and all three Wayanad sites rest on Kerala Tourism pages alone, so every claim there is single_source or traditional_account. Kerala Tourism pages mix legend and loosely dated statements ('6,000 years old', '1,300 years ago', '14th century') without citing evidence; such figures are recorded as belief or attributed to the source, never as established history. Incredible India (D-S3) closely parallels Kerala Tourism and was not counted as an independent source. DivineGuide (D-S6) is lead-only and supports no public claim. MALAYALAM: no Malayalam-script name could be recorded as found, except the Thirunavaya name normalised from an inflected caption in Kerala Kaumudi (as_found_in_source false). Malayalam statements and summaries are my own unreviewed translations, including place-name spellings. CAUTIONS: the fetch tool returns a model-made digest of each page, not the raw page, so quotations and 'not stated on the page' remarks should be spot-checked by a reviewer. Coordinates are exactly as stated by Kerala Tourism and unchecked. No images were researched. No Malabar Devaswom Board page, district (nic.in / gov.in) page, ASI page or State Archaeology page was opened for any site; the Malabar Devaswom Board is evidenced only for Kadampuzha, through the Devaswom's own site. Three sites are typed 'kavu' on the strength of their names (Lokanarkavu, Pisharikavu, Valliyoorkavu) although the sources call them temples; Kaliyattakkavu is the one clearly non-mainstream shrine (seasonal worship, cross-community and inter-faith festival). PRIVACY: names of the family owning Kaliyattakkavu, of living trustees and committee members, and a named Devaswom contact with phone number for Valliyoorkavu were seen in sources and deliberately left out. LEADS TO RESEARCH NEXT. Malappuram: (1) Thirumandhamkunnu second source and Pooram month: Kerala Tourism festival PDF keralatourism.org/1000festivals//assets/uploads/pdf/1507875993-0.pdf, and the official site thirumandhamkunnutemple.com, which needs a real browser; (2) confirmation of the present managing body of Thirunavaya Navamukunda temple from the Malabar Devaswom Board; (3) Kadampuzha official pages not yet read: Upa Devas, Architecture, Legend-Detailed and the Malayalam version (for the Malayalam name); (4) new sites from the Kerala Tourism list: Triprangode Shiva Temple, Sukapuram Sree Dakshinamoorthy Temple, Sree Neerputhoor Shiva Temple at Puthoor; (5) the Brahma temple at Thavanur mentioned on the Thirunavaya pages (D-S2, D-S3). Kozhikode: (1) Sree Balussery Vettakkorumakan Temple inside the Balussery fort ruins (keralatourism.org/temples/kozhikode/balussery-vettakkorumakan), the best lesser-known candidate; (2) second sources for Tali: Kerala Tourism event page keralatourism.org/event/revathi-pattathanam/90 and newspaper coverage of Revathi Pattathanam, plus the managing body; (3) Lokanarkavu: keralatourism.org/temples/kozhikode/lokanarkavu-vadakara, keralatourism.org/thalassery/folklore/lokanarkavu-temple and festival PDF keralatourism.org/1000festivals/assets/uploads/pdf/1530870083-0.pdf for Malayalam festival months; (4) Pisharikavu: a second source to settle the locality (page title says East Hill, body says Kollam near Koyilandy) and the managing body; (5) Azhakodi Devi Temple and Puthur Durga Devi Temple, Puthiyangadi; (6) kozhikode.nic.in and the Malabar Devaswom Board site, neither of which surfaced in searches. Wayanad: (1) the Jain temples Vishnugudi and Janardhanagudi near Panamaram: Sahapedia articles sahapedia.org/jain-temples-wayanad-vishnugudi-and-janardhanagudi and sahapedia.org/index.php/jainism-kerala-study-vishnugudi-and-janardhanagudi-temples-wayanad, never opened; (2) ASI confirmation of protected status for the Bathery Jain temple and the Panamaram temples: asi.nic.in/pdf/CPM_List.pdf and the ASI Thrissur Circle list; (3) Ananthanatha Swami Temple near Kalpetta, which according to D-S24 houses the Bathery temple's image (keralatourism.org/wayanad/ananthanatha-swami-temple.php); (4) Thirunelli second sources: thirunellypanchayat.lsgkerala.gov.in/en/node/28 and two Onmanorama reports listed in that site's research_notes; (5) Valliyoorkavu: keralatourism.org/temples/wayanad/valliyoorkkavu for coordinates and a second festival PDF; (6) the district page wayanad.gov.in/en/culture-heritage/ for tribal sacred places, none of which could be documented in this pass; (7) Pulpalli Sitadevi Temple (keralatourism.org/wayanad/pulpalli-sitadevi-temple.php, keralatourism.org/kerala-article/2024/seethadevi-temple/1390), Thrissilery Shiva Temple and the Glass temple of Koottamunda."
+}

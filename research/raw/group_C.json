@@ -1,0 +1,2766 @@
+{
+  "group": "C",
+  "researcher": "ai-research-agent",
+  "researched_on": "2026-11-28",
+  "districts": [
+    "Ernakulam",
+    "Thrissur",
+    "Palakkad"
+  ],
+  "sources": [
+    {
+      "ref": "C-S1",
+      "title": "Temples in Ernakulam (district listing)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/ernakulam",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Ernakulam district (list of ten temples)",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "Listing page only; used for candidates and to locate the individual temple pages."
+    },
+    {
+      "ref": "C-S2",
+      "title": "Thrikkakara Vamanamoorthy Temple, Ernakulam",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/ernakulam/thrikakkara-vamanamoorthy",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thrikkakara Vamanamoorthy Temple",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "Short page. States coordinates. Its remark about sanctum-wall engravings and '2,500 years' is vague and was used only cautiously."
+    },
+    {
+      "ref": "C-S3",
+      "title": "Cochin Devaswom Board (home page)",
+      "publisher": "Cochin Devaswom Board",
+      "url": "https://cochindevaswomboard.org/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "devaswom_board",
+      "reliability": "high",
+      "reliability_reason": "Official website of the statutory board that administers temples of the former Cochin State.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Cochin Devaswom Board temples (Ernakulam, Thrissur, Palakkad districts)",
+      "usage_restrictions": "Footer: 'Copyright @ 2025 Designed and Developed by CDB IT Cell'",
+      "notes": "Links to group pages (Thrissur, Thiruvanchikulam, Thiruvilwamala, Thrippunithura) and to the official sites of its major temples. The group pages were not fetched (fetch budget)."
+    },
+    {
+      "ref": "C-S4",
+      "title": "Chottanikkara Bhagavathy (official temple site, home page)",
+      "publisher": "Chottanikkara Devaswom, Cochin Devaswom Board",
+      "url": "https://chottanikkarabhagavathy.org",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "Official temple website, linked from the Cochin Devaswom Board site.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Chottanikkara Bhagavathy Temple",
+      "usage_restrictions": "Footer: 'Copyright © 2023 Chottanikkara Devaswom, All Rights Reserved.'",
+      "notes": "Gives deity description, daily schedule, 2026 festival dates and names the Cochin Devaswom Board. No Malayalam-script temple name on the page."
+    },
+    {
+      "ref": "C-S5",
+      "title": "Chottanikkara Bhagavathy Temple, Ernakulam",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/ernakulam/chottanikkara",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Chottanikkara Bhagavathy Temple",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "States coordinates and a 10th-century CE date without citing a basis."
+    },
+    {
+      "ref": "C-S6",
+      "title": "Iringole Bhagavathy Temple",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/ernakulam/iringole-kavu",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Iringole Kavu, Perumbavoor",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "States coordinates. Short page; no festival or management details."
+    },
+    {
+      "ref": "C-S7",
+      "title": "History (Chottanikkara Bhagavathy official site)",
+      "publisher": "Chottanikkara Devaswom, Cochin Devaswom Board",
+      "url": "https://chottanikkarabhagavathy.org/history.php",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "Official temple website, linked from the Cochin Devaswom Board site.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Chottanikkara Bhagavathy Temple",
+      "usage_restrictions": "Footer: 'Copyright © 2023 Chottanikkara Devaswom, All Rights Reserved.'",
+      "notes": "Despite the title, the page is devotional description and legend; it gives no dates. Same organisation as C-S4 and C-S8."
+    },
+    {
+      "ref": "C-S8",
+      "title": "Guruthy (Chottanikkara Bhagavathy official site)",
+      "publisher": "Chottanikkara Devaswom, Cochin Devaswom Board",
+      "url": "https://chottanikkarabhagavathy.org/guruthy.php",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "Official temple website, linked from the Cochin Devaswom Board site.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Chottanikkara Bhagavathy Temple, Kizhukkavu shrine",
+      "usage_restrictions": "Footer: 'Copyright © 2023 Chottanikkara Devaswom, All Rights Reserved.'",
+      "notes": "Same organisation as C-S4 and C-S7."
+    },
+    {
+      "ref": "C-S9",
+      "title": "Perumbavoor Municipality: tourist places (Iringole Kavu)",
+      "publisher": "Perumbavoor Municipality, Local Self Government Department, Government of Kerala",
+      "url": "https://perumbavoormunicipality.lsgkerala.gov.in/en/node/130",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official local-government website on the lsgkerala.gov.in domain.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Iringole Kavu, Perumbavoor",
+      "usage_restrictions": "not stated",
+      "notes": "English page. Gives grove area, legend, festivals. Does not name the managing body."
+    },
+    {
+      "ref": "C-S10",
+      "title": "Kallil (Kerala Images, image database of the project 'Jainism in Karnataka: History, Architecture and Religion')",
+      "publisher": "Abteilung für Asiatische und Islamische Kunstgeschichte, Universität Bonn (photographs credited to Julia A. B. Hegewald)",
+      "url": "https://www.ioa.uni-bonn.de/aik/de/forschung/projekte-1/jainism-in-karnataka-history-architecture-and-religion/image-database/kerala-images/kallil",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "academic",
+      "reliability": "high",
+      "reliability_reason": "University research-project page by an art-history department specialising in Jaina architecture.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Kallil cave temple",
+      "usage_restrictions": "not stated",
+      "notes": "Brief caption-level text; dates the cave to about the 8th to 10th centuries CE."
+    },
+    {
+      "ref": "C-S11",
+      "title": "Kallil temple and the mystery of the hanging boulder (travel feature)",
+      "publisher": "Onmanorama (Malayala Manorama)",
+      "url": "https://onmanorama.com/travel/kerala/2017/11/22/kallil-temple-mystery-hanging-boulder-perumbavoor.html",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "news_media",
+      "reliability": "medium",
+      "reliability_reason": "English portal of an established Malayalam newspaper; a travel feature, not an archaeological study.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Kallil Bhagavathy Temple, Methala",
+      "usage_restrictions": "not stated",
+      "notes": "No author named; URL date is 22 Nov 2017. Says the piece was originally written in Malayalam. Its '3rd century BC' date is given as a belief."
+    },
+    {
+      "ref": "C-S12",
+      "title": "Kallil cave temple, Methala",
+      "publisher": "C.P.R. Environmental Education Centre (Eco Heritage: Conservation of Ecological Heritage and Sacred Sites of India)",
+      "url": "https://ecoheritage.cpreec.org/kallil-cave-temple-methala/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "cultural_institution",
+      "reliability": "medium",
+      "reliability_reason": "Database of an established environmental-education centre, but this entry cites the temple's own website as its source.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Kallil cave temple, Methala",
+      "usage_restrictions": "Footer: 'Copyright @2022 Eco Heritage'",
+      "notes": "Entry credits kallilcavetemple.com (not fetched). Treat as dependent on the temple's own account."
+    },
+    {
+      "ref": "C-S13",
+      "title": "Thiruvairanikulam Mahadeva Temple",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/ernakulam/thiruvairanikulam-mahadeva",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thiruvairanikulam Mahadeva Temple",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "States coordinates. Refers readers to thiruvairanikkulamtemple.org, which could not be fetched (fetch budget)."
+    },
+    {
+      "ref": "C-S14",
+      "title": "Kallil Bhagavati Temple, Ernakulam: a spiritual haven (article, 2024)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/kerala-article/2024/kallil-bhagavati-temple-ernakulam-a-spiritual-haven/1409",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Kallil Bhagavati Temple",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "Promotional article; says 'over 1,500 years old' and 120 steps. Does not mention the Jain images."
+    },
+    {
+      "ref": "C-S15",
+      "title": "History of Thrikkakara (Onam microsite)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/onam/history/thrikkakara-charitham",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thrikkakara temple and the Onam tradition",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "Mixes legend, tradition and a few dated statements (1921 renovation). A Malayalam version is linked but was not fetched."
+    },
+    {
+      "ref": "C-S16",
+      "title": "Thiruvonamahotsavam at Thrikkakkara Vamana Moorthy Temple (Kerala 365 campaign)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/campaigns/kerala365/thiruvonamahotsavam-thrikkakkara",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thrikkakara Vamanamoorthy Temple",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "Gives address and says the temple has inscriptions of the 10th to 13th centuries. Its claim that this is the only Vamana temple was not used."
+    },
+    {
+      "ref": "C-S17",
+      "title": "About us (Cochin Devaswom Board)",
+      "publisher": "Cochin Devaswom Board",
+      "url": "https://cochindevaswomboard.org/aboutus.html",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "devaswom_board",
+      "reliability": "high",
+      "reliability_reason": "Official website of the statutory board that administers temples of the former Cochin State.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Cochin Devaswom Board",
+      "usage_restrictions": "Footer: 'Copyright @ 2025 Designed and Developed by CDB IT Cell'",
+      "notes": "States the Board was constituted under the Travancore-Cochin Hindu Religious Institutions Act, 1950 and works through five groups. Contains the Malayalam welcome line with the Board's name."
+    },
+    {
+      "ref": "C-S18",
+      "title": "Temples in Thrissur (district listing)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/thrissur",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thrissur district (list of 22 temples)",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "Listing page only; used for candidates. Each entry links to an individual Kerala Tourism temple page, none of which could be fetched except Vadakkumnathan (shared fetch budget)."
+    },
+    {
+      "ref": "C-S21",
+      "title": "Vadakkumnathan Temple",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/thrissur/vadakkumnathan",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Vadakkumnathan Temple, Thrissur",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "Short page. States coordinates. Does not name the deity in its text (the temple is filed under 'Shiva Temples'), gives no dates and does not give the year of the UNESCO award."
+    },
+    {
+      "ref": "C-S19",
+      "title": "Places of Worship",
+      "publisher": "Palakkad District Administration, Government of Kerala (palakkad.nic.in)",
+      "url": "https://palakkad.nic.in/?p=24729",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official district website on the nic.in government domain.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Palakkad district: twelve places of worship",
+      "usage_restrictions": "not stated on the fetched page",
+      "notes": "Short tourist-style entries with no citations. Names no managing bodies and gives no Malayalam-calendar festival timings. It also describes Thiruvilwamala, which Kerala Tourism lists under Thrissur district."
+    },
+    {
+      "ref": "C-S20",
+      "title": "Kalpathy Agraharam and Kalpathy Ratholsavam (Malabar microsite)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/malabar/kalpathy-agraharam/27",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Kalpathy agraharam and its Siva temple, Palakkad",
+      "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; separate Copyright and Terms of Use pages are linked but were not read",
+      "notes": "Brief. Dates the Brahmin settlement to the 1790s, which sits uneasily with the 1425 date the district website gives for the temple."
+    }
+  ],
+  "sites": [
+    {
+      "slug_hint": "chottanikkara-bhagavathy-temple-chottanikkara",
+      "site_type": "temple",
+      "district": "Ernakulam",
+      "locality": "Chottanikkara",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Chottanikkara Bhagavathy Temple",
+          "kind": "primary",
+          "source": "C-S5",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Chottanikkara Bhagavathy",
+          "kind": "alternate",
+          "source": "C-S4",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Cochin Devaswom Board",
+        "source": "C-S4"
+      },
+      "location": {
+        "lat": 9.933105,
+        "lng": 76.391165,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "C-S5"
+      },
+      "deities": [
+        {
+          "name_en": "Bhagavathy (Mother Goddess)",
+          "local_name_en": "Rajarajeswari",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "C-S4"
+        },
+        {
+          "name_en": "Vishnu",
+          "local_name_en": "Mahavishnu (on the same pedestal as the goddess)",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S4"
+        },
+        {
+          "name_en": "Bhadrakali",
+          "local_name_en": "Kizhukkavu Bhagavathy",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S4"
+        },
+        {
+          "name_en": "Sastha",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S4"
+        },
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S4"
+        },
+        {
+          "name_en": "Ganapathi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S4"
+        },
+        {
+          "name_en": "Naga deities",
+          "local_name_en": "Nagas",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S4"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Makam Thozhal",
+          "name_ml": null,
+          "timing": "Makam asterism in the Malayalam month of Kumbham (February-March); the temple site lists 2 March 2026",
+          "source": "C-S4"
+        },
+        {
+          "name_en": "Annual Ulsavam",
+          "name_ml": null,
+          "timing": "Temple site lists 24 February to 5 March 2026",
+          "source": "C-S4"
+        },
+        {
+          "name_en": "Navarathri Maholsavam",
+          "name_ml": null,
+          "timing": "Temple site lists 11 to 21 October 2026",
+          "source": "C-S4"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "Kerala Tourism places the temple in the suburbs of Kochi, in Ernakulam district. The temple's own site describes the setting as hilly country with green turf and farmland.",
+          "statement_ml": "കേരള ടൂറിസം ഈ ക്ഷേത്രത്തെ എറണാകുളം ജില്ലയിൽ കൊച്ചിയുടെ പ്രാന്തപ്രദേശത്തായി രേഖപ്പെടുത്തുന്നു. കുന്നുകളും പച്ചപ്പും കൃഷിയിടങ്ങളും നിറഞ്ഞ പ്രദേശത്താണ് ക്ഷേത്രമെന്ന് ക്ഷേത്രത്തിന്റെ സ്വന്തം വെബ്സൈറ്റ് വിവരിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S5",
+              "locator": "Main description",
+              "summary": "Says the temple is in the suburbs of Kochi in Ernakulam district and gives coordinates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S7",
+              "locator": "Opening description",
+              "summary": "Describes a hilly region with green turf and farmland around the temple; gives no address.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is the goddess Rajarajeswari, worshipped as Saraswathy in the morning, Lakshmi at noon and Durga in the evening.",
+          "statement_ml": "രാജരാജേശ്വരിയാണ് പ്രധാന ദേവത; രാവിലെ സരസ്വതിയായും ഉച്ചയ്ക്ക് ലക്ഷ്മിയായും വൈകുന്നേരം ദുർഗ്ഗയായും ദേവിയെ ആരാധിക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S4",
+              "locator": "Home page, description of the deity",
+              "summary": "Names the main deity Rajarajeswari (Adiparasakthi), worshipped as Saraswathy in the morning, Lakshmi at noon and Durga in the evening.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S5",
+              "locator": "Main description",
+              "summary": "Says the deity Rajarajeswari is worshipped in three forms: Saraswathy in the morning, Lakshmi at noon, Durga in the evening.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "According to the temple's website, an idol of Mahavishnu shares the goddess's pedestal, which is why she is invoked as Ammenarayana, Devinarayana, Lakshminarayana and Bhadrenarayana. Brahma, Siva, Ganapathi, Subramanya and Sastha are also represented on the same pedestal.",
+          "statement_ml": "ക്ഷേത്രത്തിന്റെ വെബ്സൈറ്റ് പ്രകാരം ദേവിയുടെ പീഠത്തിൽത്തന്നെ മഹാവിഷ്ണുവിന്റെ വിഗ്രഹവുമുണ്ട്; അതിനാലാണ് അമ്മേ നാരായണ, ദേവീ നാരായണ, ലക്ഷ്മീ നാരായണ, ഭദ്രേ നാരായണ എന്നീ നാമങ്ങളിൽ ദേവിയെ വിളിക്കുന്നത്. ബ്രഹ്മാവ്, ശിവൻ, ഗണപതി, സുബ്രഹ്മണ്യൻ, ശാസ്താവ് എന്നിവരും ഇതേ പീഠത്തിലുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S4",
+              "locator": "Home page, description of the deity",
+              "summary": "Explains the Narayana epithets by the Mahavishnu idol on the same pedestal and lists the other deities on it.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism states that the temple dates back to the 10th century CE. The temple's own website gives no founding date.",
+          "statement_ml": "ക്ഷേത്രത്തിന് ക്രി.വ. പത്താം നൂറ്റാണ്ടോളം പഴക്കമുണ്ടെന്ന് കേരള ടൂറിസം പറയുന്നു. ക്ഷേത്രത്തിന്റെ സ്വന്തം വെബ്സൈറ്റിൽ സ്ഥാപനകാലം നൽകിയിട്ടില്ല.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S5",
+              "locator": "Main description",
+              "summary": "Says the temple dates back to the 10th century CE; no basis is cited.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S7",
+              "locator": "Whole page",
+              "summary": "The temple's history page gives no dates.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "The temple's own account describes the main idol as self-manifested (swayambhu) in laterite and calls it Rudraksha Sila.",
+          "statement_ml": "പ്രധാന വിഗ്രഹം ചെങ്കല്ലിൽ സ്വയംഭൂവായതാണെന്നും അത് രുദ്രാക്ഷശില എന്നറിയപ്പെടുന്നുവെന്നും ക്ഷേത്രത്തിന്റെ സ്വന്തം വിവരണം പറയുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S7",
+              "locator": "Description of the idol",
+              "summary": "Describes the idol as swayambhu laterite known as Rudraksha Sila, golden in appearance when adorned.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to the temple's tradition, the goddess appeared in full adornment to Vilwamangalam Swamiyar on Makam day, and the west-facing idol of the Kizhukkavu shrine is believed to have been installed by him. The temple's site adds that legends name Bhogacharya, Adi Sankaracharya, Kakkasseri Bhattathiri and Chemmangattu Bhattathiri among those who worshipped here.",
+          "statement_ml": "ക്ഷേത്ര പാരമ്പര്യമനുസരിച്ച്, മകം നാളിൽ വില്വമംഗലം സ്വാമിയാർക്ക് ദേവി സർവ്വാഭരണവിഭൂഷിതയായി ദർശനം നൽകി; കീഴ്ക്കാവിലെ പടിഞ്ഞാറോട്ട് ദർശനമായ വിഗ്രഹം പ്രതിഷ്ഠിച്ചത് അദ്ദേഹമാണെന്നും വിശ്വസിക്കപ്പെടുന്നു. ഭോഗാചാര്യർ, ആദിശങ്കരാചാര്യർ, കാക്കശ്ശേരി ഭട്ടതിരി, ചെമ്മങ്ങാട്ട് ഭട്ടതിരി എന്നിവർ ഇവിടെ ആരാധന നടത്തിയതായി ഐതിഹ്യങ്ങൾ പറയുന്നുവെന്ന് ക്ഷേത്രത്തിന്റെ സൈറ്റ് കൂട്ടിച്ചേർക്കുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S4",
+              "locator": "Home page, Makom Thozhal",
+              "summary": "Says Bhagavathy appeared in full attire to Vilwamangalam Swamiyar on Makom day and is believed to appear on that day each year.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S7",
+              "locator": "Legends and Kizhukkavu passages",
+              "summary": "Under 'Legends say', lists the sages and scholars said to have worshipped the deity; says the Kizhukkavu idol is believed to have been installed by Vilwamangalam Swamiyar.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S8",
+              "locator": "Kizhukkavu description",
+              "summary": "Repeats that the west-facing Kizhukkavu idol is believed to have been installed by Vilwamangalam Swamiyar.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Makam Thozhal, observed on the Makam asterism in the Malayalam month of Kumbham (February-March), is among the temple's most important festivals.",
+          "statement_ml": "കുംഭമാസത്തിലെ (ഫെബ്രുവരി-മാർച്ച്) മകം നക്ഷത്രത്തിൽ നടക്കുന്ന മകം തൊഴൽ ക്ഷേത്രത്തിലെ ഏറ്റവും പ്രധാന ഉത്സവങ്ങളിലൊന്നാണ്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S4",
+              "locator": "Home page, festivals",
+              "summary": "Calls Makom Thozhal the most important festival, held in Kumbham (February/March); lists the 2026 date.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S5",
+              "locator": "Main description",
+              "summary": "Says Makam Thozhal is celebrated on the Makam asterism in Kumbham, mid-February to mid-March, and is one of the most important festivals.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "Guruthy is offered at the Kizhukkavu shrine, which stands on the eastern side of the temple pond. The temple's site says the Valiya Guruthy is performed nightly at about 8:45 pm, after the Athazha pooja, by the chief priest of the main shrine, with the guruthy prepared in twelve large vessels.",
+          "statement_ml": "ക്ഷേത്രക്കുളത്തിന്റെ കിഴക്കുവശത്തുള്ള കീഴ്ക്കാവിലാണ് ഗുരുതി നടത്തുന്നത്. അത്താഴപൂജയ്ക്കുശേഷം രാത്രി ഏകദേശം 8.45-ന് പ്രധാന ശ്രീകോവിലിലെ മേൽശാന്തി വലിയ ഗുരുതി നടത്തുന്നുവെന്നും പന്ത്രണ്ട് വലിയ പാത്രങ്ങളിലാണ് ഗുരുതി തയ്യാറാക്കുന്നതെന്നും ക്ഷേത്രത്തിന്റെ സൈറ്റ് പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S8",
+              "locator": "Whole page",
+              "summary": "Describes the Valiya Guruthy at Kizhukkavu: after Athazha pooja, about 8:45 pm nightly, by the chief priest, prepared in 12 cauldrons.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S4",
+              "locator": "Daily schedule",
+              "summary": "Lists Guruthi Nivedyam at Kizhukavu in the morning and evening and Valiya Guruthi after 8:30 pm.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Devotees traditionally believe that worship here, especially attending the Guruthy at Kizhukkavu, relieves mental afflictions. The temple's site describes an old pala tree north-east of the sanctum studded with iron nails driven in by afflicted devotees. This is a belief, not a medical finding.",
+          "statement_ml": "ഇവിടത്തെ ആരാധന, പ്രത്യേകിച്ച് കീഴ്ക്കാവിലെ ഗുരുതിയിൽ പങ്കെടുക്കുന്നത്, മാനസിക പീഡകൾ അകറ്റുമെന്ന് ഭക്തർ പരമ്പരാഗതമായി വിശ്വസിക്കുന്നു. ബാധിതരായ ഭക്തർ തറച്ച ഇരുമ്പാണികൾ നിറഞ്ഞ ഒരു പഴയ പാലമരം ശ്രീകോവിലിന്റെ വടക്കുകിഴക്കായി ഉണ്ടെന്ന് ക്ഷേത്രത്തിന്റെ സൈറ്റ് വിവരിക്കുന്നു. ഇത് വിശ്വാസമാണ്; വൈദ്യശാസ്ത്രപരമായ കണ്ടെത്തലല്ല.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S5",
+              "locator": "Main description",
+              "summary": "Says the deity is believed to have the power to cure mental illness.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S7",
+              "locator": "Kizhukkavu and Pala tree passages",
+              "summary": "States the belief that attending the Valiya Guruthy cures mental afflictions and describes the nail-studded Pala tree north-east of the sanctum.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S4",
+              "locator": "Home page",
+              "summary": "Says the Bhadrakali at Kizhukkavu is believed to drive out evil spirits after bhajanam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The temple is administered by the Cochin Devaswom Board, and Chottanikkara is one of the five groups through which the Board manages its institutions. The temple's site calls it the most important of the 393 shrines under the Board.",
+          "statement_ml": "കൊച്ചിൻ ദേവസ്വം ബോർഡാണ് ക്ഷേത്രം ഭരിക്കുന്നത്; ബോർഡ് തങ്ങളുടെ സ്ഥാപനങ്ങൾ ഭരിക്കുന്ന അഞ്ച് ഗ്രൂപ്പുകളിലൊന്നാണ് ചോറ്റാനിക്കര. ബോർഡിനു കീഴിലുള്ള 393 ക്ഷേത്രങ്ങളിൽ ഏറ്റവും പ്രധാനപ്പെട്ടതാണിതെന്ന് ക്ഷേത്രത്തിന്റെ സൈറ്റ് പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S4",
+              "locator": "Home page, introduction and administration",
+              "summary": "Calls the temple the most important among the 393 shrines under the Cochin Devaswom Board, spread across three districts.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S17",
+              "locator": "About us",
+              "summary": "Says the Board's affairs are administered through five groups: Chottanikkara, Thrissur, Thiruvanchikulam, Thiruvilwamala and Thripunithura.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S3",
+              "locator": "Home page links",
+              "summary": "Lists Chottanikkara among the Board's major temples with a link to its official site.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Chottanikkara Bhagavathy Temple, in the suburbs of Kochi, is dedicated to the goddess Rajarajeswari, who is worshipped as Saraswathy, Lakshmi and Durga at different times of day. It is administered by the Cochin Devaswom Board and is known for the Makam Thozhal festival in Kumbham and the nightly Guruthy at its Kizhukkavu shrine. Its origin stories, including the goddess's appearance to Vilwamangalam Swamiyar, are traditional accounts.",
+      "summary_ml": "കൊച്ചിയുടെ പ്രാന്തപ്രദേശത്തുള്ള ചോറ്റാനിക്കര ഭഗവതി ക്ഷേത്രത്തിൽ രാജരാജേശ്വരിയാണ് പ്രതിഷ്ഠ; ദിവസത്തിന്റെ വിവിധ സമയങ്ങളിൽ സരസ്വതി, ലക്ഷ്മി, ദുർഗ്ഗ എന്നീ ഭാവങ്ങളിൽ ദേവിയെ ആരാധിക്കുന്നു. കൊച്ചിൻ ദേവസ്വം ബോർഡ് ഭരിക്കുന്ന ഈ ക്ഷേത്രം കുംഭത്തിലെ മകം തൊഴലിനും കീഴ്ക്കാവിലെ രാത്രി ഗുരുതിക്കും പ്രസിദ്ധമാണ്. വില്വമംഗലം സ്വാമിയാർക്ക് ദേവി ദർശനം നൽകിയതുൾപ്പെടെയുള്ള ഉത്ഭവകഥകൾ പരമ്പരാഗത വിവരണങ്ങളാണ്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name of the temple from a fetched source",
+        "Any documentary or epigraphic basis for the 10th-century date given by Kerala Tourism",
+        "Architecture of the Melkavu and Kizhukkavu shrines",
+        "The commonly repeated Kannappan origin legend (not on the pages fetched)",
+        "Protected-monument status, if any"
+      ],
+      "research_notes": "Coordinates are as stated on the Kerala Tourism page and were not independently checked, so accuracy is marked approximate. The official festivals and poojas pages were not fetched because the shared fetch budget ran out. The temple site and the Cochin Devaswom Board site are treated as one organisation for status purposes."
+    },
+    {
+      "slug_hint": "thrikkakara-vamanamoorthy-temple-thrikkakara",
+      "site_type": "temple",
+      "district": "Ernakulam",
+      "locality": "Thrikkakara, Kochi",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thrikkakara Vamanamoorthy Temple",
+          "kind": "primary",
+          "source": "C-S2",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thrikkakkara Vamana Moorthy Temple",
+          "kind": "alternate",
+          "source": "C-S16",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.035415,
+        "lng": 76.329477,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "C-S2"
+      },
+      "deities": [
+        {
+          "name_en": "Vishnu (Vamana incarnation)",
+          "local_name_en": "Vamanamoorthy",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "C-S2"
+        },
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S15"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Thiruvonamahotsavam (Onam festival)",
+          "name_ml": null,
+          "timing": "Onam season; Kerala Tourism's Onam history page (C-S15) describes Onam as running from Atham to Thiruvonam in the month of Chingam",
+          "source": "C-S2"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple stands at Thrikkakara in Kochi, on the Edappally-Pukkattupady road, in a compound that Kerala Tourism describes as about 10 acres.",
+          "statement_ml": "കൊച്ചിയിലെ തൃക്കാക്കരയിൽ ഇടപ്പള്ളി-പൂക്കാട്ടുപടി റോഡിലാണ് ക്ഷേത്രം; ഏകദേശം 10 ഏക്കർ വിസ്തൃതിയുള്ള വളപ്പിലാണ് ഇതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S16",
+              "locator": "Address and access",
+              "summary": "Gives the address on Edappally-Pukkattupady Road, Thrikkakara, Kochi, and distances to Aluva station (about 9 km) and Cochin airport (about 15 km).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S15",
+              "locator": "Description of the temple",
+              "summary": "Says the temple is halfway between Edappally and Pookattu Padi on about 10 acres.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Vamana, the fifth incarnation of Vishnu, in an east-facing shrine. The compound also contains a separate temple of Shiva.",
+          "statement_ml": "വിഷ്ണുവിന്റെ അഞ്ചാമത്തെ അവതാരമായ വാമനനാണ് പ്രധാന പ്രതിഷ്ഠ; കിഴക്കോട്ടാണ് ദർശനം. ഇതേ വളപ്പിൽ ശിവന്റെ പ്രത്യേക ക്ഷേത്രവുമുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S2",
+              "locator": "Main description",
+              "summary": "Names Lord Vamana, the fifth incarnation of Vishnu, as presiding deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S15",
+              "locator": "Description of the temple",
+              "summary": "Says the compound holds two temples: the east-facing Vamanamoorthy shrine and one for Shiva.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "inscription",
+          "statement": "Kerala Tourism states that the temple has inscriptions dating from the 10th to the 13th century.",
+          "statement_ml": "പത്താം നൂറ്റാണ്ടു മുതൽ പതിമൂന്നാം നൂറ്റാണ്ടു വരെയുള്ള ലിഖിതങ്ങൾ ക്ഷേത്രത്തിലുണ്ടെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S16",
+              "locator": "Description",
+              "summary": "Describes the temple as centuries old with inscriptions dating from the 10th to the 13th century; no individual inscription is cited.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the place was originally called Thrikalkkara, a name tied to the legend that Vishnu as Vamana came here to meet King Mahabali and sent him to the netherworld. Another folk account says the sage Kapila did penance here and asked Vishnu to remain as the deity of the place.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച് ഈ സ്ഥലത്തിന്റെ ആദ്യനാമം തൃക്കാൽക്കര എന്നായിരുന്നു; വാമനരൂപത്തിൽ വിഷ്ണു ഇവിടെയെത്തി മഹാബലിയെ പാതാളത്തിലേക്ക് അയച്ചു എന്ന ഐതിഹ്യവുമായി ഈ പേര് ബന്ധപ്പെട്ടിരിക്കുന്നു. കപില മഹർഷി ഇവിടെ തപസ്സു ചെയ്ത് വിഷ്ണുവിനോട് ഇവിടത്തെ ദേവനായി വസിക്കാൻ അപേക്ഷിച്ചുവെന്ന് മറ്റൊരു നാടോടിക്കഥ പറയുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S15",
+              "locator": "Name and legend",
+              "summary": "Gives the Thrikalkkara derivation, the Vamana-Mahabali legend and the Kapila Maharshi folktale, all as belief or folklore.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S16",
+              "locator": "Legend",
+              "summary": "Says Vamana, in the guise of a Brahmin boy, ended the rule of King Mahabali.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Kerala Tourism's account of Onam relates that a Chera Perumal ruler held an annual gathering of subordinate kings and chieftains at this temple, with festivities running from Thiruvonam in Karkidakam to Thiruvonam in Chingam and ending in ten days of Onam from Atham to Thiruvonam. Onam is believed to have spread from here across Kerala.",
+          "statement_ml": "ചേരമാൻ പെരുമാൾ ഈ ക്ഷേത്രത്തിൽ സാമന്തരാജാക്കന്മാരുടെയും നാടുവാഴികളുടെയും വാർഷിക സമ്മേളനം നടത്തിയിരുന്നുവെന്നും, കർക്കടകത്തിലെ തിരുവോണം മുതൽ ചിങ്ങത്തിലെ തിരുവോണം വരെ നീണ്ട ആഘോഷം അത്തം മുതൽ തിരുവോണം വരെയുള്ള പത്തു ദിവസത്തെ ഓണാഘോഷത്തോടെ സമാപിച്ചിരുന്നുവെന്നും കേരള ടൂറിസത്തിന്റെ ഓണവിവരണം പറയുന്നു. ഓണാഘോഷം ഇവിടെനിന്ന് കേരളമാകെ വ്യാപിച്ചതായി വിശ്വസിക്കപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S15",
+              "locator": "Chera period and festival",
+              "summary": "Relates the annual assembly under Cheraman Perumal, the festival span from Karkidakam Thiruvonam to Chingam Thiruvonam, 56 local kings and 64 village chieftains as invitees, and the belief that Onam began here and spread through the state.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism records that Sreemoolam Thirunal had the temple refurbished in 1921.",
+          "statement_ml": "1921-ൽ ശ്രീമൂലം തിരുനാൾ ക്ഷേത്രം പുതുക്കിപ്പണിയിച്ചതായി കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S15",
+              "locator": "Later history",
+              "summary": "Says Sreemoolam Thirunal refurbished the temple in 1921, after a long decline that the page dates from the 12th century.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The temple's Onam festival, the Thiruvonamahotsavam, is marked by special rites and a traditional Onam feast served to all devotees. Kerala Tourism calls the temple the epicentre of Onam celebrations in Kerala.",
+          "statement_ml": "ക്ഷേത്രത്തിലെ ഓണോത്സവമായ തിരുവോണ മഹോത്സവത്തിൽ പ്രത്യേക ചടങ്ങുകളും എല്ലാ ഭക്തർക്കും ഓണസദ്യയും ഉണ്ട്. കേരളത്തിലെ ഓണാഘോഷങ്ങളുടെ കേന്ദ്രമെന്നാണ് കേരള ടൂറിസം ഈ ക്ഷേത്രത്തെ വിശേഷിപ്പിക്കുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S2",
+              "locator": "Main description",
+              "summary": "Calls the temple the epicentre of Onam celebrations, with special rituals and an Onam feast for all devotees during the Thiruvonamahotsavam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S16",
+              "locator": "Festival",
+              "summary": "Describes the Thiruvonamahotsavam as noted for its festivities, with many special rites performed at the temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Kerala Tourism notes engravings on the walls of the sanctum, which it associates with the Onam tradition.",
+          "statement_ml": "ശ്രീകോവിലിന്റെ ചുമരുകളിൽ കൊത്തുപണികളുണ്ടെന്നും അവ ഓണപാരമ്പര്യവുമായി ബന്ധപ്പെട്ടതാണെന്നും കേരള ടൂറിസം സൂചിപ്പിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S2",
+              "locator": "Main description",
+              "summary": "Says the temple is noted for engravings on the sanctum walls relating to Onam celebrations; the page's dating remark ('nearly 2,500 years') is vague and is not repeated here.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Thrikkakara Vamanamoorthy Temple in Kochi is dedicated to Vamana, an incarnation of Vishnu, with a separate Shiva temple in the same compound. Kerala Tourism records inscriptions of the 10th to 13th centuries and a refurbishment in 1921. Tradition links the place with the Vamana-Mahabali legend and the origin of Onam, and the temple's Thiruvonamahotsavam remains its principal festival.",
+      "summary_ml": "കൊച്ചിയിലെ തൃക്കാക്കര വാമനമൂർത്തി ക്ഷേത്രത്തിൽ വിഷ്ണുവിന്റെ അവതാരമായ വാമനനാണ് പ്രതിഷ്ഠ; ഇതേ വളപ്പിൽ പ്രത്യേക ശിവക്ഷേത്രവുമുണ്ട്. പത്താം നൂറ്റാണ്ടു മുതൽ പതിമൂന്നാം നൂറ്റാണ്ടു വരെയുള്ള ലിഖിതങ്ങളും 1921-ലെ പുനരുദ്ധാരണവും കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു. വാമന-മഹാബലി ഐതിഹ്യവുമായും ഓണത്തിന്റെ ഉത്ഭവവുമായും പാരമ്പര്യം ഈ സ്ഥലത്തെ ബന്ധിപ്പിക്കുന്നു; തിരുവോണ മഹോത്സവമാണ് ക്ഷേത്രത്തിലെ പ്രധാന ഉത്സവം.",
+      "image": null,
+      "missing": [
+        "Managing body: the Travancore Devaswom Board is widely named, but no fetched accountable page stated it",
+        "Malayalam-script name from a fetched source",
+        "Scholarly or epigraphic citation for the inscriptions (for example the Travancore Archaeological Series)",
+        "Exact festival calendar (kodiyettu star, number of days)",
+        "Protected-monument status, if any"
+      ],
+      "research_notes": "Every source here is a Kerala Tourism page, so no claim could be raised above single_source. Search results pointed to Travancore Archaeological Series volumes on tamildigitallibrary.in and archive.org as leads for the inscriptions; they were not opened. C-S16's statement that this is the only temple dedicated to Vamana was not used because it is a superlative with no support. Coordinates are as stated by Kerala Tourism and were not independently checked."
+    },
+    {
+      "slug_hint": "iringole-kavu-perumbavoor",
+      "site_type": "kavu",
+      "district": "Ernakulam",
+      "locality": "Iringole, Perumbavoor",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Iringole Kavu",
+          "kind": "primary",
+          "source": "C-S9",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Iringole Bhagavathy Temple",
+          "kind": "alternate",
+          "source": "C-S6",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.108842,
+        "lng": 76.498258,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "C-S6"
+      },
+      "deities": [
+        {
+          "name_en": "Durga",
+          "local_name_en": "Iringole Bhagavathy",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "C-S6"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Poora Maholsavam",
+          "name_ml": null,
+          "timing": "Malayalam month of Meenam (March-April)",
+          "source": "C-S9"
+        },
+        {
+          "name_en": "Navaratri",
+          "name_ml": null,
+          "timing": "Not stated beyond the festival name",
+          "source": "C-S9"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "Iringole Kavu lies about 2 to 3 km from Perumbavoor town in Ernakulam district.",
+          "statement_ml": "എറണാകുളം ജില്ലയിൽ പെരുമ്പാവൂർ പട്ടണത്തിൽനിന്ന് ഏകദേശം 2-3 കിലോമീറ്റർ അകലെയാണ് ഇരിങ്ങോൾ കാവ്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S6",
+              "locator": "Main description",
+              "summary": "Places the temple about 2 km from Perumbavoor; nearest station Aluva (about 18 km) and Cochin airport (about 16 km).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S9",
+              "locator": "Iringole Kavu entry",
+              "summary": "Gives the distance as about 2-3 km from Perumbavoor town and about 35 km from Kochi.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "other",
+          "statement": "The shrine stands inside a forested sacred grove of about 50 acres, which the municipality describes as one of the largest and best-preserved sacred groves in Kerala.",
+          "statement_ml": "ഏകദേശം 50 ഏക്കർ വിസ്തൃതിയുള്ള വനനിബിഡമായ കാവിനുള്ളിലാണ് ക്ഷേത്രം; കേരളത്തിലെ ഏറ്റവും വലുതും നന്നായി സംരക്ഷിക്കപ്പെട്ടതുമായ കാവുകളിലൊന്നെന്ന് നഗരസഭ ഇതിനെ വിശേഷിപ്പിക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S6",
+              "locator": "Main description",
+              "summary": "Says the temple is in a forest spread over 50 acres.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S9",
+              "locator": "Iringole Kavu entry",
+              "summary": "Describes a dense forest of about 50 acres, one of Kerala's largest and best-preserved sacred groves.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is the goddess Durga, worshipped here as Bhagavathy.",
+          "statement_ml": "ദുർഗ്ഗാദേവിയാണ് പ്രധാന പ്രതിഷ്ഠ; ഭഗവതിയായി ഇവിടെ ആരാധിക്കപ്പെടുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S6",
+              "locator": "Main description",
+              "summary": "Says the temple is dedicated to Goddess Durga.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S9",
+              "locator": "Iringole Kavu entry",
+              "summary": "Calls it a forest temple dedicated to Goddess Bhagavathy (Durga).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The municipality's account says the goddess is regarded as taking three forms in the course of the day: Saraswati in the morning, Vana Durga at noon and Bhadrakali at night.",
+          "statement_ml": "ദേവി ദിവസത്തിൽ മൂന്നു ഭാവങ്ങളിൽ വർത്തിക്കുന്നതായി കരുതപ്പെടുന്നുവെന്ന് നഗരസഭയുടെ വിവരണം പറയുന്നു: രാവിലെ സരസ്വതി, ഉച്ചയ്ക്ക് വനദുർഗ്ഗ, രാത്രി ഭദ്രകാളി.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S9",
+              "locator": "Iringole Kavu entry",
+              "summary": "Says the goddess is said to appear as Saraswati in the morning, Vana Durga at noon and Bhadrakali at night.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, this is one of the 108 Durga temples said to have been consecrated by Parasurama, and local legend identifies the goddess with Yoga Maya, the girl child who escaped from Kamsa after protecting the infant Krishna.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, പരശുരാമൻ പ്രതിഷ്ഠിച്ചതായി പറയപ്പെടുന്ന 108 ദുർഗ്ഗാക്ഷേത്രങ്ങളിലൊന്നാണിത്; ഉണ്ണിക്കൃഷ്ണനെ രക്ഷിച്ചശേഷം കംസനിൽനിന്ന് രക്ഷപ്പെട്ട പെൺകുഞ്ഞായ യോഗമായയാണ് ഇവിടത്തെ ദേവിയെന്ന് പ്രാദേശിക ഐതിഹ്യം പറയുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S9",
+              "locator": "Iringole Kavu entry",
+              "summary": "Says it is traditionally counted among the 108 Durga temples consecrated by Parasurama and links the deity with Yoga Maya.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S6",
+              "locator": "Main description",
+              "summary": "Calls it one of the 108 Durga temples in Kerala and tells the story of Durga taking the form of a baby girl to protect Krishna from Kamsa.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual Poora Maholsavam is held in the Malayalam month of Meenam (March-April), and Navaratri is also observed.",
+          "statement_ml": "വാർഷിക പൂരമഹോത്സവം മീനമാസത്തിൽ (മാർച്ച്-ഏപ്രിൽ) നടക്കുന്നു; നവരാത്രിയും ആചരിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S9",
+              "locator": "Iringole Kavu entry",
+              "summary": "Names the annual Poora Maholsavam in Meenam (March-April) and says Navaratri is observed with special devotion.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "other",
+          "statement": "The municipality notes that the grove shelters many tree species, medicinal plants, birds, reptiles and insects.",
+          "statement_ml": "നിരവധി വൃക്ഷയിനങ്ങൾക്കും ഔഷധസസ്യങ്ങൾക്കും പക്ഷികൾക്കും ഉരഗങ്ങൾക്കും ഷഡ്പദങ്ങൾക്കും ഈ കാവ് അഭയമാണെന്ന് നഗരസഭ സൂചിപ്പിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S9",
+              "locator": "Iringole Kavu entry",
+              "summary": "Says the grove supports many tree species, medicinal plants, birds, reptiles and insects.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Iringole Kavu is a Durga (Bhagavathy) shrine set inside a forested sacred grove of about 50 acres, 2 to 3 km from Perumbavoor in Ernakulam district. Its annual Pooram falls in the month of Meenam. Tradition counts it among the 108 Durga temples attributed to Parasurama and identifies the goddess with Yoga Maya of the Krishna story.",
+      "summary_ml": "എറണാകുളം ജില്ലയിൽ പെരുമ്പാവൂരിൽനിന്ന് 2-3 കിലോമീറ്റർ അകലെ, ഏകദേശം 50 ഏക്കർ വനനിബിഡമായ കാവിനുള്ളിലെ ദുർഗ്ഗാ (ഭഗവതി) ക്ഷേത്രമാണ് ഇരിങ്ങോൾ കാവ്. വാർഷിക പൂരം മീനമാസത്തിലാണ്. പരശുരാമൻ പ്രതിഷ്ഠിച്ചതായി പറയപ്പെടുന്ന 108 ദുർഗ്ഗാക്ഷേത്രങ്ങളിലൊന്നായി പാരമ്പര്യം ഇതിനെ കണക്കാക്കുന്നു; കൃഷ്ണകഥയിലെ യോഗമായയാണ് ദേവിയെന്നും വിശ്വസിക്കപ്പെടുന്നു.",
+      "image": null,
+      "missing": [
+        "Managing body (often said to be the Travancore Devaswom Board; not stated on any fetched page)",
+        "Malayalam-script name from a fetched source",
+        "The often-repeated custom that fragrant flowers are not used in worship (not on the pages fetched)",
+        "Any ecological survey or forest-department documentation of the grove",
+        "History of the shrine beyond legend"
+      ],
+      "research_notes": "Coordinates are as stated by Kerala Tourism and were not independently checked. The Malayalam version of the municipality page was not fetched (fetch budget); it is the most likely place to find the name in Malayalam script."
+    },
+    {
+      "slug_hint": "kallil-bhagavathy-cave-temple-methala",
+      "site_type": "cave_temple",
+      "district": "Ernakulam",
+      "locality": "Methala, Asamannoor (near Perumbavoor)",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Kallil Bhagavati Temple",
+          "kind": "primary",
+          "source": "C-S14",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Kallil cave temple",
+          "kind": "alternate",
+          "source": "C-S12",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Kallil temple",
+          "kind": "alternate",
+          "source": "C-S11",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Bhagavathy",
+          "local_name_en": "Kallil Bhagavathi (the Jain yakshi Padmavati worshipped as Bhagavathi)",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "C-S11"
+        },
+        {
+          "name_en": "Mahavira (Jain tirthankara)",
+          "local_name_en": "Vardhamana Mahavira",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S11"
+        },
+        {
+          "name_en": "Parshvanatha (Jain tirthankara)",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S11"
+        },
+        {
+          "name_en": "Brahma",
+          "local_name_en": "Rock-roof carving worshipped as Brahma",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S11"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Annual temple festival",
+          "name_ml": null,
+          "timing": "Karthika in the Malayalam month of Vrischikam (November-December)",
+          "source": "C-S11"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Methala in Asamannoor village, Kunnathunadu taluk, Ernakulam district, about 4 km off Odakkali on the road between Perumbavoor and Kothamangalam.",
+          "statement_ml": "എറണാകുളം ജില്ലയിലെ കുന്നത്തുനാട് താലൂക്കിൽ അശമന്നൂർ വില്ലേജിലെ മേതലയിലാണ് ക്ഷേത്രം; പെരുമ്പാവൂർ-കോതമംഗലം റോഡിലെ ഓടക്കാലിയിൽനിന്ന് ഏകദേശം 4 കിലോമീറ്റർ ഉള്ളിലായി.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S12",
+              "locator": "Location",
+              "summary": "Places the temple at Methala in Asamannoor village, Kunnathunadu taluk, Ernakulam district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S11",
+              "locator": "Getting there",
+              "summary": "Says the temple is in the Methala region, 4 km off Odakkali between Perumbavoor and Kothamangalam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The shrine is a cave beneath a single huge boulder that forms its roof, measured at about 75 feet long, 45 feet wide and 25 feet high. Kerala Tourism says the sanctum is reached by a climb of 120 steps.",
+          "statement_ml": "മേൽക്കൂരയായി നിൽക്കുന്ന ഒറ്റ കൂറ്റൻ പാറയ്ക്കു കീഴിലെ ഗുഹയാണ് ശ്രീകോവിൽ; പാറയ്ക്ക് ഏകദേശം 75 അടി നീളവും 45 അടി വീതിയും 25 അടി ഉയരവുമുണ്ട്. 120 പടികൾ കയറിയാണ് ശ്രീകോവിലിലെത്തുന്നതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S11",
+              "locator": "The rock",
+              "summary": "Gives the boulder's size as about 75 ft by 45 ft by 25 ft and describes it as seemingly suspended.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S12",
+              "locator": "Description",
+              "summary": "Gives the same dimensions for the monolith and places the shrine in a cave beneath it.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S14",
+              "locator": "Article text",
+              "summary": "Says visitors climb 120 steps to reach the sanctum of the rock-cut temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "The cave is of Jain origin and still holds Jain images, while today it functions as a Hindu Bhagavathy temple. A Bonn University art-history project describes it as a Jaina rock-cut cave dedicated to Mahavira that has been converted into a Bhagavati temple, with a few Jaina statues remaining in place.",
+          "statement_ml": "ഈ ഗുഹ ജൈന ഉത്ഭവമുള്ളതാണ്; ഇന്നും ജൈന ശിൽപങ്ങൾ ഇവിടെയുണ്ട്, എന്നാൽ ഇപ്പോൾ ഇത് ഹൈന്ദവ ഭഗവതി ക്ഷേത്രമായി പ്രവർത്തിക്കുന്നു. മഹാവീരന് സമർപ്പിച്ചിരുന്ന ജൈന ശിലാഗുഹ ഭഗവതി ക്ഷേത്രമായി മാറിയതാണെന്നും ഏതാനും ജൈന പ്രതിമകൾ ഇപ്പോഴും അവിടെയുണ്ടെന്നും ബോൺ സർവകലാശാലയുടെ കലാചരിത്ര പദ്ധതി വിവരിക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S10",
+              "locator": "Caption text",
+              "summary": "Describes an ancient Jaina rock-cut cave dedicated to Mahavira, now converted into a Bhagavati temple of local Hindus, with a few Jaina statues in situ.",
+              "supports": true,
+              "quote": "Today the cave has been converted into a Bhāgavati Temple of the local Hindus.",
+              "quote_lang": "en"
+            },
+            {
+              "source": "C-S11",
+              "locator": "Deities and history",
+              "summary": "Calls the temple a relic of Kerala's Jain tradition, later transformed into a Hindu temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S12",
+              "locator": "Description",
+              "summary": "Describes it as one of the prime ancient Jain temples in Kerala.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The images at the site include the Jain tirthankaras Parshvanatha and Vardhamana Mahavira and the yakshi Padmavati, who is worshipped as Kallil Bhagavathi. Onmanorama reports that a figure carved on the roof boulder is worshipped as Brahma and that Durga, Mahadeva and Mahavishnu are also worshipped now.",
+          "statement_ml": "ജൈന തീർത്ഥങ്കരന്മാരായ പാർശ്വനാഥൻ, വർധമാന മഹാവീരൻ എന്നിവരുടെയും യക്ഷിയായ പത്മാവതിയുടെയും ശിൽപങ്ങൾ ഇവിടെയുണ്ട്; പത്മാവതിയെയാണ് കല്ലിൽ ഭഗവതിയായി ആരാധിക്കുന്നത്. മേൽപ്പാറയിൽ കൊത്തിയ രൂപത്തെ ബ്രഹ്മാവായി ആരാധിക്കുന്നുവെന്നും ദുർഗ്ഗ, മഹാദേവൻ, മഹാവിഷ്ണു എന്നിവർക്കും ഇപ്പോൾ ആരാധനയുണ്ടെന്നും ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്യുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S11",
+              "locator": "Deities",
+              "summary": "Lists stone sculptures of Parshvanatha and Vardhamana Mahavira, says Padmavati Devi is worshipped as Kallil Bhagavathi, and mentions the Brahma carving and the later Hindu deities.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S12",
+              "locator": "Deities",
+              "summary": "Names Vardhamana Mahavira, Parshvanatha and Padmavathi Devi along with Bhagavathi.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S10",
+              "locator": "Photographs",
+              "summary": "Shows a Mahavira figure over the entrance door.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "A Bonn University art-history project dates the rock-cut cave to about the 8th to 10th centuries CE.",
+          "statement_ml": "ഈ ശിലാഗുഹ ഏകദേശം ക്രി.വ. 8 മുതൽ 10 വരെ നൂറ്റാണ്ടുകളിലേതാണെന്ന് ബോൺ സർവകലാശാലയുടെ കലാചരിത്ര പദ്ധതി കണക്കാക്കുന്നു.",
+          "status": "disputed",
+          "conflict_note": "Sources disagree on the age of the monument. The Bonn University art-history project dates the rock-cut cave to about the 8th to 10th centuries CE. Onmanorama and the CPREEC entry (which draws on the temple's own website) report a belief that it goes back to the 3rd century BC. A Kerala Tourism article says only that it is believed to be over 1,500 years old. No source fetched cites an inscription or excavation.",
+          "evidence": [
+            {
+              "source": "C-S10",
+              "locator": "Caption text",
+              "summary": "Dates the Jaina rock-cut cave to about the eighth to tenth centuries CE.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S11",
+              "locator": "History",
+              "summary": "Reports a belief that the temple dates from the 3rd century BC.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S12",
+              "locator": "Description",
+              "summary": "Says studies indicate an inception possibly in the third century BC.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Onmanorama and the CPREEC sacred-sites database report a belief that the temple goes back to the 3rd century BC; a Kerala Tourism article says it is believed to be over 1,500 years old.",
+          "statement_ml": "ക്ഷേത്രത്തിന് ക്രി.മു. മൂന്നാം നൂറ്റാണ്ടോളം പഴക്കമുണ്ടെന്ന വിശ്വാസം ഓൺമനോരമയും സി.പി.ആർ.ഇ.ഇ.സി. വിശുദ്ധസ്ഥല ഡാറ്റാബേസും രേഖപ്പെടുത്തുന്നു; 1,500 വർഷത്തിലേറെ പഴക്കമുണ്ടെന്ന് വിശ്വസിക്കപ്പെടുന്നതായി കേരള ടൂറിസത്തിന്റെ ലേഖനം പറയുന്നു.",
+          "status": "disputed",
+          "conflict_note": "Sources disagree on the age of the monument. The Bonn University art-history project dates the rock-cut cave to about the 8th to 10th centuries CE. Onmanorama and the CPREEC entry (which draws on the temple's own website) report a belief that it goes back to the 3rd century BC. A Kerala Tourism article says only that it is believed to be over 1,500 years old. No source fetched cites an inscription or excavation.",
+          "evidence": [
+            {
+              "source": "C-S11",
+              "locator": "History",
+              "summary": "Says the temple is believed to date from the 3rd century BC and to have become a Hindu temple by the 9th century.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S12",
+              "locator": "Description",
+              "summary": "Says studies indicate the temple's inception may date to the third century BC; credits the temple's own website.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S14",
+              "locator": "Article text",
+              "summary": "Says the temple is believed to be over 1,500 years old.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S10",
+              "locator": "Caption text",
+              "summary": "Dates the cave to about the 8th to 10th centuries CE.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Onmanorama reports that the annual festival falls on Karthika in the Malayalam month of Vrischikam (November-December) and that, unusually, the idol is carried on a female elephant.",
+          "statement_ml": "വാർഷികോത്സവം വൃശ്ചികമാസത്തിലെ (നവംബർ-ഡിസംബർ) കാർത്തികയ്ക്കാണെന്നും, പതിവിൽനിന്ന് വ്യത്യസ്തമായി പിടിയാനപ്പുറത്താണ് തിടമ്പ് എഴുന്നള്ളിക്കുന്നതെന്നും ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്യുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S11",
+              "locator": "Festival",
+              "summary": "Says the festival is on Karthika in Vrischikam and that the idol is placed on a female elephant, unlike the tuskers used at other Kerala temples.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to local legend, travellers saw a woman playing with stones in the forest; she hid behind them, and one stone became her seat and another her roof, forming the cave shrine. Another story says the goddess turned to stone a tusker that was made to carry her idol, and an elephant-shaped rock nearby is pointed out as its remains.",
+          "statement_ml": "പ്രാദേശിക ഐതിഹ്യമനുസരിച്ച്, കാട്ടിൽ കല്ലുകൾ കൊണ്ട് കളിക്കുന്ന ഒരു സ്ത്രീയെ യാത്രക്കാർ കണ്ടു; അവൾ കല്ലുകൾക്കു പിന്നിൽ മറഞ്ഞു, ഒരു കല്ല് ഇരിപ്പിടമായും മറ്റൊന്ന് മേൽക്കൂരയായും മാറി ഗുഹാക്ഷേത്രമായി. തിടമ്പേറ്റാൻ നിർബന്ധിക്കപ്പെട്ട കൊമ്പനാനയെ ദേവി കല്ലാക്കി മാറ്റിയെന്നാണ് മറ്റൊരു കഥ; സമീപത്തെ ആനയുടെ ആകൃതിയിലുള്ള പാറ അതിന്റെ ശേഷിപ്പായി ചൂണ്ടിക്കാണിക്കപ്പെടുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S11",
+              "locator": "Myths",
+              "summary": "Relates the origin myth of the woman and the stones and the legend of the tusker turned to stone.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "other",
+          "statement": "The CPREEC entry describes the rock as standing in about 28 acres of jungle.",
+          "statement_ml": "ഏകദേശം 28 ഏക്കർ കാടിനുള്ളിലാണ് ഈ പാറ നിൽക്കുന്നതെന്ന് സി.പി.ആർ.ഇ.ഇ.സി. വിവരണം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S12",
+              "locator": "Description",
+              "summary": "Says the monolith sits in a jungle of 28 acres.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Kallil Bhagavathy Temple at Methala near Perumbavoor is a cave shrine beneath a single huge boulder, reached by a flight of steps. It is of Jain origin and keeps images of Mahavira, Parshvanatha and Padmavati, the last worshipped today as Kallil Bhagavathi. Its age is disputed: a university art-history project dates the cave to about the 8th to 10th centuries CE, while popular accounts report a belief in a much earlier origin.",
+      "summary_ml": "പെരുമ്പാവൂരിനടുത്ത് മേതലയിലെ കല്ലിൽ ഭഗവതി ക്ഷേത്രം ഒറ്റ കൂറ്റൻ പാറയ്ക്കു കീഴിലുള്ള ഗുഹാക്ഷേത്രമാണ്; പടികൾ കയറിയാണ് ഇവിടെയെത്തുന്നത്. ജൈന ഉത്ഭവമുള്ള ഇവിടെ മഹാവീരൻ, പാർശ്വനാഥൻ, പത്മാവതി എന്നിവരുടെ ശിൽപങ്ങളുണ്ട്; പത്മാവതിയെ ഇന്ന് കല്ലിൽ ഭഗവതിയായി ആരാധിക്കുന്നു. കാലപ്പഴക്കത്തെക്കുറിച്ച് തർക്കമുണ്ട്: ഒരു സർവകലാശാലാ കലാചരിത്ര പദ്ധതി ഗുഹയെ ഏകദേശം ക്രി.വ. 8-10 നൂറ്റാണ്ടുകളിലേതായി കണക്കാക്കുമ്പോൾ, ജനകീയ വിവരണങ്ങൾ വളരെ നേരത്തെയുള്ള ഉത്ഭവത്തെക്കുറിച്ചുള്ള വിശ്വാസം രേഖപ്പെടുത്തുന്നു.",
+      "image": null,
+      "missing": [
+        "Protected-monument status: the Kerala State Archaeology Department website lists a 'Kallil Rock Cut Temple' page, but the site could not be fetched, so the status is not recorded",
+        "Managing body or ownership",
+        "Malayalam-script name from a fetched source",
+        "Coordinates from a fetched source",
+        "Any inscription or archaeological report supporting either dating"
+      ],
+      "research_notes": "Fetch of https://www.archaeology.kerala.gov.in/monuments/kallil-rock-cut-temple/42 failed (robots.txt unreachable); a second page on the same site, https://www.archaeology.kerala.gov.in/pages/kallil-temple-asamannoor/201, was seen in search results but not tried. These are the first things a later researcher should open. The CPREEC entry depends on the temple's own website (kallilcavetemple.com, not fetched), so the two '3rd century BC' reports, and the identical boulder dimensions given by C-S11 and C-S12, may share one origin."
+    },
+    {
+      "slug_hint": "thiruvairanikulam-mahadeva-temple",
+      "site_type": "temple",
+      "district": "Ernakulam",
+      "locality": null,
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thiruvairanikulam Mahadeva Temple",
+          "kind": "primary",
+          "source": "C-S13",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 10.11991,
+        "lng": 76.416693,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "C-S13"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Mahadeva",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "C-S13"
+        },
+        {
+          "name_en": "Parvathy",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S13"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Nadathurappu Mahotsavam",
+          "name_ml": null,
+          "timing": "Twelve days each year, at Thiruvathira in the Malayalam month of Dhanu (mid-December to mid-January)",
+          "source": "C-S13"
+        }
+      ],
+      "claims": [
+        {
+          "type": "deity",
+          "statement": "The temple, in Ernakulam district, is dedicated to Shiva and the goddess Parvathy.",
+          "statement_ml": "എറണാകുളം ജില്ലയിലെ ഈ ക്ഷേത്രത്തിൽ ശിവനും പാർവതീദേവിയുമാണ് പ്രതിഷ്ഠ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S13",
+              "locator": "Main description",
+              "summary": "Names Lord Shiva and Goddess Parvathy as the deities of the temple in Ernakulam district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "The sanctum of the goddess is opened for only twelve days a year. Kerala Tourism says this opening, the Nadathurappu Mahotsavam, takes place annually at Thiruvathira in the Malayalam month of Dhanu (mid-December to mid-January).",
+          "statement_ml": "ദേവിയുടെ ശ്രീകോവിൽ വർഷത്തിൽ പന്ത്രണ്ടു ദിവസം മാത്രമേ തുറക്കൂ. നടതുറപ്പ് മഹോത്സവം എന്ന ഈ ചടങ്ങ് എല്ലാ വർഷവും ധനുമാസത്തിലെ (ഡിസംബർ മധ്യം മുതൽ ജനുവരി മധ്യം വരെ) തിരുവാതിരയ്ക്കാണ് നടക്കുന്നതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S13",
+              "locator": "Festival",
+              "summary": "Says the goddess's sreekovil opens only 12 days a year, for the Nadathurappu Mahotsavam held at Thiruvathira in Dhanu.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Kerala Tourism notes wood carvings of a vyali (a dragon-like figure) on the sanctum, and a namaskara mandapam ceiling carved with battles of gods and demons, divine festivals and the nine planets.",
+          "statement_ml": "ശ്രീകോവിലിൽ വ്യാളിയുടെ ദാരുശിൽപങ്ങളുണ്ടെന്നും നമസ്കാരമണ്ഡപത്തിന്റെ മച്ചിൽ ദേവാസുരയുദ്ധം, ദേവോത്സവങ്ങൾ, നവഗ്രഹങ്ങൾ എന്നിവ കൊത്തിയിട്ടുണ്ടെന്നും കേരള ടൂറിസം സൂചിപ്പിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S13",
+              "locator": "Architecture",
+              "summary": "Describes vyali wood carvings on the sreekovil and a namaskara mandapam ceiling showing Deva-Asura battles, divine festivals and the navagraha.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Thiruvairanikulam Mahadeva Temple in Ernakulam district is dedicated to Shiva and Parvathy. According to Kerala Tourism, the goddess's sanctum is opened for only twelve days a year during the Nadathurappu Mahotsavam at Thiruvathira in the month of Dhanu, and the temple has notable wood carvings.",
+      "summary_ml": "എറണാകുളം ജില്ലയിലെ തിരുവൈരാണിക്കുളം മഹാദേവ ക്ഷേത്രത്തിൽ ശിവനും പാർവതിയുമാണ് പ്രതിഷ്ഠ. കേരള ടൂറിസം പറയുന്നതനുസരിച്ച്, ധനുമാസത്തിലെ തിരുവാതിരയ്ക്കുള്ള നടതുറപ്പ് മഹോത്സവത്തിൽ വർഷത്തിൽ പന്ത്രണ്ടു ദിവസം മാത്രമാണ് ദേവിയുടെ ശ്രീകോവിൽ തുറക്കുന്നത്; ശ്രദ്ധേയമായ ദാരുശിൽപങ്ങളും ക്ഷേത്രത്തിലുണ്ട്.",
+      "image": null,
+      "missing": [
+        "Locality (village and taluk) from a fetched source",
+        "Managing body or trust",
+        "Origin legend as told by the temple",
+        "Malayalam-script name from a fetched source",
+        "A second independent source for any claim"
+      ],
+      "research_notes": "Thin record: one Kerala Tourism page only, three claims. The official site named on that page (thiruvairanikkulamtemple.org) was attempted but the shared fetch budget was exhausted. Recommend that a later researcher open it before this record is published. Coordinates are as stated by Kerala Tourism and were not independently checked."
+    },
+    {
+      "slug_hint": "vadakkumnathan-temple-thrissur",
+      "site_type": "temple",
+      "district": "Thrissur",
+      "locality": "Thrissur town",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Vadakkumnathan Temple",
+          "kind": "primary",
+          "source": "C-S21",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Vadakkumnathan Temple",
+          "kind": "alternate",
+          "source": "C-S21",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Wadakkumnathan",
+          "kind": "alternate",
+          "source": "C-S3",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Cochin Devaswom Board",
+        "source": "C-S3"
+      },
+      "location": {
+        "lat": 10.524511,
+        "lng": 76.214526,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "C-S21"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Vadakkumnathan",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "C-S21"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Thrissur Pooram",
+          "name_ml": null,
+          "timing": "Not stated on the fetched page",
+          "source": "C-S21"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple stands in the heart of Thrissur town, inside a walled enclosure of about nine acres.",
+          "statement_ml": "തൃശ്ശൂർ പട്ടണത്തിന്റെ ഹൃദയഭാഗത്ത്, ഏകദേശം ഒമ്പത് ഏക്കർ വിസ്തൃതിയുള്ള മതിൽക്കെട്ടിനുള്ളിലാണ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S21",
+              "locator": "Main description",
+              "summary": "Places the temple in the heart of Thrissur town in a nine-acre walled patch of green, and gives coordinates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "Kerala Tourism files the temple among the Shiva temples of Kerala; its page does not otherwise describe the deity.",
+          "statement_ml": "കേരള ടൂറിസം ഈ ക്ഷേത്രത്തെ കേരളത്തിലെ ശിവക്ഷേത്രങ്ങളുടെ കൂട്ടത്തിലാണ് ഉൾപ്പെടുത്തിയിരിക്കുന്നത്; പ്രതിഷ്ഠയെക്കുറിച്ച് ആ പേജിൽ മറ്റു വിവരണമില്ല.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S21",
+              "locator": "Category and keywords",
+              "summary": "Lists the temple under 'Shiva Temples'; the body text does not name or describe the deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism describes it as one of the oldest temples in Kerala, without giving a date.",
+          "statement_ml": "കേരളത്തിലെ ഏറ്റവും പഴക്കമുള്ള ക്ഷേത്രങ്ങളിലൊന്നെന്ന് കേരള ടൂറിസം ഇതിനെ വിശേഷിപ്പിക്കുന്നു; കാലം വ്യക്തമാക്കിയിട്ടില്ല.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S21",
+              "locator": "Main description",
+              "summary": "Calls it one of the oldest temples in Kerala; no founding date or legend is given.",
+              "supports": true,
+              "quote": "one of the oldest temples in Kerala",
+              "quote_lang": "en"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is built of wood and stone and is noted for its murals and intricately carved woodwork.",
+          "statement_ml": "മരവും കല്ലും കൊണ്ടു നിർമ്മിച്ച ഈ ക്ഷേത്രം ചുമർചിത്രങ്ങൾക്കും സൂക്ഷ്മമായ ദാരുശിൽപങ്ങൾക്കും പ്രസിദ്ധമാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S21",
+              "locator": "Main description",
+              "summary": "Says the temple is made purely in wood and stone and highlights its murals, carved wooden sculptures and woodwork.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "heritage_status",
+          "statement": "Kerala Tourism records that the temple received the Award of Excellence in the UNESCO Asia-Pacific Awards for Cultural Heritage Conservation, in recognition of the conservation of its architecture.",
+          "statement_ml": "വാസ്തുപൈതൃക സംരക്ഷണത്തിനുള്ള അംഗീകാരമായി, യുനെസ്കോ ഏഷ്യ-പസഫിക് സാംസ്കാരിക പൈതൃക സംരക്ഷണ പുരസ്കാരങ്ങളിലെ 'അവാർഡ് ഓഫ് എക്സലൻസ്' ക്ഷേത്രത്തിനു ലഭിച്ചതായി കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S21",
+              "locator": "Main description",
+              "summary": "Says the temple received the 'Award of Excellence' at the UNESCO Asia-Pacific Awards for Cultural Heritage Conservation; the year is not given.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Kerala Tourism names Thrissur Pooram, which it calls the 'festival of festivals', as the annual festival associated with the temple.",
+          "statement_ml": "'ഉത്സവങ്ങളുടെ ഉത്സവം' എന്ന് വിശേഷിപ്പിക്കപ്പെടുന്ന തൃശ്ശൂർ പൂരമാണ് ക്ഷേത്രവുമായി ബന്ധപ്പെട്ട വാർഷികോത്സവമെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S21",
+              "locator": "Main description",
+              "summary": "Describes Thrissur Pooram as the annual festival and as the 'festival of festivals'; gives no date or month.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The Cochin Devaswom Board lists the temple among its major temples and links the temple's official website from its home page.",
+          "statement_ml": "കൊച്ചിൻ ദേവസ്വം ബോർഡ് തങ്ങളുടെ പ്രധാന ക്ഷേത്രങ്ങളുടെ കൂട്ടത്തിൽ ഈ ക്ഷേത്രത്തെ ഉൾപ്പെടുത്തുകയും ക്ഷേത്രത്തിന്റെ ഔദ്യോഗിക വെബ്സൈറ്റിലേക്ക് ബോർഡിന്റെ ഹോം പേജിൽനിന്ന് ലിങ്ക് നൽകുകയും ചെയ്തിട്ടുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S3",
+              "locator": "Home page, major temple links",
+              "summary": "Lists 'Wadakkumnathan' among the Board's major temples with a link to sreewadakkunathantemple.org.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Vadakkumnathan Temple stands in a walled enclosure of about nine acres at the centre of Thrissur town and is listed by the Cochin Devaswom Board among its major temples. Kerala Tourism files it among the Shiva temples of Kerala, notes its wood-and-stone construction, murals and carved woodwork, and records a UNESCO Asia-Pacific conservation award. Thrissur Pooram is named as its annual festival.",
+      "summary_ml": "തൃശ്ശൂർ പട്ടണമധ്യത്തിൽ ഏകദേശം ഒമ്പത് ഏക്കർ വിസ്തൃതിയുള്ള മതിൽക്കെട്ടിനുള്ളിലാണ് വടക്കുംനാഥ ക്ഷേത്രം; കൊച്ചിൻ ദേവസ്വം ബോർഡ് തങ്ങളുടെ പ്രധാന ക്ഷേത്രങ്ങളുടെ കൂട്ടത്തിൽ ഇതിനെ ഉൾപ്പെടുത്തിയിട്ടുണ്ട്. കേരള ടൂറിസം ഇതിനെ ശിവക്ഷേത്രങ്ങളുടെ കൂട്ടത്തിൽ ചേർക്കുകയും മരവും കല്ലും കൊണ്ടുള്ള നിർമ്മിതിയും ചുമർചിത്രങ്ങളും ദാരുശിൽപങ്ങളും എടുത്തുപറയുകയും യുനെസ്കോ ഏഷ്യ-പസഫിക് സംരക്ഷണ പുരസ്കാരം രേഖപ്പെടുത്തുകയും ചെയ്യുന്നു. തൃശ്ശൂർ പൂരമാണ് വാർഷികോത്സവമായി പറയുന്നത്.",
+      "image": null,
+      "missing": [
+        "Deities of the individual shrines and the ghee-covered linga tradition (not on the fetched page)",
+        "Origin legend",
+        "Protected-monument status under the Archaeological Survey of India (searched for; no ASI page was fetched)",
+        "Year of the UNESCO award",
+        "Timing of Thrissur Pooram and the temple's own observances such as Sivarathri",
+        "Koothambalam and other architectural details",
+        "Malayalam-script name from a fetched source",
+        "A second independent source for any descriptive claim"
+      ],
+      "research_notes": "Thin record for a major temple. The official site linked by the Cochin Devaswom Board (https://sreewadakkunathantemple.org) was attempted and rejected because the shared fetch budget was exhausted; it should be the first page opened next, followed by an ASI Thrissur Circle or ASI centrally-protected-monuments list. Coordinates are as stated by Kerala Tourism and were not independently checked."
+    },
+    {
+      "slug_hint": "kalpathy-viswanatha-swamy-temple-palakkad",
+      "site_type": "temple",
+      "district": "Palakkad",
+      "locality": "Kalpathy, Palakkad",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Visalakshi Sametha Viswanatha Swamy Temple",
+          "kind": "primary",
+          "source": "C-S19",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Kalpathy Agraharam and Visalakshi Sametha Viswanatha Swamy Temple",
+          "kind": "alternate",
+          "source": "C-S19",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Viswanatha Swamy",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "C-S19"
+        },
+        {
+          "name_en": "Parvathy",
+          "local_name_en": "Visalakshi",
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "C-S19"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Kalpathy Ratholsavam (chariot festival)",
+          "name_ml": null,
+          "timing": "November (no Malayalam-calendar timing given in the sources)",
+          "source": "C-S19"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple stands in the Kalpathy agraharam on the bank of the Kalpathy river at Palakkad. The district website places it on the southern bank, on the road towards Mannarkkad and Kozhikode.",
+          "statement_ml": "പാലക്കാട്ട് കൽപ്പാത്തിപ്പുഴയുടെ തീരത്തുള്ള കൽപ്പാത്തി അഗ്രഹാരത്തിലാണ് ക്ഷേത്രം. മണ്ണാർക്കാട്, കോഴിക്കോട് ഭാഗത്തേക്കുള്ള റോഡിൽ പുഴയുടെ തെക്കേ കരയിലാണ് ഇതെന്ന് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Kalpathy Agraharam entry",
+              "summary": "Places the temple on the southern bank of the Kalpathy River on the road to Mannarkkad and Kozhikode.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S20",
+              "locator": "Main text",
+              "summary": "Says the agraharam lies on the banks of the River Kalpathy in Palakkad district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The temple is dedicated to Siva. The district website names the deity Viswanatha Swamy, with the goddess Visalakshi.",
+          "statement_ml": "ശിവനാണ് ഈ ക്ഷേത്രത്തിലെ പ്രതിഷ്ഠ. വിശാലാക്ഷീ സമേതനായ വിശ്വനാഥസ്വാമി എന്നാണ് ജില്ലാ വെബ്സൈറ്റ് ദേവനെ വിളിക്കുന്നത്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Kalpathy Agraharam entry",
+              "summary": "Names the temple Visalakshi Sametha Viswanatha Swamy Temple, a Siva temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S20",
+              "locator": "Main text",
+              "summary": "Refers to the Siva temple of the agraharam without naming the deity further.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Both government sources say the temple is modelled on, or closely resembles, the Kasi Viswanatha temple at Benares (Varanasi).",
+          "statement_ml": "ബനാറസിലെ (വാരാണസി) കാശി വിശ്വനാഥ ക്ഷേത്രത്തിന്റെ മാതൃകയിലാണ്, അല്ലെങ്കിൽ അതിനോട് ഏറെ സാദൃശ്യമുള്ളതാണ് ഈ ക്ഷേത്രമെന്ന് രണ്ട് സർക്കാർ സ്രോതസ്സുകളും പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Kalpathy Agraharam entry",
+              "summary": "Says the temple was built as a replica of the Kasi temple at Benares.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S20",
+              "locator": "Main text",
+              "summary": "Says the Siva temple resembles the Kasi Viswanatha Swamy temple of Benares.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "The Palakkad district website dates the temple to 1425 AD.",
+          "statement_ml": "ക്ഷേത്രം ക്രി.വ. 1425-ലേതാണെന്ന് പാലക്കാട് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു.",
+          "status": "disputed",
+          "conflict_note": "The two government sources give chronologies that are hard to reconcile. The Palakkad district website dates the temple to 1425 AD. Kerala Tourism says the Brahmin settlers of Kalpathy came from Thanjavur in the 1790s and were given the settlement by the Raja of Palakkad. Neither page cites a record or inscription, and neither says who built the temple.",
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Kalpathy Agraharam entry",
+              "summary": "Says the temple dates back to 1425 AD.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S20",
+              "locator": "Main text",
+              "summary": "Places the Brahmin settlement of Kalpathy in the 1790s and gives no date for the temple.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism's account says the Brahmin settlers of Kalpathy left Thanjavur in the 1790s fearing attack by Tipu Sultan, and that the Raja of Palakkad gave them the settlement while they were on their way to Kozhikode.",
+          "statement_ml": "ടിപ്പു സുൽത്താന്റെ ആക്രമണം ഭയന്ന് 1790-കളിൽ തഞ്ചാവൂരിൽനിന്ന് പുറപ്പെട്ട ബ്രാഹ്മണർ കോഴിക്കോട്ടേക്കുള്ള യാത്രാമധ്യേ പാലക്കാട് രാജാവിൽനിന്ന് കൽപ്പാത്തിയിൽ വാസസ്ഥലം നേടിയെന്നാണ് കേരള ടൂറിസത്തിന്റെ വിവരണം.",
+          "status": "disputed",
+          "conflict_note": "The two government sources give chronologies that are hard to reconcile. The Palakkad district website dates the temple to 1425 AD. Kerala Tourism says the Brahmin settlers of Kalpathy came from Thanjavur in the 1790s and were given the settlement by the Raja of Palakkad. Neither page cites a record or inscription, and neither says who built the temple.",
+          "evidence": [
+            {
+              "source": "C-S20",
+              "locator": "Main text",
+              "summary": "Gives the 1790s migration from Thanjavur and the grant of the settlement by the Raja of Palakkad.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S19",
+              "locator": "Kalpathy Agraharam entry",
+              "summary": "Dates the temple itself to 1425 AD, well before the settlement date Kerala Tourism gives.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The Kalpathy Ratholsavam, a chariot festival held in November, is the temple's principal festival, and the temples of the neighbourhood all take part in it.",
+          "statement_ml": "നവംബറിൽ നടക്കുന്ന രഥോത്സവമായ കൽപ്പാത്തി രഥോത്സവമാണ് ക്ഷേത്രത്തിലെ പ്രധാന ഉത്സവം; സമീപത്തെ ക്ഷേത്രങ്ങളെല്ലാം ഇതിൽ പങ്കുചേരുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Kalpathy Agraharam entry",
+              "summary": "Describes the Kalpathy Ratholsavam chariot festival in November, in which all the area's temples take part and the banner is flown from the flagpole.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S20",
+              "locator": "Main text",
+              "summary": "Says the Kalpathy Ratholsavam is held in November with all temples in the vicinity taking part.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Both sources remark on the temple's unusually tall flagstaff (kodimaram). The temple sits within the agraharam, a Brahmin settlement that Kerala Tourism describes as keeping a traditional architectural style.",
+          "statement_ml": "ക്ഷേത്രത്തിലെ അസാധാരണമാംവിധം ഉയരമുള്ള കൊടിമരത്തെക്കുറിച്ച് രണ്ട് സ്രോതസ്സുകളും പരാമർശിക്കുന്നു. പരമ്പരാഗത വാസ്തുശൈലി നിലനിർത്തുന്ന ബ്രാഹ്മണ വാസസ്ഥലമെന്ന് കേരള ടൂറിസം വിശേഷിപ്പിക്കുന്ന അഗ്രഹാരത്തിനുള്ളിലാണ് ക്ഷേത്രം.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Kalpathy Agraharam entry",
+              "summary": "Mentions an imposing kodimaram and says the agraharam gives a view of old Palakkad village life.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "C-S20",
+              "locator": "Main text",
+              "summary": "Mentions the notably large flagstaff and the agraharam's traditional architectural style.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "visitor_info",
+          "statement": "The district website gives the temple's hours as 5:00 to 11:00 am and 5:00 to 7:30 pm.",
+          "statement_ml": "രാവിലെ 5 മുതൽ 11 വരെയും വൈകുന്നേരം 5 മുതൽ 7.30 വരെയുമാണ് ക്ഷേത്രസമയമെന്ന് ജില്ലാ വെബ്സൈറ്റ് നൽകുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Kalpathy Agraharam entry",
+              "summary": "Lists hours 0500-1100 and 1700-1930.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Visalakshi Sametha Viswanatha Swamy Temple is a Siva temple in the Kalpathy agraharam on the bank of the Kalpathy river at Palakkad, said to be modelled on the Kasi Viswanatha temple of Benares. Its Ratholsavam, a chariot festival in November, draws in the neighbouring temples. Its early history is disputed: the district website dates the temple to 1425 AD, while Kerala Tourism places the Brahmin settlement of Kalpathy in the 1790s.",
+      "summary_ml": "പാലക്കാട്ട് കൽപ്പാത്തിപ്പുഴയുടെ തീരത്തെ കൽപ്പാത്തി അഗ്രഹാരത്തിലുള്ള ശിവക്ഷേത്രമാണ് വിശാലാക്ഷീ സമേത വിശ്വനാഥസ്വാമി ക്ഷേത്രം; ബനാറസിലെ കാശി വിശ്വനാഥ ക്ഷേത്രത്തിന്റെ മാതൃകയിലാണിതെന്ന് പറയപ്പെടുന്നു. നവംബറിലെ രഥോത്സവത്തിൽ സമീപക്ഷേത്രങ്ങളും പങ്കുചേരുന്നു. ആദ്യകാല ചരിത്രത്തെക്കുറിച്ച് തർക്കമുണ്ട്: ജില്ലാ വെബ്സൈറ്റ് ക്ഷേത്രത്തെ ക്രി.വ. 1425-ലേതായി പറയുമ്പോൾ, കേരള ടൂറിസം കൽപ്പാത്തിയിലെ ബ്രാഹ്മണ കുടിയേറ്റം 1790-കളിലാണെന്ന് പറയുന്നു.",
+      "image": null,
+      "missing": [
+        "Managing body (not stated on either page)",
+        "Founder and any inscription or record behind the 1425 date",
+        "Malayalam-calendar timing and duration of the Ratholsavam, and the names of the participating temples",
+        "Malayalam-script name from a fetched source",
+        "Coordinates from a fetched source",
+        "Heritage-village designation of Kalpathy (seen only in search-result titles, not on a fetched page)"
+      ],
+      "research_notes": "Kerala Tourism has further Kalpathy pages (articles 684, 1029 and 1133, and a 'Kalpathi Heritage Street' campaign page) seen in search results but not fetched because the shared fetch budget was exhausted. They are the obvious next step for the festival calendar and the heritage designation."
+    },
+    {
+      "slug_hint": "jainimedu-jain-temple-palakkad",
+      "site_type": "temple",
+      "district": "Palakkad",
+      "locality": "Jainmedu, Palakkad",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Jainmedu Jain Temple",
+          "kind": "primary",
+          "source": "C-S19",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Jain Tirthankaras and Yakshinis",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "C-S19"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The Jain temple is at Jainmedu in the western suburbs of Palakkad, about 3 km from the town centre, on the southern bank of the Kalpathy river and near the railway station.",
+          "statement_ml": "പാലക്കാടിന്റെ പടിഞ്ഞാറൻ പ്രാന്തപ്രദേശത്തുള്ള ജൈനമേട്ടിലാണ് ഈ ജൈനക്ഷേത്രം; നഗരമധ്യത്തിൽനിന്ന് ഏകദേശം 3 കിലോമീറ്റർ അകലെ, കൽപ്പാത്തിപ്പുഴയുടെ തെക്കേ കരയിൽ, റെയിൽവേ സ്റ്റേഷനു സമീപം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Jainmedu Jain Temple entry",
+              "summary": "Places the temple 3 km from Palakkad centre on the southern bank of the Kalpathy River, in the western suburbs near the railway station.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The district website describes it as a historic granite temple 32 feet long and 20 feet wide.",
+          "statement_ml": "32 അടി നീളവും 20 അടി വീതിയുമുള്ള ചരിത്രപ്രാധാന്യമുള്ള കരിങ്കൽ ക്ഷേത്രമെന്നാണ് ജില്ലാ വെബ്സൈറ്റ് ഇതിനെ വിവരിക്കുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Jainmedu Jain Temple entry",
+              "summary": "Describes a historic granite temple measuring 32 ft by 20 ft.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The temple houses images of the Jain Tirthankaras and Yakshinis.",
+          "statement_ml": "ജൈന തീർത്ഥങ്കരന്മാരുടെയും യക്ഷിണിമാരുടെയും ശിൽപങ്ങൾ ക്ഷേത്രത്തിലുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Jainmedu Jain Temple entry",
+              "summary": "Says the temple displays images of the Jain Thirthankaras and Yakshinis; no individual Tirthankara is named.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "According to the district website, Jainmedu is one of the few places in Kerala where vestiges of Jainism survive. Palakkad once had about 400 Jain families, of whom only a few remain.",
+          "statement_ml": "ജില്ലാ വെബ്സൈറ്റ് പ്രകാരം, കേരളത്തിൽ ജൈനമതത്തിന്റെ ശേഷിപ്പുകൾ നിലനിൽക്കുന്ന ചുരുക്കം സ്ഥലങ്ങളിലൊന്നാണ് ജൈനമേട്. പാലക്കാട്ട് ഒരുകാലത്ത് നാനൂറോളം ജൈന കുടുംബങ്ങളുണ്ടായിരുന്നു; ഇന്ന് ഏതാനും കുടുംബങ്ങൾ മാത്രമാണ് ശേഷിക്കുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Jainmedu Jain Temple entry",
+              "summary": "Says the area is one of the few places in Kerala with surviving remains of Jainism and that about 400 Jain families once lived in Palakkad, with few remaining.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "other",
+          "statement": "The district website records that the poet Kumaranasan wrote his poem Veenapoovu while staying at a Jain house here.",
+          "statement_ml": "മഹാകവി കുമാരനാശാൻ ഇവിടത്തെ ഒരു ജൈനഗൃഹത്തിൽ താമസിക്കുമ്പോഴാണ് 'വീണപൂവ്' എന്ന കാവ്യം രചിച്ചതെന്ന് ജില്ലാ വെബ്സൈറ്റ് രേഖപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Jainmedu Jain Temple entry",
+              "summary": "Says Kumaranasan wrote the poem Veenapoovu at a Jain house in Jainmedu.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "visitor_info",
+          "statement": "The district website gives the temple's hours as 7:00 to 10:30 am and 5:00 to 7:00 pm.",
+          "statement_ml": "രാവിലെ 7 മുതൽ 10.30 വരെയും വൈകുന്നേരം 5 മുതൽ 7 വരെയുമാണ് ക്ഷേത്രസമയമെന്ന് ജില്ലാ വെബ്സൈറ്റ് നൽകുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Jainmedu Jain Temple entry",
+              "summary": "Lists hours 0700-1030 and 1700-1900.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Jain temple at Jainmedu, about 3 km from the centre of Palakkad on the southern bank of the Kalpathy river, is a granite shrine holding images of Jain Tirthankaras and Yakshinis. The district website describes Jainmedu as one of the few places in Kerala where vestiges of Jainism survive, with only a few Jain families remaining.",
+      "summary_ml": "പാലക്കാട് നഗരമധ്യത്തിൽനിന്ന് ഏകദേശം 3 കിലോമീറ്റർ അകലെ കൽപ്പാത്തിപ്പുഴയുടെ തെക്കേ കരയിലുള്ള ജൈനമേട്ടിലെ ജൈനക്ഷേത്രം ജൈന തീർത്ഥങ്കരന്മാരുടെയും യക്ഷിണിമാരുടെയും ശിൽപങ്ങളുള്ള കരിങ്കൽ ക്ഷേത്രമാണ്. കേരളത്തിൽ ജൈനമതത്തിന്റെ ശേഷിപ്പുകൾ നിലനിൽക്കുന്ന ചുരുക്കം സ്ഥലങ്ങളിലൊന്നായി ജില്ലാ വെബ്സൈറ്റ് ജൈനമേടിനെ വിശേഷിപ്പിക്കുന്നു; ഇന്ന് ഏതാനും ജൈന കുടുംബങ്ങൾ മാത്രമാണ് ഇവിടെയുള്ളത്.",
+      "image": null,
+      "missing": [
+        "The Tirthankara to whom the temple is dedicated (commonly given as Chandraprabha; not stated on the fetched page)",
+        "Founding tradition and date",
+        "Managing body or trust",
+        "Protected-monument status, if any",
+        "Malayalam-script name from a fetched source",
+        "A second independent source"
+      ],
+      "research_notes": "Single source only. Kerala Tourism pages for this temple (https://keralatourism.org/malabar/jain-temple-jainamedu/28 and https://keralatourism.org/destination/jainimedu-jain-temple/154) were seen in search results but not fetched because the shared fetch budget was exhausted. The source spells the place 'Jainmedu'; 'Jainimedu' in the slug follows the Kerala Tourism URL seen in search results."
+    },
+    {
+      "slug_hint": "manapullikavu-temple-east-yakkara-palakkad",
+      "site_type": "kavu",
+      "district": "Palakkad",
+      "locality": "East Yakkara, Palakkad",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Manapullikaavu Temple",
+          "kind": "primary",
+          "source": "C-S19",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [],
+      "festivals": [
+        {
+          "name_en": "Vela",
+          "name_ml": null,
+          "timing": "February/March",
+          "source": "C-S19"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "Manapullikaavu Temple is at East Yakkara in Palakkad.",
+          "statement_ml": "പാലക്കാട്ടെ കിഴക്കേ യാക്കരയിലാണ് മണപ്പുള്ളിക്കാവ് ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Manapullikaavu Temple entry",
+              "summary": "Gives the location as East Yakkara.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "other",
+          "statement": "The district website counts it as one of the two major temples of Palakkad town, the other being the Vadakkanthara shrine.",
+          "statement_ml": "പാലക്കാട് പട്ടണത്തിലെ രണ്ട് പ്രധാന ക്ഷേത്രങ്ങളിലൊന്നായാണ് ജില്ലാ വെബ്സൈറ്റ് ഇതിനെ കണക്കാക്കുന്നത്; മറ്റേത് വടക്കന്തറ ക്ഷേത്രമാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Manapullikaavu Temple entry",
+              "summary": "Calls it one of two major temples in Palakkad, the other being Vadakkanthara Shrine.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to the account on the district website, the original idol is swayambhu (self-manifested), and the main idol now in the sanctum was installed later.",
+          "statement_ml": "ജില്ലാ വെബ്സൈറ്റിലെ വിവരണമനുസരിച്ച്, ആദ്യ വിഗ്രഹം സ്വയംഭൂവാണ്; ഇപ്പോൾ ശ്രീകോവിലിലുള്ള പ്രധാന വിഗ്രഹം പിന്നീട് പ്രതിഷ്ഠിച്ചതാണ്.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Manapullikaavu Temple entry",
+              "summary": "Says the idol is swayambu (self-created) and that the main idol in the sanctum was a later installation.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The temple's Vela festival is held in February or March.",
+          "statement_ml": "ക്ഷേത്രത്തിലെ വേല ഫെബ്രുവരിയിലോ മാർച്ചിലോ ആണ് നടക്കുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Manapullikaavu Temple entry",
+              "summary": "Says the Vela is held in February/March.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "visitor_info",
+          "statement": "The district website gives the temple's hours as 6:00 to 10:30 am and 5:00 to 7:00 pm.",
+          "statement_ml": "രാവിലെ 6 മുതൽ 10.30 വരെയും വൈകുന്നേരം 5 മുതൽ 7 വരെയുമാണ് ക്ഷേത്രസമയമെന്ന് ജില്ലാ വെബ്സൈറ്റ് നൽകുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Manapullikaavu Temple entry",
+              "summary": "Lists hours 0600-1030 and 1700-1900.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Manapullikaavu Temple at East Yakkara is described by the Palakkad district website as one of the two major temples of the town. Its Vela festival is held in February or March. The site's account says the original idol is self-manifested and the main sanctum idol was installed later.",
+      "summary_ml": "കിഴക്കേ യാക്കരയിലെ മണപ്പുള്ളിക്കാവ് ക്ഷേത്രത്തെ പാലക്കാട് പട്ടണത്തിലെ രണ്ട് പ്രധാന ക്ഷേത്രങ്ങളിലൊന്നായാണ് ജില്ലാ വെബ്സൈറ്റ് വിശേഷിപ്പിക്കുന്നത്. ഇവിടത്തെ വേല ഫെബ്രുവരിയിലോ മാർച്ചിലോ ആണ്. ആദ്യ വിഗ്രഹം സ്വയംഭൂവാണെന്നും ശ്രീകോവിലിലെ പ്രധാന വിഗ്രഹം പിന്നീട് പ്രതിഷ്ഠിച്ചതാണെന്നും സൈറ്റിലെ വിവരണം പറയുന്നു.",
+      "image": null,
+      "missing": [
+        "Presiding deity: the fetched page does not name it. A Kerala Tourism festival sheet titled 'Manapullikavu Vela, Sree Manappully Bhagavathy Temple' was seen in search results but could not be fetched, so the deity is not recorded",
+        "Malayalam-calendar timing of the Vela and its rituals",
+        "Managing body",
+        "Origin legend",
+        "Malayalam-script name from a fetched source",
+        "A second independent source"
+      ],
+      "research_notes": "Single source only. First thing to open next: https://www.keralatourism.org/1000festivals/assets/uploads/pdf/1507712075-0.pdf (Kerala Tourism festival information sheet; fetch rejected, shared budget exhausted). Classified as a kavu on the strength of its name; the source calls it a temple."
+    },
+    {
+      "slug_hint": "vadakkanthara-bhagavathy-temple-palakkad",
+      "site_type": "temple",
+      "district": "Palakkad",
+      "locality": "Vadakkanthara, Palakkad",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Vadakkanthara",
+          "kind": "primary",
+          "source": "C-S19",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Vadakkanthara Shrine",
+          "kind": "alternate",
+          "source": "C-S19",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Bhagavathy",
+          "local_name_en": "Vadakkanthara Bhagavathy",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "C-S19"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Valiya Vela",
+          "name_ml": null,
+          "timing": "Once every three years, jointly with 15 other temples (season not stated)",
+          "source": "C-S19"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The Vadakkanthara shrine is in Palakkad town, near Chunnambuthara on the way to Jainmedu.",
+          "statement_ml": "പാലക്കാട് പട്ടണത്തിൽ, ജൈനമേട്ടിലേക്കുള്ള വഴിയിൽ ചുണ്ണാമ്പുതറയ്ക്കു സമീപമാണ് വടക്കന്തറ ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Vadakkanthara entry",
+              "summary": "Places the shrine near Chunnambuthara, en route to Jainmedu.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Vadakkanthara Bhagavathy.",
+          "statement_ml": "വടക്കന്തറ ഭഗവതിയാണ് പ്രധാന പ്രതിഷ്ഠ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Vadakkanthara entry",
+              "summary": "Names the deity as Vadakkanthara Bhagavathy.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the goddess here is a reincarnation of Kannagi, the heroine of the Tamil epic Silappadhikaram.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, തമിഴ് ഇതിഹാസകാവ്യമായ ചിലപ്പതികാരത്തിലെ നായിക കണ്ണകിയുടെ പുനരവതാരമാണ് ഇവിടത്തെ ദേവി.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Vadakkanthara entry",
+              "summary": "Says the Bhagavathy is believed to be a reincarnation of Kannagi of the Silappadhikaram.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Fireworks are set off in the temple compound at exactly 6 pm, a custom the district website says is so punctual that people set their clocks by it.",
+          "statement_ml": "വൈകുന്നേരം കൃത്യം 6 മണിക്ക് ക്ഷേത്രവളപ്പിൽ വെടിക്കെട്ട് നടത്തുന്ന പതിവുണ്ട്; ആളുകൾ ഈ ശബ്ദം കേട്ട് സമയം ശരിയാക്കാറുണ്ടെന്ന് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Vadakkanthara entry",
+              "summary": "Describes fireworks at 6 pm sharp in the temple compound, reliable enough that people set their clocks by the sound.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The Valiya Vela is celebrated once every three years, together with 15 other temples.",
+          "statement_ml": "മൂന്നു വർഷത്തിലൊരിക്കൽ, മറ്റു 15 ക്ഷേത്രങ്ങളോടൊപ്പം വലിയ വേല ആഘോഷിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Vadakkanthara entry",
+              "summary": "Says the Valiya Vela is held once every three years along with 15 other temples.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "visitor_info",
+          "statement": "The district website gives the temple's hours as 5:00 to 11:30 am and 4:30 to 7:30 pm.",
+          "statement_ml": "രാവിലെ 5 മുതൽ 11.30 വരെയും വൈകുന്നേരം 4.30 മുതൽ 7.30 വരെയുമാണ് ക്ഷേത്രസമയമെന്ന് ജില്ലാ വെബ്സൈറ്റ് നൽകുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "C-S19",
+              "locator": "Vadakkanthara entry",
+              "summary": "Lists hours 0500-1130 and 1630-1930.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "The Vadakkanthara shrine in Palakkad town is dedicated to Vadakkanthara Bhagavathy, whom tradition regards as a reincarnation of Kannagi of the Silappadhikaram. The district website notes its punctual 6 pm fireworks and a Valiya Vela held once every three years together with 15 other temples.",
+      "summary_ml": "പാലക്കാട് പട്ടണത്തിലെ വടക്കന്തറ ക്ഷേത്രത്തിൽ വടക്കന്തറ ഭഗവതിയാണ് പ്രതിഷ്ഠ; ചിലപ്പതികാരത്തിലെ കണ്ണകിയുടെ പുനരവതാരമായാണ് പാരമ്പര്യം ദേവിയെ കാണുന്നത്. വൈകുന്നേരം കൃത്യം 6 മണിക്കുള്ള വെടിക്കെട്ടും മൂന്നു വർഷത്തിലൊരിക്കൽ മറ്റു 15 ക്ഷേത്രങ്ങളോടൊപ്പം നടക്കുന്ന വലിയ വേലയും ജില്ലാ വെബ്സൈറ്റ് എടുത്തുപറയുന്നു.",
+      "image": null,
+      "missing": [
+        "Formal temple name (often given as Vadakkanthara Thirupuraikkal Bhagavathy Temple; not on the fetched page)",
+        "Managing body",
+        "Season and Malayalam-calendar timing of the Valiya Vela",
+        "History and architecture",
+        "Malayalam-script name from a fetched source",
+        "A second independent source"
+      ],
+      "research_notes": "Single source only; no further fetches were possible within the shared budget. The source does not say what kind of fireworks are used at 6 pm."
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Chengamanad Mahadeva Temple, Aluva",
+      "name_ml": null,
+      "district": "Ernakulam",
+      "locality": "Chengamanad, Aluva",
+      "site_type": "temple",
+      "seen_in": "C-S1",
+      "note": "Listed on the Kerala Tourism 'Temples in Ernakulam' page."
+    },
+    {
+      "name": "Chelamattom Sreekrishnaswamy Temple",
+      "name_ml": null,
+      "district": "Ernakulam",
+      "locality": "Chelamattom",
+      "site_type": "temple",
+      "seen_in": "C-S1",
+      "note": "Listed on the Kerala Tourism 'Temples in Ernakulam' page."
+    },
+    {
+      "name": "Ernakulathappan Temple, Ernakulam",
+      "name_ml": null,
+      "district": "Ernakulam",
+      "locality": "Ernakulam",
+      "site_type": "temple",
+      "seen_in": "C-S1",
+      "note": "Listed by Kerala Tourism; the Cochin Devaswom Board home page (C-S3) also links an official site for it."
+    },
+    {
+      "name": "Sree Poornathrayeesa Temple",
+      "name_ml": null,
+      "district": "Ernakulam",
+      "locality": "Tripunithura",
+      "site_type": "temple",
+      "seen_in": "C-S1",
+      "note": "Listed by Kerala Tourism; the Cochin Devaswom Board home page (C-S3) also links an official site for it."
+    },
+    {
+      "name": "Uliyannoor Sree Mahadeva Temple",
+      "name_ml": null,
+      "district": "Ernakulam",
+      "locality": "Uliyannoor",
+      "site_type": "temple",
+      "seen_in": "C-S1",
+      "note": "Listed on the Kerala Tourism 'Temples in Ernakulam' page."
+    },
+    {
+      "name": "Puthan Bungalow Temple",
+      "name_ml": null,
+      "district": "Ernakulam",
+      "locality": "Tripunithura",
+      "site_type": "temple",
+      "seen_in": "C-S1",
+      "note": "Listed on the Kerala Tourism 'Temples in Ernakulam' page."
+    },
+    {
+      "name": "Guruvayoor Sree Krishna Swamy Temple",
+      "name_ml": null,
+      "district": "Thrissur",
+      "locality": "Guruvayoor",
+      "site_type": "temple",
+      "seen_in": "C-S18",
+      "note": "Listed on the Kerala Tourism 'Temples in Thrissur' page; individual page not fetched. Major temple; should be researched first in any follow-up."
+    },
+    {
+      "name": "Koodalmanikyam Temple, Thrissur",
+      "name_ml": null,
+      "district": "Thrissur",
+      "locality": null,
+      "site_type": "temple",
+      "seen_in": "C-S18",
+      "note": "Listed on the Kerala Tourism 'Temples in Thrissur' page; individual page not fetched."
+    },
+    {
+      "name": "Sree Kurumba Bhagavathy Temple, Kodungalloor",
+      "name_ml": null,
+      "district": "Thrissur",
+      "locality": "Kodungalloor",
+      "site_type": "temple",
+      "seen_in": "C-S18",
+      "note": "Listed on the Kerala Tourism 'Temples in Thrissur' page; individual page not fetched. The Cochin Devaswom Board home page (C-S3) also links an official site for the Kodungallur temple."
+    },
+    {
+      "name": "Thiruvilwamala Vilwadrinatha Temple",
+      "name_ml": null,
+      "district": "Thrissur",
+      "locality": "Thiruvilwamala",
+      "site_type": "temple",
+      "seen_in": "C-S18",
+      "note": "Listed on the Kerala Tourism 'Temples in Thrissur' page; individual page not fetched. The Palakkad district website (C-S19) also describes Thiruvilwamala and its Punarjani caves."
+    },
+    {
+      "name": "Arattupuzha Sree Sastha Temple",
+      "name_ml": null,
+      "district": "Thrissur",
+      "locality": "Arattupuzha",
+      "site_type": "temple",
+      "seen_in": "C-S18",
+      "note": "Listed on the Kerala Tourism 'Temples in Thrissur' page; individual page not fetched."
+    },
+    {
+      "name": "Paramekkavu Bhagavathi Temple",
+      "name_ml": null,
+      "district": "Thrissur",
+      "locality": "Thrissur, near the Vadakkunnathan temple",
+      "site_type": "temple",
+      "seen_in": "C-S18",
+      "note": "Listed on the Kerala Tourism 'Temples in Thrissur' page; individual page not fetched."
+    },
+    {
+      "name": "Mammiyur Mahadeva Temple, Guruvayoor",
+      "name_ml": null,
+      "district": "Thrissur",
+      "locality": "Mammiyur, Guruvayoor",
+      "site_type": "temple",
+      "seen_in": "C-S18",
+      "note": "Listed on the Kerala Tourism 'Temples in Thrissur' page; individual page not fetched."
+    },
+    {
+      "name": "Cherpu Bhagavathy Temple, Thrissur",
+      "name_ml": null,
+      "district": "Thrissur",
+      "locality": "Cherpu",
+      "site_type": "temple",
+      "seen_in": "C-S18",
+      "note": "Listed on the Kerala Tourism 'Temples in Thrissur' page; individual page not fetched."
+    },
+    {
+      "name": "Thrikkayyil Balarama Swamy Temple, Nandipulam",
+      "name_ml": null,
+      "district": "Thrissur",
+      "locality": "Nandipulam",
+      "site_type": "temple",
+      "seen_in": "C-S18",
+      "note": "Listed on the Kerala Tourism 'Temples in Thrissur' page; individual page not fetched."
+    },
+    {
+      "name": "Thayankavu Sastha Temple, Thrissur",
+      "name_ml": null,
+      "district": "Thrissur",
+      "locality": "Choondal",
+      "site_type": "temple",
+      "seen_in": "C-S18",
+      "note": "Listed on the Kerala Tourism 'Temples in Thrissur' page; individual page not fetched."
+    },
+    {
+      "name": "Thiruvalathoor",
+      "name_ml": null,
+      "district": "Palakkad",
+      "locality": "Thiruvalathoor, on the Chittur-Kodumbu road, 8 km from Palakkad",
+      "site_type": "temple",
+      "seen_in": "C-S19",
+      "note": "District website notes fine woodwork and stone sculpture, about 4,000 stone lamps on the wall, a very large mizhavu, and a legend that the outer wall was built by gods in one night. Deity not named on the page."
+    },
+    {
+      "name": "Kachamkurichi",
+      "name_ml": null,
+      "district": "Palakkad",
+      "locality": "Near the Nelliyampathy hills",
+      "site_type": "temple",
+      "seen_in": "C-S19",
+      "note": "District website notes it only for its murals."
+    },
+    {
+      "name": "Kumarapuram (Lord Prasanna Venkatachalapathy)",
+      "name_ml": null,
+      "district": "Palakkad",
+      "locality": "Kumarapuram agraharam, near Kalpathy bridge, Palakkad",
+      "site_type": "temple",
+      "seen_in": "C-S19",
+      "note": "District website says it was a centre of Vedic learning with rituals similar to Tirupathy."
+    },
+    {
+      "name": "Kattilmadam Temple",
+      "name_ml": null,
+      "district": "Palakkad",
+      "locality": "Pattambi-Guruvayoor road, Thrithala",
+      "site_type": "other",
+      "seen_in": "C-S19",
+      "note": "Described by the district website as a small granite Buddhist monument of the 9th/10th century AD, of archaeological importance."
+    },
+    {
+      "name": "Siva Temple, Thrithala",
+      "name_ml": null,
+      "district": "Palakkad",
+      "locality": "Chalissery road, Thrithala",
+      "site_type": "temple",
+      "seen_in": "C-S19",
+      "note": "Mentioned with the ruins of a mud fort."
+    },
+    {
+      "name": "Thiruvegappura Sankaranarayanan Temple",
+      "name_ml": null,
+      "district": "Palakkad",
+      "locality": "Thiruvegappura",
+      "site_type": "temple",
+      "seen_in": "C-S19",
+      "note": "District website dates the temple to the 14th century and its koothambalam to the 15th or 16th century."
+    },
+    {
+      "name": "Ongallur Taliyil Siva Temple",
+      "name_ml": null,
+      "district": "Palakkad",
+      "locality": "Near Pattambi",
+      "site_type": "temple",
+      "seen_in": "C-S19",
+      "note": "Noted by the district website for intricate laterite sculpture."
+    },
+    {
+      "name": "Panniyur Sri Varahamoorthy",
+      "name_ml": null,
+      "district": "Palakkad",
+      "locality": "Kumbidi, 15 km south of Kuttipuram town",
+      "site_type": "temple",
+      "seen_in": "C-S19",
+      "note": "District website relates the Perunthachan legend and the belief that it was consecrated by Parasurama."
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://www.archaeology.kerala.gov.in/monuments/kallil-rock-cut-temple/42",
+      "reason": "robots.txt could not be read (ROBOTS_UNREACHABLE)"
+    },
+    {
+      "url": "https://keralakaumudi.com/local/ernakulam/local-news-ernakulam-1731524",
+      "reason": "shared WebFetch budget exhausted (proxy 403)"
+    },
+    {
+      "url": "https://thiruvairanikkulamtemple.org",
+      "reason": "shared WebFetch budget exhausted (proxy 403)"
+    },
+    {
+      "url": "https://thrissur.nic.in/en/main-pilgrim-centers/",
+      "reason": "robots.txt could not be read (ROBOTS_UNREACHABLE)"
+    },
+    {
+      "url": "https://thrikkurpanchayat.lsgkerala.gov.in/en/node/33",
+      "reason": "shared WebFetch budget exhausted (proxy 403), three attempts"
+    },
+    {
+      "url": "https://sreewadakkunathantemple.org",
+      "reason": "shared WebFetch budget exhausted (proxy 403)"
+    },
+    {
+      "url": "https://www.keralatourism.org/temples/thrissur/guruvayoor",
+      "reason": "shared WebFetch budget exhausted (proxy 403)"
+    },
+    {
+      "url": "https://www.keralatourism.org/malabar/pilgrim-centres-palakkad/29",
+      "reason": "shared WebFetch budget exhausted (proxy 403)"
+    },
+    {
+      "url": "https://www.keralatourism.org/1000festivals/assets/uploads/pdf/1507712075-0.pdf",
+      "reason": "shared WebFetch budget exhausted (proxy 403)"
+    }
+  ],
+  "worker_notes": "Coverage is uneven because the session's shared WebFetch budget (100 fetches per hour across all agents) ran out about a third of the way through. After the first rejection I made a limited number of further single attempts for different pages, about one in three of which got through, and then stopped as the proxy instructed. Ernakulam: five sites (Chottanikkara, Thrikkakara, Iringole Kavu, Kallil cave temple, Thiruvairanikulam); the first four are reasonably evidenced, Thiruvairanikulam is thin (one page, three claims). Palakkad: four sites, all resting mainly on one page of the district website (palakkad.nic.in); only Kalpathy has a second source. Manapullikavu has no deity recorded because the only fetched page does not name it. Thrissur: one thin site (Vadakkumnathan) and ten candidates. Guruvayur, Koodalmanikyam, Kodungallur and the Thrikkur cave temple were planned but no page for them could be fetched; this district needs a second pass. No Malayalam-script names were recorded for any site: none of the pages that could be fetched carried a temple name in Malayalam script, and the Malayalam pages found by search could not be opened. All statement_ml and summary_ml text is my own translation. No images, no ASI or State Archaeology confirmation of protected status (archaeology.kerala.gov.in and thrissur.nic.in both failed on robots.txt), and no managing body for Thrikkakara, Iringole, Kallil or any Palakkad site. Two disagreements are preserved as disputed claims: the age of the Kallil cave (8th to 10th century CE per a Bonn University project against a popular 3rd century BC belief) and the chronology of Kalpathy (temple dated 1425 by the district site against a 1790s settlement per Kerala Tourism). Short quotations and all page content were read through the WebFetch tool's extraction rather than raw HTML, so quotes and figures should be spot-checked by a reviewer. Coordinates are given only where a Kerala Tourism page states them; they were not independently checked and are marked approximate. URLs worth opening first in a follow-up, all seen in search results or on fetched pages but not fetched: sreewadakkunathantemple.org; keralatourism.org/temples/thrissur/guruvayoor; keralatourism.org/temples/thrissur/kurumba-bhagavathy-kdungalloor; keralatourism.org/temples/thrissur/koodalmanikyam; koodalmanikyam.com; thrikkurpanchayat.lsgkerala.gov.in/en/node/33; archaeology.kerala.gov.in/monuments/kallil-rock-cut-temple/42; keralatourism.org/1000festivals/assets/uploads/pdf/1507712075-0.pdf (Manapullikavu Vela); keralatourism.org/malabar/jain-temple-jainamedu/28; keralatourism.org/malabar/pilgrim-centres-palakkad/29; thiruvairanikkulamtemple.org; travancoredevaswomboard.org (for Thrikkakara and Iringole administration)."
+}

@@ -1,0 +1,1455 @@
+{
+  "group": "B",
+  "researcher": "ai-research-agent",
+  "researched_on": "2026-11-28",
+  "districts": [
+    "Alappuzha",
+    "Kottayam",
+    "Idukki"
+  ],
+  "sources": [
+    {
+      "ref": "B-S1",
+      "title": "Sree Krishna Swamy Temple, Ambalappuzha (Temples of Kerala: Alappuzha)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/alappuzha/ambalapuzha-sree-krishna",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kerala state tourism department.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Ambalappuzha Sree Krishna Swamy Temple, Alappuzha district",
+      "usage_restrictions": "Site footer as seen on B-S1: 'All rights reserved © Kerala Tourism 2026'",
+      "notes": "States latitude and longitude for the temple. Short page; no festival detail."
+    },
+    {
+      "ref": "B-S2",
+      "title": "Ambalappuzha Sree Krishnaswami Temple",
+      "publisher": "Travancore Devaswom Board",
+      "url": "https://travancoredevaswomboard.org/?p=409",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "devaswom_board",
+      "reliability": "high",
+      "reliability_reason": "Official website of the statutory Devaswom Board.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Ambalappuzha Sree Krishna Swamy Temple, Alappuzha district",
+      "usage_restrictions": "Footer reads '© 2020 Designed & Developed by TDB Electronic Data Processing (EDP) Department'",
+      "notes": "Short descriptive post in the Board's temples section. It does not state the Devaswom group. Its wording closely resembles text found on Kerala Tourism pages, so its independence as a second source is uncertain."
+    },
+    {
+      "ref": "B-S3",
+      "title": "Places of Worship",
+      "publisher": "Alappuzha District Administration (alappuzha.nic.in)",
+      "url": "https://alappuzha.nic.in/en/places-of-worship/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official district website hosted on the Government of India nic.in domain.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Places of worship across Alappuzha district (temples, churches, a mosque and a Jain temple)",
+      "usage_restrictions": "not stated",
+      "notes": "One or two sentences per place. Used for location and deity cross-checks and as the source of Alappuzha candidates."
+    },
+    {
+      "ref": "B-S4",
+      "title": "അമ്പലപ്പുഴ ശ്രീകൃഷ്ണ ക്ഷേത്രം (Malayalam destination page)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/malayalam/destination/ambalappuzha-sree-krishna-temple/66",
+      "bibliographic_reference": null,
+      "language": "ml",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kerala state tourism department, Malayalam edition.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Ambalappuzha Sree Krishna Swamy Temple, Alappuzha district",
+      "usage_restrictions": "Footer not captured for this page; the same site's notice on B-S1 reads 'All rights reserved © Kerala Tourism 2026'",
+      "notes": "Source of the Malayalam-script temple name and of the Malayalam spellings of the deity and of Pallipana. Its embedded map link gives 9.386234, 76.369028, slightly different from the coordinates on B-S1."
+    },
+    {
+      "ref": "B-S5",
+      "title": "Ambalappuzha Sree Krishna Temple (destination page)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/destination/ambalappuzha-sree-krishna-temple/66/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kerala state tourism department.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Ambalappuzha Sree Krishna Swamy Temple, Alappuzha district",
+      "usage_restrictions": "Footer not captured for this page; the same site's notice on B-S1 reads 'All rights reserved © Kerala Tourism 2026'",
+      "notes": "Fullest Kerala Tourism account: history, paintings, offering, Ottanthullal, festivals."
+    },
+    {
+      "ref": "B-S6",
+      "title": "Ambalappuzha Sri Krishna Temple: Arattu (festival directory sheet, PDF)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/1000festivals/assets/uploads/pdf/1507743583-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Festival directory sheet published on the official Kerala Tourism website.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Arattu festival of Ambalappuzha Sree Krishna Swamy Temple",
+      "usage_restrictions": "Footer not captured for this page; the same site's notice on B-S1 reads 'All rights reserved © Kerala Tourism 2026'",
+      "notes": "Gives festival month, opening and closing stars, programme and access distances. The file name suggests it was uploaded in 2017."
+    },
+    {
+      "ref": "B-S7",
+      "title": "The Legend (About: History)",
+      "publisher": "Mannarasala Sree Nagaraja Temple (official website)",
+      "url": "https://mannarasala.org/about/history",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "The temple's own official website; authoritative for the temple's account of itself, which is largely legend.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Mannarasala Sree Nagaraja Temple, Haripad, Alappuzha district",
+      "usage_restrictions": "'© 2026 Mannarasala Sree Nagaraja Temple. All rights reserved.'",
+      "notes": "Legendary account only; no dated history. No Malayalam-script text on the page."
+    },
+    {
+      "ref": "B-S8",
+      "title": "Mannarasala Sree Nagaraja Temple, Harippad (destination page)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://keralatourism.org/destination/mannarasala-sree-nagaraja-temple/63",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kerala state tourism department.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Mannarasala Sree Nagaraja Temple, Alappuzha district",
+      "usage_restrictions": "Footer not captured for this page; the same site's notice on B-S1 reads 'All rights reserved © Kerala Tourism 2026'",
+      "notes": "Says the month of Thulam 'falls roughly in the months of September-October', which does not match B-S10 (October-November) or the 2 November 2026 date on the temple's own site."
+    },
+    {
+      "ref": "B-S9",
+      "title": "Mannarasala Sree Nagaraja Temple (home page)",
+      "publisher": "Mannarasala Sree Nagaraja Temple (official website)",
+      "url": "https://mannarasala.org/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "The temple's own official website.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Mannarasala Sree Nagaraja Temple, Haripad, Alappuzha district",
+      "usage_restrictions": "'© 2026 Mannarasala Sree Nagaraja Temple. All rights reserved.' (as seen on B-S7)",
+      "notes": "Gives postal address, darshan timings and the 2026 Aayilyam date. No governing body is named."
+    },
+    {
+      "ref": "B-S10",
+      "title": "Mannarasala Sree Nagaraja Temple: Mannarasala Ayilyam (festival directory sheet, PDF)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507656157-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Festival directory sheet published on the official Kerala Tourism website.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Ayilyam festival of Mannarasala Sree Nagaraja Temple",
+      "usage_restrictions": "Footer not captured for this page; the same site's notice on B-S1 reads 'All rights reserved © Kerala Tourism 2026'",
+      "notes": "The address line reads 'Mannarasala Dewaswom'; the sheet does not otherwise name the managing body."
+    },
+    {
+      "ref": "B-S11",
+      "title": "Chettikulangara Bhagavathy Temple (Temples of Kerala: Alappuzha)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/temples/alappuzha/chettikulangara-bhagavathy",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kerala state tourism department.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Chettikulangara Bhagavathy Temple, Mavelikkara taluk, Alappuzha district",
+      "usage_restrictions": "Footer not captured for this page; the same site's notice on B-S1 reads 'All rights reserved © Kerala Tourism 2026'",
+      "notes": "States latitude and longitude for the temple."
+    },
+    {
+      "ref": "B-S12",
+      "title": "Mannarasala Amma (About)",
+      "publisher": "Mannarasala Sree Nagaraja Temple (official website)",
+      "url": "https://mannarasala.org/about/amma",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "The temple's own official website.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "The office of the chief priestess at Mannarasala",
+      "usage_restrictions": "'© 2026 Mannarasala Sree Nagaraja Temple. All rights reserved.' (as seen on B-S7)",
+      "notes": "The page names past and present holders of the office; those personal names are deliberately not recorded here."
+    },
+    {
+      "ref": "B-S13",
+      "title": "Festivals (About)",
+      "publisher": "Mannarasala Sree Nagaraja Temple (official website)",
+      "url": "https://mannarasala.org/about/festivals",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "The temple's own official website.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Festival calendar of Mannarasala Sree Nagaraja Temple",
+      "usage_restrictions": "'© 2026 Mannarasala Sree Nagaraja Temple. All rights reserved.' (as seen on B-S7)",
+      "notes": "Gives 2026 dates: Kumbham Aayilyam 1 March, Kanni Aayilyam 6 October, Thulam Aayilyam 2 November."
+    },
+    {
+      "ref": "B-S14",
+      "title": "Chettikulangara Bhagavathy Temple, Mavelikkara (destination page)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://keralatourism.org/destination/chettikulangara-bhagavathy-temple-mavelikkara/68",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official website of the Kerala state tourism department.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Chettikulangara Bhagavathy Temple, Alappuzha district",
+      "usage_restrictions": "Footer not captured for this page; the same site's notice on B-S1 reads 'All rights reserved © Kerala Tourism 2026'",
+      "notes": "Treat with some care: the page names Cherthala as the closest railway station and describes Kettukazhcha as effigies of 'horses and bullocks', both of which sit oddly with B-S11 and B-S15 from the same publisher."
+    },
+    {
+      "ref": "B-S15",
+      "title": "Chettikulangara Devi Temple: Kumbha Bharani Mahotsavam (festival directory sheet, PDF)",
+      "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507654308-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Festival directory sheet published on the official Kerala Tourism website.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Kumbha Bharani festival of Chettikulangara Devi Temple",
+      "usage_restrictions": "Footer not captured for this page; the same site's notice on B-S1 reads 'All rights reserved © Kerala Tourism 2026'",
+      "notes": "Itself states that the temple's origin is disputed and gives two traditional attributions."
+    }
+  ],
+  "sites": [
+    {
+      "slug_hint": "ambalappuzha-sree-krishna-swamy-temple",
+      "site_type": "temple",
+      "district": "Alappuzha",
+      "locality": "Ambalappuzha",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Ambalapuzha Sree Krishna Swamy Temple",
+          "kind": "primary",
+          "source": "B-S1",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "ml",
+          "script": "Mlym",
+          "name": "അമ്പലപ്പുഴ ശ്രീകൃഷ്ണ ക്ഷേത്രം",
+          "kind": "primary",
+          "source": "B-S4",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Ambalappuzha Sree Krishnaswami Temple",
+          "kind": "alternate",
+          "source": "B-S2",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Ambalappuzha Sree Krishna Temple",
+          "kind": "alternate",
+          "source": "B-S5",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Travancore Devaswom Board",
+        "source": "B-S2"
+      },
+      "location": {
+        "lat": 9.3832858,
+        "lng": 76.3673143,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "B-S1"
+      },
+      "deities": [
+        {
+          "name_en": "Krishna",
+          "local_name_en": "Parthasarathy",
+          "name_ml": "ശ്രീ കൃഷ്ണൻ",
+          "role": "presiding",
+          "source": "B-S4"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Arattu (annual festival)",
+          "name_ml": null,
+          "timing": "Ten days in the Malayalam month of Meenam (March-April): flag hoisting on Atham, concluding on Thiruvonam",
+          "source": "B-S6"
+        },
+        {
+          "name_en": "Pallipana",
+          "name_ml": "പളളിപ്പാന",
+          "timing": "Once every twelve years",
+          "source": "B-S4"
+        },
+        {
+          "name_en": "Chambakulam Moolam festival and boat race",
+          "name_ml": null,
+          "timing": "Every year (the source gives no month)",
+          "source": "B-S5"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple stands at Ambalappuzha in Alappuzha district; Kerala Tourism places it about 14 km south of Alappuzha town.",
+          "statement_ml": "ആലപ്പുഴ ജില്ലയിലെ അമ്പലപ്പുഴയിലാണ് ക്ഷേത്രം സ്ഥിതിചെയ്യുന്നത്; ആലപ്പുഴ പട്ടണത്തിൽ നിന്ന് ഏകദേശം 14 കിലോമീറ്റർ തെക്കാണിതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S5",
+              "locator": "Opening description",
+              "summary": "Places the temple about 14 km south of Alappuzha town in Alappuzha district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S2",
+              "locator": "Body text",
+              "summary": "Says the temple is at Ambalappuzha in Alappuzha district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S3",
+              "locator": "Entry 'Sree Krishna Swamy Temple, Ambalappuzha'",
+              "summary": "Lists the temple at Ambalappuzha among the district's places of worship.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Krishna, represented as Parthasarathy (the charioteer of Arjuna), holding a whip in the right hand and a conch in the left.",
+          "statement_ml": "ശ്രീകൃഷ്ണനാണ് പ്രധാന പ്രതിഷ്ഠ; വലതുകൈയിൽ ചമ്മട്ടിയും ഇടതുകൈയിൽ ശംഖും ധരിച്ച പാർത്ഥസാരഥി (അർജ്ജുനന്റെ തേരാളി) രൂപത്തിലാണ് വിഗ്രഹം.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S5",
+              "locator": "Description of the deity",
+              "summary": "Presiding deity is Krishna as Parthasarathy; the idol holds a conch in the left hand and a whip in the right.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S2",
+              "locator": "Body text",
+              "summary": "Temple is dedicated to Krishna; the idol is likened to Parthasarathy with a whip in the right hand and a conch in the left.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S4",
+              "locator": "Malayalam description",
+              "summary": "Names Sree Krishna as the main deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "founding",
+          "statement": "The temple is believed to have been built between the 15th and 17th centuries by Pooradam Thirunal Devanarayanan Thampuran, ruler of the former Chembakassery kingdom.",
+          "statement_ml": "പഴയ ചെമ്പകശ്ശേരി നാട്ടുരാജ്യത്തിന്റെ ഭരണാധികാരിയായിരുന്ന പൂരാടം തിരുനാൾ ദേവനാരായണൻ തമ്പുരാൻ 15-ാം നൂറ്റാണ്ടിനും 17-ാം നൂറ്റാണ്ടിനും ഇടയിൽ ക്ഷേത്രം പണികഴിപ്പിച്ചതായി വിശ്വസിക്കപ്പെടുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S1",
+              "locator": "Description",
+              "summary": "Believed built in the 15th to 17th centuries by Pooradam Thirunal Devanarayanan Thampuran, ruler of the erstwhile Chembakassery kingdom.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S5",
+              "locator": "History paragraph",
+              "summary": "Attributes the building to the Chembakassery ruler in the 15th to 17th century period and adds a Malayalam Era year (790 M.E.).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S2",
+              "locator": "Body text",
+              "summary": "Believed built between the 15th and 17th centuries AD by the local ruler Chembakasserry Pooradam Thirunal Devanarayanan Thampuran.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "During Tipu Sultan's raids of 1789 the Krishna idol of the Guruvayur temple was brought to Ambalappuzha for safekeeping, and the temple's association with Guruvayur is traced to this.",
+          "statement_ml": "1789-ലെ ടിപ്പു സുൽത്താന്റെ ആക്രമണകാലത്ത് ഗുരുവായൂർ ക്ഷേത്രത്തിലെ ശ്രീകൃഷ്ണ വിഗ്രഹം സുരക്ഷയ്ക്കായി അമ്പലപ്പുഴയിൽ കൊണ്ടുവന്ന് സൂക്ഷിച്ചു; ഗുരുവായൂരുമായുള്ള ക്ഷേത്രത്തിന്റെ ബന്ധം ഇതിൽ നിന്നാണെന്ന് കരുതപ്പെടുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S2",
+              "locator": "Body text",
+              "summary": "Says the Guruvayur Krishna idol was moved to Ambalappuzha for safekeeping during Tipu Sultan's raids in 1789 and that the temple is associated with Guruvayur.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S5",
+              "locator": "History paragraph",
+              "summary": "Says the idol of Sree Krishna was kept at this temple for safekeeping during the 1789 raids, creating a link with Guruvayur.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "The temple is known for Ambalappuzha Palpayasam, a sweet porridge of rice, milk and sugar that is offered to the deity daily.",
+          "statement_ml": "അരിയും പാലും പഞ്ചസാരയും ചേർത്തുണ്ടാക്കുന്ന അമ്പലപ്പുഴ പാൽപ്പായസം ക്ഷേത്രത്തിലെ പ്രസിദ്ധമായ നിത്യനിവേദ്യമാണ്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S5",
+              "locator": "Offering paragraph",
+              "summary": "Describes palpayasam of milk, rice and sugar as the daily ritual offering.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S2",
+              "locator": "Body text",
+              "summary": "Says the payasam of rice and milk served at the temple is well known among devotees.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S4",
+              "locator": "Malayalam description",
+              "summary": "Describes the daily offering of palpayasam as famous.",
+              "supports": true,
+              "quote": "പാൽപ്പായസം",
+              "quote_lang": "ml"
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, Guruvayurappan comes to Ambalappuzha every day at the time the palpayasam is offered, to partake of it.",
+          "statement_ml": "പാൽപ്പായസം നിവേദിക്കുന്ന സമയത്ത് അത് സ്വീകരിക്കാൻ ഗുരുവായൂരപ്പൻ ദിവസവും അമ്പലപ്പുഴയിൽ എത്തുന്നു എന്നാണ് പരമ്പരാഗത വിശ്വാസം.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S2",
+              "locator": "Body text",
+              "summary": "Reports the belief that Guruvayurappan visits daily at the time of the palpayasam offering.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S5",
+              "locator": "Offering paragraph",
+              "summary": "Reports the same belief.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S6",
+              "locator": "Temple description",
+              "summary": "Reports the same belief.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "It is traditionally held that the Malayalam poet Kunchan Nambiar devised Ottanthullal, a satirical performing art, at this temple and that it was first performed here.",
+          "statement_ml": "മലയാള കവി കുഞ്ചൻ നമ്പ്യാർ ആക്ഷേപഹാസ്യ കലാരൂപമായ ഓട്ടൻതുള്ളൽ രൂപപ്പെടുത്തിയതും അത് ആദ്യമായി അവതരിപ്പിച്ചതും ഈ ക്ഷേത്രത്തിലാണെന്നാണ് പരമ്പരാഗത വിശ്വാസം.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S5",
+              "locator": "Ottanthullal paragraph",
+              "summary": "Says Ottanthullal was first performed at this temple and that Kunchan Nambiar is widely believed to have created it on the premises.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S4",
+              "locator": "Malayalam description",
+              "summary": "Says it is believed that Kunchan Nambiar first performed Ottanthullal at this temple.",
+              "supports": true,
+              "quote": "ഓട്ടൻ തുളളൽ",
+              "quote_lang": "ml"
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is built in the Kerala style of architecture, and Kerala Tourism notes that its chuttambalam (the structure enclosing the sanctum) carries paintings of the Dasavatharam, the ten incarnations of Vishnu.",
+          "statement_ml": "കേരളീയ വാസ്തുശൈലിയിലാണ് ക്ഷേത്രം നിർമ്മിച്ചിരിക്കുന്നത്; ശ്രീകോവിലിനെ ചുറ്റിയുള്ള ചുറ്റമ്പലത്തിൽ വിഷ്ണുവിന്റെ പത്ത് അവതാരങ്ങളെ (ദശാവതാരം) ചിത്രീകരിക്കുന്ന ചിത്രങ്ങളുണ്ടെന്ന് കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S5",
+              "locator": "Architecture paragraph",
+              "summary": "Typical Kerala style; the chuttambalam has paintings of the Dasavatharam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S1",
+              "locator": "Description",
+              "summary": "Kerala-style architecture; the chuttambalam has wall paintings.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S3",
+              "locator": "Entry 'Sree Krishna Swamy Temple, Ambalappuzha'",
+              "summary": "Supports only the first half: says the temple is known for its Kerala-style architecture.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The annual ten-day festival begins with flag hoisting on the Atham day of the Malayalam month of Meenam (March-April) and ends with the arattu (ceremonial bath) on Thiruvonam; Kerala Tourism says the arattu takes place at the Erattakkulangara Mahadeva Temple. A ritual performance called Pallipana, by members of the Velan community, is held once every twelve years.",
+          "statement_ml": "മീനമാസത്തിലെ (മാർച്ച്-ഏപ്രിൽ) അത്തം നാളിൽ കൊടിയേറി പത്ത് ദിവസം നീളുന്ന വാർഷികോത്സവം തിരുവോണം നാളിലെ ആറാട്ടോടെ സമാപിക്കുന്നു; ആറാട്ട് ഇരട്ടക്കുളങ്ങര മഹാദേവ ക്ഷേത്രത്തിലാണ് നടക്കുന്നതെന്ന് കേരള ടൂറിസം പറയുന്നു. വേലൻ സമുദായക്കാർ അവതരിപ്പിക്കുന്ന പള്ളിപ്പാന എന്ന അനുഷ്ഠാനം പന്ത്രണ്ട് വർഷത്തിലൊരിക്കൽ നടത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S6",
+              "locator": "Festival details",
+              "summary": "Annual ten-day Arattu festival in Meenam (March/April), starting with flag hoisting on Atham and ending on Thiruvonam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S5",
+              "locator": "Festivals section",
+              "summary": "Ten-day festival begins on Atham in Meenam; the arattu is at Erattakkulangara Mahadeva Temple; Pallipana by Velans every twelve years.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S4",
+              "locator": "Malayalam description",
+              "summary": "Says the Pallipana festival is held once in twelve years.",
+              "supports": true,
+              "quote": "പളളിപ്പാന",
+              "quote_lang": "ml"
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The Travancore Devaswom Board publishes a page for the temple among the temples on its official website.",
+          "statement_ml": "തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് അതിന്റെ ഔദ്യോഗിക വെബ്സൈറ്റിലെ ക്ഷേത്രങ്ങളുടെ കൂട്ടത്തിൽ ഈ ക്ഷേത്രത്തിന് ഒരു പേജ് പ്രസിദ്ധീകരിച്ചിട്ടുണ്ട്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S2",
+              "locator": "Whole page",
+              "summary": "The Board's own website carries a descriptive post for the temple in its temples section; the page does not name the Devaswom group.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Ambalappuzha Sree Krishna Swamy Temple in Alappuzha district is dedicated to Krishna as Parthasarathy and is believed to have been built between the 15th and 17th centuries by the Chembakassery ruler Pooradam Thirunal Devanarayanan Thampuran. It is known for its daily offering of palpayasam and, by tradition, as the place where Kunchan Nambiar first presented Ottanthullal. The annual ten-day festival falls in the Malayalam month of Meenam.",
+      "summary_ml": "ആലപ്പുഴ ജില്ലയിലെ അമ്പലപ്പുഴ ശ്രീകൃഷ്ണസ്വാമി ക്ഷേത്രത്തിൽ പാർത്ഥസാരഥി രൂപത്തിലുള്ള ശ്രീകൃഷ്ണനാണ് പ്രതിഷ്ഠ; ചെമ്പകശ്ശേരി രാജാവായിരുന്ന പൂരാടം തിരുനാൾ ദേവനാരായണൻ തമ്പുരാൻ 15-17 നൂറ്റാണ്ടുകൾക്കിടയിൽ ക്ഷേത്രം പണികഴിപ്പിച്ചതായി വിശ്വസിക്കപ്പെടുന്നു. നിത്യനിവേദ്യമായ പാൽപ്പായസത്തിനും, കുഞ്ചൻ നമ്പ്യാർ ഓട്ടൻതുള്ളൽ ആദ്യമായി അവതരിപ്പിച്ച ഇടമെന്ന പരമ്പരാഗത വിശ്വാസത്തിനും ക്ഷേത്രം പ്രസിദ്ധമാണ്. പത്ത് ദിവസത്തെ വാർഷികോത്സവം മീനമാസത്തിലാണ്.",
+      "image": null,
+      "missing": [
+        "The well-known legend of how the palpayasam offering began (the sources opened only allude to it)",
+        "Which Devaswom group or sub-group of the Travancore Devaswom Board administers the temple",
+        "Any protected-monument status",
+        "The month and star of the Chambakulam Moolam boat race (the page opened says only that it is annual)",
+        "Subsidiary deities",
+        "A free-licence image (no Wikimedia Commons file page was opened)"
+      ],
+      "research_notes": "Kerala Tourism gives two slightly different coordinate pairs: 9.3832858, 76.3673143 on the temples page (B-S1, recorded here) and 9.386234, 76.369028 in the map link of the Malayalam page (B-S4). The Travancore Devaswom Board post (B-S2) is brief and its wording closely tracks text on Kerala Tourism pages, so a reviewer may wish to treat the 'multi_source' claims on founding and on the 1789 episode as resting on closely related texts. managing_body is recorded on the strength of the Board carrying the temple on its own site; the page itself does not say so in words. The deity entry cites B-S4 for the name and its Malayalam spelling; the form 'Parthasarathy' comes from B-S5 and B-S2."
+    },
+    {
+      "slug_hint": "mannarasala-sree-nagaraja-temple-haripad",
+      "site_type": "temple",
+      "district": "Alappuzha",
+      "locality": "Mannarasala, Haripad",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Mannarasala Sree Nagaraja Temple",
+          "kind": "primary",
+          "source": "B-S9",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Mannarasala Sree Nagaraja Kshetram",
+          "kind": "alternate",
+          "source": "B-S7",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Nagaraja (serpent king)",
+          "local_name_en": "Sree Nagaraja",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "B-S7"
+        },
+        {
+          "name_en": "Sarpayakshi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "B-S7"
+        },
+        {
+          "name_en": "Nagayakshi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "B-S7"
+        },
+        {
+          "name_en": "Nagachamundi",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "subsidiary",
+          "source": "B-S7"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Thulam Aayilyam (Mannarasala Aayilyam)",
+          "name_ml": null,
+          "timing": "Aayilyam star in the Malayalam month of Thulam; 2 November 2026 according to the temple's site",
+          "source": "B-S13"
+        },
+        {
+          "name_en": "Kanni Aayilyam",
+          "name_ml": null,
+          "timing": "Aayilyam star in the Malayalam month of Kanni; 6 October 2026 according to the temple's site",
+          "source": "B-S13"
+        },
+        {
+          "name_en": "Kumbham Aayilyam",
+          "name_ml": null,
+          "timing": "Aayilyam star in the Malayalam month of Kumbham; 1 March 2026 according to the temple's site",
+          "source": "B-S13"
+        },
+        {
+          "name_en": "Maha Sivaratri",
+          "name_ml": null,
+          "timing": "No Malayalam month or star stated; 15 February 2026 according to the temple's site",
+          "source": "B-S13"
+        },
+        {
+          "name_en": "Sarpam Pattu",
+          "name_ml": null,
+          "timing": "Once every forty-one years",
+          "source": "B-S13"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Mannarasala, near Haripad in Alappuzha district, and its precincts include a sacred serpent grove (kavu).",
+          "statement_ml": "ആലപ്പുഴ ജില്ലയിൽ ഹരിപ്പാടിനടുത്തുള്ള മണ്ണാറശാലയിലാണ് ക്ഷേത്രം; ക്ഷേത്രപരിസരത്ത് സർപ്പക്കാവും ഉൾപ്പെടുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S9",
+              "locator": "Contact block",
+              "summary": "Gives the address as Mannarasala P.O., Haripad, Alappuzha.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S8",
+              "locator": "Opening description",
+              "summary": "Places the serpent shrine at Mannarasala near Harippad in Alappuzha district and mentions the serpent grove in connection with the festival procession.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S10",
+              "locator": "Location and rituals",
+              "summary": "Locates the temple in Haripad Municipality and refers to serpent idols in the temple and its sacred grove.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S3",
+              "locator": "Entry 'Mannarasala Sree Nagaraja Temple'",
+              "summary": "Lists the temple at Mannarasala in Alappuzha district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S7",
+              "locator": "Closing section",
+              "summary": "Mentions Appoppan Kavu, a sacred grove beside the family house, as a sanctuary of the deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Nagaraja, the king of serpents, worshipped together with the serpent goddesses Sarpayakshi and Nagayakshi; the temple's own site also names Nagachamundi.",
+          "statement_ml": "സർപ്പങ്ങളുടെ രാജാവായ നാഗരാജാവാണ് പ്രധാന പ്രതിഷ്ഠ; സർപ്പയക്ഷി, നാഗയക്ഷി എന്നീ ദേവതകളെയും ഇവിടെ ആരാധിക്കുന്നു. ക്ഷേത്രത്തിന്റെ ഔദ്യോഗിക വെബ്സൈറ്റ് നാഗചാമുണ്ഡിയെയും പരാമർശിക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S7",
+              "locator": "The Consecration",
+              "summary": "Names Nagaraja as principal deity with Nagayakshi, Sarpayakshi and Nagachamundi.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S8",
+              "locator": "Deity paragraph",
+              "summary": "Names Nagaraja as presiding deity with Sarpa Yakshi and Naga Yakshi as consorts.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S3",
+              "locator": "Entry 'Mannarasala Sree Nagaraja Temple'",
+              "summary": "Describes it as the foremost place of serpent worship in Kerala, dedicated to Nagaraja.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to the temple's own account, Parasurama, having raised Kerala from the sea, did penance to Nagaraja so that the salt-soaked land would become fertile, and then consecrated Nagaraja in a grove of mandara trees then called Mandarasala.",
+          "statement_ml": "ക്ഷേത്രത്തിന്റെ സ്വന്തം വിവരണമനുസരിച്ച്, കടലിൽ നിന്ന് കേരളം വീണ്ടെടുത്ത പരശുരാമൻ ഉപ്പുരസമുള്ള ഭൂമി ഫലഭൂയിഷ്ഠമാകാൻ നാഗരാജാവിനെ തപസ്സുചെയ്ത് പ്രീതിപ്പെടുത്തി; തുടർന്ന് അന്ന് മന്ദാരശാല എന്നറിയപ്പെട്ടിരുന്ന മന്ദാരമരങ്ങളുടെ കാവിൽ നാഗരാജാവിനെ പ്രതിഷ്ഠിച്ചു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S7",
+              "locator": "The Legend; The Consecration",
+              "summary": "Tells the Parasurama story, the serpents making the land fertile, and the consecration in the mandara grove called Mandarasala.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S8",
+              "locator": "Legend paragraph",
+              "summary": "Gives a shorter version: Parasurama sought Nagaraja's help for the infertile, snake-infested land and consecrated his idol at Mannarasala.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S10",
+              "locator": "Legend",
+              "summary": "Repeats the Parasurama consecration story.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, a childless Brahmin couple who served the shrine nursed serpents injured in a forest fire; Nagaraja was then born to the woman as a five-hooded serpent child alongside a human son, and later withdrew into the cellar (nilavara) of the family house, where devotees believe he remains. The temple's site derives the name Mannarasala from words meaning the place where the earth cooled.",
+          "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, ക്ഷേത്രം പരിപാലിച്ചിരുന്ന മക്കളില്ലാത്ത ബ്രാഹ്മണ ദമ്പതികൾ കാട്ടുതീയിൽ പൊള്ളലേറ്റ സർപ്പങ്ങളെ ശുശ്രൂഷിച്ചു; തുടർന്ന് നാഗരാജാവ് ആ അമ്മയ്ക്ക് അഞ്ചു ഫണമുള്ള സർപ്പശിശുവായി, ഒരു മനുഷ്യപുത്രനോടൊപ്പം ജനിച്ചു; പിന്നീട് ഇല്ലത്തെ നിലവറയിലേക്ക് പിൻവാങ്ങി. അവിടെ ഇന്നും വസിക്കുന്നു എന്നാണ് ഭക്തരുടെ വിശ്വാസം. മണ്ണ് ആറിയ ശാല എന്ന അർത്ഥത്തിൽ നിന്നാണ് മണ്ണാറശാല എന്ന പേര് വന്നതെന്ന് ക്ഷേത്രത്തിന്റെ വെബ്സൈറ്റ് പറയുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S7",
+              "locator": "Vasudeva and Sreedevi; the five-hooded serpent",
+              "summary": "Gives the story of the couple, the fire, the serpent-born son, his withdrawal to the nilavara, and the derivation of the name from mann, ariya and sala.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S8",
+              "locator": "Legend paragraph",
+              "summary": "Gives the forest fire, the Brahmin woman, the five-hooded serpent child and his retreat to the cellar of the Illom.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S10",
+              "locator": "Legend",
+              "summary": "Gives the same story and adds that surviving snakes sheltered in pits now within the temple premises.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The chief priestess is a woman, known as the Mannarasala Amma or Valia Amma: the senior-most Brahmin lady of the temple's family holds the office, performs the worship in the sanctum on specified days, and observes a life of celibate austerity.",
+          "statement_ml": "മണ്ണാറശാല അമ്മ (വലിയ അമ്മ) എന്നറിയപ്പെടുന്ന സ്ത്രീയാണ് മുഖ്യ പൂജാരിണി: ക്ഷേത്രവുമായി ബന്ധപ്പെട്ട ഇല്ലത്തെ ഏറ്റവും മുതിർന്ന അന്തർജ്ജനം ഈ സ്ഥാനം വഹിക്കുകയും നിശ്ചിത ദിവസങ്ങളിൽ ശ്രീകോവിലിൽ പൂജ നടത്തുകയും ബ്രഹ്മചര്യത്തോടെയുള്ള തപോജീവിതം നയിക്കുകയും ചെയ്യുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S12",
+              "locator": "Whole page",
+              "summary": "Describes the Amma as supreme priestess; the office passes to the senior-most Brahmin lady of the family; she performs pooja in the sanctum on listed days and lives as a brahmacharini.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S8",
+              "locator": "Priestess paragraph",
+              "summary": "Says the temple's priest is a woman known as Mannarasala Amma and calls it the only major temple in Kerala with a female priest.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S10",
+              "locator": "Rituals",
+              "summary": "Says Nagaraja's idol is carried in the festival procession by the priestess, the Mannarasala Amma.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The principal festival is the Ayilyam (Aayilyam) of the Malayalam month of Thulam, known as Mannarasala Ayilyam, whose highlight is a procession in which the Amma carries the idol of Nagaraja from the temple to the Illam, the family house.",
+          "statement_ml": "തുലാമാസത്തിലെ ആയില്യമാണ് (മണ്ണാറശാല ആയില്യം) പ്രധാന ഉത്സവം; നാഗരാജാവിന്റെ വിഗ്രഹം അമ്മ ക്ഷേത്രത്തിൽ നിന്ന് ഇല്ലത്തേക്ക് എഴുന്നള്ളിക്കുന്നതാണ് ഇതിലെ മുഖ്യ ചടങ്ങ്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S13",
+              "locator": "Thulam Aayilyam; Ezhunalathu",
+              "summary": "Calls Thulam Aayilyam the temple's grandest festival and describes the procession to the Illam with the Valiya Amma carrying Nagaraja.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S8",
+              "locator": "Festival paragraph",
+              "summary": "Says the Ayilyam festival is held in Thulam each year, with a procession of the serpent idols to the Illom led by the Amma.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S10",
+              "locator": "Festival details",
+              "summary": "Gives Mannarasala Ayilyam in Thulam (October-November), lasting three days, with the procession as the highlight.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The temple's site also lists Ayilyam observances in the months of Kanni and Kumbham, which it associates with the birthdays of Nagaraja and of Anantha respectively, and a Sarpam Pattu ceremony held once in forty-one years.",
+          "statement_ml": "കന്നി, കുംഭം മാസങ്ങളിലെ ആയില്യങ്ങളും ക്ഷേത്രത്തിന്റെ വെബ്സൈറ്റ് ആഘോഷങ്ങളായി രേഖപ്പെടുത്തുന്നു; ഇവ യഥാക്രമം നാഗരാജാവിന്റെയും അനന്തന്റെയും പിറന്നാളുകളായി കണക്കാക്കുന്നു. നാൽപ്പത്തിയൊന്ന് വർഷത്തിലൊരിക്കൽ സർപ്പംപാട്ടും നടത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S13",
+              "locator": "Kanni Aayilyam; Kumbham Aayilyam; Sarpam Pattu",
+              "summary": "Describes Kanni Aayilyam as the birth anniversary of Nagaraja, Kumbham Aayilyam as the birthday of Anantha, and Sarpam Pattu as held once every forty-one years.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "Noorum Palum is a principal offering to the serpent deities here and forms part of the Ayilyam observances.",
+          "statement_ml": "നൂറും പാലും ഇവിടത്തെ സർപ്പദേവതകൾക്കുള്ള പ്രധാന വഴിപാടാണ്; ആയില്യം ആഘോഷങ്ങളുടെ ഭാഗമായി ഇത് നടത്തുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S13",
+              "locator": "Kanni and Kumbham Aayilyam",
+              "summary": "Names Noorum Palum as the main offering and as the ceremony that closes the Aayilyam day.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S9",
+              "locator": "Aayilyam Mahotsavam schedule",
+              "summary": "Lists an Aayilyam Pooja / Noorum Palum Pooja in the festival schedule.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S8",
+              "locator": "Rituals paragraph",
+              "summary": "Names Noorum Palum as a major ritual.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S10",
+              "locator": "Rituals",
+              "summary": "Names Noorum Palum among the rituals.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "Kerala Tourism names Uruli Kamazhthal as another major ritual at the temple and says that turmeric is distributed to devotees as a blessing.",
+          "statement_ml": "ഉരുളി കമഴ്ത്തൽ ക്ഷേത്രത്തിലെ മറ്റൊരു പ്രധാന ചടങ്ങാണെന്നും മഞ്ഞൾ ഭക്തർക്ക് പ്രസാദമായി നൽകുന്നുവെന്നും കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S8",
+              "locator": "Rituals paragraph",
+              "summary": "Names Uruli Kamazhthal as a major ritual without describing it, and says turmeric powder is distributed as a blessing.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S10",
+              "locator": "Rituals",
+              "summary": "Also names Uruli Kamazhthal.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "The temple's own account says the Thulam Ayilyam gained its prominence after a visit by the Maharaja of Travancore was delayed, whereupon the palace met the cost of that year's celebration and endowed the temple with tax-free lands. The account gives no date.",
+          "statement_ml": "തിരുവിതാംകൂർ മഹാരാജാവിന്റെ സന്ദർശനം വൈകിയതിനെ തുടർന്ന് ആ വർഷത്തെ ആഘോഷച്ചെലവ് കൊട്ടാരം വഹിക്കുകയും ക്ഷേത്രത്തിന് കരമൊഴിവായ ഭൂമി നൽകുകയും ചെയ്തതോടെയാണ് തുലാമാസ ആയില്യത്തിന് പ്രാധാന്യം കൈവന്നതെന്ന് ക്ഷേത്രത്തിന്റെ സ്വന്തം വിവരണം പറയുന്നു. ഈ വിവരണത്തിൽ തീയതി നൽകിയിട്ടില്ല.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S13",
+              "locator": "Thulam Aayilyam",
+              "summary": "Says the festival's prominence began when a delayed royal visit led the Travancore palace to fund that year's celebration and grant tax-free lands.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Mannarasala Sree Nagaraja Temple, near Haripad in Alappuzha district, is a serpent shrine with a sacred grove in its precincts and Nagaraja as presiding deity. Its chief priestess is a woman, the Mannarasala Amma, the senior-most Brahmin lady of the temple's family. The main festival is the Ayilyam of the month of Thulam, and temple tradition traces the shrine to a consecration by Parasurama.",
+      "summary_ml": "ആലപ്പുഴ ജില്ലയിൽ ഹരിപ്പാടിനടുത്തുള്ള മണ്ണാറശാല ശ്രീ നാഗരാജ ക്ഷേത്രം സർപ്പക്കാവോടുകൂടിയ സർപ്പാരാധനാകേന്ദ്രമാണ്; നാഗരാജാവാണ് പ്രധാന പ്രതിഷ്ഠ. ഇല്ലത്തെ ഏറ്റവും മുതിർന്ന അന്തർജ്ജനമായ മണ്ണാറശാല അമ്മയാണ് മുഖ്യ പൂജാരിണി. തുലാമാസത്തിലെ ആയില്യമാണ് പ്രധാന ഉത്സവം; പരശുരാമൻ പ്രതിഷ്ഠ നടത്തിയെന്നാണ് ക്ഷേത്രപാരമ്പര്യം.",
+      "image": null,
+      "missing": [
+        "A Malayalam-script form of the temple's name from a fetched source",
+        "An explicit statement of the managing body (the Kerala Tourism festival sheet's address line reads 'Mannarasala Dewaswom', and the temple's site names no governing body)",
+        "Coordinates stated in a source",
+        "The often-quoted number of serpent images in the grove (not given in any page opened)",
+        "Any dated historical record or inscription for the temple",
+        "A description of what Uruli Kamazhthal involves",
+        "A free-licence image"
+      ],
+      "research_notes": "Classified as 'temple' because every source calls it a temple; it is also the group's serpent-grove (sarpa kavu) entry, since the grove is part of the precincts. Kerala Tourism's destination page (B-S8) equates Thulam with September-October, while its festival sheet (B-S10) says October-November and the temple's site dates the 2026 observance to 2 November; only the Malayalam month is recorded in the claim. The temple's festival page appears to contain a typing slip ('Kanni, Kanni and Thulam') in the passage on the procession. The office-holder names published on B-S12 were left out on privacy grounds. Pages not opened that should be useful: https://mannarasala.org/about/deities and https://mannarasala.org/devotee/offerings."
+    },
+    {
+      "slug_hint": "chettikulangara-bhagavathy-temple-mavelikkara",
+      "site_type": "temple",
+      "district": "Alappuzha",
+      "locality": "Chettikulangara, Mavelikkara taluk",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Chettikulangara Bhagavathy Temple",
+          "kind": "primary",
+          "source": "B-S11",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Chettikulangara Devi Temple",
+          "kind": "alternate",
+          "source": "B-S15",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 9.22759,
+        "lng": 76.5150271,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "B-S11"
+      },
+      "deities": [
+        {
+          "name_en": "Bhadrakali (Bhagavathy)",
+          "local_name_en": "Sree Bhadrakali; also called Jagadambika",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "B-S11"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Kumbha Bharani (Chettikulangara Bharani)",
+          "name_ml": null,
+          "timing": "Bharani star in the Malayalam month of Kumbham (February-March); the festival sheet gives a ten-day duration",
+          "source": "B-S15"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Chettikulangara in Mavelikkara taluk of Alappuzha district; Kerala Tourism gives Mavelikkara, about 6 km away, as the nearest railway station.",
+          "statement_ml": "ആലപ്പുഴ ജില്ലയിലെ മാവേലിക്കര താലൂക്കിൽ ചെട്ടികുളങ്ങരയിലാണ് ക്ഷേത്രം; ഏകദേശം 6 കിലോമീറ്റർ അകലെയുള്ള മാവേലിക്കരയാണ് ഏറ്റവും അടുത്ത റെയിൽവേ സ്റ്റേഷൻ എന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S11",
+              "locator": "Description and 'Getting there'",
+              "summary": "Places the temple in Mavelikkara taluk, Alappuzha district, with Mavelikkara railway station 6 km away.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S3",
+              "locator": "Entry 'Chettikulangara Bhagavathy Temple'",
+              "summary": "Places the temple in Mavelikkara taluk of Alappuzha district.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S15",
+              "locator": "Address and access",
+              "summary": "Gives the address as Chettikulangara P.O., Mavelikkara, in Chettikulangara Grama Panchayat; lists Mavelikkara at 6.4 km and Kayamkulam railway station at 6 km.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The temple is dedicated to the goddess Bhagavathy; Kerala Tourism identifies the main deity as Sree Bhadrakali, also called Jagadambika, with sub-deities in adjacent shrines.",
+          "statement_ml": "ഭഗവതിയാണ് ക്ഷേത്രത്തിലെ ആരാധനാമൂർത്തി; പ്രധാന പ്രതിഷ്ഠ ശ്രീ ഭദ്രകാളിയാണെന്നും (ജഗദംബിക എന്നും വിളിക്കുന്നു) സമീപത്തെ ശ്രീകോവിലുകളിൽ ഉപദേവതകളുണ്ടെന്നും കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S11",
+              "locator": "Description",
+              "summary": "Names Sree Bhadrakali as the main deity, with other sub-deities in adjacent shrines.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S15",
+              "locator": "Deity",
+              "summary": "Names the deity as Bhadrakali, also called Bhagavathy or Jagadambika.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S3",
+              "locator": "Entry 'Chettikulangara Bhagavathy Temple'",
+              "summary": "Names Bhagavathy as the deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "According to Kerala Tourism, the temple is believed to be more than 1,200 years old; the pages opened give no dated evidence for this.",
+          "statement_ml": "ക്ഷേത്രത്തിന് 1,200 വർഷത്തിലേറെ പഴക്കമുണ്ടെന്ന് വിശ്വസിക്കപ്പെടുന്നതായി കേരള ടൂറിസം പറയുന്നു; തുറന്നു പരിശോധിച്ച പേജുകളിൽ ഇതിന് കാലനിർണ്ണയ തെളിവുകൾ നൽകിയിട്ടില്ല.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S15",
+              "locator": "Origin",
+              "summary": "Says the temple is believed to be over 1,200 years old.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S14",
+              "locator": "History paragraph",
+              "summary": "Calls it an ancient temple believed to date back over 1,200 years.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "founding",
+          "statement": "One tradition, reported in Kerala Tourism's festival directory, holds that Parasurama established the temple as one of five temples.",
+          "statement_ml": "പരശുരാമൻ സ്ഥാപിച്ച അഞ്ച് ക്ഷേത്രങ്ങളിലൊന്നാണ് ഇതെന്ന് ഒരു പാരമ്പര്യം പറയുന്നതായി കേരള ടൂറിസത്തിന്റെ ഉത്സവ ഡയറക്ടറി രേഖപ്പെടുത്തുന്നു.",
+          "status": "disputed",
+          "conflict_note": "The same Kerala Tourism document says the temple's origin is disputed and sets beside this a second view, that Padmapadacharya, a disciple of Adi Shankara, consecrated it. A different Kerala Tourism page (B-S14) tells a third, popular origin story involving the Kodungallur Bhagavathy. All three are traditional attributions; none is dated or supported by cited evidence.",
+          "evidence": [
+            {
+              "source": "B-S15",
+              "locator": "Origin",
+              "summary": "Says the origin is disputed and gives this as one view.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S15",
+              "locator": "Origin",
+              "summary": "The same passage gives a rival view crediting Padmapadacharya.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "founding",
+          "statement": "A second tradition in the same document holds that Padmapadacharya, a leading disciple of Adi Shankara, consecrated the temple.",
+          "statement_ml": "ആദി ശങ്കരന്റെ പ്രമുഖ ശിഷ്യനായ പത്മപാദാചാര്യരാണ് ക്ഷേത്രത്തിൽ പ്രതിഷ്ഠ നടത്തിയതെന്നാണ് അതേ രേഖയിലുള്ള മറ്റൊരു പാരമ്പര്യം.",
+          "status": "disputed",
+          "conflict_note": "Conflicts with the Parasurama attribution in the same document and differs from the popular origin story on B-S14. All are traditional attributions; none is dated.",
+          "evidence": [
+            {
+              "source": "B-S15",
+              "locator": "Origin",
+              "summary": "Gives this as the second view of the temple's origin.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S15",
+              "locator": "Origin",
+              "summary": "The same passage gives a rival view crediting Parasurama.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to a popular origin story, village elders who had been ridiculed at the festival of the nearby Koypallikarazhma temple went on pilgrimage to Kodungallur, where they received a vision that the Bhagavathy would come to Chettikulangara; the temple was then built in the village.",
+          "statement_ml": "പ്രചാരത്തിലുള്ള ഒരു ഐതിഹ്യമനുസരിച്ച്, സമീപത്തെ കൊയ്പ്പള്ളികാരാഴ്മ ക്ഷേത്രത്തിലെ ഉത്സവത്തിനിടെ പരിഹസിക്കപ്പെട്ട നാട്ടുകാരണവന്മാർ കൊടുങ്ങല്ലൂരിലേക്ക് തീർത്ഥാടനം നടത്തി; ഭഗവതി ചെട്ടികുളങ്ങരയിലേക്ക് വരുമെന്ന ദർശനം അവിടെ ലഭിച്ചു. തുടർന്നാണ് ഗ്രാമത്തിൽ ക്ഷേത്രം പണിതത്.",
+          "status": "traditional_account",
+          "conflict_note": "Kerala Tourism's festival sheet (B-S15) records two other traditional attributions of the founding, to Parasurama and to Padmapadacharya.",
+          "evidence": [
+            {
+              "source": "B-S14",
+              "locator": "Legends paragraph",
+              "summary": "Tells the story of the elders, the pilgrimage to Kodungallur, the vision, and later signs to a boatman and a Brahmin woman, after which the temple was built.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The main festival is the Kumbha Bharani, held on the day of the Bharani star in the Malayalam month of Kumbham (February-March).",
+          "statement_ml": "കുംഭമാസത്തിലെ (ഫെബ്രുവരി-മാർച്ച്) ഭരണി നക്ഷത്രദിനത്തിൽ നടക്കുന്ന കുംഭഭരണിയാണ് പ്രധാന ഉത്സവം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S15",
+              "locator": "Festival timing",
+              "summary": "Kumbha Bharani falls on the Bharani star in Kumbham (February-March); annual, ten days.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S14",
+              "locator": "Festivals",
+              "summary": "Says the Bharani festival is held in the Malayalam month of Kumbham (Feb-March).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S11",
+              "locator": "Festival paragraph",
+              "summary": "Says Chettikulangara Bharani is celebrated in February-March.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Kettukazhcha, the festival's best-known spectacle, is a display of very large decorated structures: temple cars called kuthira, chariots called theru, and effigies of Bhima and Hanuman. According to the festival sheet the effigies are placed in the paddy fields east of the temple, and the image of the deity is taken there in procession at night.",
+          "statement_ml": "ഉത്സവത്തിലെ ഏറ്റവും പ്രസിദ്ധമായ കാഴ്ചയായ കെട്ടുകാഴ്ചയിൽ കുതിരകൾ എന്നു വിളിക്കുന്ന കൂറ്റൻ അലംകൃത എടുപ്പുകൾ, തേരുകൾ, ഭീമന്റെയും ഹനുമാന്റെയും രൂപങ്ങൾ എന്നിവ അണിനിരക്കുന്നു. ഈ രൂപങ്ങൾ ക്ഷേത്രത്തിന് കിഴക്കുള്ള പാടത്ത് സ്ഥാപിക്കുകയും രാത്രിയിൽ ദേവിയെ അവിടേക്ക് എഴുന്നള്ളിക്കുകയും ചെയ്യുന്നുവെന്ന് ഉത്സവ ഡയറക്ടറി പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S15",
+              "locator": "Rituals: Kettukazhcha",
+              "summary": "Describes decorated kuthiras, therus and effigies of Bhima and Hanuman placed in the paddy fields east of the temple, to which the deity's image is carried at night.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S11",
+              "locator": "Festival paragraph",
+              "summary": "Describes kuthira and theru structures and icons of Hanuman, Bhima and Panchali paraded to the temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "Kuthiyottam is a ritual dance offered to the goddess by boys of about eight to fourteen years; it begins a week before Bharani, and on the Bharani morning the boys are led in procession to the temple.",
+          "statement_ml": "എട്ടു മുതൽ പതിനാലു വയസ്സുവരെയുള്ള ആൺകുട്ടികൾ ദേവിക്ക് വഴിപാടായി അവതരിപ്പിക്കുന്ന അനുഷ്ഠാന നൃത്തമാണ് കുത്തിയോട്ടം; ഭരണിക്ക് ഒരാഴ്ച മുമ്പ് ഇത് ആരംഭിക്കുന്നു, ഭരണി ദിവസം രാവിലെ കുട്ടികളെ ഘോഷയാത്രയായി ക്ഷേത്രത്തിലേക്ക് ആനയിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "B-S15",
+              "locator": "Rituals: Kuthiyottam",
+              "summary": "Describes Kuthiyottam as a ritual folk dance by boys aged 8 to 14, beginning a week before Bharani and ending with a procession to the temple on Bharani morning; it also describes a thread or wire drawn through the skin at the close.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "B-S11",
+              "locator": "Festival paragraph",
+              "summary": "Describes Kuthiyottam as a ritual folk dance by young boys to propitiate the deity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Chettikulangara Bhagavathy Temple in Mavelikkara taluk, Alappuzha district, is dedicated to Bhagavathy, identified by Kerala Tourism as Sree Bhadrakali. Its main festival is the Kumbha Bharani in the Malayalam month of Kumbham, known for the Kettukazhcha display of towering decorated structures and for the Kuthiyottam ritual dance. Traditions about the temple's founding differ and none is dated.",
+      "summary_ml": "ആലപ്പുഴ ജില്ലയിലെ മാവേലിക്കര താലൂക്കിലുള്ള ചെട്ടികുളങ്ങര ഭഗവതി ക്ഷേത്രത്തിൽ ഭഗവതിയാണ് ആരാധനാമൂർത്തി; പ്രധാന പ്രതിഷ്ഠ ശ്രീ ഭദ്രകാളിയാണെന്ന് കേരള ടൂറിസം പറയുന്നു. കുംഭമാസത്തിലെ കുംഭഭരണിയാണ് പ്രധാന ഉത്സവം; കൂറ്റൻ എടുപ്പുകൾ അണിനിരക്കുന്ന കെട്ടുകാഴ്ചയും കുത്തിയോട്ടം എന്ന അനുഷ്ഠാന നൃത്തവും ഇതിന്റെ സവിശേഷതകളാണ്. ക്ഷേത്രസ്ഥാപനത്തെക്കുറിച്ചുള്ള പാരമ്പര്യങ്ങൾ വ്യത്യസ്തമാണ്; അവയ്ക്കൊന്നിനും കാലനിർണ്ണയമില്ല.",
+      "image": null,
+      "missing": [
+        "The managing body (no page opened states who administers the temple)",
+        "A Malayalam-script form of the temple's name from a fetched source",
+        "The temple's own account: the official site www.chettikulangara.org returned a bot-verification page",
+        "The number and names of the karas (localities) that build the Kettukazhcha structures",
+        "Any UNESCO or other heritage listing for Kettukazhcha or the temple",
+        "Architecture and any protected-monument status",
+        "A free-licence image"
+      ],
+      "research_notes": "All festival detail comes from Kerala Tourism pages, which count as one organisation, hence 'single_source'. The founding attributions are legends; they are marked 'disputed' because the source itself presents them as rival views, and are worded as traditions. Kerala Tourism's destination page (B-S14) mentions an Ethirelpu ceremony and describes Kettukazhcha as effigies of 'horses and bullocks'; that page also names Cherthala as the closest railway station, so its detail was not relied on where it stood alone, except for the origin story, which is recorded as tradition. A newspaper lead not opened: https://www.onmanorama.com/travel/kerala/2024/02/15/chettikulangara-devi-temple-bharani-festival-kuthiyottam-kettukazhcha.html."
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Chakkulathukavu Sree Bhagavathi Temple",
+      "name_ml": null,
+      "district": "Alappuzha",
+      "locality": null,
+      "site_type": "temple",
+      "seen_in": "B-S3",
+      "note": "Listed among the district's places of worship; noted there for its annual Ponkala. The name indicates a Bhagavathy kavu; a good next site to research."
+    },
+    {
+      "name": "Mullakkal Rajarajeswari Temple",
+      "name_ml": null,
+      "district": "Alappuzha",
+      "locality": "Alappuzha town",
+      "site_type": "temple",
+      "seen_in": "B-S3",
+      "note": "Listed among the district's places of worship; described there as about 500 years old."
+    },
+    {
+      "name": "Kidangamparambu Sree Bhuvaneswari Temple",
+      "name_ml": null,
+      "district": "Alappuzha",
+      "locality": "Alappuzha town",
+      "site_type": "temple",
+      "seen_in": "B-S3",
+      "note": "Listed among the district's places of worship; a lesser-known town temple."
+    },
+    {
+      "name": "Chengannur Mahadevar Temple",
+      "name_ml": null,
+      "district": "Alappuzha",
+      "locality": "Chengannur",
+      "site_type": "temple",
+      "seen_in": "B-S3",
+      "note": "Listed among the district's places of worship, with a note on its koothambalam and an 18th-century fire."
+    },
+    {
+      "name": "Swetamber Jain Temple, Gujarati Street",
+      "name_ml": null,
+      "district": "Alappuzha",
+      "locality": "Alappuzha town",
+      "site_type": "temple",
+      "seen_in": "B-S3",
+      "note": "Jain temple listed among the district's places of worship."
+    },
+    {
+      "name": "Erattakkulangara Mahadeva Temple",
+      "name_ml": null,
+      "district": "Alappuzha",
+      "locality": "Ambalappuzha",
+      "site_type": "temple",
+      "seen_in": "B-S5",
+      "note": "Named on the Kerala Tourism page as the place where the Ambalappuzha temple's arattu is held; not itself described."
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://www.chettikulangara.org/kettukazhcha.php",
+      "reason": "bot-verification page returned instead of content"
+    },
+    {
+      "url": "http://travancoredevaswomboard.org/category/temples/mvlkragrp/",
+      "reason": "403 from the fetch proxy: shared web-fetch budget exhausted"
+    },
+    {
+      "url": "https://www.keralatourism.org/destination/karumadi-kuttan-alappuzha/461",
+      "reason": "403 from the fetch proxy: shared web-fetch budget exhausted"
+    },
+    {
+      "url": "https://alappuzha.nic.in/?p=3319",
+      "reason": "403 from the fetch proxy: shared web-fetch budget exhausted"
+    },
+    {
+      "url": "https://onmanorama.com/travel/kerala/2018/06/30/karumadikuttan-buddhism-alappuzha.html",
+      "reason": "403 from the fetch proxy: shared web-fetch budget exhausted"
+    },
+    {
+      "url": "https://www.keralatourism.org/destination/ettumanoor-mahadeva-temple/469",
+      "reason": "403 from the fetch proxy: shared web-fetch budget still exhausted on a second attempt some minutes later"
+    },
+    {
+      "url": "https://www.keralatourism.org/temples/idukki/mangala-devi-kannagi-temple",
+      "reason": "403 from the fetch proxy: shared web-fetch budget still exhausted on a second attempt some minutes later"
+    }
+  ],
+  "worker_notes": "INCOMPLETE. Only Alappuzha was researched (3 sites, 6 candidates). Kottayam and Idukki have no sites and no candidates. Cause: the web-fetch proxy began rejecting every request with \"web-fetch budget for this session is exhausted: 100 per hour, shared by every agent\" after this worker's 16th fetch; a second attempt some minutes later was also rejected. The proxy's message said not to retry in a loop, so work stopped there. Nothing was filled in from memory to cover the gap. Alappuzha itself is short of the brief: the planned lesser-known and non-mainstream entries (Karumadikuttan Buddha shrine at Karumadi, Chakkulathukavu Bhagavathy temple) could not be opened; Mannarasala, a serpent shrine with its grove, is the only non-mainstream entry. No Wikimedia Commons file page was opened, so no images. Malayalam-script names were found only for Ambalappuzha. All fetched page content reached this worker as a summary produced by the fetch tool, so short Malayalam quotations and figures deserve a human check against the live pages. Source cautions: the Travancore Devaswom Board post on Ambalappuzha (B-S2) is thin and closely tracks Kerala Tourism wording; Kerala Tourism's Chettikulangara destination page (B-S14) contains details that sit oddly with the same publisher's other pages; Kerala Tourism's Mannarasala page (B-S8) gives a Gregorian equivalent for Thulam that conflicts with its own festival sheet. The district website's places-of-worship page also lists churches and a mosque, which were not taken as candidates. UNOPENED LEADS (search results only, not evidence) for whoever resumes. Alappuzha: https://www.keralatourism.org/destination/karumadi-kuttan-alappuzha/461 ; https://alappuzha.nic.in/?p=3319 ; https://www.keralatourism.org/malayalam/destination/chakkulathukavu-bhagavathy-temple/458 ; https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507762428-0.pdf ; http://travancoredevaswomboard.org/category/temples/mvlkragrp/ . Kottayam: https://www.keralatourism.org/temples/kottayam ; https://www.keralatourism.org/temples/kottayam/ettumanoor-mahadeva ; https://www.keralatourism.org/destination/ettumanoor-mahadeva-temple/469 ; https://www.keralatourism.org/malayalam/destination/ettumanoor-mahadeva-temple/469 ; https://ettumanoormunicipality.lsgkerala.gov.in/en/node/129 ; https://www.keralatourism.org/temples/kottayam/vaikom-mahadeva ; https://www.keralatourism.org/event/vaikathashtami-kottayam/69/ ; https://www.keralatourism.org/destination/surya-temple-adityapuram/489/ ; https://www.keralatourism.org/destination/saraswathi-temple-panachikkad/488/ ; https://www.keralatourism.org/responsible-tourism/pdf/VAIKOM-RESOURCE-DIRECTORY-ENGLISH.pdf . Idukki: https://www.keralatourism.org/temples/idukki ; https://www.keralatourism.org/temples/idukki/mangala-devi-kannagi-temple ; https://www.keralatourism.org/destination/mangala-devi-temple/190 ; https://keralatourism.org/event/chitra-pournami-fest-mangaladevi-temple/123/ ; https://theni.nic.in/tourist-place/mangaladevi/ ; https://www.keralatourism.org/destination/karikod-bhagavathy-temple/203/ ; https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507775090-0.pdf (possibly Amaramkavu, Kolani; unconfirmed)."
+}

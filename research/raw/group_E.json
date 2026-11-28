@@ -1,0 +1,2055 @@
+{
+  "group": "E",
+  "researcher": "ai-research-agent",
+  "researched_on": "2026-11-28",
+  "districts": [
+    "Kannur",
+    "Kasaragod"
+  ],
+  "sources": [
+    {
+      "ref": "E-S1",
+      "title": "Parassinikadavu Sri Muthappan temple (Temples of Kerala section)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/kannur/parassinikadavu-muthappan",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Parassinikadavu Muthappan shrine, Kannur district",
+      "usage_restrictions": "Site footer: 'All rights reserved (c) Kerala Tourism 2026'; links to Copyright and Terms of Use pages.",
+      "notes": "States latitude and longitude for the shrine (the page labels it 'Lattitude'). No Malayalam script on the page."
+    },
+    {
+      "ref": "E-S2",
+      "title": "Parassinikadavu Sri Muthappan Temple (destination page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/parassinikadavu-muthappan-temple/196",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Parassinikadavu Muthappan shrine, Kannur district",
+      "usage_restrictions": "Not stated on the fetched page text; same site as E-S1 (Site footer: 'All rights reserved (c) Kerala Tourism 2026'; links to Copyright and Terms of Use pages.)",
+      "notes": "Same organisation as E-S1 and E-S3, so the three count as one source for status purposes."
+    },
+    {
+      "ref": "E-S3",
+      "title": "Muthappan Thiruvappana Festival / Puthari Thiruvappana (event page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/event/parassinikadavu/84",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Annual festival of the Parassinikadavu Muthappan shrine",
+      "usage_restrictions": "Not stated on the fetched page text; same site as E-S1",
+      "notes": "The page itself warns that festival dates are approximate and should be confirmed locally."
+    },
+    {
+      "ref": "E-S4",
+      "title": "Parassinikadavu Sri Muthappan Temple",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "url": "https://www.incredibleindia.gov.in/en/kerala/kannur/parassinikadavu-sri-muthappan-temple",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "National tourism portal of the Ministry of Tourism, Government of India; independent of Kerala Tourism.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Parassinikadavu Muthappan shrine, Kannur district",
+      "usage_restrictions": "Page carries '(c) Ministry of Tourism, Government of India'.",
+      "notes": "Its description of the building differs from Kerala Tourism's; recorded as a disputed claim."
+    },
+    {
+      "ref": "E-S5",
+      "title": "Rajarajeswara Temple, Taliparamba (Temples of Kerala section)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/kannur/raja-rajeswara-taliparamba",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Rajarajeswara Temple, Taliparamba, Kannur district",
+      "usage_restrictions": "Site footer: 'All rights reserved (c) Kerala Tourism 2026'; links to Copyright and Terms of Use pages.",
+      "notes": "States coordinates. Refers readers to an external temple website (sreerajarajeswara.com), which could not be fetched."
+    },
+    {
+      "ref": "E-S6",
+      "title": "Raja Rajeswara Temple, Kannur (destination page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/raja-rajeswara-temple-kannur/412",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Rajarajeswara Temple, Taliparamba",
+      "usage_restrictions": "Not stated on the fetched page text; same site as E-S5",
+      "notes": "Mostly a visual description of the approach and courtyard. Same organisation as E-S5 and E-S7."
+    },
+    {
+      "ref": "E-S7",
+      "title": "Festival directory entry (PDF): Shivarathri Mahotsavam, Rajarajeswara Temple, Taliparamba",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507884986-0.pdf",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Shivaratri festival at Rajarajeswara Temple, Taliparamba",
+      "usage_restrictions": "Not stated in the document",
+      "notes": "PDF from Kerala Tourism's festival directory. The day numbers it gives in Kumbham (22, 23) look like the dates for one particular year."
+    },
+    {
+      "ref": "E-S8",
+      "title": "Ancient 'kalari' foundation unearthed near Rajarajeshwara Temple in Taliparamba",
+      "publisher": "Onmanorama (Malayala Manorama)",
+      "url": "https://www.onmanorama.com/news/kerala/2026/10/08/nalpatheeradi-kalari-foundation-discovered-rajarajeshwara-temple.html",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "news_media",
+      "reliability": "medium",
+      "reliability_reason": "English edition of an established Kerala newspaper; a news report quoting temple office-bearers.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Rajarajeswara Temple, Taliparamba",
+      "usage_restrictions": "Not noted",
+      "notes": "Published 8 October 2026. The dating and identification of the find are the temple side's view; no archaeological body had confirmed it in the report."
+    },
+    {
+      "ref": "E-S9",
+      "title": "Temples & Legends Of Kerala: Rajarajeswara, page 8",
+      "publisher": "hindubooks.org",
+      "url": "https://hindubooks.org/temples/kerala/rajarajeswara/page8.htm",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "community",
+      "reliability": "unassessed",
+      "reliability_reason": "Web reproduction of what appears to be a book chapter, but the fetched page names no author or publisher.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Rajarajeswara Temple, Taliparamba",
+      "usage_restrictions": "Not stated",
+      "notes": "Used only as a lead; the one claim resting on it is marked unverified. A later researcher should trace the printed book."
+    },
+    {
+      "ref": "E-S10",
+      "title": "Sree Kottiyoor Mahadeva Temple (home page)",
+      "publisher": "Sree Thricherumanna alias Kottiyoor Devaswom",
+      "url": "https://kottiyoordevaswom.com/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "The Devaswom's own website for the Kottiyoor temples.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Akkare and Ikkare Kottiyoor temples, Kannur district",
+      "usage_restrictions": "Footer: 'Copyright (c) 2025 kottiyoordevaswom.com'.",
+      "notes": "English text with ritual names also given in Malayalam script. Carries festival dates for 2026 and an older Malayalam notice from the 2021 festival."
+    },
+    {
+      "ref": "E-S11",
+      "title": "Rituals",
+      "publisher": "Sree Thricherumanna alias Kottiyoor Devaswom",
+      "url": "https://kottiyoordevaswom.com/rituals.html",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "official_temple",
+      "reliability": "high",
+      "reliability_reason": "The Devaswom's own website for the Kottiyoor temples.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Rituals of the Vaisakha festival at Kottiyoor",
+      "usage_restrictions": "Same site as E-S10",
+      "notes": "Most rituals are only named; a few are described. Same organisation as E-S10."
+    },
+    {
+      "ref": "E-S12",
+      "title": "Ikkare Kottiyoor Temple (Temples of Kerala section)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/kannur/ikkare-kottiyoor",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Ikkare Kottiyoor temple, Kannur district",
+      "usage_restrictions": "Site footer: 'All rights reserved (c) Kerala Tourism 2026'; links to Copyright and Terms of Use pages.",
+      "notes": "States coordinates for Ikkare Kottiyoor. Spells the temple's proper name 'Thruchherumana Kshethram'."
+    },
+    {
+      "ref": "E-S13",
+      "title": "Vaishaka Mahotsavam / Kottiyoor Festival (event page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/event/kottiyoor-festival/61",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Vaisakha festival at the Kottiyoor temples",
+      "usage_restrictions": "Not stated on the fetched page text; same site as E-S12",
+      "notes": "The page warns that dates are approximate. Same organisation as E-S12."
+    },
+    {
+      "ref": "E-S14",
+      "title": "Thodeekulam Shiva Temple (Temples of Kerala section)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/kannur/thodeekulam",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Thodeekulam Shiva Temple near Kannavam, Kannur district",
+      "usage_restrictions": "Site footer: 'All rights reserved (c) Kerala Tourism 2026'; links to Copyright and Terms of Use pages.",
+      "notes": "States coordinates. Keywords give variant spellings Thodikkulam, Thodikkalam and Thodeekalam."
+    },
+    {
+      "ref": "E-S15",
+      "title": "Sree Mridanga Saileswari Temple (Temples of Kerala section)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/kannur/mridanga-saileswari",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Mridanga Saileswari Temple, Muzhakkunnu, Kannur district",
+      "usage_restrictions": "Site footer: 'All rights reserved (c) Kerala Tourism 2026'; links to Copyright and Terms of Use pages.",
+      "notes": "States coordinates. Links to an external temple website (mridangasaileswaritemple.org) that was not fetched."
+    },
+    {
+      "ref": "E-S16",
+      "title": "Temples in Kannur (district listing, Temples of Kerala section)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/temples/kannur",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "List of twelve temples in Kannur district",
+      "usage_restrictions": "Site footer: 'All rights reserved (c) Kerala Tourism 2026'; links to Copyright and Terms of Use pages.",
+      "notes": "Used for the candidate list."
+    },
+    {
+      "ref": "E-S17",
+      "title": "അനന്തപുര തടാക ക്ഷേത്രം (Malayalam destination page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/malayalam/destination/ananthapura-lake-temple-kasaragod/159",
+      "bibliographic_reference": null,
+      "language": "ml",
+      "category": "government",
+      "reliability": "high",
+      "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala.",
+      "accessed_on": "2026-11-28",
+      "fetched": true,
+      "coverage": "Ananthapura Lake Temple, Kasaragod district",
+      "usage_restrictions": "Not stated on the fetched page text; same site as E-S1 (Site footer: 'All rights reserved (c) Kerala Tourism 2026'; links to Copyright and Terms of Use pages.)",
+      "notes": "Malayalam-language page; source of the Malayalam-script names. Points to an external temple website (ananthapuratemple.com) that was not fetched. Speaks of the temple crocodile in the present tense; currency of that statement was not checked."
+    },
+    {
+      "ref": "E-S18",
+      "title": "Kammadam Kavu, Where Nature is Worshipped (e-brochure page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/ebrochures/kammadam-kavu-sacred-grove-kasaragod-nature-worshipped/19/",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Publisher is a government tourism department, but the page was not opened, so its content is unassessed.",
+      "accessed_on": "2026-11-28",
+      "fetched": false,
+      "coverage": "Kammadam Kavu sacred grove, Kasaragod district",
+      "usage_restrictions": "Not checked",
+      "notes": "Not opened: the shared web-fetch budget was exhausted. Known only from its search-result title and URL, so it is a lead and nothing has been taken from it."
+    },
+    {
+      "ref": "E-S19",
+      "title": "Madhur Sri Madanantheswara Siddhi Vinayaka Temple",
+      "publisher": "Madhur Grama Panchayat (Local Self Government Department, Kerala)",
+      "url": "https://madhurpanchayat.lsgkerala.gov.in/en/node/28",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Publisher is a local-government body, but the page was not opened, so its content is unassessed.",
+      "accessed_on": "2026-11-28",
+      "fetched": false,
+      "coverage": "Madhur temple, Kasaragod district",
+      "usage_restrictions": "Not checked",
+      "notes": "Not opened: the shared web-fetch budget was exhausted. Known only from its search-result title and URL, so it is a lead and nothing has been taken from it."
+    },
+    {
+      "ref": "E-S20",
+      "title": "Mallikarjuna Temple, Kasaragod (Bekal microsite page)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/bekal/mallikarjuna-temple-kasaragod.php",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Publisher is a government tourism department, but the page was not opened, so its content is unassessed.",
+      "accessed_on": "2026-11-28",
+      "fetched": false,
+      "coverage": "Mallikarjuna temple, Kasaragod town",
+      "usage_restrictions": "Not checked",
+      "notes": "Not opened: the shared web-fetch budget was exhausted. Known only from its search-result title and URL, so it is a lead and nothing has been taken from it. The temple name is read from the URL slug only."
+    },
+    {
+      "ref": "E-S21",
+      "title": "The sacred shore (Responsible Tourism photo gallery, Idayilekkad Kavu)",
+      "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/responsible-tourism/photo-gallery/kasargod-idayilekkad-kavu",
+      "bibliographic_reference": null,
+      "language": "en",
+      "category": "government",
+      "reliability": "unassessed",
+      "reliability_reason": "Publisher is a government tourism department, but the page was not opened, so its content is unassessed.",
+      "accessed_on": "2026-11-28",
+      "fetched": false,
+      "coverage": "Idayilekkad Kavu, Kasaragod district",
+      "usage_restrictions": "Not checked",
+      "notes": "Not opened: the shared web-fetch budget was exhausted. Known only from its search-result title and URL, so it is a lead and nothing has been taken from it. The kavu name is read from the URL slug only."
+    }
+  ],
+  "sites": [
+    {
+      "slug_hint": "parassinikadavu-muthappan-madappura-kannur",
+      "site_type": "shrine",
+      "district": "Kannur",
+      "locality": "Parassinikadavu (Anthoor)",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Parassinikadavu Sri Muthappan Temple",
+          "kind": "primary",
+          "source": "E-S1",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Parassini Madappura Sree Muthappan Temple",
+          "kind": "alternate",
+          "source": "E-S1",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Muthappan Temple, Parassinikadavu",
+          "kind": "alternate",
+          "source": "E-S2",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 11.9824702,
+        "lng": 75.3999203,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "E-S1"
+      },
+      "deities": [
+        {
+          "name_en": "Muthappan",
+          "local_name_en": "Sri Muthappan",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "E-S1"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Puthari Thiruvappana (Muthappan Thiruvappana Festival)",
+          "name_ml": null,
+          "timing": "16th of the Malayalam month Vrischikam (November/December); Kerala Tourism also says first week of December, Incredible India gives 1 to 2 December",
+          "source": "E-S3"
+        },
+        {
+          "name_en": "Annual concluding Thiruvappana",
+          "name_ml": null,
+          "timing": "Around 17 to 18 October, as Incredible India states",
+          "source": "E-S4"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The shrine stands on the bank of the Valapattanam river at Parassinikadavu in Kannur district, about 20 km from Kannur.",
+          "statement_ml": "കണ്ണൂർ ജില്ലയിലെ പറശ്ശിനിക്കടവിൽ വളപട്ടണം പുഴയുടെ തീരത്താണ് ഈ മടപ്പുര; കണ്ണൂരിൽ നിന്ന് ഏകദേശം 20 കിലോമീറ്റർ അകലെ.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S1",
+              "locator": "Introduction and 'Getting there'",
+              "summary": "Places the temple about 20 km from Kannur on the bank of the Valapattanam river; nearest railway station Kannur, about 20 km.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S2",
+              "locator": "Introduction",
+              "summary": "Gives the location as 10 km from Taliparamba, on the bank of the Valapattanam river.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S4",
+              "locator": "Opening description and 'Getting there'",
+              "summary": "Places it at Anthoor near Parassinikadavu, about 20 km from Kannur, on the bank of the Valapattanam river.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Sri Muthappan, a folk deity. Both tourism sources describe him as uniting two aspects, Thiruvappana (identified with Vishnu) and Vellattam (identified with Shiva).",
+          "statement_ml": "ശ്രീ മുത്തപ്പൻ എന്ന നാട്ടുദൈവമാണ് ഇവിടത്തെ പ്രധാന ആരാധനാമൂർത്തി. തിരുവപ്പന (വിഷ്ണുവുമായി ബന്ധിപ്പിക്കുന്നത്), വെള്ളാട്ടം (ശിവനുമായി ബന്ധിപ്പിക്കുന്നത്) എന്നീ രണ്ടു ഭാവങ്ങൾ ചേർന്ന ദൈവമായാണ് രണ്ടു ടൂറിസം സ്രോതസ്സുകളും മുത്തപ്പനെ വിവരിക്കുന്നത്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S1",
+              "locator": "Introduction",
+              "summary": "Names Sri Muthappan as the main deity, a combination of Thiruvappana (Vishnu) and Vellatom (Shiva).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S3",
+              "locator": "Description",
+              "summary": "Calls Sri Muthappan a folk deity believed to embody Thiruvappana (Vishnu) and Vellatom (Shiva).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S4",
+              "locator": "Opening description",
+              "summary": "Says Sri Muthappan embodies the qualities of Thiruvappana (Vishnu) and Vellattam (Shiva).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "Theyyam is performed here every day and is the main form of worship, which does not follow Brahminical ritual. Devotees speak their prayers directly to the Muthappan Theyyam performer, whose replies are taken as the deity's own.",
+          "statement_ml": "ഇവിടെ തെയ്യം ദിവസവും കെട്ടിയാടുന്നു; ബ്രാഹ്മണ പൂജാവിധികൾ പിന്തുടരാത്ത ഈ മടപ്പുരയിലെ പ്രധാന ആരാധനാരീതി അതാണ്. ഭക്തർ പ്രാർത്ഥനകൾ മുത്തപ്പൻ തെയ്യത്തോട് നേരിട്ടു പറയുന്നു; കോലധാരിയുടെ മറുപടി ദൈവത്തിന്റേതായി കരുതപ്പെടുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S1",
+              "locator": "Introduction",
+              "summary": "Theyyam is performed daily and is the primary mode of worship; prayers take the form of a conversation with the Muthappan Theyyam performer.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S2",
+              "locator": "Introduction",
+              "summary": "Says Theyyam is performed daily here, unlike elsewhere where it is seasonal.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S3",
+              "locator": "Description",
+              "summary": "States that the worship does not follow the Brahminical tradition and that devotees bring their concerns to Muthappan Theyyam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S4",
+              "locator": "Worship and rituals",
+              "summary": "Worship centres on Theyyam rather than Brahmanical ritual; devotees address the costumed performer directly.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "Incredible India describes two forms of the daily rite: Vellattam, a simpler offering in the early morning, and Thiruvappana, a fully costumed performance later in the day.",
+          "statement_ml": "ദിവസേനയുള്ള ചടങ്ങിന് രണ്ടു രൂപങ്ങളുണ്ടെന്ന് ഇൻക്രെഡിബിൾ ഇന്ത്യ പറയുന്നു: അതിരാവിലെ നടക്കുന്ന ലളിതമായ വെള്ളാട്ടവും, പിന്നീട് പൂർണ്ണ വേഷത്തോടെ നടക്കുന്ന തിരുവപ്പനയും.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S4",
+              "locator": "Worship and rituals",
+              "summary": "Distinguishes Vellattam (simple early-morning offering) from Thiruvappana (fully decorated performance later in the day).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "According to Kerala Tourism, the Theyyam is performed by members of the Vannan community, while the pujas and other rites are conducted by members of the Thiyya community.",
+          "statement_ml": "കേരള ടൂറിസം പറയുന്നതനുസരിച്ച് വണ്ണാൻ സമുദായക്കാരാണ് തെയ്യം കെട്ടിയാടുന്നത്; പൂജകളും മറ്റു ചടങ്ങുകളും നടത്തുന്നത് തീയ്യ സമുദായക്കാരാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S2",
+              "locator": "Introduction",
+              "summary": "States that the Theyyam is performed by people of the Vannan community and that pujas and rituals are conducted by people of the Thiyya community.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "Tea and boiled pulses (called black beans by one source and black gram by the other) are given to visitors as prasadam.",
+          "statement_ml": "ചായയും പുഴുങ്ങിയ പയറുമാണ് സന്ദർശകർക്ക് പ്രസാദമായി നൽകുന്നത് (ഒരു സ്രോതസ്സ് 'ബ്ലാക്ക് ബീൻസ്' എന്നും മറ്റേത് 'ബ്ലാക്ക് ഗ്രാം' എന്നും പറയുന്നു).",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S2",
+              "locator": "Introduction",
+              "summary": "Says the prasadam is usually boiled black beans and tea.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S4",
+              "locator": "Offerings and customs",
+              "summary": "Says a traditional prasadam of tea and boiled black gram is served to all.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "Kerala Tourism records that fish and toddy are offered to the deity and then shared among those gathered.",
+          "statement_ml": "മത്സ്യവും കള്ളും ദേവന് നിവേദിച്ച ശേഷം അവിടെ കൂടിയവർക്ക് വിതരണം ചെയ്യുന്നതായി കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S2",
+              "locator": "Introduction",
+              "summary": "Fish and toddy are offered to the deity and then distributed to those gathered.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S3",
+              "locator": "Rituals and customs",
+              "summary": "Lists toddy, fish and meat among the offerings at the festival.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Dogs are regarded as sacred at the shrine, because Muthappan is believed to be always accompanied by a dog, and they are left undisturbed in the compound.",
+          "statement_ml": "മുത്തപ്പനോടൊപ്പം എപ്പോഴും ഒരു നായയുണ്ടെന്ന വിശ്വാസത്താൽ ഇവിടെ നായ്ക്കളെ പവിത്രമായി കരുതുന്നു; മടപ്പുര വളപ്പിൽ അവയെ ആരും ശല്യപ്പെടുത്താറില്ല.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S1",
+              "locator": "Introduction",
+              "summary": "Dogs are considered sacred as Sri Muthappan is believed to be always accompanied by a dog.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S2",
+              "locator": "Introduction",
+              "summary": "Adds that stray dogs in the compound are treated with respect and that each day the prasadam is first served to a dog.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S3",
+              "locator": "Description",
+              "summary": "Says the dog that accompanies Muthappan is considered sacred and is left undisturbed on the premises.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S4",
+              "locator": "Offerings and customs",
+              "summary": "Describes dogs as sacred companions of Muthappan, treated with reverence on the premises.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The shrine admits people of every caste and religion.",
+          "statement_ml": "ജാതിമത ഭേദമില്ലാതെ എല്ലാവർക്കും ഈ മടപ്പുരയിൽ പ്രവേശനമുണ്ട്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S2",
+              "locator": "Introduction",
+              "summary": "Visitors of all faiths and castes are welcome, with no restrictions.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S4",
+              "locator": "Offerings and customs",
+              "summary": "The temple welcomes devotees regardless of caste, religion or social background.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Puthari Thiruvappana, the annual harvest festival at which newly harvested rice is offered, is held on the 16th of Vrischikam, which falls at the beginning of December.",
+          "statement_ml": "പുതുതായി കൊയ്ത നെല്ല് സമർപ്പിക്കുന്ന വാർഷിക വിളവെടുപ്പുത്സവമായ പുത്തരി തിരുവപ്പന വൃശ്ചികം 16-ന്, അതായത് ഡിസംബർ ആദ്യം, നടക്കുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S3",
+              "locator": "Festival description",
+              "summary": "Gives the date as the 16th of Vrischikam (November/December) and also 'first week of December'; farmers offer freshly harvested rice (puthari) to the Madappura.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S1",
+              "locator": "Festival note",
+              "summary": "Calls Puthari Thiruvappana an annual harvest festival; best time to visit is the first week of December.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S4",
+              "locator": "Festivals",
+              "summary": "Lists Puthari Thiruvappana on 1 to 2 December as a harvest festival where new grains are offered.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Sources describe the building differently. Kerala Tourism calls it a three-storied, white-painted structure quite unlike traditional temple architecture; Incredible India says it follows the traditional kavu style, with sloping roofs, wooden carvings and open courtyards, and has steps leading down to the river.",
+          "statement_ml": "കെട്ടിടത്തെക്കുറിച്ച് സ്രോതസ്സുകൾ വ്യത്യസ്തമായി പറയുന്നു. പരമ്പരാഗത ക്ഷേത്ര വാസ്തുവിദ്യയിൽ നിന്ന് വ്യത്യസ്തമായ, വെള്ള പൂശിയ മൂന്നുനില കെട്ടിടമെന്ന് കേരള ടൂറിസം; ചരിഞ്ഞ മേൽക്കൂരയും മരക്കൊത്തുപണികളും തുറന്ന മുറ്റവുമുള്ള പരമ്പരാഗത കാവ് ശൈലിയിലുള്ളതെന്നും പുഴയിലേക്ക് പടവുകളുണ്ടെന്നും ഇൻക്രെഡിബിൾ ഇന്ത്യ.",
+          "status": "disputed",
+          "conflict_note": "Two government tourism portals give incompatible descriptions of the building's style (a three-storied white structure unlike traditional temples versus a traditional kavu-style shrine). Neither was preferred; a site photograph or the shrine's own account is needed.",
+          "evidence": [
+            {
+              "source": "E-S2",
+              "locator": "Introduction",
+              "summary": "Describes a three-storied structure painted white, distinctly different from traditional temple architecture.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S4",
+              "locator": "Architecture and setting",
+              "summary": "Says it follows the style of Kerala's traditional kavu shrines with sloping roofs, wooden carvings and open courtyards; steps lead down to the river.",
+              "supports": false,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to the folklore retold by Kerala Tourism, Muthappan as a boy had a liking for dried fish, toddy and meat, was cast out by his family, and was afterwards recognised as divine through unusual events.",
+          "statement_ml": "കേരള ടൂറിസം വിവരിക്കുന്ന നാട്ടുകഥ പ്രകാരം, ബാലനായിരുന്ന മുത്തപ്പന് ഉണക്കമീനും കള്ളും മാംസവും പ്രിയമായിരുന്നു; വീട്ടുകാർ പുറത്താക്കിയ ശേഷം ഉണ്ടായ അസാധാരണ സംഭവങ്ങളിലൂടെയാണ് അദ്ദേഹത്തിന്റെ ദിവ്യത്വം തിരിച്ചറിഞ്ഞതെന്നാണ് പാരമ്പര്യം.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S2",
+              "locator": "Introduction (folklore)",
+              "summary": "Retells the story of the boy Muthappan who craved dried fish, toddy and meat, was cast out by his family, and whose divine nature was then shown by unusual events.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Parassinikadavu Muthappan Madappura stands on the bank of the Valapattanam river about 20 km from Kannur. Its deity is the folk god Sri Muthappan, worshipped not through Brahminical ritual but through Theyyam performed every day, with devotees speaking directly to the performer. Dogs are held sacred, people of all castes and religions are admitted, and the harvest festival Puthari Thiruvappana falls on 16 Vrischikam at the start of December.",
+      "summary_ml": "കണ്ണൂരിൽ നിന്ന് ഏകദേശം 20 കിലോമീറ്റർ അകലെ വളപട്ടണം പുഴയുടെ തീരത്താണ് പറശ്ശിനിക്കടവ് മുത്തപ്പൻ മടപ്പുര. നാട്ടുദൈവമായ ശ്രീ മുത്തപ്പനാണ് ഇവിടത്തെ ആരാധനാമൂർത്തി; ബ്രാഹ്മണ പൂജാവിധികൾക്കു പകരം ദിവസവും കെട്ടിയാടുന്ന തെയ്യത്തിലൂടെയാണ് ആരാധന, ഭക്തർ കോലധാരിയോട് നേരിട്ടു സംസാരിക്കുന്നു. നായ്ക്കളെ പവിത്രമായി കരുതുന്നു, ജാതിമത ഭേദമില്ലാതെ എല്ലാവർക്കും പ്രവേശനമുണ്ട്, വിളവെടുപ്പുത്സവമായ പുത്തരി തിരുവപ്പന വൃശ്ചികം 16-ന് (ഡിസംബർ ആദ്യം) നടക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source",
+        "Managing body or trust that runs the madappura",
+        "Any dated history of the shrine",
+        "The shrine's own (official) website or account",
+        "Daily timings of Vellattam and Thiruvappana from the shrine itself"
+      ],
+      "research_notes": "The site is a Muthappan madappura, recorded with site_type 'shrine' because the schema has no madappura value. Coordinates are those printed on the Kerala Tourism page; their precision was not checked, so accuracy is set to 'approximate'. Kerala Tourism also says free meals and accommodation are given to devotees, and that prasadam is served first to a dog each day (single source, kept in evidence only). Malayalam news sources were searched for but none could be fetched before the shared fetch budget ran out."
+    },
+    {
+      "slug_hint": "rajarajeswara-temple-taliparamba",
+      "site_type": "temple",
+      "district": "Kannur",
+      "locality": "Taliparamba",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Rajarajeswara Temple, Taliparamba",
+          "kind": "primary",
+          "source": "E-S5",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Raja Rajeswara Temple",
+          "kind": "alternate",
+          "source": "E-S5",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Rajarajeshwara Temple",
+          "kind": "alternate",
+          "source": "E-S8",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "TTK Devaswom",
+        "source": "E-S8"
+      },
+      "location": {
+        "lat": 12.048354,
+        "lng": 75.355751,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "E-S5"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Perinchelloorappa",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "E-S7"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Shivarathri Mahotsavam",
+          "name_ml": null,
+          "timing": "Malayalam month Kumbham (February to March), two days; the directory entry prints 22 and 23 Kumbham",
+          "source": "E-S7"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is in Taliparamba in Kannur district.",
+          "statement_ml": "കണ്ണൂർ ജില്ലയിലെ തളിപ്പറമ്പിലാണ് ഈ ക്ഷേത്രം.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S5",
+              "locator": "Location",
+              "summary": "Places the temple in Taliparamba village, Kannur district, and prints coordinates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S8",
+              "locator": "Report text",
+              "summary": "Refers to the Rajarajeshwara Temple in Taliparamba, Kannur.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The temple is dedicated to Shiva. Kerala Tourism's festival directory lists Sadashiva, Perinchelloorappa, Lakshmeepuresha and Rajadhiraja as names by which the deity is known.",
+          "statement_ml": "ശിവനാണ് ഈ ക്ഷേത്രത്തിലെ പ്രതിഷ്ഠ. സദാശിവൻ, പെരിഞ്ചെല്ലൂരപ്പൻ, ലക്ഷ്മീപുരേശൻ, രാജാധിരാജൻ എന്നീ പേരുകളിൽ ദേവൻ അറിയപ്പെടുന്നതായി കേരള ടൂറിസത്തിന്റെ ഉത്സവ ഡയറക്ടറി പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S5",
+              "locator": "Introduction",
+              "summary": "Lists the temple under Shiva temples and names Parvathy as his consort.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S6",
+              "locator": "Description",
+              "summary": "Calls it one of Kerala's most revered Shiva temples.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S7",
+              "locator": "Deity",
+              "summary": "Names the deity as Lord Shiva, also called Sadashiva, Perinchelloorappa, Lakshmeepuresha and Rajadhiraja.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Kerala Tourism describes a two-tiered, rectangular sanctum roofed with copper sheets, reached through a gateway and a broad paved courtyard with a lamp tower. It also says the shrine had the tallest shikhara among temples of its time.",
+          "statement_ml": "ചെമ്പുതകിട് മേഞ്ഞ, ദീർഘചതുരാകൃതിയിലുള്ള രണ്ടുനില ശ്രീകോവിലും, ഗോപുരവും ദീപസ്തംഭമുള്ള വിശാലമായ കല്ലുപാകിയ മുറ്റവും കേരള ടൂറിസം വിവരിക്കുന്നു. അക്കാലത്തെ ക്ഷേത്രങ്ങളിൽ ഏറ്റവും ഉയരമുള്ള ശിഖരം ഇവിടെയായിരുന്നുവെന്നും അത് പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S5",
+              "locator": "Introduction",
+              "summary": "Says the temple had the tallest shikhara among shrines of its era; the sanctum is two-tiered and rectangular with a copper-sheet roof.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S6",
+              "locator": "Description",
+              "summary": "Describes the gopuram, the lamp tower in the courtyard, the paved courtyard and the two-tiered copper-roofed sanctum.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Kerala Tourism records the custom that women devotees enter only late in the evening, after about 8 pm (its timings table gives 7:45 to 8:30 pm). The page attributes this to a belief that Shiva is then in Parvathi's company and quick to grant women's wishes.",
+          "statement_ml": "സ്ത്രീകൾ രാത്രി ഏകദേശം 8 മണിക്കു ശേഷം മാത്രമേ ക്ഷേത്രത്തിൽ പ്രവേശിക്കൂ എന്ന ആചാരം കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു (സമയപ്പട്ടികയിൽ 7:45 മുതൽ 8:30 വരെ). ആ സമയത്ത് ശിവൻ പാർവതീസമേതനായിരിക്കുമെന്നും സ്ത്രീകളുടെ ആഗ്രഹങ്ങൾ വേഗം സാധിച്ചുകൊടുക്കുമെന്നുമുള്ള വിശ്വാസമാണ് ഇതിനു കാരണമായി പറയുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S5",
+              "locator": "Introduction and darshan timings",
+              "summary": "Women are allowed to enter only after 8 pm; the timings list gives 7:45 pm to 8:30 pm for women. The reason given is a belief about Shiva being with Parvathy after 8 pm.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S6",
+              "locator": "Description",
+              "summary": "Calls the entry of women after 8 pm a special tradition of the temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "Shivarathri Mahotsavam is observed over two days in Kumbham (February to March). Kerala Tourism's directory says the image of Krishna from the Trichambaram temple is brought in procession and placed beside the Shiva linga.",
+          "statement_ml": "കുംഭമാസത്തിൽ (ഫെബ്രുവരി–മാർച്ച്) രണ്ടു ദിവസമായി ശിവരാത്രി മഹോത്സവം ആചരിക്കുന്നു. തൃച്ചംബരം ക്ഷേത്രത്തിലെ ശ്രീകൃഷ്ണ വിഗ്രഹം എഴുന്നള്ളിച്ചു കൊണ്ടുവന്ന് ശിവലിംഗത്തിനരികെ വയ്ക്കുന്നതായി കേരള ടൂറിസം ഡയറക്ടറി പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S7",
+              "locator": "Festival and rituals",
+              "summary": "Describes a two-day Shivarathri Mahotsavam in February to March (22, 23 Kumbham) with a procession in which the Krishna idol from Trichambaram temple visits and is placed beside the linga; the document reads this as a sign of Shaiva and Vaishnava unity.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Kerala Tourism's festival directory notes that the temple has no kodimaram (flagstaff).",
+          "statement_ml": "ഈ ക്ഷേത്രത്തിൽ കൊടിമരമില്ലെന്ന് കേരള ടൂറിസത്തിന്റെ ഉത്സവ ഡയറക്ടറി കുറിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S7",
+              "locator": "Unique features",
+              "summary": "Lists the absence of a kodimaram among the shrine's distinctive features.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, the deity was consecrated by the sage Agastya. The Kerala Mahatmyam, as cited by the temple's tantri in a news report, further links the place with Parasurama and Subrahmanya training in arms under Agastya's guidance.",
+          "statement_ml": "പാരമ്പര്യ വിശ്വാസമനുസരിച്ച് അഗസ്ത്യ മുനിയാണ് ഇവിടെ പ്രതിഷ്ഠ നടത്തിയത്. അഗസ്ത്യന്റെ മാർഗനിർദേശത്തിൽ പരശുരാമനും സുബ്രഹ്മണ്യനും ഇവിടെ ആയുധാഭ്യാസം നടത്തിയെന്ന് കേരള മാഹാത്മ്യം പറയുന്നതായി ക്ഷേത്രം തന്ത്രിയെ ഉദ്ധരിച്ച് ഒരു പത്രറിപ്പോർട്ട് പറയുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S7",
+              "locator": "Deity",
+              "summary": "Says the deity is said to have been consecrated by Agastya Muni.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S8",
+              "locator": "Mythological and textual references",
+              "summary": "Reports that, according to the Kerala Mahatmyam, a 42-foot arena south of the temple was linked to weapons training by Subrahmanya and Parasurama under Agastya.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Onmanorama reports that Taliparamba was historically known as Perunchellur and Lakshmipuram; the deity's epithets in Kerala Tourism's directory (Perinchelloorappa, Lakshmeepuresha) echo those names.",
+          "statement_ml": "തളിപ്പറമ്പ് പണ്ട് പെരുഞ്ചെല്ലൂർ, ലക്ഷ്മീപുരം എന്നീ പേരുകളിൽ അറിയപ്പെട്ടിരുന്നതായി ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്യുന്നു; കേരള ടൂറിസം ഡയറക്ടറിയിലെ ദേവനാമങ്ങളും (പെരിഞ്ചെല്ലൂരപ്പൻ, ലക്ഷ്മീപുരേശൻ) ഈ പേരുകളെ പ്രതിധ്വനിപ്പിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S8",
+              "locator": "Temple history",
+              "summary": "States that Taliparamba was historically known as Perunchellur and Lakshmipuram.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S7",
+              "locator": "Deity",
+              "summary": "Gives the epithets Perinchelloorappa and Lakshmeepuresha, without itself saying the town bore those names.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Onmanorama reports that after the decline of the Kolathiri dynasty there were disputes with the Chirakkal royal family over the administration of the temple.",
+          "statement_ml": "കോലത്തിരി വംശത്തിന്റെ പതനത്തിനു ശേഷം ക്ഷേത്രഭരണത്തെച്ചൊല്ലി ചിറക്കൽ രാജകുടുംബവുമായി തർക്കങ്ങളുണ്ടായതായി ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്യുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S8",
+              "locator": "Temple history",
+              "summary": "Says disputes arose with the Chirakkal royal family over administration of the temple after the Kolathiri dynasty declined, and that local warriors reportedly trained to defend the temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "An October 2026 Onmanorama report presents TTK Devaswom as the body responsible for the temple; its president described the discovery made during clearing work on the temple grounds.",
+          "statement_ml": "ടി.ടി.കെ. ദേവസ്വത്തെ ക്ഷേത്രത്തിന്റെ ചുമതലയുള്ള സമിതിയായി 2026 ഒക്ടോബറിലെ ഓൺമനോരമ റിപ്പോർട്ട് അവതരിപ്പിക്കുന്നു; ക്ഷേത്രവളപ്പിലെ ശുചീകരണത്തിനിടെയുണ്ടായ കണ്ടെത്തലിനെക്കുറിച്ച് അതിന്റെ പ്രസിഡന്റാണ് വിശദീകരിച്ചത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S8",
+              "locator": "Report text",
+              "summary": "Quotes the President of TTK Devaswom explaining how workers uncovered the remains; says the temple is willing to assist the State Archaeology Department.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "other",
+          "statement": "Onmanorama reported in October 2026 that a laterite foundation, believed by the temple side to be that of a 42-foot kalari (martial training arena), had been uncovered during clearing work within the temple's outer walls. The report gives no date for the structure and no archaeological confirmation.",
+          "statement_ml": "ക്ഷേത്രത്തിന്റെ പുറംമതിലിനുള്ളിൽ ശുചീകരണത്തിനിടെ ഒരു ചെങ്കൽത്തറ കണ്ടെത്തിയതായി 2026 ഒക്ടോബറിൽ ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്തു; അത് നാൽപത്തീരടി കളരിയുടേതാണെന്നാണ് ക്ഷേത്രം അധികൃതരുടെ വിശ്വാസം. നിർമിതിയുടെ കാലമോ പുരാവസ്തു വകുപ്പിന്റെ സ്ഥിരീകരണമോ റിപ്പോർട്ടിലില്ല.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S8",
+              "locator": "Report text",
+              "summary": "Reports the find of an ancient laterite foundation believed to belong to a 42-foot kalari (nalpatheeradikkalari) near the temple, within its traditional outer walls; no dating or confirming institution is named.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "An unattributed web text says the temple was attacked by Tipu Sultan's army, which demolished a large gopuram whose remains stand at the entrance.",
+          "statement_ml": "ടിപ്പു സുൽത്താന്റെ സൈന്യം ക്ഷേത്രം ആക്രമിച്ചെന്നും, വലിയ ഗോപുരം തകർത്തെന്നും, അതിന്റെ അവശിഷ്ടങ്ങൾ പ്രവേശനകവാടത്തിലുണ്ടെന്നും രചയിതാവിനെ വ്യക്തമാക്കാത്ത ഒരു വെബ് പാഠം പറയുന്നു.",
+          "status": "unverified",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S9",
+              "locator": "Page 8 of the Rajarajeswara chapter",
+              "summary": "Says the temple was attacked by Tipu Sultan and that relics of the old gopuram, demolished by his army, remain at the entrance. The page names no author or publisher.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Rajarajeswara Temple at Taliparamba in Kannur district is dedicated to Shiva. Kerala Tourism describes a two-tiered, copper-roofed rectangular sanctum, records the custom that women enter only late in the evening, notes that the temple has no flagstaff, and lists a two-day Shivarathri festival in Kumbham at which the Krishna image from Trichambaram is brought in procession. A 2026 news report presents TTK Devaswom as the body responsible for the temple.",
+      "summary_ml": "കണ്ണൂർ ജില്ലയിലെ തളിപ്പറമ്പിലുള്ള രാജരാജേശ്വര ക്ഷേത്രത്തിലെ പ്രതിഷ്ഠ ശിവനാണ്. ചെമ്പുമേഞ്ഞ, ദീർഘചതുരാകൃതിയിലുള്ള രണ്ടുനില ശ്രീകോവിൽ, സ്ത്രീകൾ രാത്രി വൈകി മാത്രം പ്രവേശിക്കുന്ന ആചാരം, കൊടിമരമില്ലാത്തത്, തൃച്ചംബരത്തെ ശ്രീകൃഷ്ണ വിഗ്രഹം എഴുന്നള്ളിക്കുന്ന കുംഭത്തിലെ രണ്ടുദിവസത്തെ ശിവരാത്രി ഉത്സവം എന്നിവ കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു. ടി.ടി.കെ. ദേവസ്വമാണ് ക്ഷേത്രത്തിന്റെ ചുമതല വഹിക്കുന്നതെന്ന് 2026-ലെ ഒരു പത്രറിപ്പോർട്ട് സൂചിപ്പിക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source",
+        "The temple's own website (sreerajarajeswara.com could not be fetched)",
+        "Dated history, inscriptions or a scholarly account of the temple's age",
+        "Accountable source for the damage attributed to Tipu Sultan's army",
+        "Offerings such as ghee, which were looked for but not found in a fetched accountable source",
+        "Whether TTK Devaswom falls under the Malabar Devaswom Board"
+      ],
+      "research_notes": "Three of the sources are Kerala Tourism pages and count as one organisation, so most claims are single_source. The managing-body entry rests on one news report in which the TTK Devaswom president speaks for the temple; the report does not spell out the legal relationship. The official temple site failed with a robots error. hindubooks.org (E-S9) reproduces a book-like text without naming author or publisher on the page, so the Tipu claim is left unverified. The 22 and 23 Kumbham dates in E-S7 are probably year-specific."
+    },
+    {
+      "slug_hint": "kottiyoor-mahadeva-temple-akkare-ikkare-kottiyoor",
+      "site_type": "temple_complex",
+      "district": "Kannur",
+      "locality": "Kottiyoor",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Kottiyoor Mahadeva Temple",
+          "kind": "primary",
+          "source": "E-S10",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Ikkare Kottiyoor Temple",
+          "kind": "alternate",
+          "source": "E-S12",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Akkare Kottiyoor",
+          "kind": "alternate",
+          "source": "E-S13",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thruchherumana Kshethram",
+          "kind": "alternate",
+          "source": "E-S12",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": {
+        "name": "Sree Thricherumanna alias Kottiyoor Devaswom",
+        "source": "E-S10"
+      },
+      "location": {
+        "lat": 11.8742991,
+        "lng": 75.86166,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "E-S12"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": "Mahadeva",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "E-S13"
+        }
+      ],
+      "festivals": [
+        {
+          "name_en": "Vaisakha Mahotsavam (Kottiyoor festival)",
+          "name_ml": null,
+          "timing": "28 days in Edavam and Midhunam (May to June), from the Chothi (Swati) asterism in Edavam to the Chithira asterism in Midhunam",
+          "source": "E-S13"
+        }
+      ],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "Kottiyoor has two shrines facing each other across the Bavali river, Akkare Kottiyoor and Ikkare Kottiyoor, in a forested valley of the Sahya (Western Ghats) range in Kannur district.",
+          "statement_ml": "കണ്ണൂർ ജില്ലയിൽ സഹ്യപർവത നിരയിലെ വനനിബിഡമായ താഴ്‌വരയിൽ, ബാവലിപ്പുഴയുടെ ഇരുകരകളിലായി അക്കരെ കൊട്ടിയൂർ, ഇക്കരെ കൊട്ടിയൂർ എന്നീ രണ്ടു ക്ഷേത്രങ്ങളാണ് കൊട്ടിയൂരിലുള്ളത്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S10",
+              "locator": "Home page description",
+              "summary": "Places the temple in Kannur district in a valley of the Sahya range on the bank of the Bavali river, with two temples on opposite banks.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S12",
+              "locator": "Introduction",
+              "summary": "Explains that 'Ikkare' means 'this side', relative to the Akkare temple across the Bavali river.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S13",
+              "locator": "Venue",
+              "summary": "Describes both temples on opposite banks of the Bavali, within dense forest in the Sahya range.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "Both shrines are dedicated to Shiva, worshipped in the form of a swayambhu (self-manifested) linga.",
+          "statement_ml": "രണ്ടു ക്ഷേത്രങ്ങളും ശിവനു സമർപ്പിച്ചവയാണ്; സ്വയംഭൂ ലിംഗരൂപത്തിലാണ് ആരാധന.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S13",
+              "locator": "Venue",
+              "summary": "Says both temples are dedicated to Lord Shiva and worship centres on a swayambhoo lingam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S12",
+              "locator": "Introduction",
+              "summary": "Says the object of worship is a Shiva linga regarded as swayambhu.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S11",
+              "locator": "Ritual descriptions",
+              "summary": "Refers to offerings made before the swayambhu Shiva linga.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Akkare Kottiyoor is open for worship only during the annual Vaisakha festival, while Ikkare Kottiyoor has regular pujas through the year.",
+          "statement_ml": "അക്കരെ കൊട്ടിയൂർ വാർഷിക വൈശാഖ മഹോത്സവക്കാലത്തു മാത്രമാണ് തുറക്കുന്നത്; ഇക്കരെ കൊട്ടിയൂരിൽ വർഷം മുഴുവൻ നിത്യപൂജയുണ്ട്.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S10",
+              "locator": "Home page description",
+              "summary": "Akkare Kottiyoor is open only during the Vaisakha Maholsavam; regular poojas are performed at Ikkare Kottiyoor.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S12",
+              "locator": "Festival note",
+              "summary": "Says the Akkare Kottiyoor temple is opened only during the festival.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S13",
+              "locator": "Venues",
+              "summary": "Akkare Kottiyoor is open only during the festival; Ikkare Kottiyoor is open year-round.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "festival",
+          "statement": "The Vaisakha Mahotsavam lasts 28 days in May and June. It begins with the Neyyattam (ghee offering) on the Chothi (Swati) asterism in Edavam and concludes with the Thrikkalashattu; Kerala Tourism gives the closing day as the Chithira asterism in Midhunam.",
+          "statement_ml": "വൈശാഖ മഹോത്സവം മേയ്–ജൂൺ മാസങ്ങളിൽ 28 ദിവസം നീളുന്നു. ഇടവത്തിലെ ചോതി നാളിൽ നെയ്യാട്ടത്തോടെ തുടങ്ങി തൃക്കലശാട്ടോടെ സമാപിക്കുന്നു; മിഥുനത്തിലെ ചിത്തിര നാളിലാണ് സമാപനമെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S10",
+              "locator": "Vaisakha Maholsavam",
+              "summary": "The twenty-eight-day festival is held in May and June, begins with Neyyattam on the Swati day in Edavam and concludes with Thrikkalashaattu.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S13",
+              "locator": "Timing",
+              "summary": "The festival lasts 28 days; Akkare Kottiyoor is open from Chothi in Edavam to Chithira in Midhunam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S12",
+              "locator": "Festivals",
+              "summary": "Gives the Vaisakha Maholsavam as held in May to June for 28 days.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "The festival opens with a sword brought from Muthireri Kavu in Wayanad. In the Bhandaram Ezhunnallathu, gold and silver vessels and ornaments are carried from Manathana village to Kottiyoor; the Devaswom places this on the Visakham asterism.",
+          "statement_ml": "വയനാട്ടിലെ മുതിരേരിക്കാവിൽ നിന്ന് വാൾ കൊണ്ടുവരുന്നതോടെയാണ് ഉത്സവം തുടങ്ങുന്നത്. ഭണ്ഡാരം എഴുന്നള്ളത്തിൽ സ്വർണ്ണ, വെള്ളി പാത്രങ്ങളും ആഭരണങ്ങളും മണത്തണ ഗ്രാമത്തിൽ നിന്ന് കൊട്ടിയൂരിലേക്ക് കൊണ്ടുവരുന്നു; ഇത് വിശാഖം നാളിലാണെന്ന് ദേവസ്വം പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S11",
+              "locator": "Rituals",
+              "summary": "The festival begins with bringing a sword from Muthirerikavu in Wayanad; on Visakham star the Bhandaram Ezhunnallath brings gold and silver vessels and ornaments from Manathana village.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S13",
+              "locator": "Rituals and events",
+              "summary": "Neyyattam begins the rituals with a sword brought from Muthirerikavu in Wayanad; Bhandaram Ezhunnallath carries vessels and ornaments from Manathana to Kottiyoor.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "offering",
+          "statement": "In the Ilaneer Vaippu, devotees from across Malabar lay tender coconuts before the linga; in the Ilaneerattam that follows, the chief priest pours the collected coconut water over it.",
+          "statement_ml": "ഇളനീർ വയ്പ്പിൽ മലബാറിന്റെ പല ഭാഗങ്ങളിൽ നിന്നുള്ള ഭക്തർ ലിംഗത്തിനു മുന്നിൽ ഇളനീർ സമർപ്പിക്കുന്നു; തുടർന്നുള്ള ഇളനീരാട്ടത്തിൽ മുഖ്യ പൂജാരി ശേഖരിച്ച ഇളനീർ ലിംഗത്തിൽ അഭിഷേകം ചെയ്യുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S11",
+              "locator": "Ilaneervaipu and Ilaneerattam",
+              "summary": "Devotees from different parts of Malabar offer thousands of tender coconuts before the swayambhu linga; the next day the main priest pours the coconut water over the idol.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S13",
+              "locator": "Rituals and events",
+              "summary": "Describes Elaneer Vayppu (tender coconuts offered before the lingam) and Elaneerattam (head priest pours the collected coconut water).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "ritual",
+          "statement": "In the Rohini Aradhana the priest embraces the swayambhu linga; the Devaswom describes this as a rite not found in other temples.",
+          "statement_ml": "രോഹിണി ആരാധനയിൽ പൂജാരി സ്വയംഭൂ ലിംഗത്തെ ആലിംഗനം ചെയ്യുന്നു; മറ്റു ക്ഷേത്രങ്ങളിൽ കാണാത്ത ചടങ്ങാണിതെന്ന് ദേവസ്വം പറയുന്നു.",
+          "status": "multi_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S11",
+              "locator": "Rohini Aaraadhana",
+              "summary": "The priest embraces the swayambhu Shiva linga; the page says the ritual is not seen in any other temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S13",
+              "locator": "Rituals and events",
+              "summary": "Rohini Aaradhana: the priest embraces the swayambhoo Shiva lingam.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Kerala Tourism states that Akkare Kottiyoor has no formal temple structure: the linga rests on a manithara, a platform of river stones.",
+          "statement_ml": "അക്കരെ കൊട്ടിയൂരിൽ സ്ഥിരമായ ക്ഷേത്രനിർമിതിയില്ലെന്ന് കേരള ടൂറിസം പറയുന്നു: പുഴക്കല്ലുകൾ കൊണ്ടുള്ള മണിത്തറയിലാണ് ലിംഗം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S13",
+              "locator": "Venue description",
+              "summary": "Says the swayambhoo lingam is placed on a manithara made of river stones and that Akkare Kottiyoor has no formal structure.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The Devaswom describes Ikkare Kottiyoor as a temple complex built in the nalukettu form.",
+          "statement_ml": "ഇക്കരെ കൊട്ടിയൂർ നാലുകെട്ട് മാതൃകയിലുള്ള ക്ഷേത്രസമുച്ചയമാണെന്ന് ദേവസ്വം വിവരിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S10",
+              "locator": "Home page description",
+              "summary": "Calls Ikkare Kottiyoor a nalukettu temple complex where regular poojas are performed.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to tradition, Kottiyoor is the place where Daksha's yaga was held and where Sati gave up her life, after which Shiva's wrath destroyed the sacrifice; the Devaswom says the place is known as Dakshina Kashi.",
+          "statement_ml": "പാരമ്പര്യ വിശ്വാസമനുസരിച്ച് ദക്ഷയാഗം നടന്നതും സതീദേവി ദേഹത്യാഗം ചെയ്തതും ശിവകോപത്താൽ യാഗം നശിച്ചതും കൊട്ടിയൂരിലാണ്; ഈ സ്ഥലം ദക്ഷിണകാശി എന്ന് അറിയപ്പെടുന്നതായി ദേവസ്വം പറയുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S10",
+              "locator": "Mythology note",
+              "summary": "Says the place is known as 'Dekshina Kaasi' and is believed to be where Daksha's yaaga was conducted.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            },
+            {
+              "source": "E-S13",
+              "locator": "Legend",
+              "summary": "Retells the Daksha yaga story: Sati's self-immolation, Veerabhadra destroying the yagna, and Daksha's restoration.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "The Devaswom's account says the present-day rituals are believed to have been laid down by Sri Shankaracharya.",
+          "statement_ml": "ഇന്നത്തെ ആചാരക്രമങ്ങൾ ശ്രീ ശങ്കരാചാര്യർ ചിട്ടപ്പെടുത്തിയതാണെന്ന് വിശ്വസിക്കപ്പെടുന്നതായി ദേവസ്വത്തിന്റെ വിവരണം പറയുന്നു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S10",
+              "locator": "Home page description",
+              "summary": "Says Sri Shankaracharya is believed to have set out the present-day rituals.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "administration",
+          "statement": "The temples are run by the Sree Thricherumanna alias Kottiyoor Devaswom, which publishes the official website and festival calendar.",
+          "statement_ml": "ശ്രീ തൃച്ചെറുമന്ന എന്ന കൊട്ടിയൂർ ദേവസ്വമാണ് ക്ഷേത്രങ്ങളുടെ ഭരണം നടത്തുന്നത്; ഔദ്യോഗിക വെബ്സൈറ്റും ഉത്സവ കലണ്ടറും പ്രസിദ്ധീകരിക്കുന്നതും അവരാണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S10",
+              "locator": "Site title and contact section",
+              "summary": "The site is titled 'Sree Thricherumanna Alias Kottiyoor Devaswom' and gives the Devaswom's office address at Kottiyoor and festival dates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Kottiyoor in Kannur district has two Shiva shrines facing each other across the Bavali river in a forested valley of the Western Ghats. Akkare Kottiyoor opens only for the 28-day Vaisakha Mahotsavam in May and June, which begins with the Neyyattam on Chothi in Edavam and includes the offering of tender coconuts and the Rohini Aradhana, while Ikkare Kottiyoor has worship all year. Tradition identifies the place with Daksha's yaga, and the temples are run by the Kottiyoor Devaswom.",
+      "summary_ml": "കണ്ണൂർ ജില്ലയിലെ കൊട്ടിയൂരിൽ, പശ്ചിമഘട്ടത്തിലെ വനനിബിഡമായ താഴ്‌വരയിൽ ബാവലിപ്പുഴയുടെ ഇരുകരകളിലായി രണ്ടു ശിവക്ഷേത്രങ്ങളുണ്ട്. മേയ്–ജൂൺ മാസങ്ങളിലെ 28 ദിവസത്തെ വൈശാഖ മഹോത്സവത്തിനു മാത്രമാണ് അക്കരെ കൊട്ടിയൂർ തുറക്കുന്നത്; ഇടവത്തിലെ ചോതി നാളിൽ നെയ്യാട്ടത്തോടെ തുടങ്ങുന്ന ഉത്സവത്തിൽ ഇളനീർ സമർപ്പണവും രോഹിണി ആരാധനയും ഉൾപ്പെടുന്നു. ഇക്കരെ കൊട്ടിയൂരിൽ വർഷം മുഴുവൻ പൂജയുണ്ട്. ദക്ഷയാഗം നടന്ന സ്ഥലമെന്നാണ് പാരമ്പര്യ വിശ്വാസം; കൊട്ടിയൂർ ദേവസ്വമാണ് ഭരണം നടത്തുന്നത്.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name of the temple itself (the official site gives ritual names in Malayalam but the temple name was not captured in Malayalam script)",
+        "Whether the Devaswom comes under the Malabar Devaswom Board",
+        "Dated history or inscriptions",
+        "A fetched accountable description of the temporary festival structures and of the Thiruvanchira water body (seen only in page keywords)",
+        "Rules on women's entry at Akkare Kottiyoor during the festival, seen only in a dated 2021 notice"
+      ],
+      "research_notes": "The official site gives ritual names in Malayalam script, used in the Malayalam statements: നെയ്യാട്ടം, ഇളനീരാട്ടം, ഭണ്ഡാരം എഴുന്നള്ളത്ത്, തൃക്കലശാട്ട്, രോഹിണി ആരാധന. Coordinates are those Kerala Tourism prints for Ikkare Kottiyoor. The official home page carried a Malayalam notice from the 2021 festival limiting women's entry at Akkare Kottiyoor to the days between the Bhandaram procession and the noon Sheeveli on Makam day; it was not turned into a claim because it is a dated notice read through a summary. Spelling of the Devaswom name in the Malayalam statement is the researcher's transliteration."
+    },
+    {
+      "slug_hint": "thodeekulam-shiva-temple-kannavam",
+      "site_type": "temple",
+      "district": "Kannur",
+      "locality": "Thodeekulam, near Kannavam",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thodeekulam Shiva Temple",
+          "kind": "primary",
+          "source": "E-S14",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thodikkulam Temple",
+          "kind": "alternate",
+          "source": "E-S14",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Thodeekalam Siva Temple",
+          "kind": "alternate",
+          "source": "E-S14",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 11.853486,
+        "lng": 75.655278,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "E-S14"
+      },
+      "deities": [
+        {
+          "name_en": "Shiva",
+          "local_name_en": null,
+          "name_ml": null,
+          "role": "presiding",
+          "source": "E-S14"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is about 2 km from Kannavam, near Thalassery, in Kannur district.",
+          "statement_ml": "കണ്ണൂർ ജില്ലയിൽ തലശ്ശേരിക്കടുത്ത് കണ്ണവത്തു നിന്ന് ഏകദേശം 2 കിലോമീറ്റർ അകലെയാണ് ഈ ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S14",
+              "locator": "Introduction and location",
+              "summary": "Places the temple about 2 km from Kannavam, near Thalassery, and prints coordinates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Shiva.",
+          "statement_ml": "ശിവനാണ് ഇവിടത്തെ പ്രധാന പ്രതിഷ്ഠ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S14",
+              "locator": "Title and category",
+              "summary": "Named as a Shiva temple and listed under Shiva temples.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "The temple is known for its mural paintings: Kerala Tourism counts about 150 paintings in 40 panels, covering some 700 square feet on the four walls of the sanctum, mainly showing stories connected with Shiva and Vishnu.",
+          "statement_ml": "ചുവർചിത്രങ്ങൾക്കു പേരുകേട്ട ക്ഷേത്രമാണിത്: ശ്രീകോവിലിന്റെ നാലു ചുവരുകളിലായി ഏകദേശം 700 ചതുരശ്ര അടിയിൽ, 40 പാനലുകളിലായി 150-ഓളം ചിത്രങ്ങളുണ്ടെന്നും അവ പ്രധാനമായും ശിവ, വിഷ്ണു കഥകളാണെന്നും കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S14",
+              "locator": "Murals",
+              "summary": "Says there are around 150 mural paintings across 40 panels, covering about 700 sq ft on the four walls of the sanctum, mainly on legends of Shiva and Vishnu.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "founding",
+          "statement": "Kerala Tourism reports a belief that the temple was built some 2,000 years ago; no documentary basis is given.",
+          "statement_ml": "ഏകദേശം 2,000 വർഷം മുമ്പ് നിർമിച്ചതാണ് ഈ ക്ഷേത്രമെന്ന വിശ്വാസം കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു; ഇതിന് രേഖാമൂലമുള്ള അടിസ്ഥാനമൊന്നും നൽകിയിട്ടില്ല.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S14",
+              "locator": "Introduction",
+              "summary": "States that the temple is believed to have been constructed some 2000 years ago, without citing evidence.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Thodeekulam Shiva Temple lies about 2 km from Kannavam, near Thalassery in Kannur district. Kerala Tourism records about 150 mural paintings in 40 panels on the four walls of its sanctum, mostly on Shiva and Vishnu themes, and reports a belief that the temple is some 2,000 years old.",
+      "summary_ml": "കണ്ണൂർ ജില്ലയിൽ തലശ്ശേരിക്കടുത്ത് കണ്ണവത്തു നിന്ന് ഏകദേശം 2 കിലോമീറ്റർ അകലെയാണ് തൊടീക്കളം ശിവക്ഷേത്രം. ശ്രീകോവിലിന്റെ നാലു ചുവരുകളിൽ 40 പാനലുകളിലായി 150-ഓളം ചുവർചിത്രങ്ങളുണ്ടെന്നും അവ പ്രധാനമായും ശിവ, വിഷ്ണു കഥകളാണെന്നും കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു; ക്ഷേത്രത്തിന് ഏകദേശം 2,000 വർഷം പഴക്കമുണ്ടെന്ന വിശ്വാസവും അത് പരാമർശിക്കുന്നു.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source",
+        "Protected-monument status and the role of the State Archaeology Department (pages found by search could not be fetched)",
+        "Dating of the murals from a scholarly or archaeological source",
+        "Association with the Kottayam (Pazhassi) royal family, suggested by Kerala Tourism's Pazhassi circuit page title but not fetched",
+        "Managing body and festivals"
+      ],
+      "research_notes": "Thin record: every claim rests on one Kerala Tourism page. Leads found by search but not fetched because the shared fetch budget ran out: https://www.keralatourism.org/thalassery/tourist-circuits/pazhassi/thodeekalam-siva-temple and https://dtpckannur.com/destination/thodeekalam-siva-temple. The Malayalam spelling in the Malayalam summary is the researcher's own rendering, not taken from a source."
+    },
+    {
+      "slug_hint": "mridanga-saileswari-temple-muzhakkunnu",
+      "site_type": "temple",
+      "district": "Kannur",
+      "locality": "Muzhakkunnu",
+      "names": [
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Sree Mridanga Saileswari Temple",
+          "kind": "primary",
+          "source": "E-S15",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Muzhakkunnu Mridanga Saileswari Temple",
+          "kind": "alternate",
+          "source": "E-S15",
+          "as_found_in_source": true
+        }
+      ],
+      "managing_body": null,
+      "location": {
+        "lat": 11.921721,
+        "lng": 75.691205,
+        "accuracy": "approximate",
+        "method": "stated_in_source",
+        "source": "E-S15"
+      },
+      "deities": [
+        {
+          "name_en": "Durga",
+          "local_name_en": "Mridanga Saileswari",
+          "name_ml": null,
+          "role": "presiding",
+          "source": "E-S15"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is at Muzhakkunnu in Kannur district.",
+          "statement_ml": "കണ്ണൂർ ജില്ലയിലെ മുഴക്കുന്നിലാണ് ഈ ക്ഷേത്രം.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S15",
+              "locator": "Location",
+              "summary": "Places the temple at Muzhakkunnu, Kannur district, and prints coordinates.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is the goddess Durga, who is believed to be present here in two forms that Kerala Tourism names Mridangaleswari and Sreeporkali.",
+          "statement_ml": "ദുർഗാദേവിയാണ് ഇവിടത്തെ പ്രതിഷ്ഠ; മൃദംഗലേശ്വരി (Mridangaleswari എന്ന് സ്രോതസ്സിൽ), ശ്രീപോർക്കലി എന്നീ രണ്ടു ഭാവങ്ങളിൽ ദേവി ഇവിടെ കുടികൊള്ളുന്നുവെന്നാണ് വിശ്വാസമെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S15",
+              "locator": "Introduction",
+              "summary": "Describes it as a Durga shrine where the goddess is believed to have two forms, Mridangaleswari and Sreeporkali.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism describes the temple as the family shrine of the royal house of Kottayam in north Malabar, the family of Pazhassi Raja.",
+          "statement_ml": "വടക്കേ മലബാറിലെ കോട്ടയം രാജവംശത്തിന്റെ, അതായത് പഴശ്ശിരാജയുടെ കുടുംബത്തിന്റെ, കുലദേവതാ ക്ഷേത്രമായാണ് കേരള ടൂറിസം ഇതിനെ വിവരിക്കുന്നത്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S15",
+              "locator": "Introduction",
+              "summary": "Calls the goddess the family deity of the royal dynasty of Kottayam (Kannur) and the temple the family temple of Pazhassi Raja.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "According to Kerala Tourism, Kottayathu Thampuran composed his Kathakali plays Bakavadham, Kirmeeravadham, Kalyanasaugandhikam and Nivathakavacha Kalakeyavadham at this temple.",
+          "statement_ml": "കോട്ടയത്തു തമ്പുരാൻ തന്റെ ആട്ടക്കഥകളായ ബകവധം, കിർമീരവധം, കല്യാണസൗഗന്ധികം, നിവാതകവച കാലകേയവധം എന്നിവ രചിച്ചത് ഈ ക്ഷേത്രത്തിൽ വച്ചാണെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S15",
+              "locator": "Introduction",
+              "summary": "Says Kottayathu Thampuran composed the four Kathakali plays named here at this temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to popular lore, a mridangam (drum) fell from the heavens at this spot, which was therefore called Mridangashaila Nilayam and later Muzhakkunnu.",
+          "statement_ml": "നാട്ടുവിശ്വാസമനുസരിച്ച് സ്വർഗത്തിൽ നിന്ന് ഒരു മൃദംഗം ഈ സ്ഥലത്തു വീണു; അതിനാൽ ഇവിടം മൃദംഗശൈല നിലയം എന്നും പിന്നീട് മുഴക്കുന്ന് എന്നും അറിയപ്പെട്ടു.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S15",
+              "locator": "Introduction (lore)",
+              "summary": "Reports the popular lore that a mridanga fell from the heavens here, giving the name Mridangashaila Nilayam, later Muzhakkunnu.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Sree Mridanga Saileswari Temple at Muzhakkunnu in Kannur district is a Durga shrine. Kerala Tourism describes it as the family temple of the Kottayam royal house of Pazhassi Raja and as the place where Kottayathu Thampuran composed his Kathakali plays; popular lore derives the place name from a mridangam said to have fallen from the heavens.",
+      "summary_ml": "കണ്ണൂർ ജില്ലയിലെ മുഴക്കുന്നിലുള്ള ശ്രീ മൃദംഗശൈലേശ്വരി ക്ഷേത്രം ഒരു ദുർഗാക്ഷേത്രമാണ്. പഴശ്ശിരാജയുടെ കോട്ടയം രാജവംശത്തിന്റെ കുലക്ഷേത്രമായും കോട്ടയത്തു തമ്പുരാൻ തന്റെ ആട്ടക്കഥകൾ രചിച്ച സ്ഥലമായും കേരള ടൂറിസം ഇതിനെ വിവരിക്കുന്നു; സ്വർഗത്തിൽ നിന്ന് വീണ മൃദംഗത്തിൽ നിന്നാണ് സ്ഥലനാമമെന്നാണ് നാട്ടുവിശ്വാസം.",
+      "image": null,
+      "missing": [
+        "Malayalam-script name from a fetched source",
+        "The temple's own website (mridangasaileswaritemple.org, linked by Kerala Tourism) was not fetched",
+        "Managing body, festivals and offerings",
+        "Any dated history independent of the tourism page"
+      ],
+      "research_notes": "Thin record: every claim rests on one Kerala Tourism page; it was kept because that page is a government source, but it needs a second source before publication. The fetch budget shared across workers ran out before the official temple site could be opened."
+    },
+    {
+      "slug_hint": "ananthapura-lake-temple-kasaragod",
+      "site_type": "temple",
+      "district": "Kasaragod",
+      "locality": "Ananthapura",
+      "names": [
+        {
+          "lang": "ml",
+          "script": "Mlym",
+          "name": "അനന്തപുര തടാക ക്ഷേത്രം",
+          "kind": "primary",
+          "source": "E-S17",
+          "as_found_in_source": true
+        },
+        {
+          "lang": "en",
+          "script": "Latn",
+          "name": "Ananthapura Lake Temple",
+          "kind": "primary",
+          "source": "E-S17",
+          "as_found_in_source": false
+        }
+      ],
+      "managing_body": null,
+      "location": null,
+      "deities": [
+        {
+          "name_en": "Ananthapadmanabha Swamy",
+          "local_name_en": null,
+          "name_ml": "അനന്തപത്മനാഭ സ്വാമി",
+          "role": "presiding",
+          "source": "E-S17"
+        }
+      ],
+      "festivals": [],
+      "claims": [
+        {
+          "type": "location",
+          "statement": "The temple is in Kasaragod district, about 30 km from Bekal; the nearest railway station is Kasaragod, 14 km away.",
+          "statement_ml": "കാസർഗോഡ് ജില്ലയിൽ ബേക്കലിൽ നിന്ന് ഏകദേശം 30 കിലോമീറ്റർ അകലെയാണ് ഈ ക്ഷേത്രം; ഏറ്റവും അടുത്തുള്ള റെയിൽവേ സ്റ്റേഷൻ 14 കിലോമീറ്റർ അകലെയുള്ള കാസർഗോഡ് ആണ്.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S17",
+              "locator": "Introduction and 'getting there' details",
+              "summary": "Gives the temple as 30 km from Bekal, with Kasaragod railway station 14 km away and Mangaluru airport 56 km away.",
+              "supports": true,
+              "quote": "ബേക്കലിൽ നിന്ന് 30 കിലോമീറ്റർ അകലെ",
+              "quote_lang": "ml"
+            }
+          ]
+        },
+        {
+          "type": "deity",
+          "statement": "The presiding deity is Ananthapadmanabha Swamy.",
+          "statement_ml": "അനന്തപത്മനാഭ സ്വാമിയാണ് ഇവിടത്തെ പ്രതിഷ്ഠ.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S17",
+              "locator": "Introduction",
+              "summary": "Names the deity as Ananthapadmanabha Swamy (അനന്തപത്മനാഭ സ്വാമി).",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "architecture",
+          "statement": "Kerala Tourism describes it as the only lake temple in Kerala.",
+          "statement_ml": "കേരളത്തിലെ ഏക തടാകക്ഷേത്രമാണിതെന്ന് കേരള ടൂറിസം വിശേഷിപ്പിക്കുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S17",
+              "locator": "Introduction",
+              "summary": "Describes the temple as Kerala's only lake temple.",
+              "supports": true,
+              "quote": "കേരളത്തിലെ ഏക തടാകക്ഷേത്രമാണ്",
+              "quote_lang": "ml"
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "statement": "Kerala Tourism dates the building of the temple to the 9th century.",
+          "statement_ml": "ക്ഷേത്രം ഒമ്പതാം നൂറ്റാണ്ടിൽ നിർമിച്ചതാണെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S17",
+              "locator": "Introduction",
+              "summary": "Says the temple was built in the 9th century (ഒമ്പതാം നൂറ്റാണ്ടിൽ); no supporting evidence is cited on the page.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "legend",
+          "statement": "According to traditional belief, Ananthapura is the moolasthanam (original seat) of the Padmanabha Swamy worshipped at the Sree Padmanabha Swamy Temple in Thiruvananthapuram.",
+          "statement_ml": "തിരുവനന്തപുരം ശ്രീ പത്മനാഭ സ്വാമി ക്ഷേത്രത്തിലെ പത്മനാഭ സ്വാമിയുടെ മൂലസ്ഥാനം അനന്തപുര ക്ഷേത്രമാണെന്നാണ് പരമ്പരാഗത വിശ്വാസം.",
+          "status": "traditional_account",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S17",
+              "locator": "Introduction",
+              "summary": "States that it is believed that the original seat of the Padmanabha Swamy of Thiruvananthapuram is the Ananthapura temple.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        },
+        {
+          "type": "tradition",
+          "statement": "Kerala Tourism's Malayalam page speaks of a crocodile named Babiya, described as vegetarian, as a long-standing resident of the temple pond and a curiosity for pilgrims.",
+          "statement_ml": "ബബിയ എന്ന, സസ്യാഹാരിയെന്നു വിശേഷിപ്പിക്കപ്പെടുന്ന മുതല ക്ഷേത്രക്കുളത്തിലെ സ്ഥിരതാമസക്കാരനാണെന്നും തീർത്ഥാടകർക്ക് കൗതുകമാണെന്നും കേരള ടൂറിസത്തിന്റെ മലയാളം പേജ് പറയുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S17",
+              "locator": "Introduction",
+              "summary": "Describes Babiya (ബബിയ) as a vegetarian crocodile and a permanent resident of the temple pond.",
+              "supports": true,
+              "quote": "സസ്യാഹാരിയായ മുതല",
+              "quote_lang": "ml"
+            }
+          ]
+        },
+        {
+          "type": "visitor_info",
+          "statement": "Kerala Tourism lists darshan hours of 5:30 am to 12:30 pm and 5:30 pm to 7:30 pm.",
+          "statement_ml": "ദർശന സമയം രാവിലെ 5:30 മുതൽ ഉച്ചയ്ക്ക് 12:30 വരെയും വൈകിട്ട് 5:30 മുതൽ 7:30 വരെയുമാണെന്ന് കേരള ടൂറിസം നൽകുന്നു.",
+          "status": "single_source",
+          "conflict_note": null,
+          "evidence": [
+            {
+              "source": "E-S17",
+              "locator": "Darshan timings",
+              "summary": "Prints timings as 05.30 to 12.30 and 05.30 to 07.30 PM.",
+              "supports": true,
+              "quote": null,
+              "quote_lang": null
+            }
+          ]
+        }
+      ],
+      "summary_en": "Ananthapura Lake Temple in Kasaragod district, about 30 km from Bekal, is dedicated to Ananthapadmanabha Swamy. Kerala Tourism calls it the only lake temple in Kerala and dates it to the 9th century; traditional belief holds it to be the original seat of the Padmanabha Swamy of Thiruvananthapuram.",
+      "summary_ml": "കാസർഗോഡ് ജില്ലയിൽ ബേക്കലിൽ നിന്ന് ഏകദേശം 30 കിലോമീറ്റർ അകലെയുള്ള അനന്തപുര തടാക ക്ഷേത്രത്തിലെ പ്രതിഷ്ഠ അനന്തപത്മനാഭ സ്വാമിയാണ്. കേരളത്തിലെ ഏക തടാകക്ഷേത്രമെന്ന് കേരള ടൂറിസം ഇതിനെ വിശേഷിപ്പിക്കുന്നു, ഒമ്പതാം നൂറ്റാണ്ടിലേതെന്നും പറയുന്നു; തിരുവനന്തപുരത്തെ പത്മനാഭ സ്വാമിയുടെ മൂലസ്ഥാനം ഇവിടമാണെന്നാണ് പരമ്പരാഗത വിശ്വാസം.",
+      "image": null,
+      "missing": [
+        "Coordinates from a fetched page",
+        "Managing body",
+        "Festivals",
+        "Material of the idols and the temple's murals, which were looked for but are not on the fetched page",
+        "A second independent source (the temple's own site ananthapuratemple.com and the Incredible India page were found but not fetched)",
+        "Current status of the temple crocodile"
+      ],
+      "research_notes": "Thin record resting on one Kerala Tourism page in Malayalam. The English name is not printed on that page; it is taken from the page's URL slug and matching search-result titles, so as_found_in_source is false for it. The deity is entered under the name the page gives, Ananthapadmanabha Swamy; the page does not itself say which major deity this is, so none was inferred. The page describes the crocodile Babiya in the present tense; a reviewer should confirm from a dated news source whether that is still accurate before publishing the claim. Leads not fetched because the shared fetch budget ran out: https://www.incredibleindia.gov.in/en/kerala/kasargod/ananthapura-lake-temple and https://www.keralatourism.org/temples/kasaragod/kasaragod-ananthapura-lake."
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Thiruvangad Sree Ramaswamy Temple, Thalassery",
+      "name_ml": null,
+      "district": "Kannur",
+      "locality": "Thalassery",
+      "site_type": "temple",
+      "seen_in": "E-S16",
+      "note": "Listed in Kerala Tourism's Temples in Kannur page."
+    },
+    {
+      "name": "Sree Subramanya Swami Temple, Payyanur",
+      "name_ml": null,
+      "district": "Kannur",
+      "locality": "Payyanur",
+      "site_type": "temple",
+      "seen_in": "E-S16",
+      "note": "Listed in Kerala Tourism's Temples in Kannur page."
+    },
+    {
+      "name": "Sree Krishna Temple, Trichambaram",
+      "name_ml": null,
+      "district": "Kannur",
+      "locality": "Trichambaram",
+      "site_type": "temple",
+      "seen_in": "E-S16",
+      "note": "Listed in Kerala Tourism's Temples in Kannur page. Also named in E-S7 as the temple whose Krishna image is brought to Taliparamba at Shivaratri."
+    },
+    {
+      "name": "Peralassery Subramanya Temple, Kannur",
+      "name_ml": null,
+      "district": "Kannur",
+      "locality": "Peralassery",
+      "site_type": "temple",
+      "seen_in": "E-S16",
+      "note": "Listed in Kerala Tourism's Temples in Kannur page."
+    },
+    {
+      "name": "Kanhirangad Sree Vaidyanatha Temple",
+      "name_ml": null,
+      "district": "Kannur",
+      "locality": "Kanhirangad",
+      "site_type": "temple",
+      "seen_in": "E-S16",
+      "note": "Listed in Kerala Tourism's Temples in Kannur page."
+    },
+    {
+      "name": "Annapoorneshwari Temple, Cherukunnu",
+      "name_ml": null,
+      "district": "Kannur",
+      "locality": "Cherukunnu",
+      "site_type": "temple",
+      "seen_in": "E-S16",
+      "note": "Listed in Kerala Tourism's Temples in Kannur page."
+    },
+    {
+      "name": "Sree Thrikkaikkunnu Mahadeva Temple, Koothuparambu",
+      "name_ml": null,
+      "district": "Kannur",
+      "locality": "Koothuparambu",
+      "site_type": "temple",
+      "seen_in": "E-S16",
+      "note": "Listed in Kerala Tourism's Temples in Kannur page."
+    },
+    {
+      "name": "Kammadam Kavu",
+      "name_ml": null,
+      "district": "Kasaragod",
+      "locality": null,
+      "site_type": "kavu",
+      "seen_in": "E-S18",
+      "note": "Lead only: seen as a search-result title/URL on an accountable domain; the page could not be opened because the shared fetch budget ran out. Not researched. A second lead is https://dtpckasaragod.com/destination/kammadam-kavu-kammadam-bhagavathi-temple."
+    },
+    {
+      "name": "Madhur Sri Madanantheswara Siddhi Vinayaka Temple",
+      "name_ml": null,
+      "district": "Kasaragod",
+      "locality": "Madhur",
+      "site_type": "temple",
+      "seen_in": "E-S19",
+      "note": "Lead only: seen as a search-result title/URL on an accountable domain; the page could not be opened because the shared fetch budget ran out. Not researched. Kerala Tourism also has pages for it (for example https://keralatourism.org/bekal/anantheswara-vinayaka-temple.php)."
+    },
+    {
+      "name": "Mallikarjuna Temple, Kasaragod",
+      "name_ml": null,
+      "district": "Kasaragod",
+      "locality": "Kasaragod",
+      "site_type": "temple",
+      "seen_in": "E-S20",
+      "note": "Lead only: seen as a search-result title/URL on an accountable domain; the page could not be opened because the shared fetch budget ran out. Not researched."
+    },
+    {
+      "name": "Idayilekkad Kavu",
+      "name_ml": null,
+      "district": "Kasaragod",
+      "locality": "Idayilekkad",
+      "site_type": "kavu",
+      "seen_in": "E-S21",
+      "note": "Lead only: seen as a search-result title/URL on an accountable domain; the page could not be opened because the shared fetch budget ran out. Not researched."
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://sreerajarajeswara.com/",
+      "reason": "robots.txt unreachable (ROBOTS_UNREACHABLE)"
+    },
+    {
+      "url": "https://keralakaumudi.com/news/kerala/general/s-1748483",
+      "reason": "client error at the site"
+    },
+    {
+      "url": "https://www.keralatourism.org/thalassery/tourist-circuits/pazhassi/thodeekalam-siva-temple",
+      "reason": "proxy 403: shared web-fetch budget exhausted (100 per hour across all agents)"
+    },
+    {
+      "url": "https://dtpckannur.com/destination/thodeekalam-siva-temple",
+      "reason": "proxy 403: shared web-fetch budget exhausted (100 per hour across all agents)"
+    },
+    {
+      "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507747347-0.pdf",
+      "reason": "proxy 403: shared web-fetch budget exhausted (100 per hour across all agents)"
+    },
+    {
+      "url": "https://www.keralatourism.org/temples/kasaragod",
+      "reason": "proxy 403: shared web-fetch budget exhausted (100 per hour across all agents)"
+    },
+    {
+      "url": "https://www.keralatourism.org/temples/kasaragod/kasaragod-ananthapura-lake",
+      "reason": "proxy 403: shared web-fetch budget exhausted (100 per hour across all agents); tried twice"
+    },
+    {
+      "url": "https://www.incredibleindia.gov.in/en/kerala/kasargod/ananthapura-lake-temple",
+      "reason": "proxy 403: shared web-fetch budget exhausted (100 per hour across all agents)"
+    },
+    {
+      "url": "https://keralatourism.org/bekal/temples-pilgrim-centres.php",
+      "reason": "proxy 403: shared web-fetch budget exhausted (100 per hour across all agents)"
+    },
+    {
+      "url": "https://www.keralatourism.org/ebrochures/kammadam-kavu-sacred-grove-kasaragod-nature-worshipped/19/",
+      "reason": "proxy 403: shared web-fetch budget exhausted (100 per hour across all agents)"
+    }
+  ],
+  "worker_notes": "Coverage is incomplete because the web-fetch budget shared by all workers (100 fetches per hour) ran out after about 22 of my fetches. The proxy instructed workers not to retry in a loop; four spaced re-attempts were made between writing tasks and only one got through, so I stopped. Kannur: three properly evidenced records (Parassinikadavu Muthappan Madappura, Rajarajeswara Taliparamba, Kottiyoor) and two thin records that each rest on a single Kerala Tourism page (Thodeekulam, Mridanga Saileswari). Kasaragod: only one thin record (Ananthapura Lake Temple) from one Malayalam Kerala Tourism page; the district is essentially unresearched and needs a second pass. The four Kasaragod candidates are leads seen only as search-result titles or URLs on government domains (sources marked fetched=false, reliability unassessed); nothing was taken from them. Not reached at all: the Malabar Devaswom Board site (searches returned only Wikipedia and india.gov.in directory pages, no board URL), the Kerala Folklore Academy, the State Archaeology Department, kasargod.nic.in, and any Bhagavathy kavu or Theyyam kavu record. Madayi Kavu (Thiruvarkadu Bhagavathy, Kannur) surfaced in searches only through lead-only sites and an unopened Kerala Tourism festival PDF, so it is not listed as a candidate. kannur.nic.in/en/tourist-places/ was fetched and lists only Paithalmala, Kannur Fort and Payyambalam Beach, no temples. Malayalam-script names were obtained only for Ananthapura (Kerala Tourism Malayalam page) and for Kottiyoor ritual names (official Devaswom site); no Malayalam temple name was captured for the Kannur sites. All page content was read through WebFetch's summarising model, so wording-level details (spellings, exact figures) deserve a human check against the pages. Surprises: Kerala Tourism and Incredible India describe the Parassinikadavu building in incompatible terms (recorded as disputed); the hindubooks.org text on Taliparamba names no author or publisher and was treated as unassessed; Kerala Tourism's Ananthapura page speaks of the temple crocodile in the present tense and its currency was not checked. No images were researched."
+}
