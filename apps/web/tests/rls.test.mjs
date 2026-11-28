@@ -1,0 +1,155 @@
+// Security-rule tests. They talk to the database exactly as an anonymous
+// visitor would (publishable key, no sign-in) and check what that visitor can
+// and cannot do. Point them at STAGING, never production:
+//
+//   npm run test:db
+//
+// One test stores a clearly marked submission; it runs only with KS_TEST_WRITE=1.
+import assert from "node:assert/strict";
+import { test } from "node:test";
+
+const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL;
+const KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+if (!URL_ || !KEY) throw new Error("Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY (staging).");
+if (KEY.startsWith("sb_secret_")) throw new Error("These tests must run with the publishable key only.");
+
+async function rest(path, { method = "GET", body, prefer } = {}) {
+  const res = await fetch(`${URL_}/rest/v1/${path}`, {
+    method,
+    headers: { apikey: KEY, "Content-Type": "application/json", ...(prefer ? { Prefer: prefer } : {}) },
+    body: body === undefined ? undefined : JSON.stringify(body),
+  });
+  const text = await res.text();
+  let json = null;
+  try { json = text ? JSON.parse(text) : null; } catch { /* not JSON */ }
+  return { status: res.status, json, text };
+}
+const denied = (r) => r.status === 401 || r.status === 403 || r.status === 404;
+const fakeId = "00000000-0000-4000-8000-000000000000";
+
+test("reference data is readable: Kerala has its 14 districts", async () => {
+  const r = await rest("districts?select=slug");
+  assert.equal(r.status, 200);
+  assert.equal(r.json.length, 14);
+});
+
+test("visitors see records, and none below the public stage", async () => {
+  const settings = await rest("app_settings?select=key,value");
+  const min = settings.json.find((s) => s.key === "public_min_record_status")?.value;
+  const allowed = min === "source_supported" ? ["source_supported", "human_reviewed", "published"] : ["published"];
+  const r = await rest("sacred_sites?select=slug,status,sensitivity");
+  assert.equal(r.status, 200);
+  for (const s of r.json) {
+    assert.ok(allowed.includes(s.status), `${s.slug} is ${s.status}`);
+    assert.equal(s.sensitivity, "public");
+  }
+});
+
+test("leads (candidates) and records in research are invisible", async () => {
+  for (const status of ["candidate", "in_research", "archived"]) {
+    const r = await rest(`sacred_sites?select=id&status=eq.${status}`);
+    assert.equal(r.status, 200);
+    assert.deepEqual(r.json, [], status);
+  }
+});
+
+test("only publishable statements are visible, and nothing is marked verified without a reviewer", async () => {
+  for (const status of ["unverified", "rejected", "community_contributed"]) {
+    const r = await rest(`claims?select=id&status=eq.${status}`);
+    assert.deepEqual(r.json, [], status);
+  }
+  const verified = await rest("claims?select=id,reviewed_by&status=eq.verified");
+  for (const c of verified.json) assert.ok(c.reviewed_by, "a verified statement must name its reviewer");
+});
+
+test("every visible statement has evidence from a visible source", async () => {
+  const r = await rest("claims?select=id,status,claim_evidence(id,sources(id))&limit=2000");
+  assert.equal(r.status, 200);
+  assert.ok(r.json.length > 0, "expected some statements");
+  for (const c of r.json) {
+    assert.ok(c.claim_evidence.length > 0, `statement ${c.id} has no evidence`);
+    assert.ok(c.claim_evidence.some((e) => e.sources), `statement ${c.id} has no visible source`);
+  }
+});
+
+test("sources that were never opened stay private", async () => {
+  const r = await rest("sources?select=id&is_public=eq.false");
+  assert.deepEqual(r.json, []);
+});
+
+test("staff-only tables cannot be read", async () => {
+  for (const table of ["audit_log", "site_research", "submissions", "profiles", "verification_reviews", "_deploy_inbox"]) {
+    const r = await rest(`${table}?select=*&limit=1`);
+    assert.ok(denied(r) || (r.status === 200 && r.json.length === 0), `${table}: HTTP ${r.status} ${r.text.slice(0, 80)}`);
+  }
+});
+
+test("visitors cannot create, change or delete records", async () => {
+  const insertSite = await rest("sacred_sites", { method: "POST", body: { slug: "rls-test", site_type: "temple", district_id: 1 } });
+  assert.ok(denied(insertSite), `insert site: HTTP ${insertSite.status}`);
+  const insertClaim = await rest("claims", { method: "POST", body: { site_id: fakeId, claim_type: "history", statement: "x".repeat(20), status: "verified" } });
+  assert.ok(denied(insertClaim), `insert claim: HTTP ${insertClaim.status}`);
+  const insertSource = await rest("sources", { method: "POST", body: { title: "rls test" } });
+  assert.ok(denied(insertSource), `insert source: HTTP ${insertSource.status}`);
+
+  const before = await rest("sacred_sites?select=id,status&limit=1");
+  const id = before.json[0].id;
+  const update = await rest(`sacred_sites?id=eq.${id}`, { method: "PATCH", body: { status: "published" }, prefer: "return=representation" });
+  assert.ok(denied(update) || (update.json ?? []).length === 0, `update: HTTP ${update.status}`);
+  const del = await rest(`sacred_sites?id=eq.${id}`, { method: "DELETE", prefer: "return=representation" });
+  assert.ok(denied(del) || (del.json ?? []).length === 0, `delete: HTTP ${del.status}`);
+  const after = await rest(`sacred_sites?select=id,status&id=eq.${id}`);
+  assert.deepEqual(after.json, [before.json[0]], "the record must be unchanged");
+});
+
+test("visitors cannot promote a statement to verified", async () => {
+  const one = await rest("claims?select=id,status&limit=1");
+  const id = one.json[0].id;
+  const r = await rest(`claims?id=eq.${id}`, { method: "PATCH", body: { status: "verified" }, prefer: "return=representation" });
+  assert.ok(denied(r) || (r.json ?? []).length === 0, `HTTP ${r.status}`);
+  const again = await rest(`claims?select=id,status&id=eq.${id}`);
+  assert.equal(again.json[0].status, one.json[0].status);
+});
+
+test("privileged functions are not callable", async () => {
+  for (const [fn, args] of [["_deploy_apply", { p_label: "x", p_sha256: "x" }], ["find_duplicate_candidates", {}], ["has_role", { p_role: "admin" }]]) {
+    const r = await rest(`rpc/${fn}`, { method: "POST", body: args });
+    assert.ok(denied(r) || r.json === false, `${fn}: HTTP ${r.status} ${r.text.slice(0, 80)}`);
+  }
+});
+
+test("a submission cannot arrive pre-approved or with moderator fields", async () => {
+  const base = { kind: "other", message: "Automated security test. This row should never be stored." };
+  for (const extra of [{ status: "accepted" }, { moderator_note: "approved" }, { handled_by: fakeId }, { submitted_by: fakeId }]) {
+    const r = await rest("submissions", { method: "POST", body: { ...base, ...extra } });
+    assert.ok(denied(r) || r.status === 400, `${Object.keys(extra)[0]}: HTTP ${r.status}`);
+  }
+  const tooShort = await rest("submissions", { method: "POST", body: { kind: "other", message: "short" } });
+  assert.equal(tooShort.status, 400);
+});
+
+test("a well-formed submission is accepted for moderation", { skip: process.env.KS_TEST_WRITE !== "1" && "set KS_TEST_WRITE=1 to store one marked test row" }, async () => {
+  const r = await rest("submissions", {
+    method: "POST",
+    body: { kind: "other", message: "[automated test] Checking that the public contribution form can reach moderation. Safe to delete.", language_code: "en" },
+  });
+  assert.equal(r.status, 201);
+});
+
+test("search works in English and in Malayalam script", async () => {
+  const en = await rest("rpc/search_sites", { method: "POST", body: { q: "temple" } });
+  assert.equal(en.status, 200);
+  assert.ok(en.json.length > 0);
+  const ml = await rest("rpc/search_sites", { method: "POST", body: { q: "ക്ഷേത്രം" } });
+  assert.equal(ml.status, 200);
+  assert.ok(ml.json.length > 0, "expected at least one record with a Malayalam name");
+  const none = await rest("rpc/search_sites", { method: "POST", body: { q: "zzzzqqqqxxxx" } });
+  assert.deepEqual(none.json, []);
+});
+
+test("coverage reports counts for all 14 districts without exposing leads", async () => {
+  const r = await rest("rpc/research_coverage", { method: "POST", body: {} });
+  assert.equal(r.status, 200);
+  assert.equal(r.json.length, 14);
+  for (const d of r.json) assert.deepEqual(Object.keys(d).filter((k) => /name$|slug$/.test(k) && k.includes("site")), []);
+});

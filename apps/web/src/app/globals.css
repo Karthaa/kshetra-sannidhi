@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+/* Kshetra Sannidhi design tokens.
+   Palette: warm paper, laterite red, temple brass, grove green. */
+@theme {
+  --color-paper: #faf6ee;
+  --color-paper-deep: #f2eadb;
+  --color-surface: #fffdf8;
+  --color-ink: #211b16;
+  --color-ink-soft: #4a4138;
+  --color-ink-mute: #6b6055;
+  --color-line: #e3d8c4;
+  --color-line-strong: #c9baa0;
+  --color-laterite: #7b2d1c;
+  --color-laterite-deep: #5a1f12;
+  --color-laterite-soft: #f6e6df;
+  --color-brass: #8a6116;
+  --color-brass-soft: #f3e6c8;
+  --color-grove: #2b5741;
+  --color-grove-soft: #e2eee6;
+
+  --color-st-verified: #17603a;
+  --color-st-verified-bg: #e1f1e7;
+  --color-st-multi: #155661;
+  --color-st-multi-bg: #dfeef0;
+  --color-st-single: #33507f;
+  --color-st-single-bg: #e7ecf6;
+  --color-st-tradition: #7a4f0c;
+  --color-st-tradition-bg: #f6e9cf;
+  --color-st-disputed: #96341a;
+  --color-st-disputed-bg: #f9e2d9;
+  --color-st-neutral: #55524c;
+  --color-st-neutral-bg: #ecebe7;
+
+  --font-display: var(--font-fraunces), var(--font-ml-serif), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-body), var(--font-ml-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-card: 0 1px 0 rgb(33 27 22 / 0.04), 0 8px 24px -16px rgb(33 27 22 / 0.25);
+  --radius-card: 0.875rem;
+}
+
+/* Element defaults sit in the base layer so utilities can override them. */
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+
+  body {
+    min-height: 100dvh;
+    background:
+      radial-gradient(1200px 500px at 85% -10%, rgb(138 97 22 / 0.07), transparent 60%),
+      var(--color-paper);
+  }
+
+  /* Language-aware type. Rules attach to the element that declares a language,
+     so nested content inherits normally and utilities still win.
+     Malayalam needs more vertical room than Latin text. */
+  [lang="ml"] {
+    line-height: 1.85;
+    font-family: var(--font-ml-sans), var(--font-body), system-ui, sans-serif;
+  }
+  [lang="en"] {
+    line-height: 1.6;
+    font-family: var(--font-body), var(--font-ml-sans), system-ui, sans-serif;
+  }
+  :is(h1, h2, h3, .font-display):lang(ml),
+  :is(h1, h2, h3, .font-display) [lang="ml"] {
+    font-family: var(--font-ml-serif), var(--font-fraunces), serif;
+    line-height: 1.5;
+    letter-spacing: 0;
+  }
+  :is(h1, h2, h3, .font-display):lang(en),
+  :is(h1, h2, h3, .font-display) [lang="en"] {
+    font-family: var(--font-fraunces), var(--font-ml-serif), Georgia, serif;
+    line-height: 1.15;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 560;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+
+  p { text-wrap: pretty; }
+
+  a { color: inherit; }
+
+  :focus-visible {
+    outline: 2.5px solid var(--color-laterite);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::selection { background: var(--color-brass-soft); }
+}
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: 76rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 768px) {
+    .container-page { padding-inline: 2rem; }
+  }
+
+  /* Page titles. Malayalam letterforms are wider, so the same role is set smaller. */
+  .h-hero { font-size: 2.3rem; }
+  .h-page { font-size: 2.05rem; }
+  :lang(ml) .h-hero { font-size: 1.8rem; }
+  :lang(ml) .h-page { font-size: 1.65rem; }
+  @media (min-width: 768px) {
+    .h-hero { font-size: 3.2rem; }
+    .h-page { font-size: 2.7rem; }
+    :lang(ml) .h-hero { font-size: 2.45rem; }
+    :lang(ml) .h-page { font-size: 2.1rem; }
+  }
+
+  .link-quiet {
+    text-decoration: underline;
+    text-decoration-color: var(--color-line-strong);
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+  .link-quiet:hover { text-decoration-color: var(--color-laterite); color: var(--color-laterite-deep); }
+
+  .eyebrow {
+    font-size: 0.78rem;
+    font-weight: 650;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--color-brass);
+  }
+  :lang(ml) .eyebrow { letter-spacing: 0; text-transform: none; font-size: 0.85rem; }
+
+  /* A thin brass rule used under section headings. */
+  .rule-brass {
+    height: 2px;
+    width: 3.5rem;
+    background: linear-gradient(90deg, var(--color-brass), transparent);
+    border-radius: 2px;
+  }
+
+  details > summary { cursor: pointer; list-style: none; }
+  details > summary::-webkit-details-marker { display: none; }
+
+  .field {
+    width: 100%;
+    border: 1px solid var(--color-line-strong);
+    background: var(--color-surface);
+    border-radius: 0.6rem;
+    padding: 0.65rem 0.85rem;
+    font: inherit;
+    color: var(--color-ink);
+    min-height: 2.9rem;
+    line-height: 1.4;
+  }
+  select.field { height: 2.9rem; }
+  .field:hover { border-color: var(--color-ink-mute); }
+  .field::placeholder { color: var(--color-ink-mute); opacity: 1; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 2.9rem;
+    padding: 0.6rem 1.15rem;
+    border-radius: 0.6rem;
+    font-weight: 620;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+  .btn-primary { background: var(--color-laterite); color: #fff; }
+  .btn-primary:hover { background: var(--color-laterite-deep); }
+  .btn-ghost { border-color: var(--color-line-strong); color: var(--color-ink); background: var(--color-surface); }
+  .btn-ghost:hover { border-color: var(--color-laterite); color: var(--color-laterite-deep); }
+}
