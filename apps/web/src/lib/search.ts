@@ -6,8 +6,11 @@ import type { SiteType } from "./types";
 // a "skeleton" that folds those variants together and then allows a small typo.
 
 export interface SearchEntry {
-  kind: "site" | "district" | "deity";
+  kind: "site" | "district" | "deity" | "festival";
+  /** The record, district or deity address; for a festival, an id that is unique in the index. */
   slug: string;
+  /** For a festival: the record it is observed at. */
+  siteSlug?: string;
   en: string;
   ml: string | null;
   /** Where a place is: locality and district. */
@@ -85,47 +88,84 @@ function tokenScore(token: string, words: string[], skeletons: string[]): number
   return best;
 }
 
-function textScore(query: string, tokens: string[], text: string): number {
+/** A token matched this well or better counts as a firm match: the word itself, or its spelling skeleton from the start. */
+const FIRM = 50;
+
+interface Match {
+  score: number;
+  /** True when a word matched only loosely: inside another word's skeleton, or by a near miss. */
+  weak: boolean;
+}
+
+function textScore(query: string, tokens: string[], text: string): Match {
   const folded = fold(text);
-  if (!folded) return 0;
+  if (!folded) return { score: 0, weak: false };
   const words = folded.split(" ");
   const skeletons = words.map(skeleton);
   let total = 0;
+  let weak = false;
   for (const t of tokens) {
     const s = tokenScore(t, words, skeletons);
-    if (s === 0) return 0;
+    if (s === 0) return { score: 0, weak: false };
+    if (s < FIRM) weak = true;
     total += s;
   }
   const average = total / tokens.length;
-  return folded.startsWith(query) ? average + 10 : average;
+  return { score: folded.startsWith(query) ? average + 10 : average, weak };
 }
 
 export interface Ranked {
   entry: SearchEntry;
   score: number;
+  weak: boolean;
 }
 
-const LIMIT: Record<SearchEntry["kind"], number> = { site: 5, district: 2, deity: 2 };
+const LIMIT: Record<SearchEntry["kind"], number> = { site: 5, district: 2, deity: 2, festival: 2 };
 
-/** The best suggestions for a query, grouped by kind, strongest group first. */
-export function rankEntries(rawQuery: string, entries: SearchEntry[]): { kind: SearchEntry["kind"]; items: SearchEntry[] }[] {
+/** Every entry that matches a query, strongest first. */
+export function rankAll(rawQuery: string, entries: SearchEntry[]): Ranked[] {
   const query = fold(rawQuery);
   if (query.length < 2) return [];
   const tokens = query.split(" ");
   const ranked: Ranked[] = [];
   for (const entry of entries) {
-    let score = Math.max(textScore(query, tokens, entry.en), entry.ml ? textScore(query, tokens, entry.ml) : 0);
-    for (const extra of entry.also ?? []) score = Math.max(score, textScore(query, tokens, extra) - 15);
-    if (score > 0) ranked.push({ entry, score });
+    let best: Match = { score: 0, weak: false };
+    const consider = (text: string | null | undefined, penalty: number) => {
+      if (!text) return;
+      const m = textScore(query, tokens, text);
+      if (m.score - penalty > best.score) best = { score: m.score - penalty, weak: m.weak };
+    };
+    consider(entry.en, 0);
+    consider(entry.ml, 0);
+    for (const extra of entry.also ?? []) consider(extra, 15);
+    if (best.score > 0) ranked.push({ entry, ...best });
   }
   ranked.sort((a, b) => b.score - a.score || a.entry.en.localeCompare(b.entry.en));
+  return ranked;
+}
+
+/**
+ * Loose matches are a fallback for misspellings. When anything matches firmly they are
+ * noise ("pooram" sitting inside "Thiruvananthapuram"), so they are left out.
+ */
+export function preferFirm(ranked: Ranked[]): Ranked[] {
+  return ranked.some((r) => !r.weak) ? ranked.filter((r) => !r.weak) : ranked;
+}
+
+/** All matches for a query, grouped by kind, strongest group first. `limit` caps each group. */
+export function groupRanked(ranked: Ranked[], limit?: Record<SearchEntry["kind"], number>): { kind: SearchEntry["kind"]; items: SearchEntry[]; total: number }[] {
   const groups = new Map<SearchEntry["kind"], Ranked[]>();
   for (const r of ranked) {
     const g = groups.get(r.entry.kind) ?? [];
-    if (g.length < LIMIT[r.entry.kind]) g.push(r);
+    g.push(r);
     groups.set(r.entry.kind, g);
   }
   return [...groups.entries()]
     .sort((a, b) => b[1][0].score - a[1][0].score)
-    .map(([kind, items]) => ({ kind, items: items.map((i) => i.entry) }));
+    .map(([kind, items]) => ({ kind, total: items.length, items: (limit ? items.slice(0, limit[kind]) : items).map((i) => i.entry) }));
+}
+
+/** The best suggestions for a query, grouped by kind, strongest group first. */
+export function rankEntries(rawQuery: string, entries: SearchEntry[]): { kind: SearchEntry["kind"]; items: SearchEntry[] }[] {
+  return groupRanked(preferFirm(rankAll(rawQuery, entries)), LIMIT).map(({ kind, items }) => ({ kind, items }));
 }

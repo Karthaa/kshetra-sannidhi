@@ -223,15 +223,16 @@ export async function getStats(): Promise<Stats> {
   };
 }
 
-/** Names for the search suggestions: every visible place, each district and each presiding deity. */
+/** Names for search: every visible place, each district, each presiding deity and each recorded festival. */
 export async function getSearchIndex(): Promise<SearchEntry[]> {
   "use cache";
   cacheLife("minutes");
   cacheTag("sites");
-  const [cards, coverage, deities, names] = await Promise.all([
+  const [cards, coverage, deities, festivals, names] = await Promise.all([
     getSiteCards(),
     getCoverage(),
     getDeityFacets(),
+    getFestivals(),
     publicClient().from("site_names").select("site_id,name").limit(5000),
   ]);
   if (names.error) fail("names", names.error.message);
@@ -263,6 +264,22 @@ export async function getSearchIndex(): Promise<SearchEntry[]> {
   }
   for (const g of deities) {
     out.push({ kind: "deity", slug: g.slug, en: g.name_en, ml: g.name_local?.ml ?? null, count: g.site_count });
+  }
+  // A festival is found under the place where a source records it. There are no festival pages yet.
+  const seen = new Set<string>();
+  for (const f of festivals) {
+    const key = `${f.site.slug}|${f.name_en.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push({
+      kind: "festival",
+      slug: f.id,
+      siteSlug: f.site.slug,
+      en: f.name_en,
+      ml: f.name_local?.ml ?? null,
+      whereEn: [f.site.name_en ?? f.site.name_ml, f.site.district_name_en].filter(Boolean).join(", "),
+      whereMl: [f.site.name_ml ?? f.site.name_en, f.site.district_name_local?.ml ?? f.site.district_name_en].filter(Boolean).join(", "),
+    });
   }
   return out;
 }

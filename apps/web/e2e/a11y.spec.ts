@@ -20,7 +20,7 @@ async function audit(page: import("@playwright/test").Page): Promise<AxeViolatio
 }
 
 for (const locale of locales) {
-  for (const route of ["", "/explore", "/temples", "/districts", "/districts/kannur", "/deities", "/deities/shiva", "/festivals", "/heritage", "/stories", "/traditions", "/sources", "/about", "/about/methodology", "/about/policies", "/contribute"]) {
+  for (const route of ["", "/explore", "/temples", "/districts", "/districts/kannur", "/deities", "/deities/shiva", "/festivals", "/heritage", "/stories", "/traditions", "/sources", "/about", "/about/methodology", "/about/policies", "/contribute", "/search", "/search?q=pooram"]) {
     test(`${locale}${route || "/"} has no WCAG A/AA violations that axe can detect`, async ({ page }) => {
       await page.goto(`/${locale}${route}`, { waitUntil: "networkidle" });
       expect(await audit(page)).toEqual([]);

@@ -53,7 +53,7 @@ export interface SearchStrings {
   submit: string;
   close: string;
   hint: string;
-  groups: { site: string; district: string; deity: string };
+  groups: { site: string; district: string; deity: string; festival: string };
   seeAll: string;
   none: string;
   unavailable: string;
@@ -73,7 +73,7 @@ export function searchStrings(dict: Dictionary): SearchStrings {
     submit: s.submit,
     close: s.close,
     hint: s.hint,
-    groups: { site: s.places, district: s.districts, deity: s.deities },
+    groups: { site: s.places, district: s.districts, deity: s.deities, festival: s.festivals },
     seeAll: s.seeAll("{q}"),
     none: s.none,
     unavailable: s.unavailable,

@@ -3,7 +3,7 @@ import { horizontalOverflow, locales, watchConsole } from "./helpers";
 
 const routes = [
   "", "/explore", "/temples", "/districts", "/districts/kannur", "/deities", "/deities/shiva", "/festivals", "/heritage", "/stories",
-  "/traditions", "/sources", "/about", "/about/methodology", "/about/policies", "/contribute", "/map",
+  "/traditions", "/sources", "/about", "/about/methodology", "/about/policies", "/contribute", "/map", "/search", "/search?q=bhagavathy",
 ];
 
 for (const locale of locales) {

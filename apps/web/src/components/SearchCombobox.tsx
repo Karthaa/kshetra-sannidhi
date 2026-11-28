@@ -1,6 +1,6 @@
 "use client";
 
-import { MapPin, Search } from "lucide-react";
+import { CalendarDays, MapPin, Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useId, useMemo, useRef, useState } from "react";
 import type { Locale } from "@/i18n/config";
@@ -32,6 +32,7 @@ interface Option {
 function hrefOf(locale: Locale, e: SearchEntry): string {
   if (e.kind === "site") return `/${locale}/temples/${e.slug}`;
   if (e.kind === "district") return `/${locale}/districts/${e.slug}`;
+  if (e.kind === "festival") return `/${locale}/temples/${e.siteSlug}#festivals`;
   return `/${locale}/deities/${e.slug}`;
 }
 
@@ -78,7 +79,7 @@ export function SearchCombobox({
   }
 
   function go(option: Option | undefined) {
-    const target = option?.href ?? (trimmed ? `/${locale}/temples?q=${encodeURIComponent(trimmed)}` : `/${locale}/temples`);
+    const target = option?.href ?? (trimmed ? `/${locale}/search?q=${encodeURIComponent(trimmed)}` : `/${locale}/search`);
     setOpen(false);
     setActive(-1);
     onNavigate?.();
@@ -112,7 +113,7 @@ export function SearchCombobox({
 
   return (
     <form
-      action={`/${locale}/temples`}
+      action={`/${locale}/search`}
       method="get"
       role="search"
       className="relative w-full"
@@ -184,7 +185,7 @@ export function SearchCombobox({
                 const option = options[index];
                 const first = locale === "ml" && e.ml ? { text: e.ml, lang: "ml" } : { text: e.en, lang: "en" };
                 const second = locale === "ml" ? (e.ml ? e.en : null) : e.ml;
-                const sub = e.kind === "site" ? (locale === "ml" ? e.whereMl : e.whereEn) : (e.count === 1 ? t.placesOne : t.placesMany.replace("{n}", String(e.count ?? 0)));
+                const sub = e.kind === "site" || e.kind === "festival" ? (locale === "ml" ? e.whereMl : e.whereEn) : (e.count === 1 ? t.placesOne : t.placesMany.replace("{n}", String(e.count ?? 0)));
                 return (
                   <li
                     key={option.id}
@@ -196,7 +197,7 @@ export function SearchCombobox({
                     onMouseEnter={() => setActive(index)}
                   >
                     <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-sunken text-brand" aria-hidden="true">
-                      {e.kind === "site" ? <TypeMark type={e.type ?? "temple"} size={20} /> : e.kind === "district" ? <MapPin size={17} /> : <LampMark size={20} />}
+                      {e.kind === "site" ? <TypeMark type={e.type ?? "temple"} size={20} /> : e.kind === "district" ? <MapPin size={17} /> : e.kind === "festival" ? <CalendarDays size={17} /> : <LampMark size={20} />}
                     </span>
                     <span className="min-w-0 flex-1">
                       <span className="block truncate font-semibold text-ink" lang={first.lang}>

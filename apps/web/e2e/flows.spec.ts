@@ -19,16 +19,71 @@ test("the home page never asks for the reader's location or shows a map first", 
   await expect(page.locator(".leaflet-container")).toHaveCount(0);
 });
 
-test("searching from the home page lists matching records", async ({ page }) => {
+test("searching from the home page opens the search page with matching records", async ({ page }) => {
   await page.goto("/en");
   const box = page.locator("main").getByRole("combobox").first();
   await box.fill("Bhagavathy");
   await box.press("Enter");
-  await expect(page).toHaveURL(/\/en\/temples\?q=Bhagavathy/);
+  await expect(page).toHaveURL(/\/en\/search\?q=Bhagavathy/);
   await expect(page.locator("article").first()).toBeVisible();
   const names = await page.locator("article h3").allInnerTexts();
   expect(names.length).toBeGreaterThan(0);
   expect(names.some((n) => /bhagavath/i.test(n))).toBe(true);
+});
+
+test("the search page groups what it finds into temples, festivals, deities and districts", async ({ page }) => {
+  await page.goto("/en/search?q=Bhagavathy");
+  await expect(page.getByText(/^\d+ results for “Bhagavathy”$/)).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "Temples and sacred places" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "Deities" })).toBeVisible();
+  await expect(page.getByRole("navigation", { name: "Kinds of result" })).toBeVisible();
+
+  await page.goto("/en/search?q=Thrissur");
+  await expect(page.getByRole("heading", { level: 2, name: "Districts" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "Festivals" })).toBeVisible();
+});
+
+test("a festival is found by name and leads to the place that records it", async ({ page }) => {
+  await page.goto("/en/search?q=pooram");
+  const festivals = page.locator("section[aria-labelledby='found-festival']");
+  await expect(festivals.getByRole("heading", { level: 3, name: "Thrissur Pooram" })).toBeVisible();
+  await expect(festivals).toContainText("Vadakkumnathan Temple");
+  // A word that only sits inside a longer name ("puram" in a district) is not offered as a match.
+  await expect(page.getByRole("heading", { level: 2, name: "Districts" })).toHaveCount(0);
+  await festivals.getByRole("link", { name: "Thrissur Pooram" }).click();
+  await expect(page).toHaveURL(/\/en\/temples\/vadakkumnathan-temple-thrissur#festivals/);
+});
+
+test("a small spelling difference still finds the place", async ({ page }) => {
+  for (const [typed, found] of [["Etumanur", /Ettumanoor/], ["Chotanikara", /Chottanikkara/], ["Padmanabaswamy", /Padmanabhaswamy/]] as const) {
+    await page.goto(`/en/search?q=${typed}`);
+    await expect(page.locator("article h3").first()).toHaveText(found);
+  }
+});
+
+test("choosing one kind of result narrows the page and keeps the words searched", async ({ page }) => {
+  await page.goto("/en/search?q=Bhagavathy");
+  await page.getByRole("navigation", { name: "Kinds of result" }).getByRole("link", { name: /Deities/ }).click();
+  await expect(page).toHaveURL(/q=Bhagavathy&kind=deity/);
+  await expect(page.getByRole("heading", { level: 2, name: "Deities" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "Temples and sacred places" })).toHaveCount(0);
+  await expect(page.locator("main").getByRole("combobox").first()).toHaveValue("Bhagavathy");
+});
+
+test("the search page works in Malayalam", async ({ page }) => {
+  await page.goto("/ml/search?q=" + encodeURIComponent("ഭഗവതി"));
+  await expect(page.getByRole("heading", { level: 1, name: "തിരയൽ" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "ക്ഷേത്രങ്ങളും പുണ്യസ്ഥലങ്ങളും" })).toBeVisible();
+  await expect(page.locator("article").first()).toBeVisible();
+});
+
+test("the search page explains itself when empty and when nothing matches", async ({ page }) => {
+  await page.goto("/en/search");
+  await expect(page.getByRole("heading", { name: "What are you looking for?" })).toBeVisible();
+  await page.goto("/en/search?q=zzzzqqqqxxxx");
+  await expect(page.getByText("Nothing matches “zzzzqqqqxxxx” yet.")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Nothing matches yet." })).toBeVisible();
+  await expect(page.locator("article")).toHaveCount(0);
 });
 
 test("the search box suggests records as the reader types", async ({ page }) => {
@@ -66,7 +121,10 @@ test("filters stay out of the way until asked for, then narrow the list", async 
 
 test("the language switch keeps the reader on the same page and filters", async ({ page, isMobile }) => {
   await page.goto("/en/temples?district=kannur");
-  await page.getByRole("navigation", { name: "Language" }).getByRole("link", { name: "മലയാളം" }).click();
+  const other = page.getByRole("navigation", { name: "Language" }).getByRole("link", { name: "മലയാളം" });
+  // The filters join the link once the browser has read the address; before that it leads to the same page without them.
+  await expect(other).toHaveAttribute("href", "/ml/temples?district=kannur");
+  await other.click();
   await expect(page).toHaveURL(/\/ml\/temples\?district=kannur/);
   await expect(page.locator("html")).toHaveAttribute("lang", "ml");
   // The page we came from may be kept hidden for instant back navigation, so only look at what is visible.
