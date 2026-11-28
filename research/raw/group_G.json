@@ -1,0 +1,2232 @@
+{
+ "group": "G",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "districts": [
+  "Kottayam",
+  "Idukki"
+ ],
+ "sources": [
+  {
+   "ref": "G-S1",
+   "title": "Main Pilgrim Centers (Kottayam district website)",
+   "publisher": "District Administration, Kottayam (kottayam.nic.in)",
+   "url": "https://kottayam.nic.in/en/main-pilgrim-center/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official district administration website on the nic.in domain; entries are short and unreferenced, so good for basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kottayam district: Thirunakkara, Ettumanoor and Panachikkadu temples (plus churches and mosques not used here)",
+   "usage_restrictions": "not stated (no footer or copyright statement in the content as fetched)",
+   "notes": "Three Hindu temples are described, each in two or three sentences. Ages and builders are stated without references. The fetch digest showed no links to further temple pages and no Malayalam text."
+  },
+  {
+   "ref": "G-S2",
+   "title": "Temples in Kottayam (Temples of Kerala section, district list)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/temples/kottayam",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kottayam district: list of eight temples, each with its own page",
+   "usage_restrictions": "Footer: 'All rights reserved © Kerala Tourism 2026'; the footer links to Copyright and Terms of Use pages (not opened by this worker).",
+   "notes": "Lists, in page order: Ettumanoor Mahadeva; Thaliyil Mahadeva (Thazhathangadi); Thirunakkara Mahadeva; Thrikkodithanam Mahavishnu (Changanasserry); Vaikom Mahadeva; Vazhappally Mahadeva (Changanasserry); Udayanapuram Subramanya; Thevalakkattu Sree Dhanwanthiri (Kulasekharamangalam). The one-line descriptions are truncated on the list page. No Malayalam text."
+  },
+  {
+   "ref": "G-S3",
+   "title": "Temples in Idukki (Temples of Kerala section, district list)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/temples/idukki",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Idukki district: lists a single temple",
+   "usage_restrictions": "Footer: 'All rights reserved © Kerala Tourism 2026'; the footer links to Copyright and Terms of Use pages (not opened by this worker).",
+   "notes": "Only one temple is listed for the whole district: Mangala Devi Kannagi Temple. This confirms how thin official online coverage of Idukki temples is."
+  },
+  {
+   "ref": "G-S4",
+   "title": "Ettumanoor Mahadeva Temple (Temples of Kerala section)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/temples/kottayam/ettumanoor-mahadeva",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Ettumanoor Mahadeva Temple, Kottayam district",
+   "usage_restrictions": "Footer: 'All rights reserved © Kerala Tourism 2026'; the footer links to Copyright and Terms of Use pages (not opened by this worker).",
+   "notes": "Short page: mural art, Nataraja painting on the gopuram, west-facing idol, 1542 CE date for the complex, Ezharaponnana festival 'usually held in February', and coordinates. Names no managing body, no presiding deity in so many words (the temple is filed under Shiva temples) and no Malayalam month. Links to the event page recorded as G-S18."
+  },
+  {
+   "ref": "G-S5",
+   "title": "Vaikom Mahadeva Temple (Temples of Kerala section)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/temples/kottayam/vaikom-mahadeva",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Vaikom Mahadeva Temple, Kottayam district",
+   "usage_restrictions": "Footer: 'All rights reserved © Kerala Tourism 2026'; the footer links to Copyright and Terms of Use pages (not opened by this worker).",
+   "notes": "Short page: Shiva Linga, Treta Yuga belief, oval sreekovil, stone-and-wood construction, Vaikathashtami named without a date, coordinates (the page labels latitude 'Lattitude'). Does not mention the Vaikom Satyagraha, the managing body or any Malayalam month."
+  },
+  {
+   "ref": "G-S6",
+   "title": "Thirunakkara Mahadeva Temple, Kottayam (Temples of Kerala section)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/temples/kottayam/thirunakkara-mahadeva",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Thirunakkara Mahadeva Temple, Kottayam town",
+   "usage_restrictions": "Footer: 'All rights reserved © Kerala Tourism 2026'; the footer links to Copyright and Terms of Use pages (not opened by this worker).",
+   "notes": "Short page: about 500 years old, built by the King of Thekkumkoor, Kerala style, murals of Shiva stories and the Dashavatara, koothambalam, anakottil, kodimaram, coordinates. No festival, legend or managing body is given."
+  },
+  {
+   "ref": "G-S7",
+   "title": "Saraswathi Temple at Panachikkadu in Kottayam (destination page)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/destination/saraswathi-temple-panachikkad/488/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Panachikkadu Saraswathi Temple, Kottayam district",
+   "usage_restrictions": "No footer text in the content as fetched; the site-wide footer seen on other Kerala Tourism pages reserves all rights.",
+   "notes": "Longer page than the 'Temples of Kerala' entries: setting of the shrine, legends, three ritual families, festival month, timings. CAUTION: the digest of this page included a passage about Vavu Bali rites 'on the beach' with a calm sea, which sits oddly with an inland village and may belong to another place or be a digest error; it was not recorded. The page spells the legend collection 'Ithihyamala'. No coordinates, no managing body."
+  },
+  {
+   "ref": "G-S8",
+   "title": "Mangala Devi Kannagi Temple (Temples of Kerala section)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/temples/idukki/mangala-devi-kannagi-temple",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Mangala Devi Kannagi Temple, Periyar Tiger Reserve, Idukki district",
+   "usage_restrictions": "Footer: 'All rights reserved © Kerala Tourism 2026'; the footer links to Copyright and Terms of Use pages (not opened by this worker). The footer also says the site is developed and maintained by Invis.",
+   "notes": "Short page: Kannagi as deity, 'Kannagi Kottam' as alternate name, Cheran Chenguttuvan and 'around 2000 years' attribution, Pandyan style, 1,337 m altitude, open only at Chitrapournami (April/May), coordinates. Says nothing about the state border, who conducts the rituals, permits or the condition of the structure. Its age figure conflicts with the same publisher's festival page (G-S17), and its wording overlaps with the Theni district page (G-S11)."
+  },
+  {
+   "ref": "G-S9",
+   "title": "ഏറ്റുമാനൂർ മഹാദേവ ക്ഷേത്രം (Kerala Tourism Malayalam destination page)",
+   "publisher": "Kerala Tourism (കേരള വിനോദ സഞ്ചാര വകുപ്പ്), Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/malayalam/destination/ettumanoor-mahadeva-temple/469",
+   "bibliographic_reference": null,
+   "language": "ml",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Ettumanoor Mahadeva Temple, Kottayam district",
+   "usage_restrictions": "Footer: 'All rights reserved © Kerala Tourism 2026'; the footer links to Copyright and Terms of Use pages (not opened by this worker).",
+   "notes": "Malayalam-language page; source of the Malayalam-script name. Gives distances (Kottayam 11 km, Ettumanoor railway station 2 km, Cochin International Airport 77 km) and a second coordinate pair (9.676907, 76.559572) that differs slightly from G-S4. The digest also returned a garbled phrase about '1,100 m north of the district headquarters', which was not used. English version of the same page: https://www.keralatourism.org/destination/ettumanoor-mahadeva-temple/469 (not opened)."
+  },
+  {
+   "ref": "G-S10",
+   "title": "Karikodu Bhagavathy Temple (destination page)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/destination/karikod-bhagavathy-temple/203/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Karikkode Bhagavathy Temple near Thodupuzha, Idukki district",
+   "usage_restrictions": "No footer text in the content as fetched; the site-wide footer seen on other Kerala Tourism pages reserves all rights.",
+   "notes": "Title and heading spell the name 'Karikodu', the body 'Karikkode', the URL 'karikod'. Gives deity, sub-deities, mirror-like idol facing west, 'over 460 years' of history, Kumbha Bharani, three daily poojas. Names a ritual tradition as 'Kaviyadu Tantra' (spelling as returned by the fetch digest; needs checking). The page's meta keywords include 'annamalai temple', which the body does not mention. No distances, managing body, legends or Malayalam text. 'Destinations nearby' loaded by script and was not visible."
+  },
+  {
+   "ref": "G-S11",
+   "title": "Mangala Devi Kannagi Temple (tourist place page, Theni district website)",
+   "publisher": "Theni District Administration (theni.nic.in); publisher inferred from the domain, the page content as fetched names none",
+   "url": "https://theni.nic.in/tourist-place/mangaladevi/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official district administration website on the nic.in domain; the entry is short and unreferenced and shares distinctive phrasing with the Kerala Tourism page, so it adds little independent weight.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Mangala Devi Kannagi temple on the Theni and Idukki border",
+   "usage_restrictions": "not stated (no footer or copyright statement in the content as fetched)",
+   "notes": "Filed under the category 'Historic'. Says the temple is located in 'Theni district bordering Kerala', 7 km from Pazhiyankudi and 15 km from Thekkady in Idukki district, at Vannathiparai, about 1,337 m (4,386 ft) above mean sea level; closed all year except Chitra Pournami; viewable at other times with 'a special letter from the forest ranger'. Travel directions run from Madurai to Theni. Several phrases match G-S8 word for word ('around 2000 years back', 'the king of ancient Tamilakam', the 1,337 m figure), which points to a common underlying text, possibly an encyclopedia article. The district is in Tamil Nadu (general knowledge; the page as fetched does not name the state)."
+  },
+  {
+   "ref": "G-S12",
+   "title": "Meena Poora Mahotsavam, Amaramkavu Devi Temple (festival fact sheet, PDF)",
+   "publisher": "Festival Information System (Festival Inventory of Kerala, '1000 festivals'), hosted on the Kerala Tourism site; footer credits GITPAC International and Prixelmedia",
+   "url": "https://www.keralatourism.org/1000festivals//assets/uploads/pdf/1507775090-0.pdf",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Festival inventory hosted on the official Kerala Tourism domain; compiled by a contractor in 2017, so entries are descriptive, not scholarly, and timings should be re-checked.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Amaramkavu Devi Temple, Kolani, Thodupuzha, Idukki district",
+   "usage_restrictions": "No statement in the PDF content as fetched; the inventory's web pages carry the footer '© 2017 GITPAC International | Developed by Prixelmedia. All rights reserved.'",
+   "notes": "One-page fact sheet: venue, address (Kolani, Thodupuzha 685608), main deity Vana Durga, festival in Meenam on the Pooram star (April), four days, list of rituals, distances, 'Relevance: Local', about 5,000 participants. Spells 'Thodupuzha Muncipality' and both 'Kappakettu' and 'Kappukettu'. Gives an office telephone number, not recorded. Says nothing about a grove, a legend, history or the managing body. This URL was an unconfirmed lead in the group_B notes; it is now confirmed as the Amaramkavu sheet."
+  },
+  {
+   "ref": "G-S13",
+   "title": "Festival directory (Catalogue) of the Festival Inventory of Kerala",
+   "publisher": "Festival Information System (Festival Inventory of Kerala, '1000 festivals'), hosted on the Kerala Tourism site; footer credits GITPAC International and Prixelmedia",
+   "url": "https://www.keralatourism.org/1000festivals/index.php/Festival_directory",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Festival inventory hosted on the official Kerala Tourism domain; compiled by a contractor in 2017, so entries are descriptive, not scholarly, and timings should be re-checked.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "All Kerala; read here for Idukki (about 68 entries seen) and Kottayam (list cut off after entry 601)",
+   "usage_restrictions": "Footer of the inventory pages: '© 2017 GITPAC International | Developed by Prixelmedia. All rights reserved.'",
+   "notes": "Best discovery list found for Idukki: about 30 Hindu temple festivals with venue names, besides churches and fairs. Each entry links to a detail page of the form https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=N, but the two detail pages opened (G-S15, G-S16) held only an address and a month; the fuller PDF fact sheets (such as G-S12) are not linked from them. The Kottayam list in the digest stopped at fest_id 601, so it is incomplete. The directory gives a 'Thaliyil Mahadeva Temple, Kaduthuruthy' while Kerala Tourism's temple list (G-S2) gives a 'Thaliyil Mahadeva Temple' at Thazhathangadi, Kottayam; these may be two different temples."
+  },
+  {
+   "ref": "G-S14",
+   "title": "Vaikathashtami (event page)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/event/vaikathashtami-kottayam/69/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Vaikathashtami festival of Vaikom Mahadeva Temple, Kottayam district",
+   "usage_restrictions": "No footer text in the content as fetched; the site-wide footer seen on other Kerala Tourism pages reserves all rights.",
+   "notes": "Gives the month (Vrischikam, November/December), twelve-day length, main rites, the Vyaghrapada legend and the visit of the Udayanapuram deity. A stray date '01 DEC 2026' appeared near the page's disclaimer with no explanation and was not used; the disclaimer says dates are approximate. The digest listed 'Thrikkarthika' among final-day rites, which may be a garble and was not used. Does not give the local name of the deity."
+  },
+  {
+   "ref": "G-S15",
+   "title": "Thiruvulsavam, Peruvanthanam Valliyankavu Devi Temple (festival detail page, fest_id 10)",
+   "publisher": "Festival Information System (Festival Inventory of Kerala, '1000 festivals'), hosted on the Kerala Tourism site; footer credits GITPAC International and Prixelmedia",
+   "url": "https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=10",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Festival inventory hosted on the official Kerala Tourism domain; compiled by a contractor in 2017, so entries are descriptive, not scholarly, and timings should be re-checked.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Valliyankavu Devi Temple, Peruvanthanam, Idukki district (candidate only)",
+   "usage_restrictions": "Footer of the inventory pages: '© 2017 GITPAC International | Developed by Prixelmedia. All rights reserved.'",
+   "notes": "Very thin page: heading, district tag Idukki, address 'Paloorkavu Road, Mundakayam, Idukki Kerala 686513' and 'usually held in the month(s) of May'. No deity, setting, legend or rituals; too little for a researched record."
+  },
+  {
+   "ref": "G-S16",
+   "title": "Attuvela Mahotsavam, Ithithanam Elamkavu Devi Temple (festival detail page, fest_id 73)",
+   "publisher": "Festival Information System (Festival Inventory of Kerala, '1000 festivals'), hosted on the Kerala Tourism site; footer credits GITPAC International and Prixelmedia",
+   "url": "https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=73",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Festival inventory hosted on the official Kerala Tourism domain; compiled by a contractor in 2017, so entries are descriptive, not scholarly, and timings should be re-checked.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Ithithanam Elamkavu Devi Temple, Kottayam district (candidate only)",
+   "usage_restrictions": "Footer of the inventory pages: '© 2017 GITPAC International | Developed by Prixelmedia. All rights reserved.'",
+   "notes": "Very thin page: heading, district Kottayam, a contact address naming the 'Ithithanam Elamkavu Devaswom' at Malakunnam 686552, and 'usually held in the month(s) of March'. No deity, description of the Attuvela, legend or rituals; too little for a researched record."
+  },
+  {
+   "ref": "G-S17",
+   "title": "Chitra Pournami Festival, Mangaladevi Temple (event page)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://keralatourism.org/event/chitra-pournami-fest-mangaladevi-temple/123/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Chitra Pournami festival at Mangaladevi Temple, Periyar Tiger Reserve, Idukki district",
+   "usage_restrictions": "No footer text in the content as fetched; the site-wide footer seen on other Kerala Tourism pages reserves all rights.",
+   "notes": "The fullest page found on this site: timing (full moon of the Tamil month Chithirai, April or May), priests from Tamil Nadu and Kerala, pongal offering, role of the Idukki and Theni district administrations and forest officials, condition and layout of the ruins. It calls the temple about 1,000 years old, against 'around 2000 years' on the same publisher's temple page (G-S8). Its access text is self-contradictory: a 12 km trek from the reserve that is also 'accessible only by jeep'. A disclaimer says festival dates are approximate. The burning-of-Madurai story is told without being labelled legend."
+  },
+  {
+   "ref": "G-S18",
+   "title": "Ezhara Ponnana festival of Ettumanoor Mahadeva Temple (event page)",
+   "publisher": "Kerala Tourism, Department of Tourism, Government of Kerala",
+   "url": "https://www.keralatourism.org/event/ezhara-ponnana/101",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism portal of the Department of Tourism, Government of Kerala; descriptive rather than scholarly, so sound for location, deity and festival basics but not for dated history.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Annual festival and Ezhara Ponnana of Ettumanoor Mahadeva Temple, Kottayam district",
+   "usage_restrictions": "No footer text in the content as fetched; the site-wide footer seen on other Kerala Tourism pages reserves all rights.",
+   "notes": "Calls the temple 'Ettumanoor Sree Mahadeva Temple'. Gives the make-up of the golden elephants (seven about two feet high, one about one foot; jackfruit wood covered with nearly thirteen kilograms of gold), the Marthanda Varma offering as legend with no date, and the festival calendar (Kumbham, ten days, darshanam at midnight on the eighth day, Aaraattu on the tenth day on Thiruvathira). A disclaimer says dates are approximate. First attempt was rejected by the fetch proxy; opened on the second."
+  }
+ ],
+ "sites": [
+  {
+   "slug_hint": "ettumanoor-mahadeva-temple-kottayam",
+   "site_type": "temple",
+   "district": "Kottayam",
+   "locality": "Ettumanoor",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Ettumanoor Mahadeva Temple",
+     "kind": "primary",
+     "source": "G-S4",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "ml",
+     "script": "Mlym",
+     "name": "ഏറ്റുമാനൂർ മഹാദേവ ക്ഷേത്രം",
+     "kind": "primary",
+     "source": "G-S9",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Ettumanoor Sree Mahadeva Temple",
+     "kind": "alternate",
+     "source": "G-S18",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": {
+    "lat": 9.6737326,
+    "lng": 76.5588852,
+    "accuracy": "approximate",
+    "method": "stated_in_source",
+    "source": "G-S4"
+   },
+   "deities": [
+    {
+     "name_en": "Shiva",
+     "local_name_en": "Mahadeva",
+     "name_ml": null,
+     "role": "presiding",
+     "source": "G-S1"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Annual festival (Ezhara Ponnana festival)",
+     "name_ml": null,
+     "timing": "Malayalam month of Kumbham (February/March); ten days; Ezhara Ponnana Darshanam at midnight on the eighth day; Aaraattu on the tenth day, on the Thiruvathira asterism",
+     "source": "G-S18"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The temple is at Ettumanoor in Kottayam district; Kerala Tourism places it about 11 km from Kottayam town.",
+     "statement_ml": "കോട്ടയം ജില്ലയിലെ ഏറ്റുമാനൂരിലാണ് ഈ ക്ഷേത്രം; കോട്ടയം നഗരത്തിൽ നിന്ന് ഏകദേശം 11 കിലോമീറ്റർ അകലെയെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Ettumanoor Mahadeva Temple'",
+       "summary": "Describes the Ettumanoor Mahadeva temple under Kottayam and says the temple has brought fame to the place.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S4",
+       "locator": "Introduction and map",
+       "summary": "Places the temple in Kottayam district and gives map coordinates.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S9",
+       "locator": "Location and getting there",
+       "summary": "Places the temple in Kottayam district, about 11 km from Kottayam town, with Ettumanoor railway station 2 km away and Cochin International Airport 77 km away.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The temple is dedicated to Shiva (Mahadeva). The district website calls it an ancient Shiva temple, and Kerala Tourism counts it among the 108 Shiva temples of Kerala.",
+     "statement_ml": "ശിവനാണ് (മഹാദേവൻ) ഇവിടത്തെ പ്രതിഷ്ഠ. പുരാതനമായ ശിവക്ഷേത്രം എന്നാണ് ജില്ലാ വെബ്സൈറ്റ് ഇതിനെ വിശേഷിപ്പിക്കുന്നത്; കേരളത്തിലെ 108 ശിവക്ഷേത്രങ്ങളിൽ ഒന്നായി കേരള ടൂറിസം ഇതിനെ കണക്കാക്കുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Ettumanoor Mahadeva Temple'",
+       "summary": "Describes it as an ancient Shiva temple.",
+       "supports": true,
+       "quote": "an ancient Shiva temple",
+       "quote_lang": "en"
+      },
+      {
+       "source": "G-S4",
+       "locator": "Introduction; category 'Shiva Temples'",
+       "summary": "Files the temple under Shiva temples and counts it among the 108 Shiva temples in Kerala; the page does not name the presiding deity in a separate sentence.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S2",
+       "locator": "List entry 'Ettumanoor Mahadeva Temple'",
+       "summary": "The district list describes it as one of the 108 Shiva temples in Kerala (same publisher as G-S4).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "Kerala Tourism says the temple complex dates back to 1542 CE. The district website gives no date and simply calls the temple ancient.",
+     "statement_ml": "ക്ഷേത്രസമുച്ചയം ക്രി.വ. 1542-ലേതാണെന്ന് കേരള ടൂറിസം പറയുന്നു. ജില്ലാ വെബ്സൈറ്റ് കാലം പറയാതെ 'പുരാതനം' എന്നു മാത്രം വിശേഷിപ്പിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S4",
+       "locator": "Introduction",
+       "summary": "States that the temple complex is said to date back to 1542 CE; no builder or record is named.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Ettumanoor Mahadeva Temple'",
+       "summary": "Calls the temple ancient without giving a period; neither supports nor contradicts the 1542 date.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to legend, reported by both the district website and Kerala Tourism, the Pandavas and the sage Vyasa worshipped at this place. The district page adds that the place-name is held to come from 'manoor', which it explains as 'the land of deer'.",
+     "statement_ml": "പാണ്ഡവരും വ്യാസമഹർഷിയും ഇവിടെ ആരാധന നടത്തിയിരുന്നുവെന്നാണ് ഐതിഹ്യമെന്ന് ജില്ലാ വെബ്സൈറ്റും കേരള ടൂറിസവും പറയുന്നു. 'മാനുകളുടെ നാട്' എന്ന് അർത്ഥമുള്ള 'മാനൂർ' എന്ന വാക്കിൽ നിന്നാണ് സ്ഥലനാമം വന്നതെന്നു പറയപ്പെടുന്നതായും ജില്ലാ പേജ് രേഖപ്പെടുത്തുന്നു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Ettumanoor Mahadeva Temple'",
+       "summary": "Reports as myth that the Pandavas and sage Vyasa worshipped here, and says the name is said to derive from 'manoor', meaning the land of deer.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S18",
+       "locator": "History and legend",
+       "summary": "Says legend has it that the Pandavas and sage Vyasa worshipped at the temple.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "The temple is known for its old mural paintings; Kerala Tourism singles out the painting of Nataraja, Shiva as lord of dance, on the gopuram. It also notes that the idol faces west, which it says is unlike most temples.",
+     "statement_ml": "പഴക്കമേറിയ ചുവർചിത്രങ്ങൾക്ക് പേരുകേട്ട ക്ഷേത്രമാണിത്; ഗോപുരത്തിലെ നടരാജ ചിത്രത്തെ കേരള ടൂറിസം പ്രത്യേകം എടുത്തുപറയുന്നു. പ്രതിഷ്ഠ പടിഞ്ഞാറോട്ടു ദർശനമായാണെന്നും മിക്ക ക്ഷേത്രങ്ങളിൽ നിന്നും ഇതു വ്യത്യസ്തമാണെന്നും അവർ രേഖപ്പെടുത്തുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S4",
+       "locator": "Introduction",
+       "summary": "Says the temple is renowned for mural art, that paintings of Nataraja on the gopuram are a main attraction, and that the idol faces west unlike most temples.",
+       "supports": true,
+       "quote": "renowned for its mural art",
+       "quote_lang": "en"
+      },
+      {
+       "source": "G-S9",
+       "locator": "Description",
+       "summary": "The Malayalam page of the same publisher also says the temple is known for murals and names the Nataraja painting on the gopuram as the most famous.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S18",
+       "locator": "History",
+       "summary": "The event page of the same publisher describes the temple as renowned for ancient murals, including Nataraja in the gopuram.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "other",
+     "statement": "The Ezhara Ponnana, 'seven and a half golden elephants', are eight figures: seven about two feet high and one about one foot high. Kerala Tourism says they are made of jackfruit wood covered with nearly thirteen kilograms of gold, are kept in the temple vault and are displayed once a year during the festival.",
+     "statement_ml": "ഏഴരപ്പൊന്നാന എന്നാൽ 'ഏഴര സ്വർണ്ണ ആനകൾ': ഏകദേശം രണ്ടടി ഉയരമുള്ള ഏഴ് ആനകളും ഒരടിയോളം ഉയരമുള്ള ഒരു ആനയും. പ്ലാവിൻതടിയിൽ തീർത്ത് ഏകദേശം പതിമൂന്നു കിലോഗ്രാം സ്വർണ്ണം പൊതിഞ്ഞവയാണ് ഇവയെന്ന് കേരള ടൂറിസം പറയുന്നു; ക്ഷേത്രത്തിലെ നിലവറയിൽ സൂക്ഷിക്കുന്ന ഇവ വർഷത്തിലൊരിക്കൽ ഉത്സവകാലത്തു മാത്രമാണ് പുറത്തെടുക്കുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S18",
+       "locator": "Description of the Ezhara Ponnana",
+       "summary": "Explains the name as seven-and-a-half golden elephants: seven about two feet high and one about one foot high, of jackfruit wood covered with nearly thirteen kilograms of gold, kept in the temple vault and displayed once a year during the festival.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S4",
+       "locator": "Festival paragraph",
+       "summary": "Describes the Ezharaponnana as seven and a half elephants finished in gold (same publisher).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to legend as told by Kerala Tourism, the golden elephants were offered to the deity by the Travancore ruler Anizham Thirunal Marthanda Varma. The page gives no date for the offering.",
+     "statement_ml": "തിരുവിതാംകൂർ ഭരണാധികാരിയായ അനിഴം തിരുനാൾ മാർത്താണ്ഡവർമ്മയാണ് പൊന്നാനകളെ ക്ഷേത്രത്തിലെ ദേവനു സമർപ്പിച്ചതെന്നാണ് ഐതിഹ്യമെന്ന് കേരള ടൂറിസം പറയുന്നു. സമർപ്പണത്തിന്റെ വർഷം പേജിൽ നൽകിയിട്ടില്ല.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S18",
+       "locator": "Description of the Ezhara Ponnana",
+       "summary": "Says legend has it that the Travancore ruler Anizham Thirunal Marthanda Varma offered the elephants to the temple deity; no date is given.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The annual festival runs for ten days in the Malayalam month of Kumbham (February/March). On the eighth day the golden elephants are taken out in a night procession and shown at midnight, the Ezhara Ponnana Darshanam; the Aaraattu is held on the tenth day, on the Thiruvathira asterism.",
+     "statement_ml": "കുംഭമാസത്തിൽ (ഫെബ്രുവരി/മാർച്ച്) പത്തു ദിവസം നീളുന്നതാണ് വാർഷികോത്സവം. എട്ടാം ദിവസം രാത്രി പൊന്നാനകളുടെ എഴുന്നള്ളത്തും അർദ്ധരാത്രിയിൽ ഏഴരപ്പൊന്നാന ദർശനവും നടക്കും; പത്താം ദിവസം, തിരുവാതിര നാളിലാണ് ആറാട്ട്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S18",
+       "locator": "Timing and rituals",
+       "summary": "Gives Kumbham (roughly February to March), a ten-day festival, the night procession of the golden elephants and the midnight Ezhara Ponnana Darshanam on the eighth day, and the Aaraattu on the tenth day during the Thiruvathira asterism; a disclaimer says dates are approximate.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S4",
+       "locator": "Festival paragraph",
+       "summary": "Says the Ezhunallathu procession of the Ezharaponnana is usually held in February (same publisher).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S13",
+       "locator": "Kottayam entries, fest_id 72",
+       "summary": "The festival inventory hosted by Kerala Tourism lists an 'Arattu Ulsavam' at Ettumanoor Mahadeva Temple.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "Ettumanoor Mahadeva Temple is an old Shiva temple at Ettumanoor in Kottayam district, about 11 km from Kottayam town. Kerala Tourism dates the complex to 1542 CE and highlights its murals, especially the Nataraja painting on the gopuram, and its west-facing idol. Its ten-day festival in Kumbham (February/March) is known for the Ezhara Ponnana, seven and a half gold-covered elephants shown at midnight on the eighth day, which legend says were offered by Anizham Thirunal Marthanda Varma of Travancore.",
+   "summary_ml": "കോട്ടയം നഗരത്തിൽ നിന്ന് ഏകദേശം 11 കിലോമീറ്റർ അകലെ ഏറ്റുമാനൂരിലുള്ള പഴക്കമേറിയ ശിവക്ഷേത്രമാണ് ഏറ്റുമാനൂർ മഹാദേവ ക്ഷേത്രം. ക്ഷേത്രസമുച്ചയം ക്രി.വ. 1542-ലേതാണെന്ന് കേരള ടൂറിസം പറയുന്നു; ചുവർചിത്രങ്ങളും, പ്രത്യേകിച്ച് ഗോപുരത്തിലെ നടരാജ ചിത്രവും, പടിഞ്ഞാറോട്ടു ദർശനമായ പ്രതിഷ്ഠയും അവർ എടുത്തുപറയുന്നു. കുംഭമാസത്തിലെ (ഫെബ്രുവരി/മാർച്ച്) പത്തു ദിവസത്തെ ഉത്സവം ഏഴരപ്പൊന്നാനയ്ക്ക് പ്രസിദ്ധമാണ്: സ്വർണ്ണം പൊതിഞ്ഞ ഏഴര ആനകളെ എട്ടാം ദിവസം അർദ്ധരാത്രിയിൽ ദർശനത്തിനു വയ്ക്കുന്നു; തിരുവിതാംകൂറിലെ അനിഴം തിരുനാൾ മാർത്താണ്ഡവർമ്മ സമർപ്പിച്ചതാണ് ഇവയെന്നാണ് ഐതിഹ്യം.",
+   "image": null,
+   "missing": [
+    "Managing body (no page opened names it)",
+    "Date of the Ezhara Ponnana offering, and any record confirming who gave it",
+    "Any inscription or record behind the 1542 CE date",
+    "Origin legend of the temple itself",
+    "Protected-monument status of the murals",
+    "Temple's own website",
+    "A third, non-tourism source for the murals and the festival"
+   ],
+   "research_notes": "Evidence comes from the district website (G-S1) and Kerala Tourism pages (G-S2, G-S4, G-S9, G-S18), so only location and deity are multi-source; the legend of the Pandavas appears on both publishers' pages. Two Kerala Tourism pages give slightly different coordinates: 9.6737326, 76.5588852 (G-S4, recorded) and 9.676907, 76.559572 (G-S9); a human should check which marks the temple. The 1542 CE date rests on Kerala Tourism alone and is worded there as 'said to date back'. The Marthanda Varma offering is presented by Kerala Tourism itself as legend and is recorded as such. Figures for the elephants (heights, 'nearly thirteen kilograms') came through a fetch digest and should be re-read on the live page. The Malayalam name was returned by the digest as page title and heading; check it against the live page. The digest of G-S9 also contained a garbled phrase ('about 1,100 m north of the district headquarters') that was not used. Unopened leads: https://ettumanoormunicipality.lsgkerala.gov.in/en/node/129 (municipality page, rejected by the fetch proxy), the English destination page https://www.keralatourism.org/destination/ettumanoor-mahadeva-temple/469 and the festival inventory page https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=72."
+  },
+  {
+   "slug_hint": "vaikom-mahadeva-temple-kottayam",
+   "site_type": "temple",
+   "district": "Kottayam",
+   "locality": "Vaikom",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Vaikom Mahadeva Temple",
+     "kind": "primary",
+     "source": "G-S5",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": {
+    "lat": 9.749963,
+    "lng": 76.395945,
+    "accuracy": "approximate",
+    "method": "stated_in_source",
+    "source": "G-S5"
+   },
+   "deities": [
+    {
+     "name_en": "Shiva",
+     "local_name_en": "Mahadeva",
+     "name_ml": null,
+     "role": "presiding",
+     "source": "G-S5"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Vaikathashtami",
+     "name_ml": null,
+     "timing": "Malayalam month of Vrischikam (November/December); twelve days, the last day being Vaikathashtami",
+     "source": "G-S14"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The temple is at Vaikom in Kottayam district, on the banks of Vembanad Lake.",
+     "statement_ml": "കോട്ടയം ജില്ലയിലെ വൈക്കത്ത്, വേമ്പനാട്ടു കായലിന്റെ തീരത്താണ് ഈ ക്ഷേത്രം.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S5",
+       "locator": "Introduction and map",
+       "summary": "Places the temple in Kottayam district, describes Vaikom as surrounded by Vembanad Lake, and gives map coordinates.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S14",
+       "locator": "Introduction",
+       "summary": "Places the temple on the banks of Vembanad Lake at Vaikom, Kottayam district (same publisher as G-S5).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S2",
+       "locator": "List entry 'Vaikom Mahadeva Temple'",
+       "summary": "Lists the temple under Kottayam district (same publisher).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The temple is dedicated to Shiva (Mahadeva), who is worshipped here in the form of a Shiva Linga.",
+     "statement_ml": "ശിവനാണ് (മഹാദേവൻ) ഇവിടത്തെ പ്രതിഷ്ഠ; ശിവലിംഗ രൂപത്തിലാണ് ആരാധന.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S5",
+       "locator": "Introduction",
+       "summary": "Names Lord Shiva, as a Shiva Linga, as the presiding deity.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S14",
+       "locator": "Introduction",
+       "summary": "Names Lord Shiva (Mahadeva) as the deity of the temple (same publisher).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to traditional belief, the Shiva Linga here dates from the Treta Yuga, the second of the four ages, and worship is said to have continued without a break since the temple began.",
+     "statement_ml": "ഇവിടത്തെ ശിവലിംഗം നാലു യുഗങ്ങളിൽ രണ്ടാമത്തേതായ ത്രേതായുഗത്തിലേതാണെന്നാണ് വിശ്വാസം; ക്ഷേത്രം സ്ഥാപിതമായതു മുതൽ പൂജ മുടങ്ങിയിട്ടില്ലെന്നും പറയപ്പെടുന്നു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S5",
+       "locator": "Introduction",
+       "summary": "Says the Shiva Linga is believed to be from the Treta Yuga, the second of the four yugas.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S14",
+       "locator": "Legend paragraph",
+       "summary": "Repeats the Treta Yuga belief and says the temple is said to have had uninterrupted pooja since its inception.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to the legend told by Kerala Tourism, the sage Vyaghrapada prayed to Shiva for many years, and Shiva and Parvati appeared before him on the day of Krishna Ashtami. The Vaikathashtami festival commemorates that day.",
+     "statement_ml": "കേരള ടൂറിസം നൽകുന്ന ഐതിഹ്യമനുസരിച്ച്, വ്യാഘ്രപാദ മഹർഷി വർഷങ്ങളോളം ശിവനെ ഉപാസിച്ചു; കൃഷ്ണാഷ്ടമി നാളിൽ ശിവനും പാർവ്വതിയും അദ്ദേഹത്തിനു ദർശനം നൽകി. ആ ദിവസത്തിന്റെ ഓർമ്മയ്ക്കാണ് വൈക്കത്തഷ്ടമി ആഘോഷിക്കുന്നത്.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S14",
+       "locator": "Legend paragraph",
+       "summary": "Relates that the saint Vyaghrapada prayed to Shiva for many years and that Shiva and Parvathy appeared to him on Krishna Ashtami day, which the festival commemorates.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "Kerala Tourism describes Vaikom as one of the oldest temples in Kerala, revered by both Shaivites and Vaishnavites, and its festival page calls it a 'Dakshinakasi'. None of the pages opened gives a date, builder or inscription.",
+     "statement_ml": "കേരളത്തിലെ ഏറ്റവും പഴക്കമുള്ള ക്ഷേത്രങ്ങളിൽ ഒന്നായും ശൈവരും വൈഷ്ണവരും ഒരുപോലെ ആദരിക്കുന്ന ക്ഷേത്രമായും കേരള ടൂറിസം വൈക്കത്തെ വിശേഷിപ്പിക്കുന്നു; ഉത്സവ പേജ് ഇതിനെ 'ദക്ഷിണകാശി' എന്നും വിളിക്കുന്നു. കാലമോ നിർമ്മാതാവോ ലിഖിതമോ തുറന്ന പേജുകളിലൊന്നും പറയുന്നില്ല.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S5",
+       "locator": "Introduction",
+       "summary": "Calls it an ancient temple and one of the oldest in Kerala; no dates, rulers or builders are named.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S14",
+       "locator": "Introduction and legend paragraph",
+       "summary": "Says it is among Kerala's oldest temples, revered by both Shaivites and Vaishnavites, and calls it Dakshinakasi.",
+       "supports": true,
+       "quote": "Dakshinakasi of the south",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "The sreekovil (sanctum) looks circular from outside, but Kerala Tourism describes it as the only oval-shaped sreekovil in Kerala. Its first chamber is built of stone and a single piece of wood, and the inner sanctum is entirely of stone, including the roof.",
+     "statement_ml": "ശ്രീകോവിൽ പുറമേ നിന്നു നോക്കുമ്പോൾ വൃത്താകൃതിയിൽ തോന്നുമെങ്കിലും കേരളത്തിലെ ഏക അണ്ഡാകൃതിയിലുള്ള ശ്രീകോവിലാണ് ഇതെന്ന് കേരള ടൂറിസം വിവരിക്കുന്നു. ആദ്യ അറ കല്ലും ഒറ്റത്തടിയും കൊണ്ടാണ് നിർമ്മിച്ചിരിക്കുന്നത്; ഗർഭഗൃഹം മേൽക്കൂര ഉൾപ്പെടെ പൂർണ്ണമായും കല്ലിലാണ്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S5",
+       "locator": "Architecture paragraph",
+       "summary": "Says the sreekovil appears circular from outside but is the only oval-shaped one in Kerala; the first chamber is of stone and a single piece of wood, and the sanctum is entirely of stone including the roof.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "Vaikathashtami is held every year in the Malayalam month of Vrischikam (November/December). It lasts twelve days, opens with the hoisting of the temple flag (Thrikkodiyettu) and ends on the Ashtami day with the arattu.",
+     "statement_ml": "വൃശ്ചികമാസത്തിൽ (നവംബർ/ഡിസംബർ) എല്ലാ വർഷവും നടക്കുന്ന വൈക്കത്തഷ്ടമി ഉത്സവം പന്ത്രണ്ടു ദിവസം നീളുന്നു. തൃക്കൊടിയേറ്റോടെ തുടങ്ങുന്ന ഉത്സവം അഷ്ടമി നാളിൽ ആറാട്ടോടെ സമാപിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S14",
+       "locator": "Timing and rituals",
+       "summary": "Says the festival is held annually in Vrischikam (November/December), lasts twelve days with the final day called Vaikathashtami, opens with Thrikkodiyettu (flag hoisting) and includes the Arattu on the final day.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S5",
+       "locator": "Festival sentence",
+       "summary": "Names Vaikathashtami as the temple's annual festival; no month is given (same publisher).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "During the festival lamps are lit across the temple grounds for the Ashtami Vilakku, and in the rite called Udayanapurathappante Varavu the deity of the Udayanapuram Subrahmanya Temple, regarded as Shiva's son, comes to visit the Vaikom temple. On the final day the thidambu, a replica of the presiding deity, is carried on an elephant and processions arrive from nearby temples.",
+     "statement_ml": "ഉത്സവകാലത്ത് അഷ്ടമിവിളക്കിനായി ക്ഷേത്രാങ്കണം നിറയെ ദീപങ്ങൾ തെളിക്കും; 'ഉദയനാപുരത്തപ്പന്റെ വരവ്' എന്ന ചടങ്ങിൽ, ശിവപുത്രനായി കരുതുന്ന ഉദയനാപുരം സുബ്രഹ്മണ്യ ക്ഷേത്രത്തിലെ ദേവൻ വൈക്കം ക്ഷേത്രത്തിലേക്ക് എഴുന്നള്ളുന്നു. അവസാന ദിവസം പ്രതിഷ്ഠയുടെ തിടമ്പ് ആനപ്പുറത്ത് എഴുന്നള്ളിക്കും; സമീപ ക്ഷേത്രങ്ങളിൽ നിന്നുള്ള എഴുന്നള്ളത്തുകളും എത്തിച്ചേരും.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S14",
+       "locator": "Rituals and processions",
+       "summary": "Describes the Ashtami Vilakku with many lamps, the Udayanapurathappante Varavu in which Lord Muruga of Udayanapuram Subrahmanya Temple visits his father Shiva at Vaikom, and the final-day procession of the thidambu on an elephant with processions from nearby temples; also mentions Kathakali, panchavadyam, gajapooja and aanayoottu.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "Vaikom Mahadeva Temple is a Shiva temple on the banks of Vembanad Lake at Vaikom in Kottayam district. Kerala Tourism calls it one of the oldest temples in Kerala and describes its sanctum as the only oval-shaped sreekovil in the state. Its twelve-day festival, Vaikathashtami, falls in the month of Vrischikam (November/December) and, according to legend, commemorates the day Shiva and Parvati appeared to the sage Vyaghrapada; the deity of the nearby Udayanapuram Subrahmanya Temple is brought to visit during it.",
+   "summary_ml": "കോട്ടയം ജില്ലയിലെ വൈക്കത്ത് വേമ്പനാട്ടു കായലിന്റെ തീരത്തുള്ള ശിവക്ഷേത്രമാണ് വൈക്കം മഹാദേവ ക്ഷേത്രം. കേരളത്തിലെ ഏറ്റവും പഴക്കമുള്ള ക്ഷേത്രങ്ങളിൽ ഒന്നായി കേരള ടൂറിസം ഇതിനെ വിശേഷിപ്പിക്കുന്നു; ഇവിടത്തെ ശ്രീകോവിൽ സംസ്ഥാനത്തെ ഏക അണ്ഡാകൃതിയിലുള്ള ശ്രീകോവിലാണെന്നും അവർ പറയുന്നു. വൃശ്ചികമാസത്തിൽ (നവംബർ/ഡിസംബർ) പന്ത്രണ്ടു ദിവസം നീളുന്ന വൈക്കത്തഷ്ടമിയാണ് പ്രധാന ഉത്സവം; വ്യാഘ്രപാദ മഹർഷിക്ക് ശിവനും പാർവ്വതിയും ദർശനം നൽകിയ ദിവസത്തിന്റെ ഓർമ്മയാണിതെന്നാണ് ഐതിഹ്യം. ഉത്സവകാലത്ത് സമീപത്തെ ഉദയനാപുരം സുബ്രഹ്മണ്യ ക്ഷേത്രത്തിലെ ദേവൻ ഇവിടേക്ക് എഴുന്നള്ളുന്നു.",
+   "image": null,
+   "missing": [
+    "Malayalam-script name",
+    "Managing body (no page opened names it)",
+    "The Vaikom Satyagraha and the temple's place in it (not mentioned on the pages opened)",
+    "Local name of the deity",
+    "Dated history, inscriptions or protected status",
+    "An independent (non Kerala Tourism) source for any claim",
+    "Whether Vaikathashtami falls on the Ashtami of the dark fortnight, as the name suggests (the page links it to 'Krishna Ashtami' without explaining)"
+   ],
+   "research_notes": "WEAK EVIDENCE: every claim rests on one publisher, Kerala Tourism (temple page G-S5, event page G-S14, list page G-S2), so nothing is multi-source. No second accountable source could be opened: WebSearch was unavailable and the shared fetch budget was contested. The 'only oval-shaped sreekovil in Kerala' statement is a superlative from a tourism page and should be checked against an architectural or archaeological source. The event page carried an unexplained stray date ('01 DEC 2026') and its own disclaimer that dates are approximate; no Gregorian date is recorded. The well-known historical association of this temple with the Vaikom Satyagraha was deliberately not filled in from memory. Unopened leads: https://www.keralatourism.org/video-gallery/vaikom-festival/945 ; https://www.keralatourism.org/responsible-tourism/destination/vaikom/5 ; https://www.keralatourism.org/responsible-tourism/pdf/VAIKOM-RESOURCE-DIRECTORY-ENGLISH.pdf ; https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=95 ; the Travancore Devaswom Board's Vaikom group pages."
+  },
+  {
+   "slug_hint": "thirunakkara-mahadeva-temple-kottayam",
+   "site_type": "temple",
+   "district": "Kottayam",
+   "locality": "Kottayam town",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Thirunakkara Mahadeva Temple, Kottayam",
+     "kind": "primary",
+     "source": "G-S6",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Thirunakkara Mahadevar Temple",
+     "kind": "alternate",
+     "source": "G-S1",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": {
+    "lat": 9.590424,
+    "lng": 76.518795,
+    "accuracy": "approximate",
+    "method": "stated_in_source",
+    "source": "G-S6"
+   },
+   "deities": [
+    {
+     "name_en": "Shiva",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "presiding",
+     "source": "G-S1"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Thirunakkara Arattu",
+     "name_ml": null,
+     "timing": "Not stated on the directory page opened",
+     "source": "G-S13"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The temple stands in the heart of Kottayam city.",
+     "statement_ml": "കോട്ടയം നഗരഹൃദയത്തിലാണ് ഈ ക്ഷേത്രം.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Thirunakkara Mahadevar Temple'",
+       "summary": "Says the temple is in the heart of Kottayam city.",
+       "supports": true,
+       "quote": "situated in the heart of Kottayam city",
+       "quote_lang": "en"
+      },
+      {
+       "source": "G-S6",
+       "locator": "Introduction and map",
+       "summary": "Places the temple in the heart of Kottayam city and gives map coordinates.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "It is a temple of Shiva.",
+     "statement_ml": "ശിവനാണ് ഇവിടത്തെ പ്രതിഷ്ഠ.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Thirunakkara Mahadevar Temple'",
+       "summary": "Counts it among the Shivalayas and refers to its Shiva idol.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S6",
+       "locator": "Introduction",
+       "summary": "Describes it as a Lord Shiva temple.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "founding",
+     "statement": "Both the district website and Kerala Tourism put the temple's age at about 500 years and attribute its construction to the ruler of Thekkumkoor, which Kerala Tourism describes as a principality in southern Kerala that existed before 1750 CE. Neither gives a precise date or names a record.",
+     "statement_ml": "ക്ഷേത്രത്തിന് ഏകദേശം 500 വർഷം പഴക്കമുണ്ടെന്നും തെക്കുംകൂർ രാജാവാണ് ഇതു പണികഴിപ്പിച്ചതെന്നും ജില്ലാ വെബ്സൈറ്റും കേരള ടൂറിസവും പറയുന്നു; 1750-നു മുമ്പ് തെക്കൻ കേരളത്തിൽ നിലനിന്ന നാട്ടുരാജ്യമായാണ് കേരള ടൂറിസം തെക്കുംകൂറിനെ വിവരിക്കുന്നത്. കൃത്യമായ വർഷമോ രേഖയോ രണ്ടിടത്തും ഇല്ല.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Thirunakkara Mahadevar Temple'",
+       "summary": "Says the temple is about 500 years old and was built by the Thekkumkoor raja.",
+       "supports": true,
+       "quote": "about 500 years old",
+       "quote_lang": "en"
+      },
+      {
+       "source": "G-S6",
+       "locator": "Introduction",
+       "summary": "Says the temple is believed to be 500 years old and that records indicate it was built by the King of Thekkumkoor, a princely state existing before 1750 CE in southern Kerala.",
+       "supports": true,
+       "quote": "believed to be 500 years old",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to a common belief reported on the district website, the Shiva idol was installed by the sage Parasurama.",
+     "statement_ml": "ഇവിടത്തെ ശിവപ്രതിഷ്ഠ പരശുരാമൻ നടത്തിയതാണെന്നാണ് പൊതുവിശ്വാസമെന്ന് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Thirunakkara Mahadevar Temple'",
+       "summary": "Reports the common belief that the idol of Shiva was installed by sage Parashurama himself.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "The district website counts Thirunakkara among the 108 revered Shiva temples (Shivalayas), which it places in central Kerala.",
+     "statement_ml": "ആദരണീയമായ 108 ശിവാലയങ്ങളിൽ ഒന്നായാണ് ജില്ലാ വെബ്സൈറ്റ് തിരുനക്കരയെ കണക്കാക്കുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Thirunakkara Mahadevar Temple'",
+       "summary": "Describes it as one of the 108 revered Shivalayas in central Kerala.",
+       "supports": true,
+       "quote": "one of the 108 revered Shivalayas in central Kerala",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Built in the traditional Kerala style, the temple has a koothambalam (temple theatre where art and dance performances are held), an anakottil (which the page glosses as an elephant camp) and a kodimaram (flag mast).",
+     "statement_ml": "കേരളീയ വാസ്തുശൈലിയിൽ പണിത ക്ഷേത്രത്തിൽ കലാപ്രകടനങ്ങൾ നടക്കുന്ന കൂത്തമ്പലം, ആനക്കൊട്ടിൽ, കൊടിമരം എന്നിവയുണ്ട്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S6",
+       "locator": "Architecture paragraph",
+       "summary": "Lists the traditional Kerala architectural style, a koothambalam used for cultural art and dance performances, an anakottil and a kodimaram.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "The temple has mural paintings of Hindu deities. Kerala Tourism says they show stories of Shiva and the ten avatars of Vishnu (Dashavatara); the district website also mentions sculptures.",
+     "statement_ml": "ഹൈന്ദവ ദേവതകളുടെ ചുവർചിത്രങ്ങൾ ക്ഷേത്രത്തിലുണ്ട്. ശിവകഥകളും വിഷ്ണുവിന്റെ ദശാവതാരവുമാണ് അവയിൽ ചിത്രീകരിച്ചിരിക്കുന്നതെന്ന് കേരള ടൂറിസം പറയുന്നു; ശില്പങ്ങളെക്കുറിച്ചും ജില്ലാ വെബ്സൈറ്റ് പരാമർശിക്കുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S6",
+       "locator": "Architecture paragraph",
+       "summary": "Describes vibrant mural paintings depicting stories of Lord Shiva and the Dashavatara.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Thirunakkara Mahadevar Temple'",
+       "summary": "Mentions a number of unique sculptures and murals of various Hindu deities.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The Festival Inventory of Kerala, hosted by Kerala Tourism, lists a festival called Thirunakkara Arattu at this temple. The directory page opened gives no month or description.",
+     "statement_ml": "കേരള ടൂറിസം ഹോസ്റ്റ് ചെയ്യുന്ന കേരള ഉത്സവ വിവരശേഖരത്തിൽ ഈ ക്ഷേത്രത്തിലെ 'തിരുനക്കര ആറാട്ട്' എന്ന ഉത്സവം ഉൾപ്പെടുത്തിയിട്ടുണ്ട്. തുറന്നുനോക്കിയ പട്ടികപ്പേജിൽ മാസമോ വിവരണമോ ഇല്ല.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S13",
+       "locator": "Kottayam entries, fest_id 86",
+       "summary": "Lists 'Thirunakkara Arattu' with the venue Thirunakkara Mahadeva Temple; no timing is shown on the directory page.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "Thirunakkara Mahadeva Temple is a Shiva temple in the heart of Kottayam city. The district website and Kerala Tourism both describe it as about 500 years old and built by the ruler of Thekkumkoor, while popular belief credits Parasurama with installing the idol. Built in the Kerala style, it has murals of Shiva stories and the Dashavatara, a koothambalam, an anakottil and a flag mast.",
+   "summary_ml": "കോട്ടയം നഗരഹൃദയത്തിലുള്ള ശിവക്ഷേത്രമാണ് തിരുനക്കര മഹാദേവ ക്ഷേത്രം. ഏകദേശം 500 വർഷം പഴക്കമുള്ള ക്ഷേത്രം തെക്കുംകൂർ രാജാവ് പണികഴിപ്പിച്ചതാണെന്ന് ജില്ലാ വെബ്സൈറ്റും കേരള ടൂറിസവും പറയുന്നു; പ്രതിഷ്ഠ നടത്തിയത് പരശുരാമനാണെന്നാണ് പൊതുവിശ്വാസം. കേരളീയ ശൈലിയിലുള്ള ക്ഷേത്രത്തിൽ ശിവകഥകളും ദശാവതാരവും ചിത്രീകരിക്കുന്ന ചുവർചിത്രങ്ങളും കൂത്തമ്പലവും ആനക്കൊട്ടിലും കൊടിമരവുമുണ്ട്.",
+   "image": null,
+   "missing": [
+    "Malayalam-script name",
+    "Month, star and length of the Thirunakkara Arattu and any other festival",
+    "Managing body",
+    "Rituals and offerings",
+    "Any record or inscription behind the 500-year age",
+    "Protected status of the murals or koothambalam"
+   ],
+   "research_notes": "Two independent government publishers (district administration G-S1 and Kerala Tourism G-S6) agree on location, deity, the round '500 years' age and the Thekkumkoor attribution, but both are brief, unreferenced and may share an older common text; Kerala Tourism's phrase 'records indicate' names no record. The district page says the 108 Shivalayas are 'in central Kerala', which is unusual wording and is quoted as found. Festival information is limited to the bare listing of a 'Thirunakkara Arattu' in the festival inventory directory (G-S13); the detail page https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=86 was not opened, and the temple's festival calendar was deliberately not filled in from memory."
+  },
+  {
+   "slug_hint": "panachikkadu-saraswathi-temple-dakshina-mookambika-kottayam",
+   "site_type": "temple",
+   "district": "Kottayam",
+   "locality": "Panachikkadu (Panachikkad)",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Panachikkadu Saraswathi Temple",
+     "kind": "primary",
+     "source": "G-S7",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Panachikkadu Dakshina Mookambika Temple",
+     "kind": "alternate",
+     "source": "G-S1",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": null,
+   "deities": [
+    {
+     "name_en": "Saraswati",
+     "local_name_en": "Dakshina Mookambika",
+     "name_ml": null,
+     "role": "presiding",
+     "source": "G-S1"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Saraswathi Pooja",
+     "name_ml": null,
+     "timing": "October/November, as Kerala Tourism states; no Malayalam month given",
+     "source": "G-S7"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The temple is in Panachikkadu (Panachikkad) village in Kottayam district.",
+     "statement_ml": "കോട്ടയം ജില്ലയിലെ പനച്ചിക്കാട് ഗ്രാമത്തിലാണ് ഈ ക്ഷേത്രം.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Panachikkadu Dakshina Mookambika Temple'",
+       "summary": "Places the temple at Panachikkad, Kottayam.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S7",
+       "locator": "Introduction",
+       "summary": "Places the temple in Panachikkadu village, Kottayam district.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The temple is dedicated to Saraswati, the goddess of learning and the arts, and is known as Dakshina Mookambika, the Mookambika of the South.",
+     "statement_ml": "വിദ്യയുടെയും കലകളുടെയും ദേവതയായ സരസ്വതിയാണ് ഇവിടത്തെ ആരാധനാമൂർത്തി; ദക്ഷിണ മൂകാംബിക (തെക്കിന്റെ മൂകാംബിക) എന്ന പേരിൽ ക്ഷേത്രം അറിയപ്പെടുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S1",
+       "locator": "Entry 'Panachikkadu Dakshina Mookambika Temple'",
+       "summary": "Says the temple is dedicated to Goddess Saraswati and is called the Dakshina Mookambika (Mookambika of the South) temple.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S7",
+       "locator": "Introduction",
+       "summary": "Names Goddess Saraswati, goddess of learning and the arts, as the deity and calls the temple the Mookambika of the South.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "The Saraswati shrine has no conventional sanctum. Kerala Tourism describes the original idol as lying in a rectangular, pond-like hollow in a natural valley, covered by a green creeper and with water flowing around it, while poojas are offered to another idol placed nearby.",
+     "statement_ml": "സരസ്വതീ സന്നിധിക്ക് സാധാരണ രീതിയിലുള്ള ശ്രീകോവിലില്ല. പ്രകൃതിദത്തമായ ഒരു താഴ്‌വരയിൽ, ചതുരാകൃതിയിൽ കുളം പോലുള്ള ഒരിടത്ത്, പച്ച വള്ളിപ്പടർപ്പു മൂടിയ നിലയിലാണ് മൂലവിഗ്രഹമെന്നും ചുറ്റും വെള്ളം ഒഴുകുന്നുവെന്നും കേരള ടൂറിസം വിവരിക്കുന്നു; സമീപത്തു വച്ചിരിക്കുന്ന മറ്റൊരു വിഗ്രഹത്തിലാണ് പൂജകൾ നടത്തുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S7",
+       "locator": "Description of the shrine",
+       "summary": "Says there is no traditional sanctum sanctorum; the idol is in a rectangular pond-like structure in a natural valley, covered by a green creeper, with water flowing around it, and poojas are performed on an alternate idol near the original.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "other",
+     "statement": "A Vishnu temple stands at the entrance to the precincts, and a cave-like structure houses a Yakshi and a Brahmarakshas. A spring that the page says never dries, even at the height of summer, runs through the grounds.",
+     "statement_ml": "ക്ഷേത്രവളപ്പിന്റെ പ്രവേശനഭാഗത്ത് ഒരു വിഷ്ണുക്ഷേത്രമുണ്ട്; ഗുഹ പോലുള്ള ഒരു നിർമ്മിതിയിൽ യക്ഷിയുടെയും ബ്രഹ്മരക്ഷസ്സിന്റെയും സാന്നിധ്യമുണ്ട്. കൊടുംവേനലിലും വറ്റാത്തതെന്നു പേജ് പറയുന്ന ഒരു ഉറവ ക്ഷേത്രഭൂമിയിലൂടെ ഒഴുകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S7",
+       "locator": "Description of the precincts",
+       "summary": "Mentions a Vishnu temple at the entrance, a cave structure that is home to the Yakshi and an idol of Brahmarakshas, and a spring that never dries even in peak summer.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to legend, Parasurama consecrated the temple after ploughing the rocky ground to please the goddess Durga, who blessed the site.",
+     "statement_ml": "ഐതിഹ്യമനുസരിച്ച്, ദുർഗ്ഗാദേവിയെ പ്രീതിപ്പെടുത്താൻ പാറനിലം ഉഴുതശേഷം പരശുരാമനാണ് ക്ഷേത്രപ്രതിഷ്ഠ നടത്തിയത്; ദേവി ഈ സ്ഥലത്തെ അനുഗ്രഹിച്ചുവെന്നുമാണ് കഥ.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S7",
+       "locator": "Legend paragraph",
+       "summary": "Relates the legend that Parasurama consecrated the temple, having ploughed the rocky ground to impress Goddess Durga, who blessed the site.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "Another traditional account, which Kerala Tourism attributes to Kottarathil Sankunni's collection of legends, says a Brahmin of the Kizhupurathu illam founded the shrine after a divine instruction, using an idol found nearby that an ascetic with supernatural powers was believed to have worshipped.",
+     "statement_ml": "മറ്റൊരു പരമ്പരാഗത വിവരണം കൊട്ടാരത്തിൽ ശങ്കുണ്ണിയുടെ ഐതിഹ്യസമാഹാരത്തെ ആധാരമാക്കി കേരള ടൂറിസം നൽകുന്നു: Kizhupurathu ഇല്ലത്തെ ഒരു ബ്രാഹ്മണൻ ദിവ്യനിർദ്ദേശപ്രകാരം, സിദ്ധനായ ഒരു താപസൻ ആരാധിച്ചിരുന്നതെന്നു വിശ്വസിക്കപ്പെടുന്നതും സമീപത്തു നിന്നു കണ്ടെടുത്തതുമായ വിഗ്രഹം ഉപയോഗിച്ച് ക്ഷേത്രം സ്ഥാപിച്ചു എന്നാണ് ആ കഥ.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S7",
+       "locator": "Legend paragraph citing Kottarathil Sankunni",
+       "summary": "Cites the 'Ithihyamala' of Kottarathil Sankunni for the story that a Brahmin of the Kizhupurathillam family established the temple after a divine directive, using a locally found idol believed to have been worshipped by a godman with supernatural powers.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "Kerala Tourism says the rituals have since been performed by three Brahmin families, which it names as Kizhupuram, Karunad and Kaimukku.",
+     "statement_ml": "അന്നുമുതൽ Kizhupuram, Karunad, Kaimukku എന്നീ മൂന്നു ബ്രാഹ്മണ കുടുംബങ്ങളാണ് പൂജാകർമ്മങ്ങൾ നടത്തിവരുന്നതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S7",
+       "locator": "Legend paragraph",
+       "summary": "Says rituals have continued since the founding, performed by three Brahmin families: Kizhupuram, Karunad and Kaimukku.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The annual Saraswathi Pooja falls in October/November, and the temple holds Vidyarambham, the ceremony in which children are initiated into letters. Kerala Tourism notes that worship continues all year here, unlike Saraswati shrines where worship is held only during Navaratri.",
+     "statement_ml": "വാർഷിക സരസ്വതീപൂജ ഒക്ടോബർ/നവംബർ മാസങ്ങളിലാണ്; കുട്ടികളെ എഴുത്തിനിരുത്തുന്ന വിദ്യാരംഭവും ഇവിടെ നടക്കുന്നു. നവരാത്രിക്കാലത്തു മാത്രം ആരാധന നടക്കുന്ന സരസ്വതീ സന്നിധികളിൽ നിന്നു വ്യത്യസ്തമായി ഇവിടെ വർഷം മുഴുവൻ പൂജയുണ്ടെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S7",
+       "locator": "Festivals and rituals",
+       "summary": "Gives the annual Saraswathi Pooja in October/November, mentions the Vidyarambham ceremony for children, and says poojas continue throughout the year unlike many Saraswati temples that worship only during Navaratri.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S13",
+       "locator": "Kottayam entries, fest_id 82",
+       "summary": "The festival inventory hosted by Kerala Tourism lists a 'Navarathri Mahotsavam' at Panachikkad; no timing is shown on the directory page.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "Panachikkadu Saraswathi Temple, in Panachikkadu village in Kottayam district, is dedicated to Saraswati and is known as Dakshina Mookambika, the Mookambika of the South. Kerala Tourism describes a shrine with no conventional sanctum: the original idol lies in a pond-like hollow covered by a creeper, with a perennial spring in the grounds and a Yakshi housed in a cave-like structure. Legends credit Parasurama, or a Brahmin of a local illam, with founding it; the annual Saraswathi Pooja falls in October/November.",
+   "summary_ml": "കോട്ടയം ജില്ലയിലെ പനച്ചിക്കാട് ഗ്രാമത്തിലുള്ള പനച്ചിക്കാട് സരസ്വതീ ക്ഷേത്രം സരസ്വതീദേവിക്കു സമർപ്പിച്ചതാണ്; ദക്ഷിണ മൂകാംബിക (തെക്കിന്റെ മൂകാംബിക) എന്ന പേരിൽ ഇത് അറിയപ്പെടുന്നു. സാധാരണ ശ്രീകോവിലില്ലാത്ത സന്നിധിയാണിതെന്ന് കേരള ടൂറിസം വിവരിക്കുന്നു: വള്ളിപ്പടർപ്പു മൂടിയ, കുളം പോലുള്ള ഒരിടത്താണ് മൂലവിഗ്രഹം; ക്ഷേത്രഭൂമിയിൽ വറ്റാത്ത ഉറവയും ഗുഹ പോലുള്ള നിർമ്മിതിയിൽ യക്ഷിയുമുണ്ട്. പരശുരാമനോ ഒരു പ്രാദേശിക ഇല്ലത്തെ ബ്രാഹ്മണനോ ആണ് ക്ഷേത്രം സ്ഥാപിച്ചതെന്ന് ഐതിഹ്യങ്ങൾ പറയുന്നു; വാർഷിക സരസ്വതീപൂജ ഒക്ടോബർ/നവംബർ മാസങ്ങളിലാണ്.",
+   "image": null,
+   "missing": [
+    "Malayalam-script name",
+    "Coordinates (not on the pages opened)",
+    "Managing body",
+    "Relative standing of the Vishnu shrine and the Saraswati shrine (the page only says a Vishnu temple stands at the entrance)",
+    "Malayalam month and dates of the Navaratri observances",
+    "Any dated history",
+    "Distance from Kottayam"
+   ],
+   "research_notes": "This is the closest thing to a non-mainstream sacred place found for Kottayam: Kerala Tourism describes an open, sanctum-less nature shrine with a creeper-covered idol, a spring and a Yakshi in a cave-like structure. It is nevertheless a well-known temple, not a kavu; no kavu or folk shrine in Kottayam could be found in an accountable source within the fetch budget. Family names in the Malayalam statements are left in Latin script because no Malayalam spelling was seen. NOT RECORDED from G-S7: (1) a passage on Vavu Bali ancestral rites 'on the beach' with a calm sea, which does not fit an inland village and may be misplaced text or a digest error; (2) statements that Karthika Thirunal Rama Varma, Kerala Varma Valiya Koil Thampuran and A. R. Raja Raja Varma sought inspiration here, with a miracle story about the last; (3) that the temple is a stop for Sabarimala pilgrims; (4) daily timings given as 5.00 to 10.30 am and 5.00 to 7.30 pm, which should be confirmed with the temple. The page spells the legend collection 'Ithihyamala'; this is presumably Kottarathil Sankunni's Aithihyamala, which should be consulted directly."
+  },
+  {
+   "slug_hint": "mangala-devi-kannagi-temple-periyar-idukki",
+   "site_type": "shrine",
+   "district": "Idukki",
+   "locality": "Vannathiparai, Periyar Tiger Reserve (on the Idukki and Theni border)",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Mangala Devi Kannagi Temple",
+     "kind": "primary",
+     "source": "G-S8",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Kannagi Kottam",
+     "kind": "alternate",
+     "source": "G-S8",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Mangaladevi Temple",
+     "kind": "alternate",
+     "source": "G-S17",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": {
+    "lat": 9.5976469,
+    "lng": 77.2197855,
+    "accuracy": "approximate",
+    "method": "stated_in_source",
+    "source": "G-S8"
+   },
+   "deities": [
+    {
+     "name_en": "Kannagi",
+     "local_name_en": "Mangaladevi",
+     "name_ml": null,
+     "role": "presiding",
+     "source": "G-S8"
+    },
+    {
+     "name_en": "Ganapathy",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "subsidiary",
+     "source": "G-S17"
+    },
+    {
+     "name_en": "Shiva",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "subsidiary",
+     "source": "G-S17"
+    },
+    {
+     "name_en": "Karuppa Swamy",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "subsidiary",
+     "source": "G-S17"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Chitra Pournami Festival",
+     "name_ml": null,
+     "timing": "Full-moon day of the Tamil month of Chithirai (April or May); the only time of year the temple is open",
+     "source": "G-S17"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The temple stands at a spot named Vannathiparai, surrounded by forest, at about 1,337 metres above sea level. Kerala Tourism says it lies inside the Periyar Tiger Reserve.",
+     "statement_ml": "വണ്ണാത്തിപ്പാറ എന്ന സ്ഥലത്ത്, വനത്താൽ ചുറ്റപ്പെട്ട്, സമുദ്രനിരപ്പിൽ നിന്ന് ഏകദേശം 1,337 മീറ്റർ ഉയരത്തിലാണ് ഈ ക്ഷേത്രം. പെരിയാർ കടുവാ സങ്കേതത്തിനുള്ളിലാണ് ഇതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S8",
+       "locator": "Introduction and map",
+       "summary": "Says the shrine stands amid the thick Periyar Tiger Reserve, about 1,337 m above sea level, was built at Vannathiparai, and gives map coordinates.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S17",
+       "locator": "Location details",
+       "summary": "The festival page of the same publisher also places the temple inside the Periyar Tiger Reserve at 1,337 metres.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S11",
+       "locator": "Description",
+       "summary": "Gives the same altitude, about 1,337 m (4,386 ft) above mean sea level, names Vannathiparai and says the temple is surrounded by lush greenery. Shares phrasing with G-S8, so it is not counted as an independent second source.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "Kerala Tourism places the temple in Idukki district, Kerala, and lists it as the only entry in its Idukki temple list.",
+     "statement_ml": "കേരള ടൂറിസം ഈ ക്ഷേത്രത്തെ കേരളത്തിലെ ഇടുക്കി ജില്ലയിലാണ് രേഖപ്പെടുത്തുന്നത്; അവരുടെ ഇടുക്കി ജില്ലാ ക്ഷേത്രപ്പട്ടികയിലെ ഏക ക്ഷേത്രവും ഇതാണ്.",
+     "status": "disputed",
+     "conflict_note": "The government websites assign the temple to different districts. Kerala Tourism (temple page, festival page and Idukki list) places it in Idukki district, Kerala, inside the Periyar Tiger Reserve; the Theni district website describes it as located in Theni district bordering Kerala (Theni is in the neighbouring state of Tamil Nadu, which the page as fetched does not spell out). Kerala Tourism's festival page says the Idukki and Theni district administrations both oversee the pilgrimage, but no page opened discusses the boundary. Both placements are recorded and no winner is picked. The Theni wording reached this worker through a fetch digest and should be re-read on the live page.",
+     "evidence": [
+      {
+       "source": "G-S8",
+       "locator": "Introduction",
+       "summary": "Describes the temple as situated in Idukki district, within the Periyar Tiger Reserve.",
+       "supports": true,
+       "quote": "stands amidst the thick Periyar Tiger Reserve",
+       "quote_lang": "en"
+      },
+      {
+       "source": "G-S17",
+       "locator": "Introduction",
+       "summary": "Places Mangaladevi Temple inside the Periyar Tiger Reserve in Idukki, Kerala.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S3",
+       "locator": "List entry",
+       "summary": "Lists Mangala Devi Kannagi Temple as the single temple under Idukki district.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S11",
+       "locator": "Opening sentence",
+       "summary": "Describes the temple instead as located in Theni district bordering Kerala.",
+       "supports": false,
+       "quote": "Theni district bordering Kerala",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "The Theni district website describes the temple as located in Theni district bordering Kerala, 7 km from Pazhiyankudi and 15 km from Thekkady in Idukki district.",
+     "statement_ml": "തേനി ജില്ലാ വെബ്സൈറ്റ് ഈ ക്ഷേത്രത്തെ കേരളത്തോട് അതിർത്തി പങ്കിടുന്ന തേനി ജില്ലയിലുള്ളതായാണ് വിവരിക്കുന്നത്; പഴിയൻകുടിയിൽ നിന്ന് 7 കിലോമീറ്ററും ഇടുക്കി ജില്ലയിലെ തേക്കടിയിൽ നിന്ന് 15 കിലോമീറ്ററും അകലെയെന്നും അതു പറയുന്നു.",
+     "status": "disputed",
+     "conflict_note": "The government websites assign the temple to different districts. Kerala Tourism (temple page, festival page and Idukki list) places it in Idukki district, Kerala, inside the Periyar Tiger Reserve; the Theni district website describes it as located in Theni district bordering Kerala (Theni is in the neighbouring state of Tamil Nadu, which the page as fetched does not spell out). Kerala Tourism's festival page says the Idukki and Theni district administrations both oversee the pilgrimage, but no page opened discusses the boundary. Both placements are recorded and no winner is picked. The Theni wording reached this worker through a fetch digest and should be re-read on the live page.",
+     "evidence": [
+      {
+       "source": "G-S11",
+       "locator": "Opening sentence",
+       "summary": "Says the temple is located in Theni district bordering Kerala, 7 km from Pazhiyankudi and 15 km from Thekkady in Idukki district.",
+       "supports": true,
+       "quote": "Theni district bordering Kerala",
+       "quote_lang": "en"
+      },
+      {
+       "source": "G-S8",
+       "locator": "Introduction",
+       "summary": "Places the temple in Idukki district, Kerala, inside the Periyar Tiger Reserve.",
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S17",
+       "locator": "Introduction",
+       "summary": "Places the temple inside the Periyar Tiger Reserve in Idukki, Kerala.",
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The temple is dedicated to Kannagi (also spelled Kannaki), the heroine of the Tamil epic Silappathikaram, who is worshipped here as Mangaladevi. The temple is also called Kannagi Kottam.",
+     "statement_ml": "തമിഴ് ഇതിഹാസകാവ്യമായ ചിലപ്പതികാരത്തിലെ നായിക കണ്ണകിക്കാണ് ഈ ക്ഷേത്രം സമർപ്പിച്ചിരിക്കുന്നത്; മംഗളാദേവി എന്ന പേരിലാണ് ഇവിടെ ആരാധന. കണ്ണകി കോട്ടം എന്നും ക്ഷേത്രം അറിയപ്പെടുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S8",
+       "locator": "Introduction",
+       "summary": "Names Kannagi, a legendary Tamil woman and central character of the epic the page spells 'Silapathikaram', as the presiding deity, and gives 'Kannagi Kottam' as another name.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S17",
+       "locator": "Deity",
+       "summary": "Names the deity as Mangaladevi, also known as Kannaki, heroine of the Tamil epic (same publisher).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S11",
+       "locator": "Description",
+       "summary": "Says the temple was built for Kannagi and is called 'Kannagi Kottam' or 'Mangaladevi Kannagi temple'. Shares phrasing with G-S8, so it is not counted as an independent second source.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "Tradition, repeated on all three pages opened, holds that Cheran Chenguttuvan, whom they call a king of ancient Tamilakam, built the temple in honour of Kannagi. Kerala Tourism's festival page links it to the epic's story of Kannagi burning Madurai to avenge her husband's wrongful death. No page cites an inscription or study for the attribution.",
+     "statement_ml": "പുരാതന തമിഴകത്തിലെ രാജാവായ ചേരൻ ചെങ്കുട്ടുവൻ കണ്ണകിയുടെ സ്മരണയ്ക്കായി ഈ ക്ഷേത്രം പണിതുവെന്നാണ് തുറന്നുനോക്കിയ മൂന്നു പേജുകളും ആവർത്തിക്കുന്ന പരമ്പരാഗത വിവരണം. ഭർത്താവിന്റെ അന്യായമായ വധത്തിനു പ്രതികാരമായി കണ്ണകി മധുര ചുട്ടെരിച്ചുവെന്ന ഇതിഹാസകഥയുമായി കേരള ടൂറിസത്തിന്റെ ഉത്സവ പേജ് ഇതിനെ ബന്ധിപ്പിക്കുന്നു. ഈ വിവരണത്തിനു ലിഖിതമോ പഠനമോ ഒരു പേജും ഉദ്ധരിക്കുന്നില്ല.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S8",
+       "locator": "History sentence",
+       "summary": "Says the temple was built by Cheran Chenguttuvan, king of ancient Tamilakam, at Vannathiparai; no evidence is cited.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S17",
+       "locator": "History and legend",
+       "summary": "Says the ancient Tamil king Cheran Chenguttuvan built the temple in Kannaki's honour, commemorating her burning of Madurai to avenge her husband's wrongful death; the page does not label this as legend.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S11",
+       "locator": "Description",
+       "summary": "Says Cheran Chenguttuvan, the king of ancient Tamilakam, built the temple for Kannagi at Vannathiparai and performed regular pujas.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "Kerala Tourism's temple page and the Theni district website both say the temple was built around 2,000 years ago.",
+     "statement_ml": "ക്ഷേത്രം ഏകദേശം 2,000 വർഷം മുമ്പു പണിതതാണെന്ന് കേരള ടൂറിസത്തിന്റെ ക്ഷേത്ര പേജും തേനി ജില്ലാ വെബ്സൈറ്റും പറയുന്നു.",
+     "status": "disputed",
+     "conflict_note": "Kerala Tourism gives two different ages for the temple. Its temple page says it was built 'around 2000 years back', a figure the Theni district website repeats in the same words; its Chitra Pournami festival page describes the temple as about 1,000 years old while still attributing it to Cheran Chenguttuvan. No page cites an inscription, excavation or study, so neither figure is preferred here.",
+     "evidence": [
+      {
+       "source": "G-S8",
+       "locator": "History sentence",
+       "summary": "Says the temple was built around 2000 years back.",
+       "supports": true,
+       "quote": "around 2000 years back",
+       "quote_lang": "en"
+      },
+      {
+       "source": "G-S11",
+       "locator": "Description",
+       "summary": "Says the temple was built around 2000 years back, in the same words as G-S8.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S17",
+       "locator": "History",
+       "summary": "Describes the temple as about 1,000 years old.",
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "Kerala Tourism's page on the Chitra Pournami festival describes the temple as about 1,000 years old.",
+     "statement_ml": "ക്ഷേത്രത്തിന് ഏകദേശം 1,000 വർഷം പഴക്കമുണ്ടെന്നാണ് കേരള ടൂറിസത്തിന്റെ ചിത്രാപൗർണ്ണമി ഉത്സവ പേജ് പറയുന്നത്.",
+     "status": "disputed",
+     "conflict_note": "Kerala Tourism gives two different ages for the temple. Its temple page says it was built 'around 2000 years back', a figure the Theni district website repeats in the same words; its Chitra Pournami festival page describes the temple as about 1,000 years old while still attributing it to Cheran Chenguttuvan. No page cites an inscription, excavation or study, so neither figure is preferred here.",
+     "evidence": [
+      {
+       "source": "G-S17",
+       "locator": "History",
+       "summary": "Describes the temple as about 1,000 years old.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S8",
+       "locator": "History sentence",
+       "summary": "Says the temple was built around 2000 years back.",
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S11",
+       "locator": "Description",
+       "summary": "Says the temple was built around 2000 years back.",
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Kerala Tourism describes a granite temple in the Pandyan style, now dilapidated, of which the boundary walls and approach steps of huge stones survive. Its festival page mentions four stone structures housing idols, a statue of Karuppa Swamy at the entrance, a ruined Shiva shrine, a sanctum of Ganapathy and carvings related to the Silappathikaram.",
+     "statement_ml": "പാണ്ഡ്യ ശൈലിയിൽ കരിങ്കല്ലിൽ പണിത, ഇപ്പോൾ ജീർണ്ണാവസ്ഥയിലുള്ള ക്ഷേത്രമായാണ് കേരള ടൂറിസം ഇതിനെ വിവരിക്കുന്നത്; കൂറ്റൻ കല്ലുകൾ കൊണ്ടുള്ള ചുറ്റുമതിലും പടവുകളും ശേഷിക്കുന്നു. വിഗ്രഹങ്ങളുള്ള നാലു ശിലാനിർമ്മിതികൾ, പ്രവേശനഭാഗത്തെ കറുപ്പസ്വാമി പ്രതിമ, ജീർണ്ണിച്ച ഒരു ശിവക്ഷേത്രം, ഗണപതിയുടെ ശ്രീകോവിൽ, ചിലപ്പതികാരവുമായി ബന്ധപ്പെട്ട കൊത്തുപണികൾ എന്നിവയെക്കുറിച്ച് ഉത്സവ പേജ് പരാമർശിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S8",
+       "locator": "Architecture sentence",
+       "summary": "Describes Pandyan architecture, with the boundary walls and the steps leading to the temple made of huge stones.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S17",
+       "locator": "Architecture and condition",
+       "summary": "Describes a granite temple with Pandyan influences, dilapidated but with boundary walls and steps of huge stones remaining; four stone structures housing idols; sculptures and engravings related to the epic; a Karuppa Swamy statue at the entrance; a dilapidated Shiva temple and a sanctum for Ganapathy.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The temple is closed throughout the year except for the Chitra Pournami festival, held on the full-moon day of the Tamil month of Chithirai, in April or May. Kerala Tourism says priests from Tamil Nadu and Kerala conduct the poojas, women devotees cook and offer pongal, and the Idukki and Theni district administrations, with forest officials, regulate the pilgrimage and limit visitor numbers.",
+     "statement_ml": "തമിഴ് മാസമായ ചിത്തിരയിലെ പൗർണ്ണമി നാളിൽ (ഏപ്രിൽ അല്ലെങ്കിൽ മേയ്) നടക്കുന്ന ചിത്രാപൗർണ്ണമി ഉത്സവത്തിനൊഴികെ വർഷം മുഴുവൻ ക്ഷേത്രം അടഞ്ഞുകിടക്കും. തമിഴ്‌നാട്ടിൽ നിന്നും കേരളത്തിൽ നിന്നുമുള്ള പൂജാരിമാരാണ് പൂജകൾ നടത്തുന്നതെന്നും സ്ത്രീഭക്തർ പൊങ്കൽ പാകം ചെയ്തു സമർപ്പിക്കുന്നുവെന്നും ഇടുക്കി, തേനി ജില്ലാ ഭരണകൂടങ്ങളും വനം ഉദ്യോഗസ്ഥരും തീർത്ഥാടനം നിയന്ത്രിച്ച് സന്ദർശകരുടെ എണ്ണം പരിമിതപ്പെടുത്തുന്നുവെന്നും കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S17",
+       "locator": "Timing, rituals and organisation",
+       "summary": "Says the temple opens only once a year for the festival, on a full-moon day in the Tamil month of Chithirai (April or May); priests from Tamil Nadu and Kerala perform the poojas; women devotees cook and offer pongal; the district administrations of Idukki and Theni see that the pilgrimage does not disturb the ecosystem; forest officials keep watch and restrict visitor numbers.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S8",
+       "locator": "Festival sentence",
+       "summary": "Says the temple is open only during the Chitrapournami festival, in April/May (same publisher).",
+       "supports": true,
+       "quote": "open only during the time of Chitrapournami festival",
+       "quote_lang": "en"
+      },
+      {
+       "source": "G-S11",
+       "locator": "Description",
+       "summary": "Says the temple is closed throughout the year except during the Chitra Pournami festival, and adds that at other times tourists can view it with a special letter from the forest ranger.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S13",
+       "locator": "Idukki entries, fest_id 4",
+       "summary": "The festival inventory hosted by Kerala Tourism lists 'Chitra Pournami' at Mangaladevi Temple.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "Mangala Devi Kannagi Temple, also called Kannagi Kottam, is a dilapidated granite shrine to Kannagi, heroine of the Tamil epic Silappathikaram, standing in forest at about 1,337 metres above sea level. Kerala Tourism places it in Idukki district inside the Periyar Tiger Reserve, while the Theni district website describes it as lying in Theni district on the Kerala border; the pages opened also give two ages for it, about 2,000 years and about 1,000 years. Tradition attributes it to the king Cheran Chenguttuvan, and it opens only for the Chitra Pournami festival in April or May, when priests from Tamil Nadu and Kerala conduct the worship.",
+   "summary_ml": "ചിലപ്പതികാരത്തിലെ നായിക കണ്ണകിക്കു സമർപ്പിച്ച, കണ്ണകി കോട്ടം എന്നും അറിയപ്പെടുന്ന, ജീർണ്ണാവസ്ഥയിലുള്ള കരിങ്കൽ ക്ഷേത്രമാണ് മംഗളാദേവി കണ്ണകി ക്ഷേത്രം; സമുദ്രനിരപ്പിൽ നിന്ന് ഏകദേശം 1,337 മീറ്റർ ഉയരത്തിൽ വനത്തിനുള്ളിലാണ് ഇതു സ്ഥിതിചെയ്യുന്നത്. കേരള ടൂറിസം ഇതിനെ ഇടുക്കി ജില്ലയിൽ പെരിയാർ കടുവാ സങ്കേതത്തിനുള്ളിലായി രേഖപ്പെടുത്തുമ്പോൾ, തേനി ജില്ലാ വെബ്സൈറ്റ് കേരള അതിർത്തിയിലെ തേനി ജില്ലയിലുള്ളതായി വിവരിക്കുന്നു; ക്ഷേത്രത്തിന്റെ പഴക്കം ഏകദേശം 2,000 വർഷമെന്നും ഏകദേശം 1,000 വർഷമെന്നും രണ്ടു കണക്കുകൾ തുറന്നുനോക്കിയ പേജുകളിലുണ്ട്. ചേരൻ ചെങ്കുട്ടുവൻ രാജാവാണ് ഇതു പണിതതെന്നാണ് പരമ്പരാഗത വിവരണം; ഏപ്രിലിലോ മേയിലോ വരുന്ന ചിത്രാപൗർണ്ണമി ഉത്സവത്തിനു മാത്രമാണ് ക്ഷേത്രം തുറക്കുന്നത്, അന്നു തമിഴ്‌നാട്ടിൽ നിന്നും കേരളത്തിൽ നിന്നുമുള്ള പൂജാരിമാർ പൂജകൾ നടത്തുന്നു.",
+   "image": null,
+   "missing": [
+    "Malayalam-script and Tamil-script names (the Kerala Tourism Malayalam page for this temple carried no text)",
+    "An authoritative statement of where the temple stands relative to the Kerala and Tamil Nadu boundary",
+    "Archaeological dating, inscriptions or protected status",
+    "Managing body or custodian of the structure",
+    "Exact access route and rules on the festival day (the festival page is self-contradictory)",
+    "Distance from Kumily"
+   ],
+   "research_notes": "This is the non-mainstream entry for Idukki: a ruined forest hill shrine open only at one festival a year. Three pages were used: Kerala Tourism's temple page (G-S8) and festival page (G-S17), and the Theni district website (G-S11). G-S8 and G-S11 share distinctive phrasing ('around 2000 years back', 'the king of ancient Tamilakam', the 1,337 m figure), which suggests both draw on one underlying text, possibly an encyclopedia article; the claims they share are therefore kept at single_source and not raised to multi_source. TWO DISPUTES are recorded: the district (Idukki against Theni) and the age (about 2,000 against about 1,000 years, the two figures coming from the same publisher). That Theni district is in Tamil Nadu is general knowledge, not something the fetched page states. The Cheran Chenguttuvan attribution is stated by the pages as fact but without evidence, so it is recorded as a traditional account. Not recorded as claims: the festival page's statement that the rituals are believed to bless women with long and happy marriages; its mention of Nilgiri tahr and orchids; its access text, which speaks of a 12 km trek from the reserve that is also 'accessible only by jeep'; and the Theni page's statements that visitors with 'a special letter from the forest ranger' may view the temple outside the festival and that part of the Eastern Ghats is visible (the festival page says Western Ghats). The site_type 'shrine' follows Kerala Tourism's own word; it could equally be typed 'temple'. The Kerala Tourism Malayalam page (https://www.keralatourism.org/malayalam/destination/mangala-devi-temple/190) opened but held no text about the temple, only a map embed. Unopened lead: https://www.keralatourism.org/destination/mangala-devi-temple/190 (rejected by the fetch proxy twice)."
+  },
+  {
+   "slug_hint": "karikkode-bhagavathy-temple-thodupuzha-idukki",
+   "site_type": "temple",
+   "district": "Idukki",
+   "locality": "Karikkode, near Thodupuzha",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Karikodu Bhagavathy Temple",
+     "kind": "primary",
+     "source": "G-S10",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Karikkode Bhagavathy Temple",
+     "kind": "alternate",
+     "source": "G-S10",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Karikode Devi Temple",
+     "kind": "alternate",
+     "source": "G-S13",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": null,
+   "deities": [
+    {
+     "name_en": "Bhadrakali",
+     "local_name_en": "Bhagavathy",
+     "name_ml": null,
+     "role": "presiding",
+     "source": "G-S10"
+    },
+    {
+     "name_en": "Shiva",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "subsidiary",
+     "source": "G-S10"
+    },
+    {
+     "name_en": "Ganapathi",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "subsidiary",
+     "source": "G-S10"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Kumbha Bharani",
+     "name_ml": null,
+     "timing": "Malayalam month of Kumbham, on the Ashwathy and Bharani days",
+     "source": "G-S10"
+    },
+    {
+     "name_en": "Navaratri",
+     "name_ml": null,
+     "timing": "No date given on the page",
+     "source": "G-S10"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The temple is in the village of Karikkode, near Thodupuzha in Idukki district.",
+     "statement_ml": "ഇടുക്കി ജില്ലയിൽ തൊടുപുഴയ്ക്കടുത്തുള്ള കാരിക്കോട് ഗ്രാമത്തിലാണ് ഈ ക്ഷേത്രം.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S10",
+       "locator": "Introduction",
+       "summary": "Places the temple in the village of Karikkode near Thodupuzha, Idukki district; no distances are given.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The presiding deity is the goddess Bhadrakali, also called Bhagavathy. Shiva and Ganapathi are worshipped as sub-deities.",
+     "statement_ml": "ഭദ്രകാളിയാണ് (ഭഗവതി) ഇവിടത്തെ പ്രധാന പ്രതിഷ്ഠ; ശിവനും ഗണപതിയും ഉപദേവതകളാണ്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S10",
+       "locator": "Deities",
+       "summary": "Names Goddess Bhadrakali, also known as Bhagavathy, as presiding deity, with Lord Shiva and Lord Ganapathi as sub-deities.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "Kerala Tourism describes the main idol as a 'Shilakannadi Prathishta', which it glosses as a mirror-like idol, and says it faces west.",
+     "statement_ml": "പ്രധാന പ്രതിഷ്ഠ പടിഞ്ഞാറോട്ടു ദർശനമായ 'ശിലാകണ്ണാടി പ്രതിഷ്ഠ'യാണെന്ന് കേരള ടൂറിസം പറയുന്നു; കണ്ണാടി പോലുള്ള വിഗ്രഹം എന്നാണ് അവർ ഇതിനെ വിശദീകരിക്കുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S10",
+       "locator": "Idol",
+       "summary": "Describes the presiding deity as a Shilakannadi Prathishta, a mirror-like idol, facing west.",
+       "supports": true,
+       "quote": "Shilakannadi Prathishta (a mirror-like idol)",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "Kerala Tourism says the temple has a history of more than 460 years. The page names no founder, ruler or founding date.",
+     "statement_ml": "ക്ഷേത്രത്തിന് 460 വർഷത്തിലേറെ ചരിത്രമുണ്ടെന്ന് കേരള ടൂറിസം പറയുന്നു. സ്ഥാപകനെയോ ഭരണാധികാരിയെയോ സ്ഥാപനവർഷത്തെയോ കുറിച്ചു പേജ് ഒന്നും പറയുന്നില്ല.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S10",
+       "locator": "History",
+       "summary": "Describes the temple as about 460 years old; no rulers, builders or dates are named.",
+       "supports": true,
+       "quote": "a history spanning over 460 years",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "The temple follows Kerala's traditional architectural style and has a temple tank within its premises.",
+     "statement_ml": "കേരളീയ പരമ്പരാഗത വാസ്തുശൈലിയിലാണ് ക്ഷേത്രം; വളപ്പിൽ ഒരു ക്ഷേത്രക്കുളവുമുണ്ട്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S10",
+       "locator": "Architecture",
+       "summary": "Says the temple follows traditional Kerala architecture with intricate craftsmanship, a sanctum housing the idol and a well-built tank on the premises.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The main festival is Kumbha Bharani, held in the Malayalam month of Kumbham on the Ashwathy and Bharani days. Navaratri and Bhairava poojas are also observed.",
+     "statement_ml": "കുംഭമാസത്തിലെ അശ്വതി, ഭരണി നാളുകളിൽ നടക്കുന്ന കുംഭഭരണിയാണ് പ്രധാന ഉത്സവം. നവരാത്രിയും ഭൈരവപൂജകളും ഇവിടെ ആചരിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S10",
+       "locator": "Festivals",
+       "summary": "Names Kumbha Bharani in Kumbham, on the Ashwathy and Bharani days, as the main festival, and mentions Navaratri and Bhairava Poojas without dates.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S13",
+       "locator": "Idukki entries, fest_id 14",
+       "summary": "The festival inventory hosted by Kerala Tourism lists a 'Kumbha Bharani Mahotsavam' at Karikode Devi Temple under Idukki.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "Three poojas are performed each day, following a tantric tradition that the page names as 'Kaviyadu Tantra'.",
+     "statement_ml": "ദിവസവും മൂന്നു പൂജകളുണ്ട്; 'Kaviyadu Tantra' എന്നു പേജ് വിളിക്കുന്ന താന്ത്രിക സമ്പ്രദായപ്രകാരമാണ് നിത്യകർമ്മങ്ങൾ.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S10",
+       "locator": "Rituals",
+       "summary": "Says daily rituals follow the traditional Kaviyadu Tantra, with three poojas each day.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "Karikkode (Karikodu) Bhagavathy Temple stands in Karikkode village near Thodupuzha in Idukki district. Kerala Tourism says it has a history of more than 460 years and that its presiding deity, Bhadrakali, is worshipped as a west-facing, mirror-like idol, with Shiva and Ganapathi as sub-deities. The main festival is Kumbha Bharani, on the Ashwathy and Bharani days of the month of Kumbham.",
+   "summary_ml": "ഇടുക്കി ജില്ലയിൽ തൊടുപുഴയ്ക്കടുത്ത് കാരിക്കോട് ഗ്രാമത്തിലാണ് കാരിക്കോട് ഭഗവതി ക്ഷേത്രം. ക്ഷേത്രത്തിന് 460 വർഷത്തിലേറെ ചരിത്രമുണ്ടെന്നും പ്രധാന പ്രതിഷ്ഠയായ ഭദ്രകാളി പടിഞ്ഞാറോട്ടു ദർശനമായ, കണ്ണാടി പോലുള്ള വിഗ്രഹമായാണ് ആരാധിക്കപ്പെടുന്നതെന്നും കേരള ടൂറിസം പറയുന്നു; ശിവനും ഗണപതിയും ഉപദേവതകളാണ്. കുംഭമാസത്തിലെ അശ്വതി, ഭരണി നാളുകളിലെ കുംഭഭരണിയാണ് പ്രധാന ഉത്സവം.",
+   "image": null,
+   "missing": [
+    "Malayalam-script name",
+    "Coordinates and distance from Thodupuzha",
+    "Managing body",
+    "Founder or ruling house connected with the temple",
+    "Origin legend",
+    "Any link with the 'annamalai temple' named only in the page's keywords",
+    "Protected status"
+   ],
+   "research_notes": "WEAK EVIDENCE: every claim rests on one Kerala Tourism page (G-S10); the festival inventory directory on the same host (G-S13) confirms only the festival's name. The name is spelled four ways across these pages (Karikodu, Karikkode, karikod, Karikode); the Malayalam statements use the common Malayalam spelling of the place as this worker's translation, not as a name seen in a source. 'Kaviyadu Tantra' and 'Shilakannadi Prathishta' are spellings as returned by the fetch digest and must be checked on the live page before publication. The '460 years' figure is unreferenced. The page's keywords mention an 'annamalai temple' that the text does not describe; it may be a separate nearby temple worth researching. Unopened lead: https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=14 ."
+  },
+  {
+   "slug_hint": "amaramkavu-devi-temple-kolani-thodupuzha-idukki",
+   "site_type": "temple",
+   "district": "Idukki",
+   "locality": "Kolani, Thodupuzha",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Amaramkavu Devi Temple",
+     "kind": "primary",
+     "source": "G-S12",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": null,
+   "deities": [
+    {
+     "name_en": "Vana Durga",
+     "local_name_en": "Amaramkavilamma",
+     "name_ml": null,
+     "role": "presiding",
+     "source": "G-S12"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Meena Poora Mahotsavam",
+     "name_ml": null,
+     "timing": "Malayalam month of Meenam, on the Pooram star (April); four days, annual",
+     "source": "G-S12"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The temple is at Kolani in Thodupuzha municipality, Idukki district, about 900 metres from Kolani junction and its bus stop.",
+     "statement_ml": "ഇടുക്കി ജില്ലയിൽ തൊടുപുഴ നഗരസഭയിലെ കോലാനിയിലാണ് ഈ ക്ഷേത്രം; കോലാനി കവലയിൽ നിന്നും ബസ് സ്റ്റോപ്പിൽ നിന്നും ഏകദേശം 900 മീറ്റർ അകലെ.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S12",
+       "locator": "Venue and access fields",
+       "summary": "Gives the address as Kolani, Thodupuzha, Kerala 685608, in Thodupuzha municipality, Idukki district, with Kolani as the nearest junction and bus stand at 900 m.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S13",
+       "locator": "Idukki entries, fest_id 550",
+       "summary": "The inventory's directory lists 'Amaramkavu Devi Temple, Kolani' under Idukki (same inventory as G-S12).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The main deity is Vana Durga, Durga of the forest. The fact sheet refers to the goddess as Amaramkavilamma.",
+     "statement_ml": "വനദുർഗ്ഗയാണ് പ്രധാന പ്രതിഷ്ഠ. അമരംകാവിലമ്മ എന്നാണ് വിവരപത്രം ദേവിയെ വിളിക്കുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S12",
+       "locator": "Deity and description fields",
+       "summary": "Names Vana Durga as the main deity and calls the goddess Amaramkavilamma.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The annual festival is the Meena Poora Mahotsavam, held over four days in the Malayalam month of Meenam on the Pooram star, which the fact sheet places in April. The inventory rates it as a festival of local relevance with about 5,000 participants.",
+     "statement_ml": "മീനമാസത്തിലെ പൂരം നാളിനോടനുബന്ധിച്ച് (ഏപ്രിൽ എന്നു വിവരപത്രം) നാലു ദിവസം നീളുന്ന മീനപ്പൂര മഹോത്സവമാണ് വാർഷികോത്സവം. പ്രാദേശിക പ്രാധാന്യമുള്ളതും ഏകദേശം 5,000 പേർ പങ്കെടുക്കുന്നതുമായ ഉത്സവമായാണ് വിവരശേഖരം ഇതിനെ രേഖപ്പെടുത്തുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S12",
+       "locator": "Time of festival, duration, relevance and participants fields",
+       "summary": "Gives the Malayalam month Meenam, Pooram star, April, annual, four days; relevance 'Local'; around 5,000 participants.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "G-S13",
+       "locator": "Idukki entries, fest_id 550",
+       "summary": "Lists 'Meenapoora Mahotsavam' at Amaramkavu Devi Temple, Kolani (same inventory).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "The festival is observed as the birthday of the goddess Amaramkavilamma.",
+     "statement_ml": "ദേവിയായ അമരംകാവിലമ്മയുടെ പിറന്നാളായാണ് ഈ ഉത്സവം ആഘോഷിക്കുന്നത്.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S12",
+       "locator": "Description",
+       "summary": "Says the festival marks the birthday of Goddess Amaramkavilamma.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "The festival opens with a flag-hoisting ceremony. Its observances include Kappukettu, Thalapoli, a Kumbhakuda procession, Chenda Melam percussion, the Pooram Idi and Prasada Oottu, the serving of consecrated food.",
+     "statement_ml": "കൊടിയേറ്റത്തോടെയാണ് ഉത്സവം തുടങ്ങുന്നത്. കാപ്പുകെട്ട്, താലപ്പൊലി, കുംഭകുട ഘോഷയാത്ര, ചെണ്ടമേളം, പൂരം ഇടി, പ്രസാദ ഊട്ട് എന്നിവ ചടങ്ങുകളിൽ പെടുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S12",
+       "locator": "Rituals and associated celebrations",
+       "summary": "Lists flag hoisting as the opening, then Kappukettu, Thalapoli, Kumbhakuda Khoshayathra, Chenda Melam, Pooram Idi (said to attract devotees), Prasada Oottu and percussion with processions.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "visitor_info",
+     "statement": "The fact sheet gives Kottayam as the nearest railway station, 54 km away, and Cochin International Airport as the nearest airport, 53 km away.",
+     "statement_ml": "ഏറ്റവും അടുത്ത റെയിൽവേ സ്റ്റേഷൻ കോട്ടയം (54 കി.മീ.), ഏറ്റവും അടുത്ത വിമാനത്താവളം കൊച്ചി അന്താരാഷ്ട്ര വിമാനത്താവളം (53 കി.മീ.) എന്നിങ്ങനെയാണ് വിവരപത്രം നൽകുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "G-S12",
+       "locator": "How to reach",
+       "summary": "Gives Kottayam Railway Station at 54 km and Cochin International Airport at 53 km.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "Amaramkavu Devi Temple stands at Kolani in Thodupuzha municipality, Idukki district. Its main deity is Vana Durga, addressed as Amaramkavilamma. The four-day Meena Poora Mahotsavam, on the Pooram star of the month of Meenam, is observed as the goddess's birthday, with flag hoisting, Thalapoli, a Kumbhakuda procession and Chenda Melam.",
+   "summary_ml": "ഇടുക്കി ജില്ലയിൽ തൊടുപുഴ നഗരസഭയിലെ കോലാനിയിലാണ് അമരംകാവ് ദേവീക്ഷേത്രം. അമരംകാവിലമ്മ എന്നു വിളിക്കുന്ന വനദുർഗ്ഗയാണ് പ്രധാന പ്രതിഷ്ഠ. മീനമാസത്തിലെ പൂരം നാളിനോടനുബന്ധിച്ചു നാലു ദിവസം നീളുന്ന മീനപ്പൂര മഹോത്സവം ദേവിയുടെ പിറന്നാളായി ആഘോഷിക്കുന്നു; കൊടിയേറ്റം, താലപ്പൊലി, കുംഭകുട ഘോഷയാത്ര, ചെണ്ടമേളം എന്നിവ ഇതിന്റെ ഭാഗമാണ്.",
+   "image": null,
+   "missing": [
+    "Malayalam-script name",
+    "Whether the temple stands in or beside a sacred grove (the name contains 'kavu' and the deity is Vana Durga, but the sheet describes no grove)",
+    "Origin legend and history",
+    "Managing body",
+    "Coordinates",
+    "What the Pooram Idi and Kappukettu rites involve"
+   ],
+   "research_notes": "WEAK EVIDENCE: a single festival fact sheet (G-S12) from the 2017 Festival Inventory hosted by Kerala Tourism, plus its directory entry (G-S13). This is the lesser-known Idukki entry. The record is typed 'temple', not 'kavu': the name and the forest-goddess deity suggest a grove shrine, but no source opened says a grove exists, so that is left as an open question, not a claim. The sheet spells the same rite 'Kappakettu' and 'Kappukettu'; ritual names are transliterations as returned by the fetch digest and the Malayalam renderings are this worker's own. The sheet says April for Meenam, although Meenam runs from mid-March to mid-April; the Pooram star date should be checked each year. An office telephone number on the sheet was not recorded."
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Thrikkodithanam Mahavishnu Temple, Changanasserry",
+   "name_ml": null,
+   "district": "Kottayam",
+   "locality": "Changanasserry",
+   "site_type": "temple",
+   "seen_in": "G-S2",
+   "note": "Listed in Kerala Tourism's Kottayam temple list as an ancient 'Pancha Pandava' temple; the festival directory (G-S13) lists its Deepa Mahotsavam. Page: https://www.keralatourism.org/temples/kottayam/thrikkodithanam-mahavishnu (not opened)."
+  },
+  {
+   "name": "Vazhappally Mahadeva Temple, Changanasserry",
+   "name_ml": null,
+   "district": "Kottayam",
+   "locality": "Changanasserry",
+   "site_type": "temple",
+   "seen_in": "G-S2",
+   "note": "Listed in Kerala Tourism's Kottayam temple list; the truncated description says it is believed to date from the first Chera dynasty. Page: https://www.keralatourism.org/temples/kottayam/vazhappally-siva (not opened)."
+  },
+  {
+   "name": "Udayanapuram Subramanya Temple",
+   "name_ml": null,
+   "district": "Kottayam",
+   "locality": "Udayanapuram",
+   "site_type": "temple",
+   "seen_in": "G-S2",
+   "note": "Listed in Kerala Tourism's Kottayam temple list, known for wood carvings; its deity is brought to Vaikom during Vaikathashtami (G-S14). Page: https://www.keralatourism.org/temples/kottayam/udayanapuram-subramanya (not opened)."
+  },
+  {
+   "name": "Thevalakkattu Sree Dhanwanthiri Temple",
+   "name_ml": null,
+   "district": "Kottayam",
+   "locality": "Kulasekharamangalam",
+   "site_type": "temple",
+   "seen_in": "G-S2",
+   "note": "Listed in Kerala Tourism's Kottayam temple list; a lesser-known temple of Dhanwanthiri, an uncommon presiding deity. Page: https://www.keralatourism.org/temples/kottayam/thevalakkattu-dhanwanthiri (not opened)."
+  },
+  {
+   "name": "Thaliyil Mahadeva Temple, Kottayam",
+   "name_ml": null,
+   "district": "Kottayam",
+   "locality": "Near Uppoottikkavala, Thazhathangadi, Kottayam",
+   "site_type": "temple",
+   "seen_in": "G-S2",
+   "note": "Listed in Kerala Tourism's Kottayam temple list, noted for its architecture. Page: https://www.keralatourism.org/temples/kottayam/thaliyil-mahadeva (not opened). The festival directory (G-S13) separately lists a 'Thaliyil Mahadeva Temple, Kaduthuruthy'; check whether these are two temples."
+  },
+  {
+   "name": "Ithithanam Elamkavu Devi Temple",
+   "name_ml": null,
+   "district": "Kottayam",
+   "locality": "Ithithanam (contact address at Malakunnam 686552)",
+   "site_type": "temple",
+   "seen_in": "G-S16",
+   "note": "Kavu-named Devi temple; the festival inventory lists its Attuvela Mahotsavam (usually March) and a Thiruvutsavam, and gives a contact address naming the Ithithanam Elamkavu Devaswom. The detail page opened was too thin to research; the best lead for a non-mainstream Kottayam record."
+  },
+  {
+   "name": "Kumaranalloor Devi Temple",
+   "name_ml": null,
+   "district": "Kottayam",
+   "locality": null,
+   "site_type": "temple",
+   "seen_in": "G-S13",
+   "note": "Festival directory lists its Thrikarthika Festival (fest_id 93) and Navarathri Festival (fest_id 81)."
+  },
+  {
+   "name": "Malliyoor Sree Maha Ganapathy Temple",
+   "name_ml": null,
+   "district": "Kottayam",
+   "locality": null,
+   "site_type": "temple",
+   "seen_in": "G-S13",
+   "note": "Festival directory lists its Vinayaka Chathurthi (fest_id 96), Thiruvutsavam (fest_id 90) and Ganesha Sangeethotsavam (fest_id 77). A Ganapathy temple would add variety of deity."
+  },
+  {
+   "name": "Peruvanthanam Valliyankavu Devi Temple",
+   "name_ml": null,
+   "district": "Idukki",
+   "locality": "Peruvanthanam (address given as Paloorkavu Road, Mundakayam, Idukki 686513)",
+   "site_type": "temple",
+   "seen_in": "G-S15",
+   "note": "Kavu-named Devi temple; the festival inventory lists its Thiruvulsavam (fest_id 10), usually held in May. The detail page opened was too thin to research; the best lead for another non-mainstream Idukki record."
+  },
+  {
+   "name": "Sreekrishna Temple, Thodupuzha",
+   "name_ml": null,
+   "district": "Idukki",
+   "locality": "Thodupuzha",
+   "site_type": "temple",
+   "seen_in": "G-S13",
+   "note": "Festival directory lists its Thiruvonam Arattu (fest_id 12)."
+  },
+  {
+   "name": "Kanjiramattom Siva Temple, Thodupuzha",
+   "name_ml": null,
+   "district": "Idukki",
+   "locality": "Kanjiramattom, Thodupuzha",
+   "site_type": "temple",
+   "seen_in": "G-S13",
+   "note": "Festival directory lists its Maha Shivratri (fest_id 8)."
+  },
+  {
+   "name": "Puthukkulam Sree Nagaraja Swami Temple, Vengalloor",
+   "name_ml": null,
+   "district": "Idukki",
+   "locality": "Vengalloor",
+   "site_type": "temple",
+   "seen_in": "G-S13",
+   "note": "Serpent-deity temple; festival directory lists its Ayilyam Makam Mahotsavam (fest_id 532)."
+  },
+  {
+   "name": "Puthuchirakavu Devi Temple, Purappuzha",
+   "name_ml": null,
+   "district": "Idukki",
+   "locality": "Purappuzha",
+   "site_type": "temple",
+   "seen_in": "G-S13",
+   "note": "Kavu-named Devi temple; festival directory lists its Meenapoora Mahotsavam (fest_id 554)."
+  },
+  {
+   "name": "Uravappara Subrahmanya Swamy Temple",
+   "name_ml": null,
+   "district": "Idukki",
+   "locality": null,
+   "site_type": "temple",
+   "seen_in": "G-S13",
+   "note": "Festival directory lists its Makara Mahotsavam (fest_id 549)."
+  },
+  {
+   "name": "Vandanmedu Mahaganapathi Temple",
+   "name_ml": null,
+   "district": "Idukki",
+   "locality": "Vandanmedu",
+   "site_type": "temple",
+   "seen_in": "G-S13",
+   "note": "Festival directory lists its Thiruvulsavam (fest_id 11); a high-range temple away from the Thodupuzha cluster."
+  },
+  {
+   "name": "Subramanya Temple, Munnar",
+   "name_ml": null,
+   "district": "Idukki",
+   "locality": "Munnar",
+   "site_type": "temple",
+   "seen_in": "G-S13",
+   "note": "Festival directory lists its Thrikarthika (fest_id 13); the directory also lists a Pranava Subrahmanya Temple, Munnar (fest_ids 570 and 575), which may be the same temple."
+  }
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://ettumanoormunicipality.lsgkerala.gov.in/en/node/129",
+   "reason": "403 from the fetch proxy: shared web-fetch budget exhausted (one attempt, about 08:21 UTC); never opened, so the site itself is untested"
+  },
+  {
+   "url": "https://www.keralatourism.org/destination/mangala-devi-temple/190",
+   "reason": "403 from the fetch proxy: shared web-fetch budget exhausted (two attempts, about 08:21 and 08:28 UTC); never opened"
+  },
+  {
+   "url": "https://www.keralatourism.org/malayalam/destination/mangala-devi-temple/190",
+   "reason": "Opened, but the Malayalam page carries no title, heading or text about the temple (only navigation and a map embed); nothing usable"
+  },
+  {
+   "url": "(seven further URLs on first attempt)",
+   "reason": "403 from the fetch proxy at about 08:21 UTC, when the shared budget ran out roughly two minutes after the hourly reset; all seven were opened on a later attempt and are recorded as sources (G-S10, G-S11, G-S12, G-S13, G-S14, G-S17, G-S18)"
+  },
+  {
+   "url": "(WebSearch)",
+   "reason": "Every WebSearch call was refused from the start: the shared per-turn search budget (200 calls across all agents) was already used up, so no search-based discovery was possible"
+  }
+ ],
+ "worker_notes": "COVERAGE. Kottayam: 4 researched sites (Ettumanoor Mahadeva, Vaikom Mahadeva, Thirunakkara Mahadeva, Panachikkadu Saraswathi) and 8 candidates. Idukki: 3 researched sites (Mangala Devi Kannagi, Karikkode Bhagavathy, Amaramkavu Devi at Kolani) and 8 candidates. Idukki falls one short of four: after the three recorded, no further page with enough content could be found within the budget. METHOD AND LIMITS. All 30 permitted WebFetch calls were used: 19 returned a page and 11 were rejected by the fetch proxy because the shared hourly budget was exhausted (nine of them in one batch about two minutes after the 08:18 UTC reset). WebSearch was refused from the first call (shared per-turn search budget already spent), so there was no search-based discovery at all: pages were found through the Kerala Tourism district lists, the Kottayam district website, the Kerala Tourism festival inventory directory and the unopened leads left in the group_B.json worker notes. Nothing was filled in from memory; well-known facts that no opened page stated (for example the Vaikom Satyagraha, managing Devaswoms, the Thirunakkara festival calendar) are listed under 'missing'. EVIDENCE QUALITY. The evidence base is narrow: Kerala Tourism pages (temple directory, destination, event and festival-inventory pages), the Kottayam district website and the Theni district website. No temple-owned site, no Devaswom Board page, no newspaper, no archaeological or scholarly source and no Wikimedia Commons page was opened, so there is no managing body, no protected-monument status and no image for any site. Only Ettumanoor, Thirunakkara and Panachikkadu have multi-source claims (district website plus Kerala Tourism); Vaikom, Karikkode and Amaramkavu rest on one publisher each. All page content reached this worker as a model-written digest, so figures, spellings and the single Malayalam-script name (Ettumanoor) need a human check against the live pages. Malayalam statements are this worker's own translations. NON-MAINSTREAM SITES. Idukki: Mangala Devi Kannagi Temple is a ruined forest hill shrine open one festival a year. Kottayam: no kavu, cave or folk shrine could be evidenced; Panachikkadu, whose Saraswati shrine Kerala Tourism describes as an open, sanctum-less nature shrine with a Yakshi in a cave-like structure, is the nearest, but it is a well-known temple. Kavu-named temples seen only in lists are given as candidates (Ithithanam Elamkavu in Kottayam; Valliyankavu and Puthuchirakavu in Idukki; Amaramkavu was researched but no source describes a grove there). SOURCE CAUTIONS. (1) Mangala Devi: Kerala Tourism's temple page and the Theni district page share wording and look like copies of one text, so they were not treated as independent; Kerala Tourism contradicts itself on the temple's age (about 2,000 years on one page, about 1,000 on another) and the two governments' sites place the temple in different districts; both are recorded as disputed. (2) Kerala Tourism's Panachikkadu page contained a passage about ancestral rites on a beach that does not fit an inland village; it was left out. (3) Kerala Tourism's Malayalam page for Mangala Devi is empty. (4) Festival-inventory detail pages (festival_info?fest_id=N) hold only an address and a month; the fuller PDF fact sheets are not linked from them. (5) Kerala Tourism gives two slightly different coordinate pairs for Ettumanoor. (6) The festival directory digest was cut off for Kottayam after entry 601, so the Kottayam candidate list is incomplete."
+}

@@ -1,0 +1,2342 @@
+{
+ "group": "F",
+ "researcher": "ai-research-agent",
+ "researched_on": "2026-11-28",
+ "districts": [
+  "Kollam",
+  "Pathanamthitta"
+ ],
+ "sources": [
+  {
+   "ref": "F-S1",
+   "title": "Temples in Kollam, Kerala | Tour to the temples of Kerala",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/kollam",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kollam district (list of six temples, each linking to its own page)",
+   "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; links to Copyright and Terms of Use pages (not opened).",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Listing page with truncated teasers only; used for candidate names and to confirm district placement."
+  },
+  {
+   "ref": "F-S2",
+   "title": "Top Temples in Pathanamathitta, Kerala | Tour to the temples of Kerala",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://keralatourism.org/temples/pathanamthitta",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Pathanamthitta district (list of four temples, each linking to its own page)",
+   "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; links to Copyright and Terms of Use pages (not opened).",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Listing page with truncated teasers only. The page title spells the district 'Pathanamathitta'."
+  },
+  {
+   "ref": "F-S3",
+   "title": "Places of Interest (Kollam district website)",
+   "publisher": "District Administration, Kollam (kollam.nic.in)",
+   "url": "https://kollam.nic.in/en/places-of-interest/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official website of the district administration on the government nic.in domain.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kollam district; as served to the fetch tool the page held only two entries (Achencoil and Alumkadavu)",
+   "usage_restrictions": "not stated",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Fetched twice; the second read confirmed that only two entries and no pagination links were present. The Achencoil entry gives no source for the age it suggests for the idol."
+  },
+  {
+   "ref": "F-S4",
+   "title": "Places of Interest (Pathanamthitta district website)",
+   "publisher": "District Administration, Pathanamthitta (pathanamthitta.nic.in)",
+   "url": "https://pathanamthitta.nic.in/en/places-of-interest/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official website of the district administration on the government nic.in domain.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Pathanamthitta district (about 20 entries, including Sabarimala, Pampa, Aranmula, Kaviyoor, Pandalam, Kadammanitta, Kodumon Chilanthiyambalam and Mannadi)",
+   "usage_restrictions": "not stated",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Entries are short. The page mentions a 'Sabarimala Website' link label but the digest showed no URL. It also lists Christian pilgrim centres (Maramon, Manjanikkara, Parumala, Niranam) that were outside this pass."
+  },
+  {
+   "ref": "F-S5",
+   "title": "Oachira Temple | Temples in Kollam | Kerala Temples",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/kollam/oachira",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Oachira Temple, Kollam district",
+   "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; links to Copyright and Terms of Use pages (not opened).",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. The digest reported the Vrischikam festival as falling in 'December and January' and spelt the Onam-related festival 'Irupathattam Onam'; both are recorded as given and need checking. The page links to a Kerala Tourism event page on Oachirakkali (keralatourism.org/event/ochira-kali/82), not opened."
+  },
+  {
+   "ref": "F-S6",
+   "title": "Kottukal Rock-cut Cave temple | Temples in Kollam | Shiva",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/kollam/kottukal-rock-cut-cave-temple",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kottukal rock-cut cave temple, Kollam district",
+   "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; links to Copyright and Terms of Use pages (not opened).",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Short page: gives the road, panchayat, coordinates and a two-sentence description; no date, builder, managing body or protection status."
+  },
+  {
+   "ref": "F-S7",
+   "title": "Kottukal Cave Temple | DTPC Kollam | Must-visit places in Kerala",
+   "publisher": "District Tourism Promotion Council, Kollam (DTPC Kollam)",
+   "url": "https://dtpckollam.com/destination/kottukal-cave-temple-ittiva-panchayat",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Website of the district tourism promotion council, but the page contradicts itself on dating, so it is treated with caution.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kottukal cave temple, Ittiva panchayat, Kollam district",
+   "usage_restrictions": "Footer states 'All rights reserved © District Tourism Promotion Council, Kollam'.",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. The page dates the temple to the 7th century AD (6th to 8th centuries CE in its description) yet also says the linga group is of the Pallava dynasty, '8th century BC'. It names a patron ruler without citing a source. Both this site and Kerala Tourism's are maintained by the same web vendor, though the two texts differ in substance."
+  },
+  {
+   "ref": "F-S8",
+   "title": "സേവന ദാതാക്കള്‍ - അച്ചൻകോവിൽ ശാസ്താക്ഷേത്രം (Kerala Tourism Malayalam site, service providers page)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/malayalam/related-destinations/achankovil-temple-kollam/ds437",
+   "bibliographic_reference": null,
+   "language": "ml",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Achankovil Sastha Temple, Kollam district (heading only)",
+   "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; links to Copyright and Terms of Use pages (not opened).",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. This is a 'service providers' page with no description of the temple. Used only for the Malayalam-script name in its heading and for names of related Kollam destinations it lists (Ariankavu, Kulathupuzha Village, Malanada Duryodhana Temple, Cheriazheekal Temple, The Cave Temple at Kottukal, Ochira Temple, Kottarakkara Temple). The Malayalam string should be re-checked against the live page."
+  },
+  {
+   "ref": "F-S9",
+   "title": "Other temples of Kerala (Kerala Tourism 'Temples of Kerala' section)",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/other-temples-kerala",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "All districts; only the Kollam and Pathanamthitta sections were read",
+   "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; links to Copyright and Terms of Use pages (not opened).",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Names and links only, no descriptions. Exact page title not captured. Links seen: Cheriazheekal Temple (/destination/cheriazheekal-temple/313), Achankovil Sastha Temple (/destination/achankovil-temple-kollam/437), Kodumon Chilanthiyambalam (/destination/kodumon-chilanthiyambalam/291), Thekkekudi Cave Temple (/destination/thekkekudi-cave-temple/315), Malayalapuzha Bhagavathy Temple (/destination/malayalapuzha-temple-pathanamthitta/345), The Rock Cut Cave Temple, Pathanamthitta (/destination/rock-cut-cave-temple-pathanamthitta/390), Sree Subramanya Swamy Temple, Kodumthara (/destination/subrahmanya-temple-kodumthara/590)."
+  },
+  {
+   "ref": "F-S10",
+   "title": "Sabarimala - the hill shrine of Lord Ayyappa | Temples in Pathanamthitta | Kerala Temple Architecture",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/pathanamthitta/sabarimala",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Sabarimala, Pathanamthitta district",
+   "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; links to Copyright and Terms of Use pages (not opened).",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Covers setting, deity, lore and architecture; says nothing on the pilgrimage customs, festival dates or the managing body."
+  },
+  {
+   "ref": "F-S11",
+   "title": "Aranmula Parthasarathy Temple | Temples in Pathanamthitta | Kerala Temple Architecture",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/pathanamthitta/aranmula-parthasarathy",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Aranmula Parthasarathy Temple, Pathanamthitta district",
+   "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; links to Copyright and Terms of Use pages (not opened).",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Covers location, deity, architecture, Vallasadya and the snake boat pageantry; gives no history, legend or managing body."
+  },
+  {
+   "ref": "F-S12",
+   "title": "Thrikkakkudi Cave Temple, Pathanamthitta, Kerala",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/destination/thekkekudi-cave-temple/315",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kaviyoor rock-cut cave temple, Pathanamthitta district",
+   "usage_restrictions": "not stated on the page as read (the site footer elsewhere states 'All rights reserved © Kerala Tourism 2026')",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. The URL slug says 'thekkekudi' while the page text says 'Thrikkakkudi'. The digest reported the sentence that the temple 'stands at 5 feet in height', which is unclear and was not used. Gives visiting hours (05:00 to 11:00 and 17:00 to 19:00), not recorded as a claim."
+  },
+  {
+   "ref": "F-S13",
+   "title": "Article on the Kaviyoor rock-cut cave temple (headline not shown in the digest)",
+   "publisher": "Onmanorama (English news site of Malayala Manorama)",
+   "url": "https://www.onmanorama.com/travel/kerala/2018/06/30/kaviyoor-rock-cut-cave.html",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "news_media",
+   "reliability": "medium",
+   "reliability_reason": "Travel section of an established newspaper group's website.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kaviyoor rock-cut cave temple, Pathanamthitta district",
+   "usage_restrictions": "not stated",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. The digest showed no headline, byline or publication date; the date 30 June 2018 is inferred from the URL only. The wording overlaps in places with Kerala Tourism's description (Pallava style, eighth century, earliest stone sculptures), so the two may share an older common text; a reviewer should judge whether they are independent."
+  },
+  {
+   "ref": "F-S14",
+   "title": "Achankovil Temple dedicated to Lord Ayyappa in Kollam | Kerala Tourism",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/destination/achankovil-temple-kollam/437",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Achankovil Sastha Temple, Kollam district",
+   "usage_restrictions": "not stated on the page as read (the site footer elsewhere states 'All rights reserved © Kerala Tourism 2026')",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Short descriptive page: forest setting, Parasurama tradition, the group of Sastha temples and the snake-bite belief; no festivals, distances or managing body. Page keywords include 'Achankovil Sree Dharmasastha Temple'."
+  },
+  {
+   "ref": "F-S15",
+   "title": "Kodumon Chilanthiyambalam - a temple dedicated to Spider deity at Pathanamthitta",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/destination/kodumon-chilanthiyambalam/291",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kodumon Chilanthiyambalam, Pathanamthitta district",
+   "usage_restrictions": "not stated on the page as read (the site footer elsewhere states 'All rights reserved © Kerala Tourism 2026')",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. The body gives 11 km from Pathanamthitta while the page's meta description says 11 km from 'Pathanamthitta district'. Keywords mention a well ('chilanthikinar') and skin disease, which the body text does not describe."
+  },
+  {
+   "ref": "F-S16",
+   "title": "Kottarakkara Sree Mahaganapathi Temple at Kollam | Temples in Kollam | Kerala Temple Architecture",
+   "publisher": "Department of Tourism, Government of Kerala (Kerala Tourism)",
+   "url": "https://www.keralatourism.org/temples/kollam/kottarakkara-mahaganapathi",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official tourism website of the Government of Kerala.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kottarakkara Sree Mahaganapathi Temple, Kollam district",
+   "usage_restrictions": "Footer states 'All rights reserved © Kerala Tourism 2026'; links to Copyright and Terms of Use pages (not opened).",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Very short page. It links to https://kottarakaramahaganapathi.org/ for further details; that site returned only a bot-verification page."
+  },
+  {
+   "ref": "F-S17",
+   "title": "Culture & Heritage (Kollam district website)",
+   "publisher": "District Administration, Kollam (kollam.nic.in)",
+   "url": "https://kollam.nic.in/en/culture-heritage/",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "high",
+   "reliability_reason": "Official website of the district administration on the government nic.in domain.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kollam district festivals: Oachirakali, Kollam Pooram at the Ashram temple, Ashtami Rohini at Vadayattukotta Temple, Vilakkeduppu at Kottamkulangara Temple (Chavara), Kettukazhcha at the Mahadevar Temple, Thrikkadavur",
+   "usage_restrictions": "not stated",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Same organisation as F-S3. Spells the festival 'Oachirakali', 'Ochirakkali' and 'Oachirakkali'. States the link between Oachirakali and the battle of Kayamkulam as fact without a source; recorded here as a traditional account."
+  },
+  {
+   "ref": "F-S18",
+   "title": "Places of Worship in Kollam | DTPC Kollam",
+   "publisher": "District Tourism Promotion Council, Kollam (DTPC Kollam)",
+   "url": "https://www.dtpckollam.com/destination/pilgrim-centres",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "government",
+   "reliability": "medium",
+   "reliability_reason": "Listing page of the district tourism promotion council; names and links only.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "Kollam district (nine places of worship)",
+   "usage_restrictions": "Footer states 'All rights reserved © District Tourism Promotion Council, Kollam'.",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. Same organisation as F-S7. Names and links only: Kottarakkara Ganapathy Temple (/destination/-kottarakkara-ganapathy-temple), Kottankulangara Sree Bhagavathy Temple (/destination/kottankulangara-sree-bhagavathy-temple-chavara), Panmana Ashramam (/destination/panmana-ashramam), Sasthamkotta Sree Dharmasastha Temple (/destination/sasthamcotta-sree-dharmasastha-temple), Oachira Parabrahma Temple (/destination/oachira-parabrahma-temple), Kottukal Cave Temple, Kulathupuzha Sastha Temple (/destination/kulathupuzha-sastha-temple), Achankovil Sree Dharmasastha Temple (/destination/achankovil-sree-dharmasastha-temple), Aryankavu Sastha Temple (/destination/aryankavu-sastha-temple). None of the individual pages except Kottukal's was opened; they are the best next step for Kollam."
+  },
+  {
+   "ref": "F-S19",
+   "title": "About (Travancore Devaswom Board official website)",
+   "publisher": "Travancore Devaswom Board",
+   "url": "https://www.travancoredevaswomboard.org/about",
+   "bibliographic_reference": null,
+   "language": "en",
+   "category": "devaswom_board",
+   "reliability": "high",
+   "reliability_reason": "Official website of the statutory Devaswom Board.",
+   "accessed_on": "2026-11-28",
+   "fetched": true,
+   "coverage": "The Board as a whole; no individual temple is described",
+   "usage_restrictions": "Footer shows '© 2020 Designed & Developed by TDB Electronic Data Processing(EDP) Department'.",
+   "notes": "Read through the WebFetch tool, which returns a model-written digest of the page, not the raw text; spellings, figures and dates should be re-checked against the live page by a reviewer. The page says the Board administers 1248 temples of the former Travancore state but names none. 'Sabarimala' appears only in navigation labels (temple calendar, master plan, pooja timing, news), so the page was NOT used as evidence that the Board manages any temple in this file."
+  }
+ ],
+ "sites": [
+  {
+   "slug_hint": "oachira-parabrahma-temple-oachira",
+   "site_type": "temple",
+   "district": "Kollam",
+   "locality": "Oachira",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Oachira Temple",
+     "kind": "primary",
+     "source": "F-S5",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Oachira Parabrahma Temple",
+     "kind": "alternate",
+     "source": "F-S18",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Ochira Temple",
+     "kind": "alternate",
+     "source": "F-S8",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": {
+    "lat": 9.1355396,
+    "lng": 76.5081962,
+    "accuracy": "approximate",
+    "method": "stated_in_source",
+    "source": "F-S5"
+   },
+   "deities": [
+    {
+     "name_en": "Parabrahmam",
+     "local_name_en": "Omkaram",
+     "name_ml": null,
+     "role": "presiding",
+     "source": "F-S5"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Oachira Vrischikam Festival",
+     "name_ml": null,
+     "timing": "Annual; the page says it is celebrated during December and January",
+     "source": "F-S5"
+    },
+    {
+     "name_en": "Oachirakkali",
+     "name_ml": null,
+     "timing": "June; first and second of Mithunam (June-July) according to the district website",
+     "source": "F-S17"
+    },
+    {
+     "name_en": "Irupathattam Onam",
+     "name_ml": null,
+     "timing": "28 days after Onam",
+     "source": "F-S5"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The temple is at Oachira in Kollam district. Kerala Tourism places it about 11 km from Kayamkulam, with Kayamkulam Junction as the nearest railway station.",
+     "statement_ml": "കൊല്ലം ജില്ലയിലെ ഓച്ചിറയിലാണ് ക്ഷേത്രം. കായംകുളത്തുനിന്ന് ഏകദേശം 11 കിലോമീറ്റർ അകലെയാണിതെന്നും ഏറ്റവും അടുത്ത റെയിൽവേ സ്റ്റേഷൻ കായംകുളം ജംഗ്ഷൻ ആണെന്നും കേരള ടൂറിസം പറയുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S5",
+       "locator": "Page description and 'getting there' block",
+       "summary": "Places the temple at Oachira in Kollam district, about 11 km from Kayamkulam town, and names Kayamkulam Junction (about 11 km) as the nearest railway station.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S18",
+       "locator": "List entry 'Oachira Parabrahma Temple'",
+       "summary": "The Kollam district tourism council lists the Oachira Parabrahma Temple among the places of worship of Kollam (name and link only).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S17",
+       "locator": "Section 'Oachirakali'",
+       "summary": "The Kollam district website calls Oachira one of the sacred places of Kerala.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The temple is dedicated to Parabrahmam, also called Omkaram, which Kerala Tourism glosses as the universal consciousness. Worship here is offered without an idol.",
+     "statement_ml": "പരബ്രഹ്മത്തിനാണ് ക്ഷേത്രം സമർപ്പിച്ചിരിക്കുന്നത്; ഓംകാരം എന്നും അറിയപ്പെടുന്ന ഇതിനെ പ്രപഞ്ചബോധം എന്നാണ് കേരള ടൂറിസം വിശദീകരിക്കുന്നത്. വിഗ്രഹമില്ലാതെയാണ് ഇവിടെ ആരാധന.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S5",
+       "locator": "Page body",
+       "summary": "Says the temple is dedicated to Parabrahmam (Omkaram), described as the universal consciousness, and that worship is without an idol, revering the supreme force of Nature.",
+       "supports": true,
+       "quote": "the universal consciousness",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Unlike most temples, Oachira has no covered temple structure; devotees worship under the trees.",
+     "statement_ml": "മറ്റു ക്ഷേത്രങ്ങളിൽനിന്ന് വ്യത്യസ്തമായി ഇവിടെ മേൽക്കൂരയുള്ള ക്ഷേത്രനിർമ്മിതിയില്ല; മരങ്ങളുടെ ചുവട്ടിലാണ് ഭക്തർ ആരാധിക്കുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S5",
+       "locator": "Page body",
+       "summary": "States that, unlike other temples, there is no covered structure and that devotees worship under trees.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to a belief recorded by Kerala Tourism, the name Oachira comes from 'Uvachanchira', a word the page connects with Shiva.",
+     "statement_ml": "'Uvachanchira' എന്ന വാക്കിൽനിന്നാണ് ഓച്ചിറ എന്ന പേരുണ്ടായതെന്ന ഒരു വിശ്വാസം കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു; ഈ വാക്കിനെ ആ പേജ് ശിവനുമായി ബന്ധിപ്പിക്കുന്നു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S5",
+       "locator": "Page body",
+       "summary": "Reports a strong belief that the place-name derives from Uvachanchira, which the page explains as meaning Lord Shiva.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "Kerala Tourism lists an annual Oachira Vrischikam Festival, which the page says is celebrated during December and January.",
+     "statement_ml": "വർഷംതോറും നടക്കുന്ന ഓച്ചിറ വൃശ്ചികം ഉത്സവം ഡിസംബർ, ജനുവരി മാസങ്ങളിലാണ് ആഘോഷിക്കുന്നതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S5",
+       "locator": "Festivals section",
+       "summary": "Names the Oachira Vrischikam Festival as the annual festival and gives December and January as its time.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "Oachirakkali, a mock fight, is held in June; the district website gives the days as the first and second of the Malayalam month of Mithunam. Men from the karas (localities) east and west of Oachira form two groups and perform fencing exercises at the Padanilam, the fighting ground, and Kerala Tourism adds that the mock fights take place in muddy water.",
+     "statement_ml": "ജൂണിലാണ് ഓച്ചിറക്കളി എന്ന പ്രതീകാത്മക പോരാട്ടം; മിഥുനം ഒന്നും രണ്ടും തീയതികളിലാണ് ഇതെന്ന് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു. ഓച്ചിറയ്ക്ക് കിഴക്കും പടിഞ്ഞാറുമുള്ള കരകളിൽനിന്നുള്ളവർ രണ്ടു സംഘങ്ങളായി പടനിലത്ത് എത്തി പയറ്റുമുറകൾ അവതരിപ്പിക്കുന്നു; ചെളിവെള്ളത്തിലാണ് ഈ പോരാട്ടമെന്ന് കേരള ടൂറിസം കൂട്ടിച്ചേർക്കുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S5",
+       "locator": "Festivals section",
+       "summary": "Describes Oachirakkali, performed in June, as mock fighting in muddy water by traditional martial art experts.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S17",
+       "locator": "Section 'Oachirakali'",
+       "summary": "Describes a mock sword-fight held on the first and second of Mithunam (June-July) each year: participants from the two karas east and west of Oachira divide into two groups, come to the Padanilam and perform the old fencing exercise led by the senior kalari master.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "According to the account given on the district website, Oachirakkali commemorates the battle of Kayamkulam, fought on the plains of Oachira between Marthandavarma, Maharaja of Travancore, and the Raja of Kayamkulam.",
+     "statement_ml": "തിരുവിതാംകൂർ മഹാരാജാവായ മാർത്താണ്ഡവർമ്മയും കായംകുളം രാജാവും തമ്മിൽ ഓച്ചിറ സമതലത്തിൽ നടന്ന കായംകുളം യുദ്ധത്തിന്റെ സ്മരണയ്ക്കാണ് ഓച്ചിറക്കളി നടത്തുന്നതെന്ന് ജില്ലാ വെബ്സൈറ്റിലെ വിവരണം പറയുന്നു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S17",
+       "locator": "Section 'Oachirakali'",
+       "summary": "Says the festival is held in commemoration of the battle of Kayamkulam fought on the plains of Oachira between Marthandavarma and the Raja of Kayamkulam; no source is cited.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "Irupathattam Onam is celebrated 28 days after Onam. Huge bull effigies of cloth and hay, called Eduppu Kala, are drawn to the temple on large wheeled platforms.",
+     "statement_ml": "ഓണം കഴിഞ്ഞ് 28-ാം ദിവസമാണ് ഇരുപത്തെട്ടാം ഓണം ആഘോഷിക്കുന്നത്. തുണിയും വൈക്കോലും കൊണ്ട് നിർമ്മിച്ച, എടുപ്പുകാള എന്നറിയപ്പെടുന്ന കൂറ്റൻ കാളരൂപങ്ങൾ ചക്രങ്ങളുള്ള വലിയ തട്ടുകളിൽ ക്ഷേത്രത്തിലേക്ക് വലിച്ചുകൊണ്ടുവരുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S5",
+       "locator": "Festivals section",
+       "summary": "Says the festival falls 28 days after Onam and that giant bull effigies made of cloth and hay (Eduppu Kala) are pulled to the temple on wheeled platforms; calls it one of the biggest festivals of the region.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "Oachira Temple in Kollam district is dedicated to Parabrahmam and is unusual in having no idol and no covered temple building: devotees worship under trees. Its best-known observance is Oachirakkali, a mock fight held in June between groups from the localities east and west of Oachira, which the district website's account links to the memory of the battle of Kayamkulam. Kerala Tourism also records the Irupathattam Onam procession of giant bull effigies 28 days after Onam and an annual Vrischikam festival.",
+   "summary_ml": "കൊല്ലം ജില്ലയിലെ ഓച്ചിറ ക്ഷേത്രം പരബ്രഹ്മത്തിന് സമർപ്പിച്ചിരിക്കുന്നു; വിഗ്രഹമോ മേൽക്കൂരയുള്ള ക്ഷേത്രക്കെട്ടിടമോ ഇല്ല എന്നതാണ് ഇവിടത്തെ പ്രത്യേകത, മരച്ചുവട്ടിലാണ് ആരാധന. ഓച്ചിറയ്ക്ക് കിഴക്കും പടിഞ്ഞാറുമുള്ള കരക്കാർ ജൂണിൽ നടത്തുന്ന പ്രതീകാത്മക പോരാട്ടമായ ഓച്ചിറക്കളിയാണ് ഏറ്റവും പ്രസിദ്ധമായ ചടങ്ങ്; കായംകുളം യുദ്ധത്തിന്റെ സ്മരണയുമായി ജില്ലാ വെബ്സൈറ്റിലെ വിവരണം ഇതിനെ ബന്ധിപ്പിക്കുന്നു. ഓണം കഴിഞ്ഞ് 28-ാം ദിവസം കൂറ്റൻ കാളരൂപങ്ങൾ എഴുന്നള്ളിക്കുന്ന ഇരുപത്തെട്ടാം ഓണവും വാർഷിക വൃശ്ചികം ഉത്സവവും കേരള ടൂറിസം രേഖപ്പെടുത്തുന്നു.",
+   "image": null,
+   "missing": [
+    "Managing body of the temple",
+    "Malayalam-script name from a fetched source",
+    "History or dated references to the site itself",
+    "The Malayalam-calendar timing of the Vrischikam festival (for example a twelve-day lamp festival), which was looked for but is not on the fetched pages",
+    "The temple's own website, if any",
+    "The DTPC Kollam page on the temple (dtpckollam.com/destination/oachira-parabrahma-temple), not opened"
+   ],
+   "research_notes": "Kerala Tourism (F-S5) supplies most of the record; the Kollam district website (F-S17) independently describes Oachirakkali, so that claim and the location are multi_source, and the rest is single_source. The district website states the link with the battle of Kayamkulam as fact without a source; it is recorded as a traditional account. The digest gave the Vrischikam festival as 'December and January', which sits oddly with the month name, and spelt the Onam festival 'Irupathattam'; both should be checked on the live page. The short quotation in the deity claim is as the digest showed it. The Malayalam renderings of place and festival names in statement_ml and summary_ml are the translator's own and were not seen in a source. Coordinates are those shown by Kerala Tourism and were not checked on a map. Unopened leads: keralatourism.org/event/ochira-kali/82 (linked from F-S5) and the DTPC Kollam page named above."
+  },
+  {
+   "slug_hint": "kottukal-rock-cut-cave-temple-ittiva",
+   "site_type": "cave_temple",
+   "district": "Kollam",
+   "locality": "Kottukal (Kottukkal), Ittiva panchayat",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Kottukal Rock-cut Cave Temple",
+     "kind": "primary",
+     "source": "F-S6",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Kottukal Cave Temple",
+     "kind": "alternate",
+     "source": "F-S7",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Kottukkal Thrikovil Cave temple",
+     "kind": "alternate",
+     "source": "F-S7",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "ml",
+     "script": "Latn",
+     "name": "Kaltrikkovil",
+     "kind": "alternate",
+     "source": "F-S7",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "The Cave Temple at Kottukal",
+     "kind": "alternate",
+     "source": "F-S8",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": {
+    "name": "Travancore Devaswom Board",
+    "source": "F-S7"
+   },
+   "location": {
+    "lat": 8.8895893,
+    "lng": 76.9028951,
+    "accuracy": "approximate",
+    "method": "stated_in_source",
+    "source": "F-S6"
+   },
+   "deities": [
+    {
+     "name_en": "Shiva",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "presiding",
+     "source": "F-S6"
+    },
+    {
+     "name_en": "Ganapathy",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "subsidiary",
+     "source": "F-S6"
+    }
+   ],
+   "festivals": [],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The cave temple is at Kottukal (also spelt Kottukkal) in Ittiva panchayat, Kollam district. Kerala Tourism places it on the Thiruvananthapuram-Kottayam road, and the district tourism council says the village is close to Anchal.",
+     "statement_ml": "കൊല്ലം ജില്ലയിലെ ഇട്ടിവ പഞ്ചായത്തിലെ കോട്ടുക്കലിലാണ് ഈ ഗുഹാക്ഷേത്രം. തിരുവനന്തപുരം-കോട്ടയം റോഡിലാണ് ഇതെന്ന് കേരള ടൂറിസവും, ഗ്രാമം അഞ്ചലിനടുത്താണെന്ന് ജില്ലാ ടൂറിസം പ്രമോഷൻ കൗൺസിലും പറയുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S6",
+       "locator": "Page body and location block",
+       "summary": "Places the temple at Kottukal on the Thiruvananthapuram-Kottayam road, in Ittiva panchayat, Kollam district, and gives coordinates.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S7",
+       "locator": "Page body and 'how to reach'",
+       "summary": "Places it in Kottukkal village near Anchal, in Ittiva panchayat, Kollam district; gives road distances of about 40.6 km from Kollam bus stand and 38.4 km from Kollam railway station.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "It is a rock-cut shrine with two chambers hewn into the rock and a figure of Ganapathy carved between them.",
+     "statement_ml": "പാറ തുരന്ന് നിർമ്മിച്ച ക്ഷേത്രമാണിത്; പാറയിൽ കൊത്തിയെടുത്ത രണ്ട് അറകളും അവയ്ക്കിടയിൽ കൊത്തിയ ഗണപതിരൂപവും ഇവിടെയുണ്ട്.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S6",
+       "locator": "Page body",
+       "summary": "Calls it an example of rock-cut temple architecture with two cells, one on either side, and a central projection bearing a figure of Ganapathy.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S7",
+       "locator": "Page body",
+       "summary": "Describes two rooms cut into the rock and a Ganapathy sculpture placed between the two caves.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "Kerala Tourism presents the site as a rock-cut temple of Shiva, with a Sivalingam in each of the two cells and the Ganapathy figure on a projection at the centre.",
+     "statement_ml": "ഇതൊരു ശിവക്ഷേത്രമായാണ് കേരള ടൂറിസം അവതരിപ്പിക്കുന്നത്: രണ്ട് അറകളിലും ഓരോ ശിവലിംഗവും നടുവിലെ തള്ളിനിൽക്കുന്ന ഭാഗത്ത് ഗണപതിരൂപവും.",
+     "status": "disputed",
+     "conflict_note": "Kerala Tourism (F-S6) classes the site as a Shiva temple with a Sivalingam in each of the two cells and a Ganapathy figure at the centre. DTPC Kollam (F-S7) calls the Ganapathy sculpture the primary deity and speaks of a Shiva linga flanked by Nandi and Hanuman. Both descriptions are recorded; neither is preferred.",
+     "evidence": [
+      {
+       "source": "F-S6",
+       "locator": "Page body and page title",
+       "summary": "Lists the temple under Shiva temples and says each of the two cells holds a Sivalingam, with Ganapathy on the central projection.",
+       "supports": true,
+       "quote": "two cells on either side with Sivalingams in each",
+       "quote_lang": "en"
+      },
+      {
+       "source": "F-S7",
+       "locator": "Page body",
+       "summary": "Calls the Ganapathy sculpture the primary deity instead.",
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The Kollam District Tourism Promotion Council describes the Ganapathy sculpture between the two caves as the primary deity, and says the temple also has a Shiva linga flanked by Nandi and Hanuman.",
+     "statement_ml": "രണ്ട് ഗുഹകൾക്കിടയിലുള്ള ഗണപതി ശില്പമാണ് പ്രധാന പ്രതിഷ്ഠയെന്നും, നന്ദിയും ഹനുമാനും ഇരുവശത്തുമുള്ള ഒരു ശിവലിംഗവും ക്ഷേത്രത്തിലുണ്ടെന്നും കൊല്ലം ജില്ലാ ടൂറിസം പ്രമോഷൻ കൗൺസിൽ പറയുന്നു.",
+     "status": "disputed",
+     "conflict_note": "Kerala Tourism (F-S6) classes the site as a Shiva temple with a Sivalingam in each of the two cells and a Ganapathy figure at the centre. DTPC Kollam (F-S7) calls the Ganapathy sculpture the primary deity and speaks of a Shiva linga flanked by Nandi and Hanuman. Both descriptions are recorded; neither is preferred.",
+     "evidence": [
+      {
+       "source": "F-S7",
+       "locator": "Page body",
+       "summary": "Says the primary deity sculpture, Ganapathy, sits between two caves, and that the temple features a Shiva linga flanked by Nandi and Hanuman.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S6",
+       "locator": "Page body",
+       "summary": "Treats the site as a Shiva temple with a Sivalingam in each cell; does not mention Nandi or Hanuman.",
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "According to the district tourism council, the shrine is cut from a single massive rock; its two rooms each measure about 10 feet by 8 feet, the two caves are irregular, of different sizes and face east, and the site also has a well and a mandapam.",
+     "statement_ml": "ഒറ്റ കൂറ്റൻ പാറയിൽനിന്നാണ് ക്ഷേത്രം കൊത്തിയെടുത്തതെന്ന് ജില്ലാ ടൂറിസം പ്രമോഷൻ കൗൺസിൽ പറയുന്നു; രണ്ട് അറകൾക്കും ഏകദേശം 10 അടി നീളവും 8 അടി വീതിയുമുണ്ട്, വ്യത്യസ്ത വലുപ്പമുള്ള ക്രമരഹിതമായ രണ്ട് ഗുഹകളും കിഴക്കോട്ട് അഭിമുഖമാണ്, ഒരു കിണറും മണ്ഡപവും ഇവിടെയുണ്ട്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S7",
+       "locator": "Page body",
+       "summary": "Gives the single-rock construction, the 10 ft by 8 ft rooms under one rock, the east-facing irregular caves of different sizes, and a well and mandapam on the site.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "The district tourism council says historians date the temple to about the seventh century CE (its page summary gives the 6th to 8th centuries) and attribute it to the patronage of Nedila Paranthaka Nedumchadayan, described as the ruler of Chadayamangalam.",
+     "statement_ml": "ചരിത്രകാരന്മാർ ഈ ക്ഷേത്രത്തെ ഏകദേശം ക്രി.വ. ഏഴാം നൂറ്റാണ്ടിലേതായി കണക്കാക്കുന്നുവെന്നും (പേജിന്റെ സംഗ്രഹത്തിൽ 6 മുതൽ 8 വരെ നൂറ്റാണ്ടുകൾ), ചടയമംഗലം ഭരണാധികാരിയായി വിശേഷിപ്പിക്കുന്ന Nedila Paranthaka Nedumchadayan-ന്റെ ആഭിമുഖ്യത്തിലാണ് ഇത് നിർമ്മിച്ചതെന്നും ജില്ലാ ടൂറിസം പ്രമോഷൻ കൗൺസിൽ പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": "Not a disagreement between sources but an inconsistency inside F-S7: the same page says the linga, Nandi and Hanuman group is thought to date to the Pallava dynasty in the '8th century BC' and to be contemporaneous with the Shore Temple at Mahabalipuram. 'BC' conflicts with the page's own CE dates and is probably an error. Kerala Tourism (F-S6) gives no date. A reviewer should confirm the dating from an archaeological source.",
+     "evidence": [
+      {
+       "source": "F-S7",
+       "locator": "Page description and body",
+       "summary": "States a 6th to 8th century CE range in the description, a seventh-century date attributed to historians in the body, and the patron ruler's name; cites no publication.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S7",
+       "locator": "Page body, passage on the linga, Nandi and Hanuman",
+       "summary": "The same page says this group is thought to date to the Pallava dynasty and prints the date as the 8th century BC, which contradicts its other dates.",
+       "supports": false,
+       "quote": "8th century BC",
+       "quote_lang": "en"
+      }
+     ]
+    },
+    {
+     "type": "administration",
+     "statement": "The district tourism council states that the Travancore Devaswom Board administers the temple and oversees its daily rituals.",
+     "statement_ml": "തിരുവിതാംകൂർ ദേവസ്വം ബോർഡാണ് ക്ഷേത്രം ഭരിക്കുന്നതെന്നും നിത്യപൂജകൾക്ക് മേൽനോട്ടം വഹിക്കുന്നതെന്നും ജില്ലാ ടൂറിസം പ്രമോഷൻ കൗൺസിൽ പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S7",
+       "locator": "Page body",
+       "summary": "Says the Travancore Devaswom Board administers the temple and oversees the daily rituals, which take place amid paddy fields.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "other",
+     "statement": "The district tourism council explains the name Kottukkal as 'Kothiya Kallu', meaning carved rock, a reference to the rock-cut shrine.",
+     "statement_ml": "കോട്ടുക്കൽ എന്ന പേര് 'കൊത്തിയ കല്ല്' എന്നതിൽനിന്നാണെന്നും പാറ തുരന്നുണ്ടാക്കിയ ക്ഷേത്രത്തെയാണ് ഇത് സൂചിപ്പിക്കുന്നതെന്നും ജില്ലാ ടൂറിസം പ്രമോഷൻ കൗൺസിൽ വിശദീകരിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S7",
+       "locator": "Page body",
+       "summary": "Translates Kottukkal as 'Kothiya Kallu' or carved rock, referring to the rock-cut shrine.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "The Kottukal rock-cut cave temple stands in Ittiva panchayat, Kollam district, and consists of two chambers cut into the rock with a Ganapathy figure between them. Kerala Tourism presents it as a Shiva temple with a Sivalingam in each cell, while the district tourism council calls Ganapathy the primary deity; the council dates the shrine to about the seventh century CE and says the Travancore Devaswom Board administers it.",
+   "summary_ml": "കൊല്ലം ജില്ലയിലെ ഇട്ടിവ പഞ്ചായത്തിലാണ് കോട്ടുക്കൽ ഗുഹാക്ഷേത്രം; പാറയിൽ കൊത്തിയ രണ്ട് അറകളും അവയ്ക്കിടയിലെ ഗണപതിരൂപവുമാണ് ഇതിലുള്ളത്. രണ്ട് അറകളിലും ശിവലിംഗമുള്ള ശിവക്ഷേത്രമായി കേരള ടൂറിസം ഇതിനെ അവതരിപ്പിക്കുമ്പോൾ, ഗണപതിയാണ് പ്രധാന പ്രതിഷ്ഠയെന്ന് ജില്ലാ ടൂറിസം പ്രമോഷൻ കൗൺസിൽ പറയുന്നു; ക്ഷേത്രം ഏകദേശം ക്രി.വ. ഏഴാം നൂറ്റാണ്ടിലേതാണെന്നും തിരുവിതാംകൂർ ദേവസ്വം ബോർഡാണ് ഭരിക്കുന്നതെന്നും കൗൺസിൽ പറയുന്നു.",
+   "image": null,
+   "missing": [
+    "Protected-monument status and the protecting department (the State Archaeology site is unreachable; neither fetched page states it)",
+    "Malayalam-script name from a fetched source (F-S7 gives 'Kaltrikkovil' in Roman letters only)",
+    "Festivals and their timing",
+    "An archaeological or scholarly source for the date and for the patron ruler named by F-S7",
+    "Confirmation of the managing body from the Travancore Devaswom Board itself"
+   ],
+   "research_notes": "The two sources disagree on which image is primary (recorded as two disputed claims). F-S7 is internally inconsistent on dating ('7th century AD' and '6th to 8th centuries CE' against '8th century BC' for the linga group); only the CE dating is stated in the claim and the inconsistency is explained in its conflict_note. Kerala Tourism and DTPC Kollam are separate bodies but both are public tourism publishers using the same web vendor; their texts differ, so they were counted as two sources for location and basic layout only. Coordinates are Kerala Tourism's (F-S6); the DTPC map embed gives 8.889592, 76.905236, slightly east. The deities array follows Kerala Tourism's classification; see the disputed claims. Malayalam renderings of place names in statement_ml are the translator's own, except 'കൊത്തിയ കല്ല്', which re-renders the romanised gloss given by F-S7. The DTPC Kollam listing (F-S18) also names the site as 'Kottukal Cave Temple'. Quotations are as shown by the fetch digest."
+  },
+  {
+   "slug_hint": "achankovil-sastha-temple-achankovil",
+   "site_type": "temple",
+   "district": "Kollam",
+   "locality": "Achankovil (Achencoil)",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Achankovil Sastha Temple",
+     "kind": "primary",
+     "source": "F-S9",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "ml",
+     "script": "Mlym",
+     "name": "അച്ചൻകോവിൽ ശാസ്താക്ഷേത്രം",
+     "kind": "primary",
+     "source": "F-S8",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Achankovil Sree Dharmasastha Temple",
+     "kind": "alternate",
+     "source": "F-S18",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Achencoil",
+     "kind": "alternate",
+     "source": "F-S3",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": null,
+   "deities": [
+    {
+     "name_en": "Sastha",
+     "local_name_en": "Ayyappa (Dharmasastha)",
+     "name_ml": null,
+     "role": "presiding",
+     "source": "F-S14"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Mandala Pooja",
+     "name_ml": null,
+     "timing": "December-January",
+     "source": "F-S3"
+    },
+    {
+     "name_en": "Festival at Revathi",
+     "name_ml": null,
+     "timing": "January-February",
+     "source": "F-S3"
+    }
+   ],
+   "claims": [
+    {
+     "type": "deity",
+     "statement": "Achankovil is a temple of Sastha (Ayyappa) in Kollam district.",
+     "statement_ml": "കൊല്ലം ജില്ലയിലെ ഒരു ശാസ്താക്ഷേത്രമാണ് (അയ്യപ്പക്ഷേത്രം) അച്ചൻകോവിൽ.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S3",
+       "locator": "Entry 'Achencoil'",
+       "summary": "The Kollam district website lists Achencoil among its places of interest and describes it as a Sastha temple.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S14",
+       "locator": "Page title and body",
+       "summary": "Kerala Tourism calls it a temple dedicated to Lord Ayyappa in Kollam and refers to it as the Achankovil Sastha Temple.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S18",
+       "locator": "List entry",
+       "summary": "The district tourism council lists it as 'Achankovil Sree Dharmasastha Temple' among the places of worship of Kollam.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S8",
+       "locator": "Page heading (Malayalam)",
+       "summary": "The Malayalam heading names it as the Achankovil Sastha temple (same organisation as F-S14).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "The temple stands deep inside forest; Kerala Tourism notes that the way to it passes the Manalar and Kumbuvurutty waterfalls.",
+     "statement_ml": "വനത്തിനുള്ളിലാണ് ക്ഷേത്രം; ഇവിടേക്കുള്ള വഴി Manalar, Kumbuvurutty വെള്ളച്ചാട്ടങ്ങൾ കടന്നാണെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S3",
+       "locator": "Entry 'Achencoil'",
+       "summary": "Says the Sastha temple is situated amid dense forest.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S14",
+       "locator": "Page body",
+       "summary": "Describes a forest temple in the depths of a lush forest and says the route passes the Manalar and Kumbuvurutty waterfalls.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to tradition, the temple was consecrated by Parasurama, who is regarded as an incarnation of Vishnu.",
+     "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, വിഷ്ണുവിന്റെ അവതാരമായി കരുതപ്പെടുന്ന പരശുരാമനാണ് ക്ഷേത്രപ്രതിഷ്ഠ നടത്തിയത്.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S14",
+       "locator": "Page body",
+       "summary": "Says the temple is said to have been consecrated by Lord Parasurama, an incarnation of Vishnu.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to a belief repeated on the district website, the Sastha idol was installed several centuries before the Christian era; the page offers no evidence for this.",
+     "statement_ml": "ക്രിസ്തുവർഷം തുടങ്ങുന്നതിന് നൂറ്റാണ്ടുകൾ മുമ്പാണ് ഇവിടത്തെ ശാസ്താവിഗ്രഹം പ്രതിഷ്ഠിച്ചതെന്ന ഒരു വിശ്വാസം ജില്ലാ വെബ്സൈറ്റ് ആവർത്തിക്കുന്നു; ഇതിന് തെളിവൊന്നും ആ പേജ് നൽകുന്നില്ല.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S3",
+       "locator": "Entry 'Achencoil'",
+       "summary": "Says the idol of Sastha is supposed to have been installed several centuries before the Christian era, without citing a source.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "Kerala Tourism counts Achankovil among a group of Sastha temples together with Kulathupuzha, Aryankavu, Sabarimala and Kanthamala.",
+     "statement_ml": "കുളത്തൂപ്പുഴ, ആര്യങ്കാവ്, ശബരിമല, കാന്തമല എന്നിവയ്ക്കൊപ്പം ശാസ്താക്ഷേത്രങ്ങളുടെ ഒരു കൂട്ടത്തിൽ കേരള ടൂറിസം അച്ചൻകോവിലിനെ ഉൾപ്പെടുത്തുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S14",
+       "locator": "Page body",
+       "summary": "Describes the temple as one of the Sastha temples along with Kulathupuzha, Aryankavu, Sabarimala and Kanthamala.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "Local belief credits the temple with healing power, especially for the bites of poisonous snakes.",
+     "statement_ml": "ക്ഷേത്രത്തിന് രോഗശാന്തി നൽകാനുള്ള ശക്തിയുണ്ടെന്നും, പ്രത്യേകിച്ച് വിഷപ്പാമ്പുകടിയേറ്റവർക്ക് ഇവിടെ സൗഖ്യം ലഭിക്കുമെന്നും നാട്ടുവിശ്വാസമുണ്ട്.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S14",
+       "locator": "Page body",
+       "summary": "Reports a local belief in the temple's healing power, particularly for poisonous snake bites.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The district website names two important festivals: Mandala Pooja in December-January and a festival at 'Revathi' in January-February.",
+     "statement_ml": "രണ്ട് പ്രധാന ഉത്സവങ്ങളാണ് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നത്: ഡിസംബർ-ജനുവരിയിലെ മണ്ഡലപൂജയും ജനുവരി-ഫെബ്രുവരിയിലെ 'രേവതി' ഉത്സവവും.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S3",
+       "locator": "Entry 'Achencoil'",
+       "summary": "Names Mandala Pooja (December-January) and the festival at Revathi (January-February) as the two important festivals.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "The Therotam (chariot festival) and the Pushpabhishekam (ritual offering of flowers) are the notable features of these festivals. The district website adds its own claim that no other temple in South India offers flowers to the deity so lavishly.",
+     "statement_ml": "തേരോട്ടവും (രഥോത്സവം) പുഷ്പാഭിഷേകവും (പൂക്കൾ കൊണ്ടുള്ള അഭിഷേകം) ആണ് ഈ ഉത്സവങ്ങളുടെ പ്രധാന സവിശേഷതകൾ. ദക്ഷിണേന്ത്യയിലെ മറ്റൊരു ക്ഷേത്രത്തിലും ഇത്ര സമൃദ്ധമായി പൂക്കൾ അർപ്പിക്കുന്നില്ലെന്ന് ജില്ലാ വെബ്സൈറ്റ് സ്വന്തം നിലയിൽ അവകാശപ്പെടുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S3",
+       "locator": "Entry 'Achencoil'",
+       "summary": "Lists the chariot festival (Therotam) and the flower offering (Pushpabhishekam) as notable features and makes the comparative claim about flowers.",
+       "supports": true,
+       "quote": "In no other temple of the South India are flowers offered to the deity so lavishly.",
+       "quote_lang": "en"
+      }
+     ]
+    }
+   ],
+   "summary_en": "Achankovil in Kollam district is a forest temple of Sastha (Ayyappa), which Kerala Tourism counts among a group of Sastha temples that includes Sabarimala. The district website records Mandala Pooja in December-January and a festival at Revathi in January-February, with a chariot festival (Therotam) and a lavish offering of flowers (Pushpabhishekam) as their notable features. Tradition holds that Parasurama consecrated the temple, and local belief credits it with healing snake bites.",
+   "summary_ml": "കൊല്ലം ജില്ലയിലെ വനത്തിനുള്ളിലുള്ള ശാസ്താക്ഷേത്രമാണ് (അയ്യപ്പക്ഷേത്രം) അച്ചൻകോവിൽ; ശബരിമല ഉൾപ്പെടുന്ന ശാസ്താക്ഷേത്രങ്ങളുടെ കൂട്ടത്തിൽ കേരള ടൂറിസം ഇതിനെ ഉൾപ്പെടുത്തുന്നു. ഡിസംബർ-ജനുവരിയിലെ മണ്ഡലപൂജയും ജനുവരി-ഫെബ്രുവരിയിലെ രേവതി ഉത്സവവും ജില്ലാ വെബ്സൈറ്റ് രേഖപ്പെടുത്തുന്നു; തേരോട്ടവും സമൃദ്ധമായ പുഷ്പാഭിഷേകവുമാണ് ഇവയുടെ സവിശേഷതകൾ. പരശുരാമനാണ് പ്രതിഷ്ഠ നടത്തിയതെന്നാണ് പാരമ്പര്യം; പാമ്പുകടിയേറ്റവർക്ക് ഇവിടെ സൗഖ്യം ലഭിക്കുമെന്ന നാട്ടുവിശ്വാസവുമുണ്ട്.",
+   "image": null,
+   "missing": [
+    "Managing body",
+    "Distances, nearest towns and the river or forest range",
+    "Details of the idol and of how the snake-bite healing tradition is practised (looked for; not on the fetched pages)",
+    "Coordinates",
+    "Malayalam-calendar timing of the festivals",
+    "The DTPC Kollam page (dtpckollam.com/destination/achankovil-sree-dharmasastha-temple), not opened"
+   ],
+   "research_notes": "Two independent government sources: the Kollam district website (F-S3) for festivals and Kerala Tourism (F-S14) for setting and traditions; they agree only on the deity and the forest setting. The Malayalam name was read from the heading of a Kerala Tourism 'service providers' page (F-S8) through a summarising tool and should be re-checked. 'Revathi' is given by F-S3 without explanation (it reads as a star-day name). The two origin statements (Parasurama; an idol installed centuries before the Christian era) are both unsourced and recorded as tradition. Waterfall names are as spelt by the digest. Malayalam renderings of place and festival names in statement_ml are the translator's own."
+  },
+  {
+   "slug_hint": "kottarakkara-sree-mahaganapathi-temple-kottarakkara",
+   "site_type": "temple",
+   "district": "Kollam",
+   "locality": "Kottarakkara",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Kottarakkara Sree Mahaganapathi Temple",
+     "kind": "primary",
+     "source": "F-S16",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Kottarakkara Ganapathy Temple",
+     "kind": "alternate",
+     "source": "F-S18",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Kottarakkara Temple",
+     "kind": "alternate",
+     "source": "F-S8",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": {
+    "lat": 9.000909,
+    "lng": 76.770042,
+    "accuracy": "approximate",
+    "method": "stated_in_source",
+    "source": "F-S16"
+   },
+   "deities": [
+    {
+     "name_en": "Shiva",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "presiding",
+     "source": "F-S16"
+    },
+    {
+     "name_en": "Ganesha",
+     "local_name_en": "Mahaganapathi",
+     "name_ml": null,
+     "role": "subsidiary",
+     "source": "F-S16"
+    }
+   ],
+   "festivals": [],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The temple is in Kottarakkara town in Kollam district; Kerala Tourism places it about 80 km from Thiruvananthapuram.",
+     "statement_ml": "കൊല്ലം ജില്ലയിലെ കൊട്ടാരക്കര പട്ടണത്തിലാണ് ക്ഷേത്രം; തിരുവനന്തപുരത്തുനിന്ന് ഏകദേശം 80 കിലോമീറ്റർ അകലെയാണിതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S16",
+       "locator": "Page body and location block",
+       "summary": "Places the temple in Kottarakkara town, Kollam district, around 80 km from Thiruvananthapuram, and gives coordinates.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S18",
+       "locator": "List entry 'Kottarakkara Ganapathy Temple'",
+       "summary": "The district tourism council lists the Kottarakkara Ganapathy Temple among the places of worship of Kollam (name and link only).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The main deity is Shiva, and Kerala Tourism lists the temple among Shiva temples.",
+     "statement_ml": "ശിവനാണ് പ്രധാന പ്രതിഷ്ഠ; ശിവക്ഷേത്രങ്ങളുടെ കൂട്ടത്തിലാണ് കേരള ടൂറിസം ഇതിനെ ഉൾപ്പെടുത്തിയിരിക്കുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S16",
+       "locator": "Page body and category",
+       "summary": "Says the main deity is Lord Shiva and files the temple under Shiva temples.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "Although Shiva is the main deity, the temple is best known for its sub-shrine of Ganesha (Ganapathy), and it is under Ganapathy's name that both Kerala Tourism and the district tourism council list it.",
+     "statement_ml": "പ്രധാന പ്രതിഷ്ഠ ശിവനാണെങ്കിലും ഗണപതിയുടെ ഉപദേവാലയത്തിന്റെ പേരിലാണ് ക്ഷേത്രം ഏറെ പ്രസിദ്ധം; കേരള ടൂറിസവും ജില്ലാ ടൂറിസം പ്രമോഷൻ കൗൺസിലും ഗണപതിയുടെ പേരിലാണ് ക്ഷേത്രത്തെ പട്ടികപ്പെടുത്തുന്നത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S16",
+       "locator": "Page title and body",
+       "summary": "Titles the page 'Kottarakkara Sree Mahaganapathi Temple' and says the temple is renowned for its sub-shrine dedicated to Lord Ganesha.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S18",
+       "locator": "List entry",
+       "summary": "Lists the temple as 'Kottarakkara Ganapathy Temple'; supports the name only, not the statement about the sub-shrine.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "offering",
+     "statement": "The temple is famous for its Unniyappam, a sweet snack of rice and banana fried in ghee.",
+     "statement_ml": "അരിയും പഴവും ചേർത്ത് നെയ്യിൽ വറുത്തെടുക്കുന്ന മധുരപലഹാരമായ ഉണ്ണിയപ്പത്തിന് ഈ ക്ഷേത്രം പ്രസിദ്ധമാണ്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S16",
+       "locator": "Page body",
+       "summary": "Says the temple is famous for its Unniyappam and describes it as a sweet ghee-fried snack made with rice and bananas.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "Kerala Tourism describes the temple as centuries old, but its page gives no date or historical detail.",
+     "statement_ml": "ക്ഷേത്രത്തിന് നൂറ്റാണ്ടുകളുടെ പഴക്കമുണ്ടെന്ന് കേരള ടൂറിസം പറയുന്നു; എന്നാൽ കാലമോ ചരിത്രവിവരങ്ങളോ ആ പേജ് നൽകുന്നില്ല.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S16",
+       "locator": "Page body",
+       "summary": "Calls the temple centuries old and speaks of a unique style of architecture and an intriguing past without giving details.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S1",
+       "locator": "Entry 'Kottarakkara Sree Mahaganapathi Temple'",
+       "summary": "The district list teaser repeats that the temple is centuries old (same organisation).",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "The Kottarakkara Sree Mahaganapathi Temple stands in Kottarakkara town, Kollam district. Shiva is the main deity, but the temple is best known for its sub-shrine of Ganesha, after whom it is popularly named, and for its Unniyappam offering. Kerala Tourism describes it as centuries old without giving a date.",
+   "summary_ml": "കൊല്ലം ജില്ലയിലെ കൊട്ടാരക്കര പട്ടണത്തിലാണ് കൊട്ടാരക്കര ശ്രീ മഹാഗണപതി ക്ഷേത്രം. ശിവനാണ് പ്രധാന പ്രതിഷ്ഠയെങ്കിലും, ഗണപതിയുടെ ഉപദേവാലയത്തിന്റെ പേരിലും ഉണ്ണിയപ്പത്തിന്റെ പേരിലുമാണ് ക്ഷേത്രം ഏറെ പ്രസിദ്ധം; ഗണപതിയുടെ പേരിലാണ് ഇത് പൊതുവേ അറിയപ്പെടുന്നത്. ക്ഷേത്രത്തിന് നൂറ്റാണ്ടുകളുടെ പഴക്കമുണ്ടെന്ന് കേരള ടൂറിസം പറയുന്നു, എന്നാൽ കാലം വ്യക്തമാക്കുന്നില്ല.",
+   "image": null,
+   "missing": [
+    "Managing body (no fetched page states it)",
+    "The temple's own website: kottarakaramahaganapathi.org, linked from Kerala Tourism, returned only a bot-verification page",
+    "History, period and the origin legend of the Ganapathy image (looked for; not on the fetched page)",
+    "Festivals and their timing",
+    "Other subsidiary deities and the layout of the shrines",
+    "Malayalam-script name from a fetched source",
+    "The DTPC Kollam page (dtpckollam.com/destination/-kottarakkara-ganapathy-temple), refused by the shared fetch limit"
+   ],
+   "research_notes": "THIN RECORD: it rests on one very short Kerala Tourism page (F-S16); the DTPC list (F-S18) confirms only the name and the district. The fifth claim reports the page's undated 'centuries old' wording and adds little. The Kollam district website's Culture & Heritage page (F-S17) mentions Kottarakkara Thampuran in connection with Ramanattam but says nothing about the temple, so no link is recorded. Coordinates are those shown by Kerala Tourism. Malayalam renderings of names in statement_ml and summary_ml are the translator's own. A reviewer may prefer to hold this record back until the official site or the DTPC page has been read."
+  },
+  {
+   "slug_hint": "sabarimala-ayyappa-temple-sabarimala",
+   "site_type": "temple",
+   "district": "Pathanamthitta",
+   "locality": "Sabarimala",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Sabarimala",
+     "kind": "primary",
+     "source": "F-S10",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": {
+    "lat": 9.434561,
+    "lng": 77.081313,
+    "accuracy": "approximate",
+    "method": "stated_in_source",
+    "source": "F-S10"
+   },
+   "deities": [
+    {
+     "name_en": "Ayyappa",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "presiding",
+     "source": "F-S10"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Vishu Vilakku",
+     "name_ml": null,
+     "timing": "April",
+     "source": "F-S4"
+    },
+    {
+     "name_en": "Mandalapooja",
+     "name_ml": null,
+     "timing": "November-December",
+     "source": "F-S4"
+    },
+    {
+     "name_en": "Makaravilakku",
+     "name_ml": null,
+     "timing": "Mid-January, coinciding with Sankramam",
+     "source": "F-S4"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "Sabarimala lies in dense forest in the Western Ghats, in Pathanamthitta district.",
+     "statement_ml": "പത്തനംതിട്ട ജില്ലയിൽ പശ്ചിമഘട്ടത്തിലെ നിബിഡവനത്തിലാണ് ശബരിമല.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S10",
+       "locator": "Page body",
+       "summary": "Places the temple inside the Periyar Tiger Reserve in Pathanamthitta district.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Sabarimala'",
+       "summary": "The Pathanamthitta district website describes the shrine as set in dense forest in the Western Ghats.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "Kerala Tourism places the temple inside the Periyar Tiger Reserve, on a hilltop about 3,000 feet above sea level, and notes that it is open to devotees only on certain days and seasons.",
+     "statement_ml": "പെരിയാർ കടുവാ സങ്കേതത്തിനുള്ളിൽ, സമുദ്രനിരപ്പിൽനിന്ന് ഏകദേശം 3,000 അടി ഉയരത്തിലുള്ള മലമുകളിലാണ് ക്ഷേത്രമെന്നും, ചില ദിവസങ്ങളിലും സീസണുകളിലും മാത്രമേ ഭക്തർക്ക് പ്രവേശനമുള്ളൂവെന്നും കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S10",
+       "locator": "Page body",
+       "summary": "Gives the tiger-reserve setting, the hilltop height of about 3,000 feet above sea level, and says the temple is open only on certain days and seasons, with rituals and restrictions for visitors that the page does not detail.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The temple is dedicated to Ayyappa.",
+     "statement_ml": "അയ്യപ്പനാണ് ക്ഷേത്രത്തിലെ പ്രതിഷ്ഠ.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S10",
+       "locator": "Page title and body",
+       "summary": "Calls Sabarimala the hill shrine of Lord Ayyappa and says the temple is dedicated to him.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Sabarimala'",
+       "summary": "Describes the shrine as the sacred abode of Lord Ayyappa.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to tradition, Ayyappa is the son of Shiva and Mohini, the female form of Vishnu, and is regarded as an incarnation of Dharma Shastha. Tradition also holds that he lived his human life as the son of the Raja of Pandalam.",
+     "statement_ml": "പാരമ്പര്യമനുസരിച്ച്, ശിവന്റെയും വിഷ്ണുവിന്റെ സ്ത്രീരൂപമായ മോഹിനിയുടെയും പുത്രനാണ് അയ്യപ്പൻ; ധർമ്മശാസ്താവിന്റെ അവതാരമായും അദ്ദേഹത്തെ കണക്കാക്കുന്നു. പന്തളം രാജാവിന്റെ പുത്രനായാണ് അയ്യപ്പൻ മനുഷ്യജീവിതം നയിച്ചതെന്നും പാരമ്പര്യം പറയുന്നു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S10",
+       "locator": "Page body",
+       "summary": "Relates the lore that Ayyappa is the son of Shiva and Mohini (Vishnu's feminine form) and is believed to be an incarnation of Dharma Shastha.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Pandalam'",
+       "summary": "Associates Pandalam with Ayyappa's human life as the son of the Raja of Pandalam.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Kerala Tourism describes a sanctum with a gold-plated roof topped by four golden finials, two mandapams, and a balikalpura that houses the altar; the conical roof and the sopanam steps are covered with gold. Devotees climb the Pathinettu thripadikal, the 18 sacred steps, and the flagstaff was installed in 1969.",
+     "statement_ml": "സ്വർണ്ണം പൂശിയ മേൽക്കൂരയും അതിനു മുകളിൽ നാല് സ്വർണ്ണത്താഴികക്കുടങ്ങളുമുള്ള ശ്രീകോവിൽ, രണ്ട് മണ്ഡപങ്ങൾ, ബലിക്കല്ല് ഉൾക്കൊള്ളുന്ന ബലിക്കൽപ്പുര എന്നിവ കേരള ടൂറിസം വിവരിക്കുന്നു; കോണാകൃതിയിലുള്ള മേൽക്കൂരയും സോപാനവും സ്വർണ്ണം പൊതിഞ്ഞതാണ്. പതിനെട്ടു തൃപ്പടികൾ എന്ന 18 പുണ്യപടികൾ ഭക്തർ കയറുന്നു; കൊടിമരം 1969-ലാണ് സ്ഥാപിച്ചത്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S10",
+       "locator": "Architecture section",
+       "summary": "Describes the gold-plated sanctum roof with four golden finials, two mandapams, the balikalpura, the gold-covered conical roof and sopanam, the 18 sacred steps, and a flagstaff installed in 1969.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The district website names Vishu Vilakku in April, Mandalapooja in November-December and Makaravilakku in mid-January, coinciding with Sankramam, as the major festivals.",
+     "statement_ml": "ഏപ്രിലിലെ വിഷുവിളക്ക്, നവംബർ-ഡിസംബറിലെ മണ്ഡലപൂജ, ജനുവരി മധ്യത്തിൽ സംക്രമത്തോടൊപ്പം വരുന്ന മകരവിളക്ക് എന്നിവയാണ് പ്രധാന ഉത്സവങ്ങളെന്ന് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Sabarimala'",
+       "summary": "Lists Vishu Vilakku (April), Mandalapooja (November-December) and Makaravilakku (mid-January, coinciding with Sankramam) as the major festivals.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "Three days before Makaravilakku, the sacred ornaments of Ayyappa are carried in procession from Pandalam to Sabarimala.",
+     "statement_ml": "മകരവിളക്കിന് മൂന്നു ദിവസം മുമ്പ് അയ്യപ്പന്റെ തിരുവാഭരണങ്ങൾ പന്തളത്തുനിന്ന് ശബരിമലയിലേക്ക് ഘോഷയാത്രയായി കൊണ്ടുപോകുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Pandalam'",
+       "summary": "Says the sacred ornaments of Ayyappa are taken in procession from Pandalam to Sabarimala three days before Makaravilakku, and that pilgrims often stop at the Valiyakoikal Temple at Pandalam on the way.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "visitor_info",
+     "statement": "The district website gives the distance as 72 km from Pathanamthitta town and describes the traditional route as starting from Erumeli (40 km), with other routes from Vandiperiyar, Uppupara and Chalakkayam via Plappally. Pampa, also called Thriveni Sangamam, is the main halting point on the way.",
+     "statement_ml": "പത്തനംതിട്ട പട്ടണത്തിൽനിന്ന് 72 കിലോമീറ്ററാണ് ദൂരമെന്ന് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു; പരമ്പരാഗത പാത എരുമേലിയിൽനിന്നാണ് (40 കി.മീ.), വണ്ടിപ്പെരിയാർ, ഉപ്പുപാറ, പ്ലാപ്പള്ളി വഴി ചാലക്കയം എന്നിവിടങ്ങളിൽനിന്നും പാതകളുണ്ട്. ത്രിവേണി സംഗമം എന്നും അറിയപ്പെടുന്ന പമ്പയാണ് യാത്രയിലെ പ്രധാന ഇടത്താവളം.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S4",
+       "locator": "Entries 'Sabarimala' and 'Pampa River'",
+       "summary": "Gives 72 km from Pathanamthitta town, 191 km from Thiruvananthapuram and 210 km from Kochi; the traditional route from Erumeli (40 km) and other routes from Vandiperiyar, Uppupara and Chalakkayam via Plappally; and describes Pampa (Thriveni Sangamam) as the main halting point.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "Sabarimala, dedicated to Ayyappa, lies in dense forest in the Western Ghats in Pathanamthitta district; Kerala Tourism places it inside the Periyar Tiger Reserve on a hilltop about 3,000 feet above sea level. Kerala Tourism describes a gold-roofed sanctum and the 18 sacred steps that devotees climb, and the district website names Vishu Vilakku, Mandalapooja and Makaravilakku as the major festivals. Tradition regards Ayyappa as the son of Shiva and Mohini who lived as the son of the Raja of Pandalam, from where his sacred ornaments are carried in procession before Makaravilakku.",
+   "summary_ml": "അയ്യപ്പന് സമർപ്പിച്ച ശബരിമല പത്തനംതിട്ട ജില്ലയിൽ പശ്ചിമഘട്ടത്തിലെ നിബിഡവനത്തിലാണ്; പെരിയാർ കടുവാ സങ്കേതത്തിനുള്ളിൽ, സമുദ്രനിരപ്പിൽനിന്ന് ഏകദേശം 3,000 അടി ഉയരമുള്ള മലമുകളിലാണിതെന്ന് കേരള ടൂറിസം പറയുന്നു. സ്വർണ്ണമേൽക്കൂരയുള്ള ശ്രീകോവിലും ഭക്തർ കയറുന്ന 18 പുണ്യപടികളും കേരള ടൂറിസം വിവരിക്കുന്നു; വിഷുവിളക്ക്, മണ്ഡലപൂജ, മകരവിളക്ക് എന്നിവയാണ് പ്രധാന ഉത്സവങ്ങളെന്ന് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു. ശിവന്റെയും മോഹിനിയുടെയും പുത്രനായ അയ്യപ്പൻ പന്തളം രാജാവിന്റെ പുത്രനായി ജീവിച്ചുവെന്നാണ് പാരമ്പര്യം; മകരവിളക്കിനു മുമ്പ് തിരുവാഭരണങ്ങൾ പന്തളത്തുനിന്ന് ഘോഷയാത്രയായി കൊണ്ടുവരുന്നു.",
+   "image": null,
+   "missing": [
+    "Managing body: no fetched page states who administers the temple (the Travancore Devaswom Board's About page shows Sabarimala only in menu labels and names no temple)",
+    "Malayalam-script name from a fetched source",
+    "Pilgrimage customs (the vow period, the irumudi, entry rules), which were looked for but are not described on the fetched pages",
+    "History of the shrine beyond the 1969 flagstaff",
+    "The official Sabarimala website (the district page shows a link label but no URL)"
+   ],
+   "research_notes": "Two government sources (Kerala Tourism F-S10 and the district website F-S4) cover different aspects, so only location and deity are multi_source. Kerala Tourism's page is silent on festival dates and on customs; the district page supplied festivals and routes. The Travancore Devaswom Board's About page (F-S19) was opened to confirm administration: it has Sabarimala sections in its navigation (temple calendar, master plan, pooja timing) but does not state that the Board administers the temple, so managing_body is left null. Kerala Tourism's Achankovil page (F-S14) names Sabarimala among a group of Sastha temples. The term 'Pathinettu thripadikal' is as the digest gave it. Coordinates are those shown by Kerala Tourism. Malayalam renderings of names in statement_ml are the translator's own and were not seen in a fetched source. Unopened: keralatourism.org/malayalam/related-destinations/sabarimala-temple/ds47 (a lead for the Malayalam name)."
+  },
+  {
+   "slug_hint": "aranmula-parthasarathy-temple-aranmula",
+   "site_type": "temple",
+   "district": "Pathanamthitta",
+   "locality": "Aranmula",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Aranmula Parthasarathy Temple",
+     "kind": "primary",
+     "source": "F-S11",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": {
+    "lat": 9.328,
+    "lng": 76.687614,
+    "accuracy": "approximate",
+    "method": "stated_in_source",
+    "source": "F-S11"
+   },
+   "deities": [
+    {
+     "name_en": "Krishna",
+     "local_name_en": "Parthasarathy",
+     "name_ml": null,
+     "role": "presiding",
+     "source": "F-S11"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Vallasadya",
+     "name_ml": null,
+     "timing": "Served daily from mid-August to the beginning of October",
+     "source": "F-S11"
+    },
+    {
+     "name_en": "Aranmula Vallamkali (snake boat race)",
+     "name_ml": null,
+     "timing": "During the Onam festival",
+     "source": "F-S4"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The temple stands on the banks of the river Pamba at Aranmula in Pathanamthitta district.",
+     "statement_ml": "പത്തനംതിട്ട ജില്ലയിലെ ആറന്മുളയിൽ പമ്പാനദിയുടെ തീരത്താണ് ക്ഷേത്രം.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S11",
+       "locator": "Page body and location block",
+       "summary": "Places the temple on the banks of the River Pamba in Aranmula, Pathanamthitta district, and gives coordinates.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Aranmula'",
+       "summary": "The district website describes Aranmula as a small temple town bounded by hills and the Pampa river.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The temple is dedicated to Krishna; Kerala Tourism lists it among Vishnu temples.",
+     "statement_ml": "ശ്രീകൃഷ്ണനാണ് പ്രതിഷ്ഠ; വിഷ്ണുക്ഷേത്രങ്ങളുടെ കൂട്ടത്തിലാണ് കേരള ടൂറിസം ഇതിനെ ഉൾപ്പെടുത്തിയിരിക്കുന്നത്.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S11",
+       "locator": "Page body and category",
+       "summary": "Says the temple is dedicated to Lord Krishna and files it under Vishnu temples.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Aranmula'",
+       "summary": "Says the temple at Aranmula is dedicated to Lord Krishna.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "The temple is built in the traditional Kerala style; its roof and some of its pillars carry intricate wood carvings of episodes from the Ramayana and the Mahabharata.",
+     "statement_ml": "പരമ്പരാഗത കേരളീയ ശൈലിയിലാണ് ക്ഷേത്രനിർമ്മാണം; മേൽക്കൂരയിലും ചില തൂണുകളിലും രാമായണ-മഹാഭാരത കഥകൾ ചിത്രീകരിക്കുന്ന സൂക്ഷ്മമായ ദാരുശില്പങ്ങളുണ്ട്.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S11",
+       "locator": "Architecture section",
+       "summary": "Describes traditional Kerala architecture with intricate wood carvings on the roof and some pillars showing stories from the two epics.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Kerala Tourism says the shrine has wall paintings dating from the early 18th century CE.",
+     "statement_ml": "പതിനെട്ടാം നൂറ്റാണ്ടിന്റെ തുടക്കത്തിലേതായ ചുമർചിത്രങ്ങൾ ക്ഷേത്രത്തിലുണ്ടെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S11",
+       "locator": "Architecture section",
+       "summary": "States that the shrine has wall paintings going back to the early 18th century CE.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "ritual",
+     "statement": "The Vallasadya is a ritual feast of up to 64 dishes, served daily from mid-August to the beginning of October; feeding the rowers of the snake boats is regarded as a sacred ritual of the temple.",
+     "statement_ml": "64 വിഭവങ്ങൾ വരെയുള്ള ആചാരപരമായ സദ്യയാണ് വള്ളസദ്യ; ഓഗസ്റ്റ് മധ്യം മുതൽ ഒക്ടോബർ ആദ്യം വരെ ദിവസവും ഇത് വിളമ്പുന്നു. പള്ളിയോടങ്ങളിലെ തുഴച്ചിൽക്കാർക്ക് സദ്യ നൽകുന്നത് ക്ഷേത്രത്തിലെ പുണ്യകർമ്മമായി കരുതപ്പെടുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S11",
+       "locator": "Festivals section",
+       "summary": "Describes the Valla sadya as a grand feast of up to 64 dishes, served daily from mid-August to early October, and says serving it to the snake-boat rowers is a sacred temple ritual; calls it the temple's most celebrated festival.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "A snake boat event, the Aranmula Vallamkali, is held during the Onam festival; Kerala Tourism notes that the neighbouring villages keep snake boats for it.",
+     "statement_ml": "ഓണക്കാലത്ത് ആറന്മുള വള്ളംകളി എന്ന പള്ളിയോട ജലമേള നടക്കുന്നു; സമീപ ഗ്രാമങ്ങൾക്ക് ഇതിനായി പള്ളിയോടങ്ങളുണ്ടെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S11",
+       "locator": "Festivals section",
+       "summary": "Says snake boat pageantry takes place during Onam and that neighbouring villages have snake boats used for the ritual; names the Vallamkali as one of the temple's notable events.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Aranmula'",
+       "summary": "Says the town's snake boat race, the Aranmula Vallamkali, is held during the week-long Onam festival.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "other",
+     "statement": "The district website describes Aranmula as a small temple town that is also known for the Aranmula Kannadi, a mirror made of bell metal, a craft it says is found nowhere else.",
+     "statement_ml": "ആറന്മുള ഒരു ചെറിയ ക്ഷേത്രനഗരമാണെന്നും, ഓട്ടുലോഹത്തിൽ നിർമ്മിക്കുന്ന ആറന്മുള കണ്ണാടിക്ക് പ്രസിദ്ധമാണെന്നും, ഈ കരകൗശലം മറ്റെങ്ങുമില്ലെന്നും ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Aranmula'",
+       "summary": "Says Aranmula is known for the Aranmula Kannadi, mirrors made of bell metal, a craft found nowhere else.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "legend",
+     "statement": "According to tradition recorded on the district website, the origin of the Aranmula mirror craft is linked to a divine visitation.",
+     "statement_ml": "ആറന്മുള കണ്ണാടി നിർമ്മാണത്തിന്റെ ഉത്ഭവം ഒരു ദൈവിക ദർശനവുമായി ബന്ധപ്പെട്ടതാണെന്ന പാരമ്പര്യം ജില്ലാ വെബ്സൈറ്റ് രേഖപ്പെടുത്തുന്നു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Aranmula'",
+       "summary": "Says the origin of the mirror craft is linked to a divine visitation, without further detail.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "The Aranmula Parthasarathy Temple, dedicated to Krishna, stands on the banks of the Pamba at Aranmula in Pathanamthitta district. Kerala Tourism describes a traditional Kerala-style building with wood carvings from the epics and early 18th-century wall paintings, and records the Vallasadya, a ritual feast of up to 64 dishes served to snake-boat rowers. The Aranmula Vallamkali snake boat event takes place during Onam, and the town is also known for its bell-metal mirror, the Aranmula Kannadi.",
+   "summary_ml": "ശ്രീകൃഷ്ണന് സമർപ്പിച്ച ആറന്മുള പാർത്ഥസാരഥി ക്ഷേത്രം പത്തനംതിട്ട ജില്ലയിലെ ആറന്മുളയിൽ പമ്പാതീരത്താണ്. ഇതിഹാസകഥകൾ കൊത്തിയ ദാരുശില്പങ്ങളും പതിനെട്ടാം നൂറ്റാണ്ടിന്റെ തുടക്കത്തിലെ ചുമർചിത്രങ്ങളുമുള്ള പരമ്പരാഗത കേരളീയ ശൈലിയിലുള്ള ക്ഷേത്രമാണിതെന്ന് കേരള ടൂറിസം വിവരിക്കുന്നു; പള്ളിയോടങ്ങളിലെ തുഴച്ചിൽക്കാർക്ക് വിളമ്പുന്ന, 64 വിഭവങ്ങൾ വരെയുള്ള വള്ളസദ്യയും അത് രേഖപ്പെടുത്തുന്നു. ഓണക്കാലത്താണ് ആറന്മുള വള്ളംകളി; ഓട്ടുലോഹത്തിൽ നിർമ്മിക്കുന്ന ആറന്മുള കണ്ണാടിക്കും ഈ നാട് പ്രസിദ്ധമാണ്.",
+   "image": null,
+   "missing": [
+    "History, founding period and origin legend of the temple (none on the fetched pages)",
+    "Managing body",
+    "Malayalam-script name from a fetched source",
+    "The exact day of the boat race in the Malayalam calendar",
+    "The annual temple festival and other observances",
+    "Kerala Tourism's second page (keralatourism.org/destination/aranmula-parthasarathy-temple/564), not opened"
+   ],
+   "research_notes": "Kerala Tourism (F-S11) and the district website (F-S4) are both government sources but separate organisations; they agree on location, deity and the Onam boat event. The district entry is about the town, and its remarks on the metal mirror do not explicitly tie the craft to the temple. The epithet Parthasarathy is taken from the temple's name as printed by Kerala Tourism. Coordinates are those shown by Kerala Tourism. Malayalam renderings of names in statement_ml are the translator's own."
+  },
+  {
+   "slug_hint": "thrikkakkudi-rock-cut-cave-temple-kaviyoor",
+   "site_type": "cave_temple",
+   "district": "Pathanamthitta",
+   "locality": "Kaviyoor",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Thrikkakkudi Cave Temple",
+     "kind": "primary",
+     "source": "F-S12",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Kaviyoor Rock Cut Temple",
+     "kind": "alternate",
+     "source": "F-S12",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Thekkekudi Cave Temple",
+     "kind": "alternate",
+     "source": "F-S9",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Kaviyoor Trikkukkudi Cave Temple",
+     "kind": "alternate",
+     "source": "F-S13",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": null,
+   "deities": [
+    {
+     "name_en": "Shiva",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "presiding",
+     "source": "F-S12"
+    },
+    {
+     "name_en": "Ganapathy",
+     "local_name_en": null,
+     "name_ml": null,
+     "role": "subsidiary",
+     "source": "F-S13"
+    }
+   ],
+   "festivals": [],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The cave temple is at Kaviyoor near Thiruvalla in Pathanamthitta district. Kerala Tourism gives the distance from Thiruvalla as about 9 km; Onmanorama puts Thiruvalla railway station about 5 km from Kaviyoor.",
+     "statement_ml": "പത്തനംതിട്ട ജില്ലയിൽ തിരുവല്ലയ്ക്കടുത്ത് കവിയൂരിലാണ് ഈ ഗുഹാക്ഷേത്രം. തിരുവല്ലയിൽനിന്ന് ഏകദേശം 9 കിലോമീറ്റർ എന്ന് കേരള ടൂറിസം പറയുന്നു; കവിയൂരിൽനിന്ന് തിരുവല്ല റെയിൽവേ സ്റ്റേഷനിലേക്ക് ഏകദേശം 5 കിലോമീറ്റർ എന്നാണ് ഓൺമനോരമ പറയുന്നത്.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S12",
+       "locator": "Page title and body",
+       "summary": "Calls it the Kaviyoor rock-cut temple in Pathanamthitta district, about 9 km from Thiruvalla.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S13",
+       "locator": "Article body",
+       "summary": "Places the temple at Kaviyoor in Pathanamthitta district, mentions the river Manimala, and gives Thiruvalla as the nearest railway station, about 5 km from Kaviyoor.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The shrine is dedicated to Shiva, worshipped in the form of a Shivalinga.",
+     "statement_ml": "ശിവനാണ് പ്രതിഷ്ഠ; ശിവലിംഗരൂപത്തിലാണ് ആരാധന.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S12",
+       "locator": "Page body",
+       "summary": "Says the temple is dedicated to Lord Shiva, worshipped as a Shivalinga.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S13",
+       "locator": "Article body",
+       "summary": "Names Lord Siva as the main deity, represented by a Sivalinga.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "The cave temple is dated to the 8th century CE; Onmanorama attributes this dating to historians.",
+     "statement_ml": "ഈ ഗുഹാക്ഷേത്രം ക്രി.വ. എട്ടാം നൂറ്റാണ്ടിലേതായാണ് കണക്കാക്കുന്നത്; ചരിത്രകാരന്മാരുടെ നിഗമനമായാണ് ഓൺമനോരമ ഇത് അവതരിപ്പിക്കുന്നത്.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S12",
+       "locator": "Page body",
+       "summary": "Describes it as an archaeological site dating to the 8th century AD.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S13",
+       "locator": "Article body",
+       "summary": "Says historians date it to as early as the eighth century AD.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Its architecture is described as being in the Pallava style, which Kerala Tourism calls rare in Kerala.",
+     "statement_ml": "പല്ലവ ശൈലിയിലുള്ളതാണ് ഇതിന്റെ വാസ്തുവിദ്യ; കേരളത്തിൽ അപൂർവമായ ശൈലിയാണിതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S12",
+       "locator": "Page body",
+       "summary": "Speaks of Pallava-style architecture of a kind rarely found in Kerala.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S13",
+       "locator": "Article body",
+       "summary": "Says the architecture closely resembles the Pallava style.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Near the main deity are carved figures of Ganapathy, a sage (Maharshi) and dwarapalakas (door guardians). The carvings are regarded as among the earliest stone sculptures in Kerala.",
+     "statement_ml": "പ്രധാന പ്രതിഷ്ഠയ്ക്കു സമീപം ഗണപതി, ഒരു മഹർഷി, ദ്വാരപാലകർ എന്നിവരുടെ ശില്പങ്ങളുണ്ട്. കേരളത്തിലെ ഏറ്റവും പഴക്കമുള്ള ശിലാശില്പങ്ങളിൽ പെടുന്നവയായാണ് ഇവ കണക്കാക്കപ്പെടുന്നത്.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S12",
+       "locator": "Page body",
+       "summary": "Lists figures of Ganesha, dwarapalakas and a sage (spelt 'Mahirshi') near the main deity and says the carvings are believed to be the earliest stone sculptures in Kerala.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S13",
+       "locator": "Article body",
+       "summary": "Lists idols of Ganapathy, a Maharshi and Dwarapalakas, and calls the engravings among the earliest examples of stone sculpture in Kerala.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "architecture",
+     "statement": "Onmanorama describes the Sivalinga as about three feet high, carved out of the rock and enshrined in a square cave.",
+     "statement_ml": "പാറയിൽ കൊത്തിയെടുത്ത, ഏകദേശം മൂന്നടി ഉയരമുള്ള ശിവലിംഗം ചതുരാകൃതിയിലുള്ള ഗുഹയിലാണ് പ്രതിഷ്ഠിച്ചിരിക്കുന്നതെന്ന് ഓൺമനോരമ വിവരിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S13",
+       "locator": "Article body",
+       "summary": "Gives the rock-cut Sivalinga's height as about three feet and says it is enshrined in a square cave.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "heritage_status",
+     "statement": "Onmanorama reports that the temple is preserved as a monument by the Archaeological Department; the article does not say whether this is the state or the central department.",
+     "statement_ml": "പുരാവസ്തു വകുപ്പ് ഈ ക്ഷേത്രത്തെ സ്മാരകമായി സംരക്ഷിക്കുന്നുവെന്ന് ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്യുന്നു; സംസ്ഥാന വകുപ്പാണോ കേന്ദ്ര വകുപ്പാണോ എന്ന് ലേഖനം വ്യക്തമാക്കുന്നില്ല.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S13",
+       "locator": "Article body",
+       "summary": "Says the Archaeological Department preserves the temple as a monument.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "The Thrikkakkudi rock-cut cave temple at Kaviyoor, near Thiruvalla in Pathanamthitta district, is a Shiva shrine with a Shivalinga, dated to the 8th century CE and described as Pallava in style. Figures of Ganapathy, a sage and door guardians are carved near the main deity and are regarded as among the earliest stone sculptures in Kerala. Onmanorama reports that the Archaeological Department preserves it as a monument.",
+   "summary_ml": "പത്തനംതിട്ട ജില്ലയിൽ തിരുവല്ലയ്ക്കടുത്ത് കവിയൂരിലുള്ള Thrikkakkudi ഗുഹാക്ഷേത്രം ശിവലിംഗപ്രതിഷ്ഠയുള്ള ശിവക്ഷേത്രമാണ്; ക്രി.വ. എട്ടാം നൂറ്റാണ്ടിലേതായി കണക്കാക്കുന്ന ഇതിന്റെ ശൈലി പല്ലവ ശൈലിയാണെന്ന് വിവരിക്കപ്പെടുന്നു. പ്രധാന പ്രതിഷ്ഠയ്ക്കു സമീപം കൊത്തിയ ഗണപതി, ഒരു മഹർഷി, ദ്വാരപാലകർ എന്നിവരുടെ ശില്പങ്ങൾ കേരളത്തിലെ ഏറ്റവും പഴക്കമുള്ള ശിലാശില്പങ്ങളിൽ പെടുന്നവയായി കണക്കാക്കപ്പെടുന്നു. പുരാവസ്തു വകുപ്പ് ഇതിനെ സ്മാരകമായി സംരക്ഷിക്കുന്നുവെന്ന് ഓൺമനോരമ റിപ്പോർട്ട് ചെയ്യുന്നു.",
+   "image": null,
+   "missing": [
+    "Confirmation of protected-monument status from the Archaeology Department itself (its website is unreachable)",
+    "Who conducts or manages worship at the shrine",
+    "Malayalam-script name from a fetched source",
+    "Festivals and legends (none on the fetched pages)",
+    "Coordinates",
+    "A scholarly source for the 8th-century dating and the Pallava attribution"
+   ],
+   "research_notes": "Independence caveat: the Kerala Tourism page (F-S12) and the Onmanorama article (F-S13) overlap in substance and partly in phrasing (Pallava style, eighth century, earliest stone sculptures, Ganapathy, Maharshi, Dwarapalakas), so they may descend from one older text. They are separate organisations and differ in details (name spelling, distances, the three-foot linga, the monument statement), so shared points are marked multi_source, but a reviewer may prefer single_source. The name is spelt three ways: 'Thrikkakkudi' (F-S12 text), 'Thekkekudi' (F-S12 URL and F-S9 list) and 'Trikkukkudi' (F-S13). F-S12's sentence that the temple 'stands at 5 feet in height' is unclear and was not used; F-S13 gives three feet for the linga. The two distance figures have different reference points and are not treated as a conflict. Kerala Tourism also lists 'The Rock Cut Cave Temple, Pathanamthitta' (/destination/rock-cut-cave-temple-pathanamthitta/390, not opened), which may be the same site. F-S13 also mentions a separate Hanuman temple on a hillock at Kaviyoor. The temple name is left in Roman letters in summary_ml because its spelling is unsettled; Malayalam renderings of place names in statement_ml are the translator's own."
+  },
+  {
+   "slug_hint": "kodumon-chilanthiyambalam-palliyara-bhagavathy-temple",
+   "site_type": "temple",
+   "district": "Pathanamthitta",
+   "locality": "Kodumon",
+   "names": [
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Kodumon Chilanthiyambalam",
+     "kind": "primary",
+     "source": "F-S15",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Palliyara Sree Bhagavathy Temple",
+     "kind": "alternate",
+     "source": "F-S15",
+     "as_found_in_source": true
+    },
+    {
+     "lang": "en",
+     "script": "Latn",
+     "name": "Chilanthi Ambalam",
+     "kind": "alternate",
+     "source": "F-S15",
+     "as_found_in_source": true
+    }
+   ],
+   "managing_body": null,
+   "location": null,
+   "deities": [
+    {
+     "name_en": "Bhagavathy",
+     "local_name_en": "Palliyara Sree Bhagavathy",
+     "name_ml": null,
+     "role": "presiding",
+     "source": "F-S15"
+    }
+   ],
+   "festivals": [
+    {
+     "name_en": "Annual festival",
+     "name_ml": null,
+     "timing": "Karthika asterism day in the Malayalam month of Vrishchikam (November/December)",
+     "source": "F-S15"
+    }
+   ],
+   "claims": [
+    {
+     "type": "location",
+     "statement": "The shrine is in Kodumon village in Pathanamthitta district; Kerala Tourism places it near the Sakthibhadra Samskarika Kendram complex.",
+     "statement_ml": "പത്തനംതിട്ട ജില്ലയിലെ കൊടുമൺ ഗ്രാമത്തിലാണ് ഈ ക്ഷേത്രം; ശക്തിഭദ്ര സാംസ്കാരിക കേന്ദ്രം സമുച്ചയത്തിനു സമീപമാണിതെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S15",
+       "locator": "Page body",
+       "summary": "Places the temple in Kodumon village, near the Sakthibhadra Samskarika Kendram complex.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Kodumon Chilanthiyambalam'",
+       "summary": "The Pathanamthitta district website lists Kodumon Chilanthiyambalam among the district's places of interest.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "Kerala Tourism gives the distance as 11 km from Pathanamthitta and 10 km from Adoor.",
+     "statement_ml": "പത്തനംതിട്ടയിൽനിന്ന് 11 കിലോമീറ്ററും അടൂരിൽനിന്ന് 10 കിലോമീറ്ററും ആണ് ദൂരമെന്ന് കേരള ടൂറിസം പറയുന്നു.",
+     "status": "disputed",
+     "conflict_note": "Kerala Tourism (F-S15) gives 11 km from Pathanamthitta (and 10 km from Adoor); the Pathanamthitta district website (F-S4) gives 15 km from Pathanamthitta town. The two may measure from different points; both figures are recorded and neither is preferred.",
+     "evidence": [
+      {
+       "source": "F-S15",
+       "locator": "Page body",
+       "summary": "States 10 km from Adoor and 11 km from Pathanamthitta.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Kodumon Chilanthiyambalam'",
+       "summary": "Gives 15 km from Pathanamthitta town instead.",
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "location",
+     "statement": "The district website gives the distance from Pathanamthitta town as 15 km.",
+     "statement_ml": "പത്തനംതിട്ട പട്ടണത്തിൽനിന്ന് 15 കിലോമീറ്ററാണ് ദൂരമെന്ന് ജില്ലാ വെബ്സൈറ്റ് പറയുന്നു.",
+     "status": "disputed",
+     "conflict_note": "Kerala Tourism (F-S15) gives 11 km from Pathanamthitta (and 10 km from Adoor); the Pathanamthitta district website (F-S4) gives 15 km from Pathanamthitta town. The two may measure from different points; both figures are recorded and neither is preferred.",
+     "evidence": [
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Kodumon Chilanthiyambalam'",
+       "summary": "States that the place is 15 km from Pathanamthitta town.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S15",
+       "locator": "Page body",
+       "summary": "Gives 11 km from Pathanamthitta instead.",
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "Kerala Tourism names the shrine the Palliyara Sree Bhagavathy Temple, popularly called Chilanthi Ambalam, and describes it as dedicated to a 'Spider deity' and as one of the few temples in India with this form of worship.",
+     "statement_ml": "പള്ളിയറ ശ്രീ ഭഗവതി ക്ഷേത്രം എന്നാണ് കേരള ടൂറിസം ഈ ക്ഷേത്രത്തെ വിളിക്കുന്നത്; ചിലന്തിയമ്പലം എന്ന പേരിലാണ് ഇത് പൊതുവേ അറിയപ്പെടുന്നത്. 'ചിലന്തി ദേവത'യ്ക്ക് സമർപ്പിച്ച, ഇന്ത്യയിൽ ഇത്തരം ആരാധനയുള്ള ചുരുക്കം ക്ഷേത്രങ്ങളിലൊന്നായി അത് ഇതിനെ വിവരിക്കുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S15",
+       "locator": "Page title and body",
+       "summary": "Gives the name Palliyara Sree Bhagavathy Temple, also called Chilanthi Ambalam; the title calls it a temple dedicated to a Spider deity and the body says it is one of the few in India with this form of worship.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "deity",
+     "statement": "The district website speaks of the goddess here as Mahalakshmi and says she is worshipped by people of all castes and creeds.",
+     "statement_ml": "ഇവിടത്തെ ദേവിയെ മഹാലക്ഷ്മിയായാണ് ജില്ലാ വെബ്സൈറ്റ് പരാമർശിക്കുന്നത്; എല്ലാ ജാതിമതസ്ഥരും ദേവിയെ ആരാധിക്കുന്നുവെന്നും അത് പറയുന്നു.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Kodumon Chilanthiyambalam'",
+       "summary": "Says the Mahalakshmi here is worshipped by people of all castes and creeds.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "tradition",
+     "statement": "According to local belief, worship here cures spider poisoning, and the well on the temple grounds is believed to cure skin diseases.",
+     "statement_ml": "ഇവിടത്തെ ആരാധന ചിലന്തിവിഷം ശമിപ്പിക്കുമെന്നാണ് വിശ്വാസം; ക്ഷേത്രവളപ്പിലെ കിണർ ത്വക്‌രോഗങ്ങൾ ഭേദമാക്കുമെന്നും വിശ്വസിക്കപ്പെടുന്നു.",
+     "status": "traditional_account",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S15",
+       "locator": "Page body",
+       "summary": "Says the temple is believed to cure spider poisoning and that devotees come for relief from spider bites or toxins.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Kodumon Chilanthiyambalam'",
+       "summary": "Says the well on the temple grounds is believed to cure skin diseases.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "festival",
+     "statement": "The annual festival falls on the day of the Karthika asterism in the Malayalam month of Vrishchikam (November-December).",
+     "statement_ml": "മലയാളമാസമായ വൃശ്ചികത്തിലെ (നവംബർ-ഡിസംബർ) കാർത്തിക നക്ഷത്രദിനത്തിലാണ് വാർഷികോത്സവം.",
+     "status": "single_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S15",
+       "locator": "Page body",
+       "summary": "Gives the Karthika asterism day in Vrishchikam (November/December) as the day of the annual festival.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "statement": "Kodumon is regarded as the birthplace of Sakthibhadra, author of the Sanskrit play Ascharya Choodamani; Kerala Tourism describes him as a 9th-century scholar and the play as one of the earliest original Sanskrit dramas of South India.",
+     "statement_ml": "'ആശ്ചര്യചൂഡാമണി' എന്ന സംസ്കൃത നാടകത്തിന്റെ കർത്താവായ ശക്തിഭദ്രന്റെ ജന്മസ്ഥലമായാണ് കൊടുമൺ അറിയപ്പെടുന്നത്; അദ്ദേഹം ഒൻപതാം നൂറ്റാണ്ടിലെ പണ്ഡിതനാണെന്നും ഈ നാടകം ദക്ഷിണേന്ത്യയിലെ ആദ്യകാല സ്വതന്ത്ര സംസ്കൃത നാടകങ്ങളിലൊന്നാണെന്നും കേരള ടൂറിസം പറയുന്നു.",
+     "status": "multi_source",
+     "conflict_note": null,
+     "evidence": [
+      {
+       "source": "F-S4",
+       "locator": "Entry 'Kodumon Chilanthiyambalam'",
+       "summary": "Calls the place the birthplace of Sree Shakthi Bhadra, author of Ascharya Chudamani.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      },
+      {
+       "source": "F-S15",
+       "locator": "Page body",
+       "summary": "Says Sree Sakthibhadra, a 9th-century Sanskrit scholar born in Kodumon, wrote Ascharya Choodamani, one of the earliest original Sanskrit dramas of South India, and that the Sakthibhadra Samskarika Kendram at Kodumon preserves his work.",
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
+      }
+     ]
+    }
+   ],
+   "summary_en": "Kodumon Chilanthiyambalam, formally the Palliyara Sree Bhagavathy Temple, is a goddess shrine in Kodumon village, Pathanamthitta district, popularly known as the spider temple. Local belief holds that worship here cures spider poisoning and that the temple well cures skin diseases; the annual festival falls on Karthika day in Vrishchikam. Kodumon is also regarded as the birthplace of Sakthibhadra, author of the Sanskrit play Ascharya Choodamani.",
+   "summary_ml": "പത്തനംതിട്ട ജില്ലയിലെ കൊടുമൺ ഗ്രാമത്തിലുള്ള ദേവീക്ഷേത്രമാണ് കൊടുമൺ ചിലന്തിയമ്പലം; പള്ളിയറ ശ്രീ ഭഗവതി ക്ഷേത്രം എന്നാണ് ഔപചാരിക നാമം. ഇവിടത്തെ ആരാധന ചിലന്തിവിഷം ശമിപ്പിക്കുമെന്നും ക്ഷേത്രക്കിണർ ത്വക്‌രോഗങ്ങൾ ഭേദമാക്കുമെന്നും നാട്ടുവിശ്വാസമുണ്ട്; വൃശ്ചികത്തിലെ കാർത്തിക ദിനത്തിലാണ് വാർഷികോത്സവം. 'ആശ്ചര്യചൂഡാമണി' എന്ന സംസ്കൃത നാടകത്തിന്റെ കർത്താവായ ശക്തിഭദ്രന്റെ ജന്മസ്ഥലമായും കൊടുമൺ അറിയപ്പെടുന്നു.",
+   "image": null,
+   "missing": [
+    "Managing body",
+    "The origin legend of the spider association (looked for; neither page tells it)",
+    "Rituals and offerings made for cures",
+    "Malayalam-script name from a fetched source",
+    "Coordinates",
+    "History or age of the shrine itself"
+   ],
+   "research_notes": "Two government sources describe the goddess differently: Kerala Tourism (F-S15) names a Bhagavathy temple and a 'Spider deity', the district website (F-S4) speaks of Mahalakshmi. These are recorded as two single_source claims rather than as a dispute, since the names need not exclude each other. The distance figures disagree (11 km against 15 km) and are recorded as disputed. The well is described only by F-S4; F-S15 mentions it only in page keywords. The spelling of the dramatist's name and of the play differs between the two sources (Shakthi Bhadra / Sakthibhadra; Chudamani / Choodamani). The 9th-century date for Sakthibhadra is Kerala Tourism's alone. The Malayalam-site page for this place (keralatourism.org/malayalam/related-destinations/kodumon-chilanthiyambalam/ds291) was not opened and is a lead for the Malayalam name; Malayalam renderings in statement_ml and summary_ml are the translator's own."
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Malanada Duryodhana Temple",
+   "name_ml": null,
+   "district": "Kollam",
+   "locality": null,
+   "site_type": "temple",
+   "seen_in": "F-S8",
+   "note": "Named among related Kollam destinations on a Kerala Tourism Malayalam-site page; no description or link was captured. A possible non-mainstream record for Kollam."
+  },
+  {
+   "name": "Kottankulangara Sree Bhagavathy Temple",
+   "name_ml": null,
+   "district": "Kollam",
+   "locality": "Chavara",
+   "site_type": "temple",
+   "seen_in": "F-S18",
+   "note": "Listed by DTPC Kollam among places of worship (page dtpckollam.com/destination/kottankulangara-sree-bhagavathy-temple-chavara, not opened). The district website (F-S17, spelling 'Kottamkulangara Temple, Chavara') describes the Vilakkeduppu custom in which men dress as women and carry lighted lamps."
+  },
+  {
+   "name": "Malamel Sankaranarayana Temple",
+   "name_ml": null,
+   "district": "Kollam",
+   "locality": null,
+   "site_type": "temple",
+   "seen_in": "F-S1",
+   "note": "Listed on Kerala Tourism's 'Temples in Kollam' page; teaser describes a small shrine on a huge rock. Own page: keralatourism.org/temples/kollam/malamel-sankaranarayana-temple (not opened). A lesser-known site worth a record."
+  },
+  {
+   "name": "Aryankavu Sastha Temple",
+   "name_ml": null,
+   "district": "Kollam",
+   "locality": "Aryankavu",
+   "site_type": "temple",
+   "seen_in": "F-S18",
+   "note": "Listed by DTPC Kollam among places of worship (page dtpckollam.com/destination/aryankavu-sastha-temple, not opened). Kerala Tourism (F-S14) names Aryankavu in the same group of Sastha temples as Achankovil."
+  },
+  {
+   "name": "Kulathupuzha Sastha Temple",
+   "name_ml": null,
+   "district": "Kollam",
+   "locality": "Kulathupuzha",
+   "site_type": "temple",
+   "seen_in": "F-S18",
+   "note": "Listed by DTPC Kollam among places of worship (page dtpckollam.com/destination/kulathupuzha-sastha-temple, not opened). Kerala Tourism (F-S14) names Kulathupuzha in the same group of Sastha temples as Achankovil."
+  },
+  {
+   "name": "Sasthamkotta Sree Dharmasastha Temple",
+   "name_ml": null,
+   "district": "Kollam",
+   "locality": "Sasthamkotta (Sasthamcotta)",
+   "site_type": "temple",
+   "seen_in": "F-S18",
+   "note": "Listed by DTPC Kollam among places of worship (page dtpckollam.com/destination/sasthamcotta-sree-dharmasastha-temple, not opened)."
+  },
+  {
+   "name": "Mukhathala Sreekrishnaswamy Temple",
+   "name_ml": null,
+   "district": "Kollam",
+   "locality": "Mukhathala",
+   "site_type": "temple",
+   "seen_in": "F-S1",
+   "note": "Listed on Kerala Tourism's 'Temples in Kollam' page; teaser says it is dedicated to Vishnu and noted for its architecture. Own page: keralatourism.org/temples/kollam/mukhathala-sreekrishnaswamy (not opened)."
+  },
+  {
+   "name": "Mahadevar Temple, Thrikkadavur",
+   "name_ml": null,
+   "district": "Kollam",
+   "locality": "Thrikkadavur",
+   "site_type": "temple",
+   "seen_in": "F-S17",
+   "note": "The Kollam district website says a Kettukazhcha (display of effigies) is held here every year in February-March."
+  },
+  {
+   "name": "Kaviyoor Mahadeva Temple",
+   "name_ml": null,
+   "district": "Pathanamthitta",
+   "locality": "Kaviyoor",
+   "site_type": "temple",
+   "seen_in": "F-S2",
+   "note": "Listed on Kerala Tourism's Pathanamthitta temples page (own page keralatourism.org/temples/pathanamthitta/kaviyoor-mahadeva, not opened). The district website (F-S4) calls it one of Kerala's oldest Mahadeva temples, believed to be of the early 10th century, mentions Kaviyoor Shasanas of 950 AD recording gifts, and says the wood carvings are believed to be of the 17th century."
+  },
+  {
+   "name": "Sree Vallabha Temple, Thiruvalla",
+   "name_ml": null,
+   "district": "Pathanamthitta",
+   "locality": "Thiruvalla",
+   "site_type": "temple",
+   "seen_in": "F-S2",
+   "note": "Listed on Kerala Tourism's Pathanamthitta temples page (own page keralatourism.org/temples/pathanamthitta/vallabha-thiruvalla, not opened). The district website (F-S4) says it is perhaps the only temple in Kerala where Kathakali is performed daily as a ritual offering."
+  },
+  {
+   "name": "Malayalapuzha Bhagavathy Temple",
+   "name_ml": null,
+   "district": "Pathanamthitta",
+   "locality": "Malayalapuzha",
+   "site_type": "temple",
+   "seen_in": "F-S9",
+   "note": "Listed under Pathanamthitta on Kerala Tourism's 'other temples' page; link keralatourism.org/destination/malayalapuzha-temple-pathanamthitta/345 (not opened)."
+  },
+  {
+   "name": "Sree Subramanya Swamy Temple, Kodumthara",
+   "name_ml": null,
+   "district": "Pathanamthitta",
+   "locality": "Kodumthara",
+   "site_type": "temple",
+   "seen_in": "F-S9",
+   "note": "Listed under Pathanamthitta on Kerala Tourism's 'other temples' page; link keralatourism.org/destination/subrahmanya-temple-kodumthara/590 (not opened)."
+  },
+  {
+   "name": "Kadammanitta Devi Temple",
+   "name_ml": null,
+   "district": "Pathanamthitta",
+   "locality": "Kadammanitta",
+   "site_type": "temple",
+   "seen_in": "F-S4",
+   "note": "The district website says it is known for ten days of Padayani performances during the annual festival in April/May; about 8 km from Pathanamthitta town."
+  },
+  {
+   "name": "Valiyakoikal Temple, Pandalam",
+   "name_ml": null,
+   "district": "Pathanamthitta",
+   "locality": "Pandalam",
+   "site_type": "temple",
+   "seen_in": "F-S4",
+   "note": "The district website places it near the Pandalam palace on the Achenkovil river and says it is modelled on the Sabarimala shrine; pilgrims stop here on the way to Sabarimala."
+  },
+  {
+   "name": "Mannadi Bhagavathy Temple",
+   "name_ml": null,
+   "district": "Pathanamthitta",
+   "locality": "Mannadi, near Adoor",
+   "site_type": "temple",
+   "seen_in": "F-S4",
+   "note": "The district website mentions an ancient Bhagavathy temple with fine stone sculptures at Mannadi, 13 km from Adoor, with its annual festival in February/March."
+  },
+  {
+   "name": "Hanuman Temple, Kaviyoor",
+   "name_ml": null,
+   "district": "Pathanamthitta",
+   "locality": "Kaviyoor",
+   "site_type": "temple",
+   "seen_in": "F-S13",
+   "note": "Mentioned in passing in the Onmanorama article on the Kaviyoor cave temple as a separate temple on a small hillock, built in the gable style; name as described, not a formal title."
+  }
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://keralakaumudi.com/news/spiritual/temple/kallely-oorali-appooppan-kavu-original-sanctum-1711292",
+   "reason": "failed at its site (client_error); nothing retrieved. It was the only lead in hand for Kallely Oorali Appooppan Kavu, so no kavu record could be made for Pathanamthitta."
+  },
+  {
+   "url": "https://kottarakaramahaganapathi.org/",
+   "reason": "returned only a 'Bot Verification' interstitial; no temple content"
+  },
+  {
+   "url": "https://www.dtpckollam.com/destination/-kottarakkara-ganapathy-temple",
+   "reason": "PROXY_REJECTED (HTTP 403): shared WebFetch budget exhausted; this was the 30th and last call of the personal budget"
+  },
+  {
+   "url": "(six URLs in one batch at about 08:20 UTC)",
+   "reason": "PROXY_REJECTED (HTTP 403): shared WebFetch budget exhausted. Five of the six were fetched successfully about ten minutes later (Kerala Tourism Achankovil, Kodumon and Kottarakkara pages; kollam.nic.in Culture & Heritage; TDB About); the sixth was the dtpckollam.com home page, also fetched later."
+  },
+  {
+   "url": "https://kollam.nic.in/en/places-of-interest/",
+   "reason": "Opened, but as served it holds only two entries (Achencoil and Alumkadavu) and no pagination; a second read confirmed this."
+  }
+ ],
+ "worker_notes": "Coverage: 4 researched sites in Kollam (Oachira; Kottukal rock-cut cave temple; Achankovil Sastha; Kottarakkara, a thin record) and 4 in Pathanamthitta (Sabarimala; Aranmula Parthasarathy; the Kaviyoor rock-cut cave temple; Kodumon Chilanthiyambalam), with 8 candidates per district. Non-mainstream sites: one rock-cut cave temple in each district, the open-air idol-less Oachira, and the folk healing shrine at Kodumon. NO KAVU record: the only kavu lead (Kallely Oorali Appooppan Kavu, a Kerala Kaumudi article) failed to open, so it is not listed as a candidate either, because no opened page names it. Method limits: (1) WebSearch was unavailable for the whole session: the first calls were refused because the shared search budget for the turn was already used up. No English or Malayalam searches were run; every URL came from the task's leads, from unfetched leads recorded in group_A.json, or from links on pages I opened. (2) WebFetch: all 30 calls of the personal budget were used; 21 returned a page and 9 failed (1 site error, 1 bot wall, 7 refusals by the shared hourly limit). (3) WebFetch returns a model-written digest, so spellings, figures and the one Malayalam string should be re-checked; the four short quotations are as the digest showed them. Source base: Kerala Tourism is the backbone; the two district nic.in sites and DTPC Kollam supplied independent support, Onmanorama one article. No temple's own site, no Devaswom page naming a temple, no Archaeology Department page and no scholarly source was reached, so managing bodies are missing for seven of eight sites and protected-monument status is unconfirmed for both cave temples. Only one Malayalam-script name was captured (Achankovil, from a Kerala Tourism Malayalam-site heading). Malayalam statements and summaries are my own unreviewed translations, and the Malayalam spellings of place, festival and personal names inside them are my own renderings, not taken from sources. No images were researched (Wikimedia Commons is unreachable). Points for a reviewer: the Kottukal sources disagree on the primary image, and the DTPC page contradicts itself on dating ('8th century BC'); the two Kaviyoor cave sources may share an older text, so their multi_source claims deserve a second look; the Kottarakkara record rests on one very short page; Kerala Tourism's Oachira page gives 'December and January' for a festival named after Vrischikam. Other names seen but not listed as candidates because of the cap: Anandavalleeswaram Sri Mahadeva Temple, Kollam city (F-S1); Cheriazheekal Temple, Karunagappally (F-S9); Ashram temple with Kollam Pooram in April and Vadayattukotta Temple with Ashtami Rohini (F-S17); Panmana Ashramam (F-S18); 'The Rock Cut Cave Temple, Pathanamthitta' (F-S9, possibly the Kaviyoor cave again). The Pathanamthitta district page also lists Christian pilgrim centres (Maramon, Manjanikkara, Parumala, Niranam), outside this pass. Best next steps: the DTPC Kollam temple pages listed in F-S18 (Oachira, Kottarakkara, Achankovil, Aryankavu, Kulathupuzha, Sasthamkotta, Kottankulangara); keralatourism.org pages for Malamel, Mukhathala, Kaviyoor Mahadeva, Sree Vallabha and Malayalapuzha; a Malayalam search for kavus in both districts; and an official source for the managing bodies."
+}

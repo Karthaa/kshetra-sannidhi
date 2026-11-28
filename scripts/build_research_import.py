@@ -424,9 +424,11 @@ for fname, data in raw.items():
 def name_tokens(s: str) -> set[str]:
     stop = {"temple", "sree", "sri", "shri", "the", "of", "kavu", "devi", "swamy", "swami", "bhagavathy", "bhagavathi", "mahadeva", "shiva", "krishna"}
     return {t for t in re.split(r"[^a-z0-9]+", s.lower()) if len(t) > 3 and t not in stop}
+# Leads that share a place name with a researched site but are a different place.
+DISTINCT_CANDIDATES = {"Kaviyoor Mahadeva Temple"}  # the structural temple at Kaviyoor, not the rock-cut cave temple
 kept = []
 for c in candidates:
-    ct = name_tokens(c["name"])
+    ct = set() if c["name"] in DISTINCT_CANDIDATES else name_tokens(c["name"])
     dup = next((s for s in sites if s["district"] == c["district"] and ct and
                 any(len(ct & name_tokens(n["name"])) >= max(1, min(2, len(ct))) for n in s["names"] if n["lang"] == "en")), None)
     if dup:
