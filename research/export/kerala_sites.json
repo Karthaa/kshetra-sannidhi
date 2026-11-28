@@ -19,17 +19,20 @@
     {
      "lang": "en",
      "name": "Sree Padmanabhaswamy Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "ml",
      "name": "ശ്രീ പത്മനാഭ സ്വാമി ക്ഷേത്രം",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Sree Padmanabha Swami Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": "Trust headed by the former royal family of Travancore",
@@ -72,19 +75,25 @@
        "source": "KS-SRC-0137",
        "locator": "Page body and location block",
        "summary": "Places the temple at East Fort in the capital city and gives its coordinates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0091",
        "locator": "Page body",
        "summary": "Says the temple is in the heart of Thiruvananthapuram, inside the city's East Fort.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0105",
        "locator": "Page body (Malayalam)",
        "summary": "Places the temple in the East Fort area of Thiruvananthapuram.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -99,19 +108,25 @@
        "source": "KS-SRC-0137",
        "locator": "Page body",
        "summary": "Names Vishnu as the principal deity, in the Anantha shayanam posture on the serpent Adisheshan.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0091",
        "locator": "Page body",
        "summary": "Describes Padmanabhaswamy reclining on the hooded serpent Anantha.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0145",
        "locator": "Passage on the idol",
        "summary": "Says the present idol shows Padmanabha reclining on Anantha.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -126,19 +141,25 @@
        "source": "KS-SRC-0091",
        "locator": "Page body",
        "summary": "Gives the length as 18 ft and says the idol's composition includes 12,008 salagramams from the banks of the Gandaki in Nepal; adds that it is seen through three doors.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0105",
        "locator": "Page body (Malayalam)",
        "summary": "Says the idol is of kadusarkkara yogam and associates it with 12,008 salagramams from the Gandaki river in Nepal.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0145",
        "locator": "Passage on the idol",
        "summary": "Says the 18-foot idol was made from 12,008 salagrama stones from Nepal and kadu sarkara, replacing an earlier wooden idol.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -153,13 +174,17 @@
        "source": "KS-SRC-0091",
        "locator": "Page body, history passage",
        "summary": "Says the history of the temple is said to date back to the 8th century.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0145",
        "locator": "Opening passage on sources for the temple's history",
        "summary": "Says there are no clear records of when or by whom the temple was built; earliest confirmable references are from 1304.",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -174,13 +199,17 @@
        "source": "KS-SRC-0145",
        "locator": "Opening passage on sources for the temple's history",
        "summary": "Says the Mathilakam palm-leaf manuscripts are the main source and that the earliest historically confirmable references are from 1304.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0091",
        "locator": "Page body, history passage",
        "summary": "Says the temple's history is said to date back to the 8th century.",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -195,13 +224,17 @@
        "source": "KS-SRC-0137",
        "locator": "Page body",
        "summary": "Says the temple holds around 3 million palm-leaf manuscripts from the 14th century CE onward, the Mathilakam records, with administrative and financial details over six centuries.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0145",
        "locator": "Opening passage",
        "summary": "Calls the Mathilakam palm-leaf manuscripts the main source for the temple's history, with the earliest confirmable references from 1304.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -216,19 +249,25 @@
        "source": "KS-SRC-0091",
        "locator": "Page body, history passage",
        "summary": "Says Marthanda Varma carried out the major renovations that gave the temple its present form.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0105",
        "locator": "Page body (Malayalam)",
        "summary": "Says Marthanda Varma Maharaja rebuilt the temple in its present form.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0145",
        "locator": "Passage on the 18th-century rebuilding",
        "summary": "Says Anizham Thirunal Marthanda Varma began rebuilding the temple in its present form in 1729.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -243,7 +282,9 @@
        "source": "KS-SRC-0145",
        "locator": "Passage on the 18th-century rebuilding",
        "summary": "Gives 1729 for the start, 1731 for the start of the Ottakkal Mandapam and 1733 for completion of major renovations, including expanding and deepening the Padmatheertham pond.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -258,19 +299,25 @@
        "source": "KS-SRC-0091",
        "locator": "Page body, history passage",
        "summary": "Says he dedicated Travancore to Lord Padmanabha in 1750 and that later rulers took the title Padmanabha Dasa.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0105",
        "locator": "Page body (Malayalam)",
        "summary": "Says the kingdom was dedicated to the deity in 1750 (Thrippadidanam) and later rulers adopted the title Sree Padmanabha Dasa.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0145",
        "locator": "Passage on 1750",
        "summary": "Says the Thrippadidanam took place in 1750, the king surrendering his wealth and powers to the deity and serving as the god's servant.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -285,13 +332,17 @@
        "source": "KS-SRC-0137",
        "locator": "Page body",
        "summary": "Calls the temple a blend of Kerala and Dravidian styles and lists the murals.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0091",
        "locator": "Page body, architecture passage",
        "summary": "Describes the flag post of about 80 ft covered with gold-plated copper sheets and the eastern corridor of 365 and one-quarter carved granite pillars.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -306,13 +357,17 @@
        "source": "KS-SRC-0091",
        "locator": "Page body, architecture passage",
        "summary": "Says the Ottakkal Mandapam in front of the sanctum is a single stone block from the Tirumala quarry.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0145",
        "locator": "Passage on the 18th-century rebuilding",
        "summary": "Describes the Ottakkal Mandapam as a platform made from a single granite stone, begun in 1731.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -327,13 +382,17 @@
        "source": "KS-SRC-0137",
        "locator": "Festivals passage",
        "summary": "Names the Alpashi festival in Thulam and the Painkuni festival in Meenam, and describes the ten-day Painkuni festival with kodiyettu, Pallivetta, arattu and the Pandava figures.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0091",
        "locator": "Page body",
        "summary": "Says the annual ten-day festival is held in the months of Meenam and Thulam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -348,13 +407,17 @@
        "source": "KS-SRC-0091",
        "locator": "Page body",
        "summary": "Says Marthanda Varma introduced the Bhadra Deepam and Murajapam, and that Murajapam is held every six years.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0105",
        "locator": "Page body (Malayalam)",
        "summary": "Says the Murajapam, in which the three Vedas are recited, is held every six years.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -369,19 +432,25 @@
        "source": "KS-SRC-0091",
        "locator": "Page body",
        "summary": "Says the shrine is run by a trust headed by the erstwhile royal family of Travancore.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0105",
        "locator": "Page body (Malayalam)",
        "summary": "Says the trust is headed by the senior-most member of the former royal family.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0143",
        "locator": "News report",
        "summary": "Reports that the Supreme Court upheld the royal family's right to administer the temple and that management remains with the trust of the Travancore ruler.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -396,7 +465,9 @@
        "source": "KS-SRC-0143",
        "locator": "News report",
        "summary": "Gives the High Court date, the stay of 2 May 2011, the setting aside of that verdict and the committee headed by the District Judge, with all members to be Hindus. The article gives no calendar date for the ruling; its URL path is dated 2020/07/13.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -411,7 +482,9 @@
        "source": "KS-SRC-0145",
        "locator": "Passage on the 20th century",
        "summary": "Gives both dates and attributes the proclamation to Sri Chithira Thirunal.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -426,13 +499,17 @@
        "source": "KS-SRC-0091",
        "locator": "Entry and dress code passage",
        "summary": "States that only Hindus are permitted and sets out the dress code, adding that dhotis can be rented at the entrance.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0105",
        "locator": "Page body (Malayalam)",
        "summary": "Repeats the entry restriction and dress code.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -447,13 +524,17 @@
        "source": "KS-SRC-0091",
        "locator": "Page body",
        "summary": "Says it is considered one of the Divya Desams, the 108 sacred Vishnu temples.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0105",
        "locator": "Page body (Malayalam)",
        "summary": "Counts it among the 108 Vaishnava shrines praised in the Alvar hymns.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -480,12 +561,14 @@
     {
      "lang": "en",
      "name": "Attukal Bhagavathy Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "ml",
      "name": "ആറ്റുകാൽ ഭഗവതി ക്ഷേത്രം",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -535,13 +618,17 @@
        "source": "KS-SRC-0135",
        "locator": "Page body and location block",
        "summary": "Places the temple at Attukal in the heart of Thiruvananthapuram city, about 3 km from the railway station, and gives coordinates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0142",
        "locator": "News report",
        "summary": "Reports the Pongala of the Attukal Bhagavathy Temple as held in Thiruvananthapuram.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -556,19 +643,25 @@
        "source": "KS-SRC-0135",
        "locator": "Page body",
        "summary": "Names the main deity as Goddess Bhadrakali, also called Kannaki.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0089",
        "locator": "Page body",
        "summary": "Calls the goddess the Attukal Bhagavathy.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0142",
        "locator": "News report",
        "summary": "Names the deity as Attukal Bhagavathy without identifying her further.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -583,13 +676,17 @@
        "source": "KS-SRC-0089",
        "locator": "Page body",
        "summary": "Says the goddess is believed to be the divine manifestation of Kannaki of the Silappathikaram and that the temple's Thottampattu hymns narrate her story.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0135",
        "locator": "Page body",
        "summary": "Says the goddess is also called Kannaki.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -604,13 +701,17 @@
        "source": "KS-SRC-0135",
        "locator": "Page body",
        "summary": "Describes the combination of Tamil and Kerala styles and carved figures of Kali, Parvathy, Shiva and the ten incarnations of Vishnu.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0089",
        "locator": "Architecture passage",
        "summary": "Lists the sculptures, the southern gopuram with the Dakshayaga legend, and the two idols in the sanctum, the original adorned with gold and gems and a second installed beside it.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -625,19 +726,25 @@
        "source": "KS-SRC-0089",
        "locator": "Festival passage",
        "summary": "Gives the month of Kumbham, the ten-day span and the ninth day for the Pongala.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0142",
        "locator": "News report",
        "summary": "Reports the 2025 Pongala on 13 March 2025, which falls within that season; it does not state the month or day count.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0106",
        "locator": "Page body (Malayalam)",
        "summary": "Says only that the dates follow the Malayalam calendar and should be confirmed with the temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -652,19 +759,25 @@
        "source": "KS-SRC-0106",
        "locator": "Page body (Malayalam)",
        "summary": "Describes a sweet offering of rice, coconut and jaggery made to the goddess at a festival for women only.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0135",
        "locator": "Page body",
        "summary": "Says the Pongala rituals are performed exclusively by women.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0142",
        "locator": "News report",
        "summary": "Describes women preparing rice, jaggery and scraped coconut in pots on makeshift brick stoves.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -679,19 +792,25 @@
        "source": "KS-SRC-0135",
        "locator": "Page body",
        "summary": "Says the festival entered the Guinness Book of World Records for the largest congregation of women at a single place.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0106",
        "locator": "Page body (Malayalam)",
        "summary": "Says the festival is listed in the Guinness World Records book.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0142",
        "locator": "News report",
        "summary": "Says the ritual entered the Guinness Book of World Records.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -706,7 +825,9 @@
        "source": "KS-SRC-0142",
        "locator": "News report",
        "summary": "Gives the year 2009 and the figure of over 2.5 million. The Guinness World Records page for this record returned 'page not found', so the figure is not confirmed at source.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -721,7 +842,9 @@
        "source": "KS-SRC-0142",
        "locator": "News report",
        "summary": "Says the temple is known as the women's Sabarimala.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -747,12 +870,14 @@
     {
      "lang": "en",
      "name": "Sarkara Devi Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Sarkara Bhagavathy temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -791,7 +916,9 @@
        "source": "KS-SRC-0136",
        "locator": "Page body and location block",
        "summary": "Places the temple in Chirayinkeezhu taluk, gives coordinates and the distance to the railway station.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -806,7 +933,9 @@
        "source": "KS-SRC-0136",
        "locator": "Page body",
        "summary": "Names Goddess Bhadrakali as the presiding deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -821,7 +950,9 @@
        "source": "KS-SRC-0136",
        "locator": "Page body",
        "summary": "Links the temple's rise in popularity to the introduction of Kaliyoottu by Anizham Thirunal Marthanda Varma; no date is given.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -836,7 +967,9 @@
        "source": "KS-SRC-0136",
        "locator": "Page body",
        "summary": "Describes the two-storeyed rectangular sanctum and the sculptures on the second storey.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -851,7 +984,9 @@
        "source": "KS-SRC-0136",
        "locator": "Festivals passage",
        "summary": "Gives the season, the first-harvest offering and the dramatic presentation of Kali's genesis and feud with Darika.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -866,7 +1001,9 @@
        "source": "KS-SRC-0136",
        "locator": "Festivals passage",
        "summary": "Gives the ten-day Meenabharani festival in March-April.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -891,12 +1028,14 @@
     {
      "lang": "en",
      "name": "Madavoorpara",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Madavoorpara rock-cut Shiva temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": false
     }
    ],
    "managing_body": null,
@@ -921,13 +1060,17 @@
        "source": "KS-SRC-0090",
        "locator": "Page body",
        "summary": "Describes Madavoorpara as a hilltop destination in Thiruvananthapuram, 300 feet above sea level.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0041",
        "locator": "Newsletter item",
        "summary": "Gives the distance as about 20 km from the capital and the elevation as 300 feet.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -942,13 +1085,17 @@
        "source": "KS-SRC-0090",
        "locator": "Page body",
        "summary": "Refers to the rock-cut Shiva temple at Madavoorpara.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0041",
        "locator": "Newsletter item",
        "summary": "Calls it a rock temple and cave temple, without naming the deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -963,7 +1110,9 @@
        "source": "KS-SRC-0090",
        "locator": "Page body",
        "summary": "Says the rock-cut Shiva temple dates to the 9th century CE; no basis for the date is given.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -978,7 +1127,9 @@
        "source": "KS-SRC-0090",
        "locator": "Page body",
        "summary": "Mentions a pillar with inscriptions in Vattezhuthu; the content and date of the inscription are not given.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -993,13 +1144,17 @@
        "source": "KS-SRC-0090",
        "locator": "Page body",
        "summary": "Says the temple is now under the protection of the Department of Archaeology; it does not say since when or under which notification.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0041",
        "locator": "Newsletter item",
        "summary": "Refers to the Department of Archaeology, Kerala, taking up the site for heritage conservation.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1014,7 +1169,9 @@
        "source": "KS-SRC-0041",
        "locator": "Newsletter item, Issue No. 197, 1 January 2010",
        "summary": "Announces the project and its three components. It reports a plan; completion was not checked.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -1040,22 +1197,26 @@
     {
      "lang": "en",
      "name": "Ambalapuzha Sree Krishna Swamy Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "ml",
      "name": "അമ്പലപ്പുഴ ശ്രീകൃഷ്ണ ക്ഷേത്രം",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Ambalappuzha Sree Krishnaswami Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Ambalappuzha Sree Krishna Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": "Travancore Devaswom Board",
@@ -1098,19 +1259,25 @@
        "source": "KS-SRC-0088",
        "locator": "Opening description",
        "summary": "Places the temple about 14 km south of Alappuzha town in Alappuzha district.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0065",
        "locator": "Body text",
        "summary": "Says the temple is at Ambalappuzha in Alappuzha district.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0004",
        "locator": "Entry 'Sree Krishna Swamy Temple, Ambalappuzha'",
        "summary": "Lists the temple at Ambalappuzha among the district's places of worship.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1125,19 +1292,25 @@
        "source": "KS-SRC-0088",
        "locator": "Description of the deity",
        "summary": "Presiding deity is Krishna as Parthasarathy; the idol holds a conch in the left hand and a whip in the right.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0065",
        "locator": "Body text",
        "summary": "Temple is dedicated to Krishna; the idol is likened to Parthasarathy with a whip in the right hand and a conch in the left.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0102",
        "locator": "Malayalam description",
        "summary": "Names Sree Krishna as the main deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1152,19 +1325,25 @@
        "source": "KS-SRC-0113",
        "locator": "Description",
        "summary": "Believed built in the 15th to 17th centuries by Pooradam Thirunal Devanarayanan Thampuran, ruler of the erstwhile Chembakassery kingdom.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0088",
        "locator": "History paragraph",
        "summary": "Attributes the building to the Chembakassery ruler in the 15th to 17th century period and adds a Malayalam Era year (790 M.E.).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0065",
        "locator": "Body text",
        "summary": "Believed built between the 15th and 17th centuries AD by the local ruler Chembakasserry Pooradam Thirunal Devanarayanan Thampuran.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1179,13 +1358,17 @@
        "source": "KS-SRC-0065",
        "locator": "Body text",
        "summary": "Says the Guruvayur Krishna idol was moved to Ambalappuzha for safekeeping during Tipu Sultan's raids in 1789 and that the temple is associated with Guruvayur.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0088",
        "locator": "History paragraph",
        "summary": "Says the idol of Sree Krishna was kept at this temple for safekeeping during the 1789 raids, creating a link with Guruvayur.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1200,19 +1383,25 @@
        "source": "KS-SRC-0088",
        "locator": "Offering paragraph",
        "summary": "Describes palpayasam of milk, rice and sugar as the daily ritual offering.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0065",
        "locator": "Body text",
        "summary": "Says the payasam of rice and milk served at the temple is well known among devotees.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0102",
        "locator": "Malayalam description",
        "summary": "Describes the daily offering of palpayasam as famous.",
-       "supports": true
+       "supports": true,
+       "quote": "പാൽപ്പായസം",
+       "quote_lang": "ml"
       }
      ]
     },
@@ -1227,19 +1416,25 @@
        "source": "KS-SRC-0065",
        "locator": "Body text",
        "summary": "Reports the belief that Guruvayurappan visits daily at the time of the palpayasam offering.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0088",
        "locator": "Offering paragraph",
        "summary": "Reports the same belief.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0085",
        "locator": "Temple description",
        "summary": "Reports the same belief.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1254,13 +1449,17 @@
        "source": "KS-SRC-0088",
        "locator": "Ottanthullal paragraph",
        "summary": "Says Ottanthullal was first performed at this temple and that Kunchan Nambiar is widely believed to have created it on the premises.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0102",
        "locator": "Malayalam description",
        "summary": "Says it is believed that Kunchan Nambiar first performed Ottanthullal at this temple.",
-       "supports": true
+       "supports": true,
+       "quote": "ഓട്ടൻ തുളളൽ",
+       "quote_lang": "ml"
       }
      ]
     },
@@ -1275,19 +1474,25 @@
        "source": "KS-SRC-0088",
        "locator": "Architecture paragraph",
        "summary": "Typical Kerala style; the chuttambalam has paintings of the Dasavatharam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0113",
        "locator": "Description",
        "summary": "Kerala-style architecture; the chuttambalam has wall paintings.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0004",
        "locator": "Entry 'Sree Krishna Swamy Temple, Ambalappuzha'",
        "summary": "Supports only the first half: says the temple is known for its Kerala-style architecture.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1302,19 +1507,25 @@
        "source": "KS-SRC-0085",
        "locator": "Festival details",
        "summary": "Annual ten-day Arattu festival in Meenam (March/April), starting with flag hoisting on Atham and ending on Thiruvonam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0088",
        "locator": "Festivals section",
        "summary": "Ten-day festival begins on Atham in Meenam; the arattu is at Erattakkulangara Mahadeva Temple; Pallipana by Velans every twelve years.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0102",
        "locator": "Malayalam description",
        "summary": "Says the Pallipana festival is held once in twelve years.",
-       "supports": true
+       "supports": true,
+       "quote": "പളളിപ്പാന",
+       "quote_lang": "ml"
       }
      ]
     },
@@ -1329,7 +1540,9 @@
        "source": "KS-SRC-0065",
        "locator": "Whole page",
        "summary": "The Board's own website carries a descriptive post for the temple in its temples section; the page does not name the Devaswom group.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -1355,12 +1568,14 @@
     {
      "lang": "en",
      "name": "Mannarasala Sree Nagaraja Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Mannarasala Sree Nagaraja Kshetram",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -1421,31 +1636,41 @@
        "source": "KS-SRC-0051",
        "locator": "Contact block",
        "summary": "Gives the address as Mannarasala P.O., Haripad, Alappuzha.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0039",
        "locator": "Opening description",
        "summary": "Places the serpent shrine at Mannarasala near Harippad in Alappuzha district and mentions the serpent grove in connection with the festival procession.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0081",
        "locator": "Location and rituals",
        "summary": "Locates the temple in Haripad Municipality and refers to serpent idols in the temple and its sacred grove.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0004",
        "locator": "Entry 'Mannarasala Sree Nagaraja Temple'",
        "summary": "Lists the temple at Mannarasala in Alappuzha district.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0054",
        "locator": "Closing section",
        "summary": "Mentions Appoppan Kavu, a sacred grove beside the family house, as a sanctuary of the deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1460,19 +1685,25 @@
        "source": "KS-SRC-0054",
        "locator": "The Consecration",
        "summary": "Names Nagaraja as principal deity with Nagayakshi, Sarpayakshi and Nagachamundi.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0039",
        "locator": "Deity paragraph",
        "summary": "Names Nagaraja as presiding deity with Sarpa Yakshi and Naga Yakshi as consorts.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0004",
        "locator": "Entry 'Mannarasala Sree Nagaraja Temple'",
        "summary": "Describes it as the foremost place of serpent worship in Kerala, dedicated to Nagaraja.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1487,19 +1718,25 @@
        "source": "KS-SRC-0054",
        "locator": "The Legend; The Consecration",
        "summary": "Tells the Parasurama story, the serpents making the land fertile, and the consecration in the mandara grove called Mandarasala.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0039",
        "locator": "Legend paragraph",
        "summary": "Gives a shorter version: Parasurama sought Nagaraja's help for the infertile, snake-infested land and consecrated his idol at Mannarasala.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0081",
        "locator": "Legend",
        "summary": "Repeats the Parasurama consecration story.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1514,19 +1751,25 @@
        "source": "KS-SRC-0054",
        "locator": "Vasudeva and Sreedevi; the five-hooded serpent",
        "summary": "Gives the story of the couple, the fire, the serpent-born son, his withdrawal to the nilavara, and the derivation of the name from mann, ariya and sala.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0039",
        "locator": "Legend paragraph",
        "summary": "Gives the forest fire, the Brahmin woman, the five-hooded serpent child and his retreat to the cellar of the Illom.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0081",
        "locator": "Legend",
        "summary": "Gives the same story and adds that surviving snakes sheltered in pits now within the temple premises.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1541,19 +1784,25 @@
        "source": "KS-SRC-0052",
        "locator": "Whole page",
        "summary": "Describes the Amma as supreme priestess; the office passes to the senior-most Brahmin lady of the family; she performs pooja in the sanctum on listed days and lives as a brahmacharini.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0039",
        "locator": "Priestess paragraph",
        "summary": "Says the temple's priest is a woman known as Mannarasala Amma and calls it the only major temple in Kerala with a female priest.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0081",
        "locator": "Rituals",
        "summary": "Says Nagaraja's idol is carried in the festival procession by the priestess, the Mannarasala Amma.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1568,19 +1817,25 @@
        "source": "KS-SRC-0053",
        "locator": "Thulam Aayilyam; Ezhunalathu",
        "summary": "Calls Thulam Aayilyam the temple's grandest festival and describes the procession to the Illam with the Valiya Amma carrying Nagaraja.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0039",
        "locator": "Festival paragraph",
        "summary": "Says the Ayilyam festival is held in Thulam each year, with a procession of the serpent idols to the Illom led by the Amma.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0081",
        "locator": "Festival details",
        "summary": "Gives Mannarasala Ayilyam in Thulam (October-November), lasting three days, with the procession as the highlight.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1595,7 +1850,9 @@
        "source": "KS-SRC-0053",
        "locator": "Kanni Aayilyam; Kumbham Aayilyam; Sarpam Pattu",
        "summary": "Describes Kanni Aayilyam as the birth anniversary of Nagaraja, Kumbham Aayilyam as the birthday of Anantha, and Sarpam Pattu as held once every forty-one years.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1610,25 +1867,33 @@
        "source": "KS-SRC-0053",
        "locator": "Kanni and Kumbham Aayilyam",
        "summary": "Names Noorum Palum as the main offering and as the ceremony that closes the Aayilyam day.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0051",
        "locator": "Aayilyam Mahotsavam schedule",
        "summary": "Lists an Aayilyam Pooja / Noorum Palum Pooja in the festival schedule.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0039",
        "locator": "Rituals paragraph",
        "summary": "Names Noorum Palum as a major ritual.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0081",
        "locator": "Rituals",
        "summary": "Names Noorum Palum among the rituals.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1643,13 +1908,17 @@
        "source": "KS-SRC-0039",
        "locator": "Rituals paragraph",
        "summary": "Names Uruli Kamazhthal as a major ritual without describing it, and says turmeric powder is distributed as a blessing.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0081",
        "locator": "Rituals",
        "summary": "Also names Uruli Kamazhthal.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1664,7 +1933,9 @@
        "source": "KS-SRC-0053",
        "locator": "Thulam Aayilyam",
        "summary": "Says the festival's prominence began when a delayed royal visit led the Travancore palace to fund that year's celebration and grant tax-free lands.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -1691,12 +1962,14 @@
     {
      "lang": "en",
      "name": "Chettikulangara Bhagavathy Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Chettikulangara Devi Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -1731,19 +2004,25 @@
        "source": "KS-SRC-0114",
        "locator": "Description and 'Getting there'",
        "summary": "Places the temple in Mavelikkara taluk, Alappuzha district, with Mavelikkara railway station 6 km away.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0004",
        "locator": "Entry 'Chettikulangara Bhagavathy Temple'",
        "summary": "Places the temple in Mavelikkara taluk of Alappuzha district.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0080",
        "locator": "Address and access",
        "summary": "Gives the address as Chettikulangara P.O., Mavelikkara, in Chettikulangara Grama Panchayat; lists Mavelikkara at 6.4 km and Kayamkulam railway station at 6 km.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1758,19 +2037,25 @@
        "source": "KS-SRC-0114",
        "locator": "Description",
        "summary": "Names Sree Bhadrakali as the main deity, with other sub-deities in adjacent shrines.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0080",
        "locator": "Deity",
        "summary": "Names the deity as Bhadrakali, also called Bhagavathy or Jagadambika.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0004",
        "locator": "Entry 'Chettikulangara Bhagavathy Temple'",
        "summary": "Names Bhagavathy as the deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1785,13 +2070,17 @@
        "source": "KS-SRC-0080",
        "locator": "Origin",
        "summary": "Says the temple is believed to be over 1,200 years old.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0038",
        "locator": "History paragraph",
        "summary": "Calls it an ancient temple believed to date back over 1,200 years.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1806,7 +2095,9 @@
        "source": "KS-SRC-0080",
        "locator": "Origin",
        "summary": "Says the origin is disputed and gives this as one view.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1821,7 +2112,9 @@
        "source": "KS-SRC-0080",
        "locator": "Origin",
        "summary": "Gives this as the second view of the temple's origin.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1836,7 +2129,9 @@
        "source": "KS-SRC-0038",
        "locator": "Legends paragraph",
        "summary": "Tells the story of the elders, the pilgrimage to Kodungallur, the vision, and later signs to a boatman and a Brahmin woman, after which the temple was built.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1851,19 +2146,25 @@
        "source": "KS-SRC-0080",
        "locator": "Festival timing",
        "summary": "Kumbha Bharani falls on the Bharani star in Kumbham (February-March); annual, ten days.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0038",
        "locator": "Festivals",
        "summary": "Says the Bharani festival is held in the Malayalam month of Kumbham (Feb-March).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0114",
        "locator": "Festival paragraph",
        "summary": "Says Chettikulangara Bharani is celebrated in February-March.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1878,13 +2179,17 @@
        "source": "KS-SRC-0080",
        "locator": "Rituals: Kettukazhcha",
        "summary": "Describes decorated kuthiras, therus and effigies of Bhima and Hanuman placed in the paddy fields east of the temple, to which the deity's image is carried at night.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0114",
        "locator": "Festival paragraph",
        "summary": "Describes kuthira and theru structures and icons of Hanuman, Bhima and Panchali paraded to the temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -1899,13 +2204,17 @@
        "source": "KS-SRC-0080",
        "locator": "Rituals: Kuthiyottam",
        "summary": "Describes Kuthiyottam as a ritual folk dance by boys aged 8 to 14, beginning a week before Bharani and ending with a procession to the temple on Bharani morning; it also describes a thread or wire drawn through the skin at the close.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0114",
        "locator": "Festival paragraph",
        "summary": "Describes Kuthiyottam as a ritual folk dance by young boys to propitiate the deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -1932,12 +2241,14 @@
     {
      "lang": "en",
      "name": "Chottanikkara Bhagavathy Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Chottanikkara Bhagavathy",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": "Cochin Devaswom Board",
@@ -2010,13 +2321,17 @@
        "source": "KS-SRC-0116",
        "locator": "Main description",
        "summary": "Says the temple is in the suburbs of Kochi in Ernakulam district and gives coordinates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0013",
        "locator": "Opening description",
        "summary": "Describes a hilly region with green turf and farmland around the temple; gives no address.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2031,13 +2346,17 @@
        "source": "KS-SRC-0011",
        "locator": "Home page, description of the deity",
        "summary": "Names the main deity Rajarajeswari (Adiparasakthi), worshipped as Saraswathy in the morning, Lakshmi at noon and Durga in the evening.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0116",
        "locator": "Main description",
        "summary": "Says the deity Rajarajeswari is worshipped in three forms: Saraswathy in the morning, Lakshmi at noon, Durga in the evening.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2052,7 +2371,9 @@
        "source": "KS-SRC-0011",
        "locator": "Home page, description of the deity",
        "summary": "Explains the Narayana epithets by the Mahavishnu idol on the same pedestal and lists the other deities on it.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2067,13 +2388,17 @@
        "source": "KS-SRC-0116",
        "locator": "Main description",
        "summary": "Says the temple dates back to the 10th century CE; no basis is cited.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0013",
        "locator": "Whole page",
        "summary": "The temple's history page gives no dates.",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2088,7 +2413,9 @@
        "source": "KS-SRC-0013",
        "locator": "Description of the idol",
        "summary": "Describes the idol as swayambhu laterite known as Rudraksha Sila, golden in appearance when adorned.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2103,19 +2430,25 @@
        "source": "KS-SRC-0011",
        "locator": "Home page, Makom Thozhal",
        "summary": "Says Bhagavathy appeared in full attire to Vilwamangalam Swamiyar on Makom day and is believed to appear on that day each year.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0013",
        "locator": "Legends and Kizhukkavu passages",
        "summary": "Under 'Legends say', lists the sages and scholars said to have worshipped the deity; says the Kizhukkavu idol is believed to have been installed by Vilwamangalam Swamiyar.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0012",
        "locator": "Kizhukkavu description",
        "summary": "Repeats that the west-facing Kizhukkavu idol is believed to have been installed by Vilwamangalam Swamiyar.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2130,13 +2463,17 @@
        "source": "KS-SRC-0011",
        "locator": "Home page, festivals",
        "summary": "Calls Makom Thozhal the most important festival, held in Kumbham (February/March); lists the 2026 date.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0116",
        "locator": "Main description",
        "summary": "Says Makam Thozhal is celebrated on the Makam asterism in Kumbham, mid-February to mid-March, and is one of the most important festivals.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2151,13 +2488,17 @@
        "source": "KS-SRC-0012",
        "locator": "Whole page",
        "summary": "Describes the Valiya Guruthy at Kizhukkavu: after Athazha pooja, about 8:45 pm nightly, by the chief priest, prepared in 12 cauldrons.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0011",
        "locator": "Daily schedule",
        "summary": "Lists Guruthi Nivedyam at Kizhukavu in the morning and evening and Valiya Guruthi after 8:30 pm.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2172,19 +2513,25 @@
        "source": "KS-SRC-0116",
        "locator": "Main description",
        "summary": "Says the deity is believed to have the power to cure mental illness.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0013",
        "locator": "Kizhukkavu and Pala tree passages",
        "summary": "States the belief that attending the Valiya Guruthy cures mental afflictions and describes the nail-studded Pala tree north-east of the sanctum.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0011",
        "locator": "Home page",
        "summary": "Says the Bhadrakali at Kizhukkavu is believed to drive out evil spirits after bhajanam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2199,19 +2546,25 @@
        "source": "KS-SRC-0011",
        "locator": "Home page, introduction and administration",
        "summary": "Calls the temple the most important among the 393 shrines under the Cochin Devaswom Board, spread across three districts.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0015",
        "locator": "About us",
        "summary": "Says the Board's affairs are administered through five groups: Chottanikkara, Thrissur, Thiruvanchikulam, Thiruvilwamala and Thripunithura.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0014",
        "locator": "Home page links",
        "summary": "Lists Chottanikkara among the Board's major temples with a link to its official site.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -2236,12 +2589,14 @@
     {
      "lang": "en",
      "name": "Thrikkakara Vamanamoorthy Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Thrikkakkara Vamana Moorthy Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -2281,13 +2636,17 @@
        "source": "KS-SRC-0087",
        "locator": "Address and access",
        "summary": "Gives the address on Edappally-Pukkattupady Road, Thrikkakara, Kochi, and distances to Aluva station (about 9 km) and Cochin airport (about 15 km).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0110",
        "locator": "Description of the temple",
        "summary": "Says the temple is halfway between Edappally and Pookattu Padi on about 10 acres.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2302,13 +2661,17 @@
        "source": "KS-SRC-0119",
        "locator": "Main description",
        "summary": "Names Lord Vamana, the fifth incarnation of Vishnu, as presiding deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0110",
        "locator": "Description of the temple",
        "summary": "Says the compound holds two temples: the east-facing Vamanamoorthy shrine and one for Shiva.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2323,7 +2686,9 @@
        "source": "KS-SRC-0087",
        "locator": "Description",
        "summary": "Describes the temple as centuries old with inscriptions dating from the 10th to the 13th century; no individual inscription is cited.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2338,13 +2703,17 @@
        "source": "KS-SRC-0110",
        "locator": "Name and legend",
        "summary": "Gives the Thrikalkkara derivation, the Vamana-Mahabali legend and the Kapila Maharshi folktale, all as belief or folklore.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0087",
        "locator": "Legend",
        "summary": "Says Vamana, in the guise of a Brahmin boy, ended the rule of King Mahabali.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2359,7 +2728,9 @@
        "source": "KS-SRC-0110",
        "locator": "Chera period and festival",
        "summary": "Relates the annual assembly under Cheraman Perumal, the festival span from Karkidakam Thiruvonam to Chingam Thiruvonam, 56 local kings and 64 village chieftains as invitees, and the belief that Onam began here and spread through the state.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2374,7 +2745,9 @@
        "source": "KS-SRC-0110",
        "locator": "Later history",
        "summary": "Says Sreemoolam Thirunal refurbished the temple in 1921, after a long decline that the page dates from the 12th century.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2389,13 +2762,17 @@
        "source": "KS-SRC-0119",
        "locator": "Main description",
        "summary": "Calls the temple the epicentre of Onam celebrations, with special rituals and an Onam feast for all devotees during the Thiruvonamahotsavam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0087",
        "locator": "Festival",
        "summary": "Describes the Thiruvonamahotsavam as noted for its festivities, with many special rites performed at the temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2410,7 +2787,9 @@
        "source": "KS-SRC-0119",
        "locator": "Main description",
        "summary": "Says the temple is noted for engravings on the sanctum walls relating to Onam celebrations; the page's dating remark ('nearly 2,500 years') is vague and is not repeated here.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -2435,12 +2814,14 @@
     {
      "lang": "en",
      "name": "Iringole Kavu",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Iringole Bhagavathy Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -2479,13 +2860,17 @@
        "source": "KS-SRC-0117",
        "locator": "Main description",
        "summary": "Places the temple about 2 km from Perumbavoor; nearest station Aluva (about 18 km) and Cochin airport (about 16 km).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0060",
        "locator": "Iringole Kavu entry",
        "summary": "Gives the distance as about 2-3 km from Perumbavoor town and about 35 km from Kochi.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2500,13 +2885,17 @@
        "source": "KS-SRC-0117",
        "locator": "Main description",
        "summary": "Says the temple is in a forest spread over 50 acres.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0060",
        "locator": "Iringole Kavu entry",
        "summary": "Describes a dense forest of about 50 acres, one of Kerala's largest and best-preserved sacred groves.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2521,13 +2910,17 @@
        "source": "KS-SRC-0117",
        "locator": "Main description",
        "summary": "Says the temple is dedicated to Goddess Durga.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0060",
        "locator": "Iringole Kavu entry",
        "summary": "Calls it a forest temple dedicated to Goddess Bhagavathy (Durga).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2542,7 +2935,9 @@
        "source": "KS-SRC-0060",
        "locator": "Iringole Kavu entry",
        "summary": "Says the goddess is said to appear as Saraswati in the morning, Vana Durga at noon and Bhadrakali at night.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2557,13 +2952,17 @@
        "source": "KS-SRC-0060",
        "locator": "Iringole Kavu entry",
        "summary": "Says it is traditionally counted among the 108 Durga temples consecrated by Parasurama and links the deity with Yoga Maya.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0117",
        "locator": "Main description",
        "summary": "Calls it one of the 108 Durga temples in Kerala and tells the story of Durga taking the form of a baby girl to protect Krishna from Kamsa.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2578,7 +2977,9 @@
        "source": "KS-SRC-0060",
        "locator": "Iringole Kavu entry",
        "summary": "Names the annual Poora Maholsavam in Meenam (March-April) and says Navaratri is observed with special devotion.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2593,7 +2994,9 @@
        "source": "KS-SRC-0060",
        "locator": "Iringole Kavu entry",
        "summary": "Says the grove supports many tree species, medicinal plants, birds, reptiles and insects.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -2618,17 +3021,20 @@
     {
      "lang": "en",
      "name": "Kallil Bhagavati Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Kallil cave temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Kallil temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -2673,13 +3079,17 @@
        "source": "KS-SRC-0018",
        "locator": "Location",
        "summary": "Places the temple at Methala in Asamannoor village, Kunnathunadu taluk, Ernakulam district.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0056",
        "locator": "Getting there",
        "summary": "Says the temple is in the Methala region, 4 km off Odakkali between Perumbavoor and Kothamangalam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2694,19 +3104,25 @@
        "source": "KS-SRC-0056",
        "locator": "The rock",
        "summary": "Gives the boulder's size as about 75 ft by 45 ft by 25 ft and describes it as seemingly suspended.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0018",
        "locator": "Description",
        "summary": "Gives the same dimensions for the monolith and places the shrine in a cave beneath it.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0100",
        "locator": "Article text",
        "summary": "Says visitors climb 120 steps to reach the sanctum of the rock-cut temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2721,19 +3137,25 @@
        "source": "KS-SRC-0074",
        "locator": "Caption text",
        "summary": "Describes an ancient Jaina rock-cut cave dedicated to Mahavira, now converted into a Bhagavati temple of local Hindus, with a few Jaina statues in situ.",
-       "supports": true
+       "supports": true,
+       "quote": "Today the cave has been converted into a Bhāgavati Temple of the local Hindus.",
+       "quote_lang": "en"
       },
       {
        "source": "KS-SRC-0056",
        "locator": "Deities and history",
        "summary": "Calls the temple a relic of Kerala's Jain tradition, later transformed into a Hindu temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0018",
        "locator": "Description",
        "summary": "Describes it as one of the prime ancient Jain temples in Kerala.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2748,19 +3170,25 @@
        "source": "KS-SRC-0056",
        "locator": "Deities",
        "summary": "Lists stone sculptures of Parshvanatha and Vardhamana Mahavira, says Padmavati Devi is worshipped as Kallil Bhagavathi, and mentions the Brahma carving and the later Hindu deities.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0018",
        "locator": "Deities",
        "summary": "Names Vardhamana Mahavira, Parshvanatha and Padmavathi Devi along with Bhagavathi.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0074",
        "locator": "Photographs",
        "summary": "Shows a Mahavira figure over the entrance door.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2775,19 +3203,25 @@
        "source": "KS-SRC-0074",
        "locator": "Caption text",
        "summary": "Dates the Jaina rock-cut cave to about the eighth to tenth centuries CE.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0056",
        "locator": "History",
        "summary": "Reports a belief that the temple dates from the 3rd century BC.",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0018",
        "locator": "Description",
        "summary": "Says studies indicate an inception possibly in the third century BC.",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2802,25 +3236,33 @@
        "source": "KS-SRC-0056",
        "locator": "History",
        "summary": "Says the temple is believed to date from the 3rd century BC and to have become a Hindu temple by the 9th century.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0018",
        "locator": "Description",
        "summary": "Says studies indicate the temple's inception may date to the third century BC; credits the temple's own website.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0100",
        "locator": "Article text",
        "summary": "Says the temple is believed to be over 1,500 years old.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0074",
        "locator": "Caption text",
        "summary": "Dates the cave to about the 8th to 10th centuries CE.",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2835,7 +3277,9 @@
        "source": "KS-SRC-0056",
        "locator": "Festival",
        "summary": "Says the festival is on Karthika in Vrischikam and that the idol is placed on a female elephant, unlike the tuskers used at other Kerala temples.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2850,7 +3294,9 @@
        "source": "KS-SRC-0056",
        "locator": "Myths",
        "summary": "Relates the origin myth of the woman and the stones and the legend of the tusker turned to stone.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2865,7 +3311,9 @@
        "source": "KS-SRC-0018",
        "locator": "Description",
        "summary": "Says the monolith sits in a jungle of 28 acres.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -2890,7 +3338,8 @@
     {
      "lang": "en",
      "name": "Thiruvairanikulam Mahadeva Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -2930,7 +3379,9 @@
        "source": "KS-SRC-0118",
        "locator": "Main description",
        "summary": "Names Lord Shiva and Goddess Parvathy as the deities of the temple in Ernakulam district.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2945,7 +3396,9 @@
        "source": "KS-SRC-0118",
        "locator": "Festival",
        "summary": "Says the goddess's sreekovil opens only 12 days a year, for the Nadathurappu Mahotsavam held at Thiruvathira in Dhanu.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -2960,7 +3413,9 @@
        "source": "KS-SRC-0118",
        "locator": "Architecture",
        "summary": "Describes vyali wood carvings on the sreekovil and a namaskara mandapam ceiling showing Deva-Asura battles, divine festivals and the navagraha.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -2985,17 +3440,20 @@
     {
      "lang": "en",
      "name": "Vadakkumnathan Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Sree Vadakkumnathan Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Wadakkumnathan",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": "Cochin Devaswom Board",
@@ -3030,7 +3488,9 @@
        "source": "KS-SRC-0163",
        "locator": "Main description",
        "summary": "Places the temple in the heart of Thrissur town in a nine-acre walled patch of green, and gives coordinates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3045,7 +3505,9 @@
        "source": "KS-SRC-0163",
        "locator": "Category and keywords",
        "summary": "Lists the temple under 'Shiva Temples'; the body text does not name or describe the deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3060,7 +3522,9 @@
        "source": "KS-SRC-0163",
        "locator": "Main description",
        "summary": "Calls it one of the oldest temples in Kerala; no founding date or legend is given.",
-       "supports": true
+       "supports": true,
+       "quote": "one of the oldest temples in Kerala",
+       "quote_lang": "en"
       }
      ]
     },
@@ -3075,7 +3539,9 @@
        "source": "KS-SRC-0163",
        "locator": "Main description",
        "summary": "Says the temple is made purely in wood and stone and highlights its murals, carved wooden sculptures and woodwork.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3090,7 +3556,9 @@
        "source": "KS-SRC-0163",
        "locator": "Main description",
        "summary": "Says the temple received the 'Award of Excellence' at the UNESCO Asia-Pacific Awards for Cultural Heritage Conservation; the year is not given.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3105,7 +3573,9 @@
        "source": "KS-SRC-0163",
        "locator": "Main description",
        "summary": "Describes Thrissur Pooram as the annual festival and as the 'festival of festivals'; gives no date or month.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3120,7 +3590,9 @@
        "source": "KS-SRC-0014",
        "locator": "Home page, major temple links",
        "summary": "Lists 'Wadakkumnathan' among the Board's major temples with a link to sreewadakkunathantemple.org.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -3148,12 +3620,14 @@
     {
      "lang": "en",
      "name": "Visalakshi Sametha Viswanatha Swamy Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Kalpathy Agraharam and Visalakshi Sametha Viswanatha Swamy Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -3188,13 +3662,17 @@
        "source": "KS-SRC-0057",
        "locator": "Kalpathy Agraharam entry",
        "summary": "Places the temple on the southern bank of the Kalpathy River on the road to Mannarkkad and Kozhikode.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0101",
        "locator": "Main text",
        "summary": "Says the agraharam lies on the banks of the River Kalpathy in Palakkad district.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3209,13 +3687,17 @@
        "source": "KS-SRC-0057",
        "locator": "Kalpathy Agraharam entry",
        "summary": "Names the temple Visalakshi Sametha Viswanatha Swamy Temple, a Siva temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0101",
        "locator": "Main text",
        "summary": "Refers to the Siva temple of the agraharam without naming the deity further.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3230,13 +3712,17 @@
        "source": "KS-SRC-0057",
        "locator": "Kalpathy Agraharam entry",
        "summary": "Says the temple was built as a replica of the Kasi temple at Benares.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0101",
        "locator": "Main text",
        "summary": "Says the Siva temple resembles the Kasi Viswanatha Swamy temple of Benares.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3251,13 +3737,17 @@
        "source": "KS-SRC-0057",
        "locator": "Kalpathy Agraharam entry",
        "summary": "Says the temple dates back to 1425 AD.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0101",
        "locator": "Main text",
        "summary": "Places the Brahmin settlement of Kalpathy in the 1790s and gives no date for the temple.",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3272,13 +3762,17 @@
        "source": "KS-SRC-0101",
        "locator": "Main text",
        "summary": "Gives the 1790s migration from Thanjavur and the grant of the settlement by the Raja of Palakkad.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0057",
        "locator": "Kalpathy Agraharam entry",
        "summary": "Dates the temple itself to 1425 AD, well before the settlement date Kerala Tourism gives.",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3293,13 +3787,17 @@
        "source": "KS-SRC-0057",
        "locator": "Kalpathy Agraharam entry",
        "summary": "Describes the Kalpathy Ratholsavam chariot festival in November, in which all the area's temples take part and the banner is flown from the flagpole.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0101",
        "locator": "Main text",
        "summary": "Says the Kalpathy Ratholsavam is held in November with all temples in the vicinity taking part.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3314,13 +3812,17 @@
        "source": "KS-SRC-0057",
        "locator": "Kalpathy Agraharam entry",
        "summary": "Mentions an imposing kodimaram and says the agraharam gives a view of old Palakkad village life.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0101",
        "locator": "Main text",
        "summary": "Mentions the notably large flagstaff and the agraharam's traditional architectural style.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3335,7 +3837,9 @@
        "source": "KS-SRC-0057",
        "locator": "Kalpathy Agraharam entry",
        "summary": "Lists hours 0500-1100 and 1700-1930.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -3361,7 +3865,8 @@
     {
      "lang": "en",
      "name": "Jainmedu Jain Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -3386,7 +3891,9 @@
        "source": "KS-SRC-0057",
        "locator": "Jainmedu Jain Temple entry",
        "summary": "Places the temple 3 km from Palakkad centre on the southern bank of the Kalpathy River, in the western suburbs near the railway station.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3401,7 +3908,9 @@
        "source": "KS-SRC-0057",
        "locator": "Jainmedu Jain Temple entry",
        "summary": "Describes a historic granite temple measuring 32 ft by 20 ft.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3416,7 +3925,9 @@
        "source": "KS-SRC-0057",
        "locator": "Jainmedu Jain Temple entry",
        "summary": "Says the temple displays images of the Jain Thirthankaras and Yakshinis; no individual Tirthankara is named.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3431,7 +3942,9 @@
        "source": "KS-SRC-0057",
        "locator": "Jainmedu Jain Temple entry",
        "summary": "Says the area is one of the few places in Kerala with surviving remains of Jainism and that about 400 Jain families once lived in Palakkad, with few remaining.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3446,7 +3959,9 @@
        "source": "KS-SRC-0057",
        "locator": "Jainmedu Jain Temple entry",
        "summary": "Says Kumaranasan wrote the poem Veenapoovu at a Jain house in Jainmedu.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3461,7 +3976,9 @@
        "source": "KS-SRC-0057",
        "locator": "Jainmedu Jain Temple entry",
        "summary": "Lists hours 0700-1030 and 1700-1900.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -3487,7 +4004,8 @@
     {
      "lang": "en",
      "name": "Manapullikaavu Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -3511,7 +4029,9 @@
        "source": "KS-SRC-0057",
        "locator": "Manapullikaavu Temple entry",
        "summary": "Gives the location as East Yakkara.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3526,7 +4046,9 @@
        "source": "KS-SRC-0057",
        "locator": "Manapullikaavu Temple entry",
        "summary": "Calls it one of two major temples in Palakkad, the other being Vadakkanthara Shrine.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3541,7 +4063,9 @@
        "source": "KS-SRC-0057",
        "locator": "Manapullikaavu Temple entry",
        "summary": "Says the idol is swayambu (self-created) and that the main idol in the sanctum was a later installation.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3556,7 +4080,9 @@
        "source": "KS-SRC-0057",
        "locator": "Manapullikaavu Temple entry",
        "summary": "Says the Vela is held in February/March.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3571,7 +4097,9 @@
        "source": "KS-SRC-0057",
        "locator": "Manapullikaavu Temple entry",
        "summary": "Lists hours 0600-1030 and 1700-1900.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -3597,12 +4125,14 @@
     {
      "lang": "en",
      "name": "Vadakkanthara",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Vadakkanthara Shrine",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -3632,7 +4162,9 @@
        "source": "KS-SRC-0057",
        "locator": "Vadakkanthara entry",
        "summary": "Places the shrine near Chunnambuthara, en route to Jainmedu.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3647,7 +4179,9 @@
        "source": "KS-SRC-0057",
        "locator": "Vadakkanthara entry",
        "summary": "Names the deity as Vadakkanthara Bhagavathy.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3662,7 +4196,9 @@
        "source": "KS-SRC-0057",
        "locator": "Vadakkanthara entry",
        "summary": "Says the Bhagavathy is believed to be a reincarnation of Kannagi of the Silappadhikaram.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3677,7 +4213,9 @@
        "source": "KS-SRC-0057",
        "locator": "Vadakkanthara entry",
        "summary": "Describes fireworks at 6 pm sharp in the temple compound, reliable enough that people set their clocks by the sound.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3692,7 +4230,9 @@
        "source": "KS-SRC-0057",
        "locator": "Vadakkanthara entry",
        "summary": "Says the Valiya Vela is held once every three years along with 15 other temples.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3707,7 +4247,9 @@
        "source": "KS-SRC-0057",
        "locator": "Vadakkanthara entry",
        "summary": "Lists hours 0500-1130 and 1630-1930.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -3733,17 +4275,20 @@
     {
      "lang": "en",
      "name": "Thirunavaya Navamukunda Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "ml",
      "name": "തിരുനാവായ നാവാമുകുന്ദ ക്ഷേത്രം",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": false
     },
     {
      "lang": "en",
      "name": "Thirunavaya Nava Mukunda Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -3778,25 +4323,33 @@
        "source": "KS-SRC-0132",
        "locator": "Main description",
        "summary": "Places the temple on the banks of the Bharathapuzha in Malappuram district, near Tirur.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0095",
        "locator": "Main description",
        "summary": "Says Thirunavaya lies on the Bharathapuzha about 8 km south of Tirur.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0034",
        "locator": "Photo caption and body",
        "summary": "Reports ancestral rites at the Thirunavaya Navamukunda temple's river ghat, confirming the riverside setting.",
-       "supports": true
+       "supports": true,
+       "quote": "തിരുനാവായ നാവാമുകുന്ദ ക്ഷേത്രക്കടവിൽ നടന്ന ബലിതർപ്പണം",
+       "quote_lang": "ml"
       },
       {
        "source": "KS-SRC-0073",
        "locator": "Overview",
        "summary": "Gives the same location on the Bharathapuzha (Nila), about 8 km south of Tirur.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3811,19 +4364,25 @@
        "source": "KS-SRC-0083",
        "locator": "Deity field of the festival record",
        "summary": "Names the deity as Vishnu, worshipped as Mukunda.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0132",
        "locator": "Main description",
        "summary": "Classes it as a Vishnu temple and calls it one of the oldest Vishnu temples in Kerala.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0073",
        "locator": "Navamukunda Temple section",
        "summary": "Says the temple is dedicated to Lord Vishnu (text parallels Kerala Tourism, so not counted as independent).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3838,13 +4397,17 @@
        "source": "KS-SRC-0132",
        "locator": "Main description",
        "summary": "Says the temple was renovated several times and that the current structure was renovated by the Vettath Raja; the page dates this to 'around 1300 years ago', a figure not corroborated in other pages consulted.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0083",
        "locator": "Historical background",
        "summary": "Says that after the last Vettathu Raja died in 1793 the East India Company handed the temple to the Kozhikode Samoothiri Raja to administer as ooralan.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3859,19 +4422,25 @@
        "source": "KS-SRC-0095",
        "locator": "Navamukunda temple paragraph",
        "summary": "Describes the temple as 6,000 years old.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0073",
        "locator": "Navamukunda Temple section",
        "summary": "Says it is believed to be over 6,000 years old.",
-       "supports": true
+       "supports": true,
+       "quote": "believed to be over 6,000 years old",
+       "quote_lang": "en"
       },
       {
        "source": "KS-SRC-0083",
        "locator": "Historical and legendary background",
        "summary": "Says the temple is said to date from the last period of the Dwapara Yuga.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3886,13 +4455,17 @@
        "source": "KS-SRC-0083",
        "locator": "Historical and legendary background",
        "summary": "Relates the Navayogi legend: nine sons of King Hrishabha of Ayodhya; the youngest, Karabhajanan, installed a salagrama; the name Tirunavayogi became Thirunavaya.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0017",
        "locator": "Legend section",
        "summary": "Lead-only platform gives a variant in which the first eight images sank into the earth and the ninth was stopped while sinking.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3907,19 +4480,25 @@
        "source": "KS-SRC-0132",
        "locator": "Main description",
        "summary": "Says the temple is famed for Mamankam, held once in twelve years, and that the Pazhukka mandapam in the south-east corner was where the Zamorin's family watched it.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0095",
        "locator": "Mamankam section",
        "summary": "Describes Mamankam as a 28-day medieval event held every 12 years and lists Pazhukkamandapam as the viewing gallery for royalty.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0073",
        "locator": "Mamankam section",
        "summary": "Gives a parallel account (not counted as independent of Kerala Tourism).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3934,25 +4513,33 @@
        "source": "KS-SRC-0083",
        "locator": "Festival record",
        "summary": "Records Karkidaka Vavu (Vavu Bali) on the no-moon day of Karkidakam, with bali tharpanam performed in large numbers; about 10,000 participants.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0095",
        "locator": "Navamukunda temple paragraph",
        "summary": "Says thousands gather during Karkidaka Vavu to perform rites for deceased relatives.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0034",
        "locator": "Photo caption and body",
        "summary": "News report of 12 August 2026 lists Thirunavaya among the major bali tharpanam centres where thousands gathered.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0073",
        "locator": "Festivals",
        "summary": "Places Karkidaka Vavu in July-August with thousands gathering on the riverbank and temple premises.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3967,7 +4554,9 @@
        "source": "KS-SRC-0083",
        "locator": "Daily offerings",
        "summary": "Lists Ney Vilakku, Thaamara maala and Paal paayasam as daily offerings.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -3982,13 +4571,17 @@
        "source": "KS-SRC-0095",
        "locator": "Navamukunda temple paragraph",
        "summary": "Mentions sculptures including the ten avatars of Vishnu; the heading also credits the temple's sanctity to the legendary builder Perumthachan.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0073",
        "locator": "Navamukunda Temple section",
        "summary": "Repeats the Dashavatara sculptures and the Perumthachan association (parallel text).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -4013,12 +4606,14 @@
     {
      "lang": "en",
      "name": "Sree Kadampuzha Bhagavathy Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Sree Kadampuzha Bhagavathi Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": "Kadampuzha Devaswom",
@@ -4053,13 +4648,17 @@
        "source": "KS-SRC-0075",
        "locator": "Address block",
        "summary": "Gives the Devaswom address as P.O. Kadampuzha, Malappuram district, PIN 676553.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0130",
        "locator": "Getting there",
        "summary": "Places the temple in Malappuram district with Tirur railway station about 19 km away.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4074,13 +4673,17 @@
        "source": "KS-SRC-0130",
        "locator": "Main description",
        "summary": "Names the deity as Goddess Kiratha Parvathy.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0027",
        "locator": "Legend",
        "summary": "The temple's own account presents the Goddess as Parvathy who accompanied Shiva as a huntress, worshipped here as Twaritha, 'quick to bless'.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4095,7 +4698,9 @@
        "source": "KS-SRC-0027",
        "locator": "Deity and worship",
        "summary": "Sets out the three forms by time of day and the blessings associated with each.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4110,13 +4715,17 @@
        "source": "KS-SRC-0130",
        "locator": "Main description",
        "summary": "Says the temple has no idol and the daily poojas are performed into a hole.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0027",
        "locator": "Deity and worship",
        "summary": "Says there is no carved idol and the object of worship is the hole in the sreekovil.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4131,13 +4740,17 @@
        "source": "KS-SRC-0027",
        "locator": "Legend",
        "summary": "Narrates the Kirata-Arjuna episode, the arrows turning into thechi flowers, and the derivation of the name Kadampuzha.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0075",
        "locator": "History and legend",
        "summary": "Says the temple's origin is associated with the Mahabharata.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4152,19 +4765,25 @@
        "source": "KS-SRC-0027",
        "locator": "Shankaracharya's role",
        "summary": "Says Shankaracharya sensed a radiance, which sank into a hole; he consecrated the site and prescribed the worship.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0130",
        "locator": "Main description",
        "summary": "Says Adi Sankaracharya is believed to have founded the temple and that the Goddess disappeared after showing her presence to him.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0075",
        "locator": "History and legend",
        "summary": "Says the temple was founded and consecrated by Shankaracharya.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4179,7 +4798,9 @@
        "source": "KS-SRC-0075",
        "locator": "Home page text",
        "summary": "Calls Karthika day in Vrischikam (November-December) the most auspicious day, celebrated as the festival day.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4194,25 +4815,33 @@
        "source": "KS-SRC-0130",
        "locator": "Main description",
        "summary": "Describes Poomoodal as an offering of wild thechi flowers and Muttarukkal as an offering made by breaking coconuts.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0029",
        "locator": "Temple customs",
        "summary": "Rule that the coconut for 'Muttarakkal' must not be dipped in the temple tank; a separate tank is provided.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0028",
        "locator": "Offerings list",
        "summary": "Lists Muttarukkal among the offerings (no description).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0027",
        "locator": "Deity and worship",
        "summary": "Connects the prominence of Poomoodal with the shower of flowers in the legend.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4227,7 +4856,9 @@
        "source": "KS-SRC-0030",
        "locator": "Trust & Trustees",
        "summary": "States the status under the Madras HR&CE Act XIX of 1951, the 1987 scheme and Executive Officer, the Malabar Devaswom Board from 2 October 2008, Special Grade status, trusteeship of the Manemangalathu Variam and tantri office of the Andaladi mana.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4242,7 +4873,9 @@
        "source": "KS-SRC-0029",
        "locator": "Temple customs",
        "summary": "Lists entry, dress and equipment rules for devotees.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -4267,12 +4900,14 @@
     {
      "lang": "en",
      "name": "Thirumandhamkunnu Bhagavathy Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Thirumandhamkunnu Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -4312,13 +4947,17 @@
        "source": "KS-SRC-0094",
        "locator": "Main description",
        "summary": "Places the temple on a scenic hillock at Angadipuram, Malappuram district.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0131",
        "locator": "Main description",
        "summary": "Gives the location as Angadipuram village, Malappuram district, with coordinates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4333,13 +4972,17 @@
        "source": "KS-SRC-0131",
        "locator": "Main description",
        "summary": "Says the temple is famous for the worship of Goddess Bhadrakali and that Lord Shiva is the presiding deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0094",
        "locator": "Main description",
        "summary": "Says the temple is dedicated to Durga worshipped as Bhadrakali, with Shiva also worshipped as presiding deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4354,7 +4997,9 @@
        "source": "KS-SRC-0094",
        "locator": "Main description",
        "summary": "States that the poojas are said to date back to the 16th century; no basis for the date is given.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4369,13 +5014,17 @@
        "source": "KS-SRC-0094",
        "locator": "Pooram festival",
        "summary": "Describes an 11-day Pooram with a tusker-led procession, costumed devotees going to the river, and the Vellathiri giving audience to the Malayankutty of the Pana community.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0131",
        "locator": "Main description",
        "summary": "Confirms an annual Pooram celebrated with pageantry, without dates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4390,13 +5039,17 @@
        "source": "KS-SRC-0131",
        "locator": "Main description",
        "summary": "Says the temple is known for Mangalya Puja, believed to remove obstacles and ensure matrimonial bliss.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0094",
        "locator": "Rituals",
        "summary": "Gives the same description of Mangalya Puja.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4411,13 +5064,17 @@
        "source": "KS-SRC-0131",
        "locator": "Main description",
        "summary": "Notes traditional Kerala-style architecture.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0094",
        "locator": "Main description",
        "summary": "Notes traditional Kerala style; page keywords also mention mural paintings, which the text does not describe.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -4434,7 +5091,7 @@
   },
   {
    "slug": "kaliyattakkavu-moonniyur-thalappara",
-   "status": "source_supported",
+   "status": "in_research",
    "site_type": "kavu",
    "district": "Malappuram",
    "locality": "Thalappara (Moonniyur), near Chemmad",
@@ -4442,15 +5099,17 @@
     {
      "lang": "en",
      "name": "Kaliyattakkavu",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Kaliyattakavu Bhagavathi Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
-   "managing_body": "Privately owned (family trust); reported in 2018 to be administered by a High Court-appointed ad hoc committee, with ownership under litigation",
+   "managing_body": null,
    "location": {
     "lat": 11.068398,
     "lng": 75.884986,
@@ -4482,13 +5141,17 @@
        "source": "KS-SRC-0164",
        "locator": "Opening paragraphs",
        "summary": "Places the Kaliyattakkavu temple in Thalappara, a village near Chemmad in Malappuram district, and connects it with Moonniyur.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0160",
        "locator": "Address and getting there",
        "summary": "Gives the address as Moonniyur P.O., Thirurangadi, Malappuram 676311, with a route via Chemmad and Thalappara, and states coordinates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4503,13 +5166,17 @@
        "source": "KS-SRC-0160",
        "locator": "Primary deity",
        "summary": "Names the primary deity as Ammancherry Bhagavathi of the Kaliyattakavu Bhagavathi Temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0164",
        "locator": "Deity and worship",
        "summary": "Names the presiding deity as Kaliyattakkavilamma.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4524,13 +5191,17 @@
        "source": "KS-SRC-0164",
        "locator": "Deity and worship",
        "summary": "Says daily pujas are not part of the rituals and that special pujas are held in the Mandalam season and during the Kaliyattom festival.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0160",
        "locator": "Temple opening",
        "summary": "Says the temple is open only for part of the year, in two phases, the second falling at Mandala Pooja time.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4545,13 +5216,17 @@
        "source": "KS-SRC-0164",
        "locator": "Deity and worship",
        "summary": "Gives a 30-day Mandalam season and a 17-day Kaliyattom festival as the periods of special pujas.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0160",
        "locator": "Temple opening",
        "summary": "Gives a different total: 57 open days a year in two phases.",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4566,13 +5241,17 @@
        "source": "KS-SRC-0160",
        "locator": "Temple opening",
        "summary": "Says the temple is open for 57 days a year in two phases, the second at Mandala Pooja time.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0164",
        "locator": "Deity and worship",
        "summary": "Gives periods that add up to 47 days (30-day Mandalam season and 17-day festival).",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4587,13 +5266,17 @@
        "source": "KS-SRC-0164",
        "locator": "The Kozhikkaliyattom festival",
        "summary": "Describes the timing (twelfth day of the festival beginning on the first Monday of Edavam), the opening 'Kappolikkal' rite, the palm-leaf horse effigies carried in drum processions to houses and around the temple, their destruction on the premises, and the daytime 'Pakal Kaliyattom'.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0160",
        "locator": "Date",
        "summary": "Lists the festival in the Malayalam month of Edavam (2026 date about 18 May, Edavam 4); does not describe the horse effigies or name the Kozhikkaliyattam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4608,13 +5291,17 @@
        "source": "KS-SRC-0164",
        "locator": "Opening paragraphs",
        "summary": "Says the event takes place every year in the Malayalam month of Edavam, in the season of incessant rain.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0160",
        "locator": "Date and participation",
        "summary": "Lists the festival under Kerala Tourism's monsoon festivals, dated to Edavam (about 18 May in 2026), celebrated with huge public participation.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4629,7 +5316,9 @@
        "source": "KS-SRC-0164",
        "locator": "Festival and interfaith harmony sections",
        "summary": "Reports the visit to Mamburam Dargah before the procession, attendance by people of all religions, and the active role of local Muslim families.",
-       "supports": true
+       "supports": true,
+       "quote": "The ritual is the manifestation of the religious harmony that exists among different communities.",
+       "quote_lang": "en"
       }
      ]
     },
@@ -4644,7 +5333,9 @@
        "source": "KS-SRC-0164",
        "locator": "Community participation",
        "summary": "Says thousands of Dalit community members from across Malabar take part and that people of all castes and classes participate.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4659,7 +5350,9 @@
        "source": "KS-SRC-0164",
        "locator": "Origin and legends",
        "summary": "Notes several local versions; cites 'Malabarile Rathnangal' (K. K. Muhammed Abdul Kareem) and 'Mappila Malabar' (Dr Hussain Randathani) on Mamburam Thangal's role, and a college historian who dates the temple's history to the 19th century.",
-       "supports": true
+       "supports": true,
+       "quote": "a combination of myth and reality",
+       "quote_lang": "en"
       }
      ]
     },
@@ -4674,7 +5367,9 @@
        "source": "KS-SRC-0160",
        "locator": "Rituals",
        "summary": "Says the eldest male member of the tharavadu holds ritual rights and lists: Velan, Makomaram, Mannaan, Kottum Paattum, Eezhavan, Kalasam, Ayngudikkar, Alavu, Harijanangal, Kuthira, Kaavutheendal and Perumbarayan; also says 'virtuous' rites are done inside the sanctum and Shakti rites outside.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4689,13 +5384,17 @@
        "source": "KS-SRC-0164",
        "locator": "Location and temple",
        "summary": "Reports that the temple is privately owned and belongs to a Nair tharavadu of Moonniyur (family name not recorded here).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0160",
        "locator": "Temple ownership",
        "summary": "States that the temple belongs to a named Nair family (family name not recorded here).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4710,7 +5409,9 @@
        "source": "KS-SRC-0164",
        "locator": "Location and temple",
        "summary": "Reports management through a family trust, the stake of fifteen families from four communities, the pending ownership litigation and the High Court-appointed ad hoc committee; the situation may have changed since the report.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -4735,7 +5436,8 @@
     {
      "lang": "en",
      "name": "Lokanarkavu Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -4779,7 +5481,9 @@
        "source": "KS-SRC-0157",
        "locator": "Main description",
        "summary": "Places the temple in Memunda village near Vatakara, Kozhikode district.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4794,7 +5498,9 @@
        "source": "KS-SRC-0157",
        "locator": "Deity and shrines",
        "summary": "Says the temple is dedicated to Goddess Durga, the most prominent shrine, and that the complex includes shrines to Vishnu and Shiva.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4809,7 +5515,9 @@
        "source": "KS-SRC-0157",
        "locator": "History and associations; legend",
        "summary": "Links the temple's history with Kalaripayattu and the Vadakkan Pattukal, and says Thacholi Othenan is believed to have worshipped at the temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4824,7 +5532,9 @@
        "source": "KS-SRC-0157",
        "locator": "Architecture and art",
        "summary": "Describes traditional Kerala temple design with intricate wood carvings, murals and sculptures of mythological stories and deities.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4839,7 +5549,9 @@
        "source": "KS-SRC-0157",
        "locator": "Festivals",
        "summary": "Lists the Lokanarkavu Utsavam (November-December and March-April) with Theyyam and Thira, Thacholikali as its highlight, and a Pooram with processions of caparisoned elephants.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -4865,12 +5577,14 @@
     {
      "lang": "en",
      "name": "Tali Shiva Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Tali Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -4933,7 +5647,9 @@
        "source": "KS-SRC-0158",
        "locator": "Main description",
        "summary": "Places the temple in the heart of Kozhikode.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4948,7 +5664,9 @@
        "source": "KS-SRC-0158",
        "locator": "Deities and shrines",
        "summary": "Names Shiva as the main deity with Vishnu, Narasimhamoorthy and Bhagavathy in the complex, and lists the Ganapathy, Tirumanthamkunnu Bhagavathy and Ayyappa shrines; says the sanctum has a 'Jyotirlingam' and the idol of Shiva as Umamaheswara.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4963,7 +5681,9 @@
        "source": "KS-SRC-0158",
        "locator": "History and origins",
        "summary": "Says the temple is believed to have origins in the Dwapara Yuga, is said to have been established by Parasurama, and that the lingam is believed to have been installed by him.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4978,7 +5698,9 @@
        "source": "KS-SRC-0158",
        "locator": "History and origins",
        "summary": "Gives the 14th-century date for the present structure, the Zamorin patronage, the 18th-century damage and the 1964 restoration; also says, without evidence, that the temple gained prominence about 1,500 years ago.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -4993,7 +5715,9 @@
        "source": "KS-SRC-0158",
        "locator": "Architecture",
        "summary": "Describes a two-storey chariot-shaped sanctum, walls shaped like an elephant's belly, murals and granite sculptures of Puranic stories, and the dwajastambam, anakottil and deepasthambam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5008,7 +5732,9 @@
        "source": "KS-SRC-0158",
        "locator": "Revathi Pattathanam",
        "summary": "Describes an annual seven-day cultural and intellectual event in October or November, started by the Zamorins as a penance, honouring scholars with the title Bhatta and monetary rewards.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5023,7 +5749,9 @@
        "source": "KS-SRC-0158",
        "locator": "Other festivals",
        "summary": "Lists an eight-day April festival from flag hoisting to Arattu and a Prathishta festival in June-July.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5038,7 +5766,9 @@
        "source": "KS-SRC-0158",
        "locator": "Rituals and visitor rules",
        "summary": "States the dress code: men wear a veshti and no shirt inside the premises.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -5064,7 +5794,8 @@
     {
      "lang": "en",
      "name": "Pisharikavu temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -5107,7 +5838,9 @@
        "source": "KS-SRC-0150",
        "locator": "Main description",
        "summary": "Places the temple in the village of Kollam near Koyilandy, Kozhikode district.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5122,7 +5855,9 @@
        "source": "KS-SRC-0150",
        "locator": "Deity",
        "summary": "Says the temple is dedicated to Goddess Bhadrakali and has two shreekovils, one dedicated to Lord Shiva.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5137,7 +5872,9 @@
        "source": "KS-SRC-0150",
        "locator": "History and community",
        "summary": "Says the Ravari community is ancestrally connected with the temple and its builders, has special rights to conduct the Kaliyattam, and that 'Ravari' is a colloquial form of 'vyaapari'.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5152,7 +5889,9 @@
        "source": "KS-SRC-0150",
        "locator": "Legend",
        "summary": "Relates that the goddess as Porkali appeared in a dream to an ancestor of the Ettuveettil family of diamond merchants, gave him the sword Nandakam and told him to build a temple with the sword as the deity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5167,7 +5906,9 @@
        "source": "KS-SRC-0150",
        "locator": "Festivals: Meenam Utsavam",
        "summary": "Describes the eight-day Meenam festival, with the Nandakam paraded on a decorated female elephant on the seventh (Valiya Vilakku) and eighth (Kaliyattom) days, and theyyam performances.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5182,7 +5923,9 @@
        "source": "KS-SRC-0150",
        "locator": "Festivals",
        "summary": "Lists a nine-day Navarathri festival and, in Makaram, Makara Vilakku with the Shuddhi Kriya cleansing ritual.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5197,7 +5940,9 @@
        "source": "KS-SRC-0150",
        "locator": "Architecture",
        "summary": "Mentions intricate traditional wooden carvings, ancient murals, and surrounding sacred groves protected and conserved by the local community.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -5222,12 +5967,14 @@
     {
      "lang": "en",
      "name": "Valliyoorkavu Bhagavathy Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Valliyoor Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -5257,7 +6004,9 @@
        "source": "KS-SRC-0084",
        "locator": "Address and accessibility",
        "summary": "Gives the address as Mananthavady Bypass Road, Valliyoorkavu, Mananthavady (Mananthavadi Municipality, Wayanad) and the bus station distance as 2.8 km.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5272,7 +6021,9 @@
        "source": "KS-SRC-0084",
        "locator": "Deity",
        "summary": "Names Goddess Durga manifesting as Vana Durga, Bhadrakali and Jala Durga, with an idol believed to be self-manifested.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5287,7 +6038,9 @@
        "source": "KS-SRC-0084",
        "locator": "History and legend",
        "summary": "States that the temple's origin is dated to the 14th century.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5302,7 +6055,9 @@
        "source": "KS-SRC-0084",
        "locator": "History and legend",
        "summary": "Relates the story of the Kodungallur oracle, the lost sword and anklet, the Paniya tribesman, the divine voice naming three forms, and the Kottayam Raja building the temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5317,7 +6072,9 @@
        "source": "KS-SRC-0084",
        "locator": "Festival description",
        "summary": "Describes the 14-day festival in March-April: sword from Palliyara Bhagavathy Temple at Pandikkadavu, kodiyettu on the seventh day, Oppana Varavu from Cheramkode Bhagavathy Temple to Thazhekkavu, and the conclusion after Rudhirakkolam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5332,7 +6089,9 @@
        "source": "KS-SRC-0084",
        "locator": "Festival description and tribal participation",
        "summary": "Calls the temple a prominent place of worship for tribal communities and says 'Adiyaras' arrive from across the taluk with tender coconuts for abhishekam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5347,7 +6106,9 @@
        "source": "KS-SRC-0084",
        "locator": "Festival description",
        "summary": "Lists Kalamezhuthum Pattum, Eedum Koorum, Sopananrutham, a trade fair, folk arts, percussion music, elephant procession and annadanam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -5373,22 +6134,26 @@
     {
      "lang": "en",
      "name": "Tirunelli Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Thirunelli Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Thirunelli temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Thirunelly Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -5426,13 +6191,17 @@
        "source": "KS-SRC-0155",
        "locator": "Address and accessibility",
        "summary": "Gives Thirunelli Panchayat, Wayanad, with Mananthavady town 31 km and Thirunelli bus station 400 m away.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0159",
        "locator": "Location",
        "summary": "Places the temple in the Brahmagiri hills of Wayanad amid dense forest in the Western Ghats; its phrase 'in Mananthavady town' conflicts with the 31 km figure in KS-SRC-0155 (same publisher).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5447,7 +6216,9 @@
        "source": "KS-SRC-0159",
        "locator": "Deity",
        "summary": "Names Lord Vishnu as the deity, shown as Chaturbhuja Vishnu with conch, discus, mace and lotus.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5462,7 +6233,9 @@
        "source": "KS-SRC-0159",
        "locator": "Legend",
        "summary": "Says that according to legend Brahma built the temple and installed the Vishnu idol under an amla tree, and links the name to 'nelly'.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5477,7 +6250,9 @@
        "source": "KS-SRC-0159",
        "locator": "History",
        "summary": "States that the temple is believed to be over a thousand years old, with references in ancient texts, without specifics.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5492,7 +6267,9 @@
        "source": "KS-SRC-0159",
        "locator": "Architecture",
        "summary": "Describes traditional Kerala style with intricate carvings, granite pillars and a sloping tiled roof.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5507,7 +6284,9 @@
        "source": "KS-SRC-0155",
        "locator": "Festival record",
        "summary": "Records Bali Tharpana on Karkadaka Vavu in Karkidakam (July-August), one day, with over 100,000 participants.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5522,13 +6301,17 @@
        "source": "KS-SRC-0155",
        "locator": "Description",
        "summary": "Describes the sequence: prayer at the temple, procession to Papanasini with the materials, offerings of boiled rice under priests' guidance while standing in water, a dip, and return to the temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0159",
        "locator": "Papanasini and rituals",
        "summary": "Says the Papanasini stream rises in the Brahmagiri hills and flows near the temple, and that the temple is especially known for bali tharpanam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5543,7 +6326,9 @@
        "source": "KS-SRC-0155",
        "locator": "Legend/belief",
        "summary": "Says Rama and Lakshmana are said to have performed Dasaratha's funeral rites standing on a rock at this temple, and that worship here is believed to liberate departed souls.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -5569,12 +6354,14 @@
     {
      "lang": "en",
      "name": "Bathery Jain Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Jain Temples in Sultan Bathery",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": "Archaeological Survey of India",
@@ -5598,7 +6385,9 @@
        "source": "KS-SRC-0156",
        "locator": "Names; location and access",
        "summary": "Places the temple within Sulthan Bathery town limits, about 2.5 km from the centre, and says the area was earlier called Ganapathi Vattam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5613,7 +6402,9 @@
        "source": "KS-SRC-0156",
        "locator": "Period and significance",
        "summary": "Says the temple is believed to date from the 13th century, is among the oldest surviving Jain monuments in Kerala, is linked by historians to Vijayanagara rulers, and that the area once had twelve traditional Jain streets.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5628,7 +6419,9 @@
        "source": "KS-SRC-0156",
        "locator": "Architecture",
        "summary": "Describes construction in large granite blocks, simple and sturdy with minimal ornamentation, with the pillared hall and sanctum largely intact.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5643,7 +6436,9 @@
        "source": "KS-SRC-0156",
        "locator": "History",
        "summary": "Says it is believed Tipu Sultan used the premises as an ammunition store, that the town's name is said to have evolved from 'Battery', and that the temple fell into disuse for nearly 150 years.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5658,7 +6453,9 @@
        "source": "KS-SRC-0156",
        "locator": "Protection and condition",
        "summary": "States that it is a protected monument under the ASI.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5673,7 +6470,9 @@
        "source": "KS-SRC-0156",
        "locator": "Worship and festivals",
        "summary": "Says regular worship is not conducted and that on Mahavir Jayanti the presiding deity's idol, housed at the Ananthanatha Temple in Kalpetta, is brought back for devotees.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5688,7 +6487,9 @@
        "source": "KS-SRC-0156",
        "locator": "Visiting hours",
        "summary": "Lists 08:00 AM to 12:00 PM and 02:00 PM to 06:00 PM.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -5713,17 +6514,20 @@
     {
      "lang": "en",
      "name": "Parassinikadavu Sri Muthappan Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Parassini Madappura Sree Muthappan Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Muthappan Temple, Parassinikadavu",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -5753,7 +6557,7 @@
    "claims": [
     {
      "type": "location",
-     "status": "multi_source",
+     "status": "single_source",
      "statement": "The shrine stands on the bank of the Valapattanam river at Parassinikadavu in Kannur district, about 20 km from Kannur.",
      "statement_ml_machine": "കണ്ണൂർ ജില്ലയിലെ പറശ്ശിനിക്കടവിൽ വളപട്ടണം പുഴയുടെ തീരത്താണ് ഈ മടപ്പുര; കണ്ണൂരിൽ നിന്ന് ഏകദേശം 20 കിലോമീറ്റർ അകലെ.",
      "conflict_note": null,
@@ -5762,25 +6566,31 @@
        "source": "KS-SRC-0123",
        "locator": "Introduction and 'Getting there'",
        "summary": "Places the temple about 20 km from Kannur on the bank of the Valapattanam river; nearest railway station Kannur, about 20 km.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0092",
        "locator": "Introduction",
        "summary": "Gives the location as 10 km from Taliparamba, on the bank of the Valapattanam river.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0072",
        "locator": "Opening description and 'Getting there'",
        "summary": "Places it at Anthoor near Parassinikadavu, about 20 km from Kannur, on the bank of the Valapattanam river.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
     {
      "type": "deity",
-     "status": "multi_source",
+     "status": "single_source",
      "statement": "The presiding deity is Sri Muthappan, a folk deity. Both tourism sources describe him as uniting two aspects, Thiruvappana (identified with Vishnu) and Vellattam (identified with Shiva).",
      "statement_ml_machine": "ശ്രീ മുത്തപ്പൻ എന്ന നാട്ടുദൈവമാണ് ഇവിടത്തെ പ്രധാന ആരാധനാമൂർത്തി. തിരുവപ്പന (വിഷ്ണുവുമായി ബന്ധിപ്പിക്കുന്നത്), വെള്ളാട്ടം (ശിവനുമായി ബന്ധിപ്പിക്കുന്നത്) എന്നീ രണ്ടു ഭാവങ്ങൾ ചേർന്ന ദൈവമായാണ് രണ്ടു ടൂറിസം സ്രോതസ്സുകളും മുത്തപ്പനെ വിവരിക്കുന്നത്.",
      "conflict_note": null,
@@ -5789,25 +6599,31 @@
        "source": "KS-SRC-0123",
        "locator": "Introduction",
        "summary": "Names Sri Muthappan as the main deity, a combination of Thiruvappana (Vishnu) and Vellatom (Shiva).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0099",
        "locator": "Description",
        "summary": "Calls Sri Muthappan a folk deity believed to embody Thiruvappana (Vishnu) and Vellatom (Shiva).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0072",
        "locator": "Opening description",
        "summary": "Says Sri Muthappan embodies the qualities of Thiruvappana (Vishnu) and Vellattam (Shiva).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
     {
      "type": "ritual",
-     "status": "multi_source",
+     "status": "single_source",
      "statement": "Theyyam is performed here every day and is the main form of worship, which does not follow Brahminical ritual. Devotees speak their prayers directly to the Muthappan Theyyam performer, whose replies are taken as the deity's own.",
      "statement_ml_machine": "ഇവിടെ തെയ്യം ദിവസവും കെട്ടിയാടുന്നു; ബ്രാഹ്മണ പൂജാവിധികൾ പിന്തുടരാത്ത ഈ മടപ്പുരയിലെ പ്രധാന ആരാധനാരീതി അതാണ്. ഭക്തർ പ്രാർത്ഥനകൾ മുത്തപ്പൻ തെയ്യത്തോട് നേരിട്ടു പറയുന്നു; കോലധാരിയുടെ മറുപടി ദൈവത്തിന്റേതായി കരുതപ്പെടുന്നു.",
      "conflict_note": null,
@@ -5816,25 +6632,33 @@
        "source": "KS-SRC-0123",
        "locator": "Introduction",
        "summary": "Theyyam is performed daily and is the primary mode of worship; prayers take the form of a conversation with the Muthappan Theyyam performer.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0092",
        "locator": "Introduction",
        "summary": "Says Theyyam is performed daily here, unlike elsewhere where it is seasonal.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0099",
        "locator": "Description",
        "summary": "States that the worship does not follow the Brahminical tradition and that devotees bring their concerns to Muthappan Theyyam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0072",
        "locator": "Worship and rituals",
        "summary": "Worship centres on Theyyam rather than Brahmanical ritual; devotees address the costumed performer directly.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5849,7 +6673,9 @@
        "source": "KS-SRC-0072",
        "locator": "Worship and rituals",
        "summary": "Distinguishes Vellattam (simple early-morning offering) from Thiruvappana (fully decorated performance later in the day).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5864,13 +6690,15 @@
        "source": "KS-SRC-0092",
        "locator": "Introduction",
        "summary": "States that the Theyyam is performed by people of the Vannan community and that pujas and rituals are conducted by people of the Thiyya community.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
     {
      "type": "offering",
-     "status": "multi_source",
+     "status": "single_source",
      "statement": "Tea and boiled pulses (called black beans by one source and black gram by the other) are given to visitors as prasadam.",
      "statement_ml_machine": "ചായയും പുഴുങ്ങിയ പയറുമാണ് സന്ദർശകർക്ക് പ്രസാദമായി നൽകുന്നത് (ഒരു സ്രോതസ്സ് 'ബ്ലാക്ക് ബീൻസ്' എന്നും മറ്റേത് 'ബ്ലാക്ക് ഗ്രാം' എന്നും പറയുന്നു).",
      "conflict_note": null,
@@ -5879,13 +6707,17 @@
        "source": "KS-SRC-0092",
        "locator": "Introduction",
        "summary": "Says the prasadam is usually boiled black beans and tea.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0072",
        "locator": "Offerings and customs",
        "summary": "Says a traditional prasadam of tea and boiled black gram is served to all.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -5900,19 +6732,23 @@
        "source": "KS-SRC-0092",
        "locator": "Introduction",
        "summary": "Fish and toddy are offered to the deity and then distributed to those gathered.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0099",
        "locator": "Rituals and customs",
        "summary": "Lists toddy, fish and meat among the offerings at the festival.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
     {
      "type": "tradition",
-     "status": "multi_source",
+     "status": "single_source",
      "statement": "Dogs are regarded as sacred at the shrine, because Muthappan is believed to be always accompanied by a dog, and they are left undisturbed in the compound.",
      "statement_ml_machine": "മുത്തപ്പനോടൊപ്പം എപ്പോഴും ഒരു നായയുണ്ടെന്ന വിശ്വാസത്താൽ ഇവിടെ നായ്ക്കളെ പവിത്രമായി കരുതുന്നു; മടപ്പുര വളപ്പിൽ അവയെ ആരും ശല്യപ്പെടുത്താറില്ല.",
      "conflict_note": null,
@@ -5921,31 +6757,39 @@
        "source": "KS-SRC-0123",
        "locator": "Introduction",
        "summary": "Dogs are considered sacred as Sri Muthappan is believed to be always accompanied by a dog.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0092",
        "locator": "Introduction",
        "summary": "Adds that stray dogs in the compound are treated with respect and that each day the prasadam is first served to a dog.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0099",
        "locator": "Description",
        "summary": "Says the dog that accompanies Muthappan is considered sacred and is left undisturbed on the premises.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0072",
        "locator": "Offerings and customs",
        "summary": "Describes dogs as sacred companions of Muthappan, treated with reverence on the premises.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
     {
      "type": "tradition",
-     "status": "multi_source",
+     "status": "single_source",
      "statement": "The shrine admits people of every caste and religion.",
      "statement_ml_machine": "ജാതിമത ഭേദമില്ലാതെ എല്ലാവർക്കും ഈ മടപ്പുരയിൽ പ്രവേശനമുണ്ട്.",
      "conflict_note": null,
@@ -5954,19 +6798,23 @@
        "source": "KS-SRC-0092",
        "locator": "Introduction",
        "summary": "Visitors of all faiths and castes are welcome, with no restrictions.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0072",
        "locator": "Offerings and customs",
        "summary": "The temple welcomes devotees regardless of caste, religion or social background.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
     {
      "type": "festival",
-     "status": "multi_source",
+     "status": "single_source",
      "statement": "Puthari Thiruvappana, the annual harvest festival at which newly harvested rice is offered, is held on the 16th of Vrischikam, which falls at the beginning of December.",
      "statement_ml_machine": "പുതുതായി കൊയ്ത നെല്ല് സമർപ്പിക്കുന്ന വാർഷിക വിളവെടുപ്പുത്സവമായ പുത്തരി തിരുവപ്പന വൃശ്ചികം 16-ന്, അതായത് ഡിസംബർ ആദ്യം, നടക്കുന്നു.",
      "conflict_note": null,
@@ -5975,19 +6823,25 @@
        "source": "KS-SRC-0099",
        "locator": "Festival description",
        "summary": "Gives the date as the 16th of Vrischikam (November/December) and also 'first week of December'; farmers offer freshly harvested rice (puthari) to the Madappura.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0123",
        "locator": "Festival note",
        "summary": "Calls Puthari Thiruvappana an annual harvest festival; best time to visit is the first week of December.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0072",
        "locator": "Festivals",
        "summary": "Lists Puthari Thiruvappana on 1 to 2 December as a harvest festival where new grains are offered.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6002,13 +6856,17 @@
        "source": "KS-SRC-0092",
        "locator": "Introduction",
        "summary": "Describes a three-storied structure painted white, distinctly different from traditional temple architecture.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0072",
        "locator": "Architecture and setting",
        "summary": "Says it follows the style of Kerala's traditional kavu shrines with sloping roofs, wooden carvings and open courtyards; steps lead down to the river.",
-       "supports": false
+       "supports": false,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6023,7 +6881,9 @@
        "source": "KS-SRC-0092",
        "locator": "Introduction (folklore)",
        "summary": "Retells the story of the boy Muthappan who craved dried fish, toddy and meat, was cast out by his family, and whose divine nature was then shown by unusual events.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -6048,17 +6908,20 @@
     {
      "lang": "en",
      "name": "Rajarajeswara Temple, Taliparamba",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Raja Rajeswara Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Rajarajeshwara Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": "TTK Devaswom",
@@ -6093,13 +6956,17 @@
        "source": "KS-SRC-0124",
        "locator": "Location",
        "summary": "Places the temple in Taliparamba village, Kannur district, and prints coordinates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0144",
        "locator": "Report text",
        "summary": "Refers to the Rajarajeshwara Temple in Taliparamba, Kannur.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6114,19 +6981,25 @@
        "source": "KS-SRC-0124",
        "locator": "Introduction",
        "summary": "Lists the temple under Shiva temples and names Parvathy as his consort.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0093",
        "locator": "Description",
        "summary": "Calls it one of Kerala's most revered Shiva temples.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0082",
        "locator": "Deity",
        "summary": "Names the deity as Lord Shiva, also called Sadashiva, Perinchelloorappa, Lakshmeepuresha and Rajadhiraja.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6141,13 +7014,17 @@
        "source": "KS-SRC-0124",
        "locator": "Introduction",
        "summary": "Says the temple had the tallest shikhara among shrines of its era; the sanctum is two-tiered and rectangular with a copper-sheet roof.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0093",
        "locator": "Description",
        "summary": "Describes the gopuram, the lamp tower in the courtyard, the paved courtyard and the two-tiered copper-roofed sanctum.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6162,13 +7039,17 @@
        "source": "KS-SRC-0124",
        "locator": "Introduction and darshan timings",
        "summary": "Women are allowed to enter only after 8 pm; the timings list gives 7:45 pm to 8:30 pm for women. The reason given is a belief about Shiva being with Parvathy after 8 pm.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0093",
        "locator": "Description",
        "summary": "Calls the entry of women after 8 pm a special tradition of the temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6183,7 +7064,9 @@
        "source": "KS-SRC-0082",
        "locator": "Festival and rituals",
        "summary": "Describes a two-day Shivarathri Mahotsavam in February to March (22, 23 Kumbham) with a procession in which the Krishna idol from Trichambaram temple visits and is placed beside the linga; the document reads this as a sign of Shaiva and Vaishnava unity.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6198,7 +7081,9 @@
        "source": "KS-SRC-0082",
        "locator": "Unique features",
        "summary": "Lists the absence of a kodimaram among the shrine's distinctive features.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6213,13 +7098,17 @@
        "source": "KS-SRC-0082",
        "locator": "Deity",
        "summary": "Says the deity is said to have been consecrated by Agastya Muni.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0144",
        "locator": "Mythological and textual references",
        "summary": "Reports that, according to the Kerala Mahatmyam, a 42-foot arena south of the temple was linked to weapons training by Subrahmanya and Parasurama under Agastya.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6234,13 +7123,17 @@
        "source": "KS-SRC-0144",
        "locator": "Temple history",
        "summary": "States that Taliparamba was historically known as Perunchellur and Lakshmipuram.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0082",
        "locator": "Deity",
        "summary": "Gives the epithets Perinchelloorappa and Lakshmeepuresha, without itself saying the town bore those names.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6255,7 +7148,9 @@
        "source": "KS-SRC-0144",
        "locator": "Temple history",
        "summary": "Says disputes arose with the Chirakkal royal family over administration of the temple after the Kolathiri dynasty declined, and that local warriors reportedly trained to defend the temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6270,7 +7165,9 @@
        "source": "KS-SRC-0144",
        "locator": "Report text",
        "summary": "Quotes the President of TTK Devaswom explaining how workers uncovered the remains; says the temple is willing to assist the State Archaeology Department.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6285,7 +7182,9 @@
        "source": "KS-SRC-0144",
        "locator": "Report text",
        "summary": "Reports the find of an ancient laterite foundation believed to belong to a 42-foot kalari (nalpatheeradikkalari) near the temple, within its traditional outer walls; no dating or confirming institution is named.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6300,7 +7199,9 @@
        "source": "KS-SRC-0024",
        "locator": "Page 8 of the Rajarajeswara chapter",
        "summary": "Says the temple was attacked by Tipu Sultan and that relics of the old gopuram, demolished by his army, remain at the entrance. The page names no author or publisher.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -6326,22 +7227,26 @@
     {
      "lang": "en",
      "name": "Sree Kottiyoor Mahadeva Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Ikkare Kottiyoor Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Akkare Kottiyoor",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Thruchherumana Kshethram",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": "Sree Thricherumanna alias Kottiyoor Devaswom",
@@ -6376,19 +7281,25 @@
        "source": "KS-SRC-0046",
        "locator": "Home page description",
        "summary": "Places the temple in Kannur district in a valley of the Sahya range on the bank of the Bavali river, with two temples on opposite banks.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0121",
        "locator": "Introduction",
        "summary": "Explains that 'Ikkare' means 'this side', relative to the Akkare temple across the Bavali river.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0098",
        "locator": "Venue",
        "summary": "Describes both temples on opposite banks of the Bavali, within dense forest in the Sahya range.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6403,19 +7314,25 @@
        "source": "KS-SRC-0098",
        "locator": "Venue",
        "summary": "Says both temples are dedicated to Lord Shiva and worship centres on a swayambhoo lingam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0121",
        "locator": "Introduction",
        "summary": "Says the object of worship is a Shiva linga regarded as swayambhu.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0047",
        "locator": "Ritual descriptions",
        "summary": "Refers to offerings made before the swayambhu Shiva linga.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6430,19 +7347,25 @@
        "source": "KS-SRC-0046",
        "locator": "Home page description",
        "summary": "Akkare Kottiyoor is open only during the Vaisakha Maholsavam; regular poojas are performed at Ikkare Kottiyoor.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0121",
        "locator": "Festival note",
        "summary": "Says the Akkare Kottiyoor temple is opened only during the festival.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0098",
        "locator": "Venues",
        "summary": "Akkare Kottiyoor is open only during the festival; Ikkare Kottiyoor is open year-round.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6457,19 +7380,25 @@
        "source": "KS-SRC-0046",
        "locator": "Vaisakha Maholsavam",
        "summary": "The twenty-eight-day festival is held in May and June, begins with Neyyattam on the Swati day in Edavam and concludes with Thrikkalashaattu.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0098",
        "locator": "Timing",
        "summary": "The festival lasts 28 days; Akkare Kottiyoor is open from Chothi in Edavam to Chithira in Midhunam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0121",
        "locator": "Festivals",
        "summary": "Gives the Vaisakha Maholsavam as held in May to June for 28 days.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6484,13 +7413,17 @@
        "source": "KS-SRC-0047",
        "locator": "Rituals",
        "summary": "The festival begins with bringing a sword from Muthirerikavu in Wayanad; on Visakham star the Bhandaram Ezhunnallath brings gold and silver vessels and ornaments from Manathana village.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0098",
        "locator": "Rituals and events",
        "summary": "Neyyattam begins the rituals with a sword brought from Muthirerikavu in Wayanad; Bhandaram Ezhunnallath carries vessels and ornaments from Manathana to Kottiyoor.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6505,13 +7438,17 @@
        "source": "KS-SRC-0047",
        "locator": "Ilaneervaipu and Ilaneerattam",
        "summary": "Devotees from different parts of Malabar offer thousands of tender coconuts before the swayambhu linga; the next day the main priest pours the coconut water over the idol.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0098",
        "locator": "Rituals and events",
        "summary": "Describes Elaneer Vayppu (tender coconuts offered before the lingam) and Elaneerattam (head priest pours the collected coconut water).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6526,13 +7463,17 @@
        "source": "KS-SRC-0047",
        "locator": "Rohini Aaraadhana",
        "summary": "The priest embraces the swayambhu Shiva linga; the page says the ritual is not seen in any other temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0098",
        "locator": "Rituals and events",
        "summary": "Rohini Aaradhana: the priest embraces the swayambhoo Shiva lingam.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6547,7 +7488,9 @@
        "source": "KS-SRC-0098",
        "locator": "Venue description",
        "summary": "Says the swayambhoo lingam is placed on a manithara made of river stones and that Akkare Kottiyoor has no formal structure.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6562,7 +7505,9 @@
        "source": "KS-SRC-0046",
        "locator": "Home page description",
        "summary": "Calls Ikkare Kottiyoor a nalukettu temple complex where regular poojas are performed.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6577,13 +7522,17 @@
        "source": "KS-SRC-0046",
        "locator": "Mythology note",
        "summary": "Says the place is known as 'Dekshina Kaasi' and is believed to be where Daksha's yaaga was conducted.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       },
       {
        "source": "KS-SRC-0098",
        "locator": "Legend",
        "summary": "Retells the Daksha yaga story: Sati's self-immolation, Veerabhadra destroying the yagna, and Daksha's restoration.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6598,7 +7547,9 @@
        "source": "KS-SRC-0046",
        "locator": "Home page description",
        "summary": "Says Sri Shankaracharya is believed to have set out the present-day rituals.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6613,7 +7564,9 @@
        "source": "KS-SRC-0046",
        "locator": "Site title and contact section",
        "summary": "The site is titled 'Sree Thricherumanna Alias Kottiyoor Devaswom' and gives the Devaswom's office address at Kottiyoor and festival dates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -6638,17 +7591,20 @@
     {
      "lang": "en",
      "name": "Thodeekulam Shiva Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Thodikkulam Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Thodeekalam Siva Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -6678,7 +7634,9 @@
        "source": "KS-SRC-0125",
        "locator": "Introduction and location",
        "summary": "Places the temple about 2 km from Kannavam, near Thalassery, and prints coordinates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6693,7 +7651,9 @@
        "source": "KS-SRC-0125",
        "locator": "Title and category",
        "summary": "Named as a Shiva temple and listed under Shiva temples.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6708,7 +7668,9 @@
        "source": "KS-SRC-0125",
        "locator": "Murals",
        "summary": "Says there are around 150 mural paintings across 40 panels, covering about 700 sq ft on the four walls of the sanctum, mainly on legends of Shiva and Vishnu.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6723,7 +7685,9 @@
        "source": "KS-SRC-0125",
        "locator": "Introduction",
        "summary": "States that the temple is believed to have been constructed some 2000 years ago, without citing evidence.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -6748,12 +7712,14 @@
     {
      "lang": "en",
      "name": "Sree Mridanga Saileswari Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Muzhakkunnu Mridanga Saileswari Temple",
-     "kind": "alternate"
+     "kind": "alternate",
+     "as_found_in_source": true
     }
    ],
    "managing_body": null,
@@ -6783,7 +7749,9 @@
        "source": "KS-SRC-0122",
        "locator": "Location",
        "summary": "Places the temple at Muzhakkunnu, Kannur district, and prints coordinates.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6798,7 +7766,9 @@
        "source": "KS-SRC-0122",
        "locator": "Introduction",
        "summary": "Describes it as a Durga shrine where the goddess is believed to have two forms, Mridangaleswari and Sreeporkali.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6813,7 +7783,9 @@
        "source": "KS-SRC-0122",
        "locator": "Introduction",
        "summary": "Calls the goddess the family deity of the royal dynasty of Kottayam (Kannur) and the temple the family temple of Pazhassi Raja.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6828,7 +7800,9 @@
        "source": "KS-SRC-0122",
        "locator": "Introduction",
        "summary": "Says Kottayathu Thampuran composed the four Kathakali plays named here at this temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6843,7 +7817,9 @@
        "source": "KS-SRC-0122",
        "locator": "Introduction (lore)",
        "summary": "Reports the popular lore that a mridanga fell from the heavens here, giving the name Mridangashaila Nilayam, later Muzhakkunnu.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
@@ -6867,12 +7843,14 @@
     {
      "lang": "ml",
      "name": "അനന്തപുര തടാക ക്ഷേത്രം",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": true
     },
     {
      "lang": "en",
      "name": "Ananthapura Lake Temple",
-     "kind": "primary"
+     "kind": "primary",
+     "as_found_in_source": false
     }
    ],
    "managing_body": null,
@@ -6897,7 +7875,9 @@
        "source": "KS-SRC-0103",
        "locator": "Introduction and 'getting there' details",
        "summary": "Gives the temple as 30 km from Bekal, with Kasaragod railway station 14 km away and Mangaluru airport 56 km away.",
-       "supports": true
+       "supports": true,
+       "quote": "ബേക്കലിൽ നിന്ന് 30 കിലോമീറ്റർ അകലെ",
+       "quote_lang": "ml"
       }
      ]
     },
@@ -6912,7 +7892,9 @@
        "source": "KS-SRC-0103",
        "locator": "Introduction",
        "summary": "Names the deity as Ananthapadmanabha Swamy (അനന്തപത്മനാഭ സ്വാമി).",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6927,7 +7909,9 @@
        "source": "KS-SRC-0103",
        "locator": "Introduction",
        "summary": "Describes the temple as Kerala's only lake temple.",
-       "supports": true
+       "supports": true,
+       "quote": "കേരളത്തിലെ ഏക തടാകക്ഷേത്രമാണ്",
+       "quote_lang": "ml"
       }
      ]
     },
@@ -6942,7 +7926,9 @@
        "source": "KS-SRC-0103",
        "locator": "Introduction",
        "summary": "Says the temple was built in the 9th century (ഒമ്പതാം നൂറ്റാണ്ടിൽ); no supporting evidence is cited on the page.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6957,7 +7943,9 @@
        "source": "KS-SRC-0103",
        "locator": "Introduction",
        "summary": "States that it is believed that the original seat of the Padmanabha Swamy of Thiruvananthapuram is the Ananthapura temple.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     },
@@ -6972,7 +7960,9 @@
        "source": "KS-SRC-0103",
        "locator": "Introduction",
        "summary": "Describes Babiya (ബബിയ) as a vegetarian crocodile and a permanent resident of the temple pond.",
-       "supports": true
+       "supports": true,
+       "quote": "സസ്യാഹാരിയായ മുതല",
+       "quote_lang": "ml"
       }
      ]
     },
@@ -6987,7 +7977,9 @@
        "source": "KS-SRC-0103",
        "locator": "Darshan timings",
        "summary": "Prints timings as 05.30 to 12.30 and 05.30 to 07.30 PM.",
-       "supports": true
+       "supports": true,
+       "quote": null,
+       "quote_lang": null
       }
      ]
     }
