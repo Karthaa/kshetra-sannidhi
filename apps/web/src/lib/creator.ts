@@ -4,7 +4,8 @@
  * The email address is the project's contact address, shown on the contact page only.
  */
 export const creator = {
-  name: "Sreehari S. Kartha",
+  // Written as the founder writes it, with no full stop after the initial.
+  name: "Sreehari S Kartha",
   portrait: { src: "/creator/portrait-192.jpg", src2x: "/creator/portrait-384.jpg" },
   linkedin: "https://linkedin.com/in/sreehariskartha",
   github: "https://github.com/Karthaa",

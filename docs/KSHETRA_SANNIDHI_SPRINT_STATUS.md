@@ -101,6 +101,7 @@ Goal: bring the existing prototype into line with the founder's master prompt of
    - UPI details will follow from the founder. None was invented.
    - The support page says contributions are voluntary support for an independent project, that no tax receipt is issued and that no tax benefit is offered.
    - The creator's name stays in English until the founder supplies the Malayalam spelling.
+   - Later the same day the founder asked for the name "Sreehari S Kartha". It is now written that way (no full stop after the initial) in the creator note and the portrait description, and it is the account holder shown with bank details unless another holder is configured. Support tests after the change: 34 tests, 34 passed.
 
 Database change for contributions (staging only), `db/migrations/0005_contributions.sql`, applied on 28 November 2026 through the staging inbox after a dry run on a local copy of the tables:
 

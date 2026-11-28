@@ -9,7 +9,8 @@ import { isUpiId } from "./upi";
  *   SUPPORT_UPI_ID        the UPI address that receives support
  *   SUPPORT_UPI_NAME      the name shown to the payer (defaults to the creator's name)
  *   SUPPORT_BANK_ENABLED  "true" to show bank transfer details; anything else keeps them hidden
- *   SUPPORT_BANK_HOLDER, SUPPORT_BANK_ACCOUNT, SUPPORT_BANK_IFSC, SUPPORT_BANK_NAME, SUPPORT_BANK_BRANCH
+ *   SUPPORT_BANK_ACCOUNT, SUPPORT_BANK_IFSC, SUPPORT_BANK_NAME, SUPPORT_BANK_BRANCH
+ *   SUPPORT_BANK_HOLDER   the account holder (defaults to the creator's name)
  */
 export interface UpiDetails {
   id: string;
@@ -43,7 +44,8 @@ export function readSupportConfig(env: Env = process.env, defaultName = ""): Sup
 
   let bank: BankDetails | null = null;
   if (value(env, "SUPPORT_BANK_ENABLED").toLowerCase() === "true") {
-    const holder = value(env, "SUPPORT_BANK_HOLDER");
+    // Left blank, the account holder is the creator, written as on the rest of the site.
+    const holder = value(env, "SUPPORT_BANK_HOLDER") || defaultName;
     const account = value(env, "SUPPORT_BANK_ACCOUNT");
     const ifsc = value(env, "SUPPORT_BANK_IFSC").toUpperCase();
     const bankName = value(env, "SUPPORT_BANK_NAME");

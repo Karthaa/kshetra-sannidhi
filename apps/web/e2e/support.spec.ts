@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { readSupportConfig } from "../src/lib/support-config";
 import { SUPPORT_BANK_ONLY, SUPPORT_OFF, SUPPORT_ON, TEST_BANK, TEST_UPI, audit, horizontalOverflow } from "./helpers";
 
 const upiHref = (amount: string) =>
@@ -53,7 +54,7 @@ test.describe("the creator and the way in", () => {
     await page.goto("/en/about");
     const note = page.locator("section[aria-labelledby='creator']");
     await expect(note.getByRole("heading", { name: "Who makes this" })).toBeVisible();
-    await expect(note).toContainText("Sreehari S. Kartha");
+    await expect(note).toContainText("Sreehari S Kartha");
     await expect(note).toContainText("Creator of Kshetra Sannidhi");
     await expect(note.getByRole("link", { name: "Buy me a coffee" })).toHaveAttribute("href", "/en/support");
   });
@@ -62,7 +63,7 @@ test.describe("the creator and the way in", () => {
     test(`${path} shows only the name, the role, a small portrait, LinkedIn and GitHub`, async ({ page }) => {
       await page.goto(path);
       const note = page.locator("section[aria-labelledby='creator']");
-      await expect(note).toContainText("Sreehari S. Kartha");
+      await expect(note).toContainText("Sreehari S Kartha");
       await expect(note.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://linkedin.com/in/sreehariskartha");
       await expect(note.getByRole("link", { name: "GitHub" })).toHaveAttribute("href", "https://github.com/Karthaa");
       // The email address is the project's contact address; it is on the contact page, not in the creator note.
@@ -101,6 +102,25 @@ test.describe("support page with no payment details configured", () => {
     await expect(page.getByRole("radio", { name: "മറ്റൊരു തുക" })).toBeDisabled();
     await expect(page.locator("a[href^='upi:']")).toHaveCount(0);
     expect(await audit(page)).toEqual([]);
+  });
+});
+
+test.describe("reading the payment configuration", () => {
+  const bankEnv = { SUPPORT_BANK_ENABLED: "true", SUPPORT_BANK_ACCOUNT: TEST_BANK.account, SUPPORT_BANK_IFSC: TEST_BANK.ifsc, SUPPORT_BANK_NAME: TEST_BANK.bank };
+
+  test("nothing configured means nothing is offered", () => {
+    expect(readSupportConfig({}, "Sreehari S Kartha")).toEqual({ upi: null, bank: null });
+  });
+
+  test("the account holder is the creator unless a holder is configured", () => {
+    expect(readSupportConfig(bankEnv, "Sreehari S Kartha").bank?.holder).toBe("Sreehari S Kartha");
+    expect(readSupportConfig({ ...bankEnv, SUPPORT_BANK_HOLDER: TEST_BANK.holder }, "Sreehari S Kartha").bank?.holder).toBe(TEST_BANK.holder);
+  });
+
+  test("bank details stay hidden unless switched on and complete", () => {
+    expect(readSupportConfig({ ...bankEnv, SUPPORT_BANK_ENABLED: "" }, "Sreehari S Kartha").bank).toBeNull();
+    expect(readSupportConfig({ ...bankEnv, SUPPORT_BANK_IFSC: "NOT-AN-IFSC" }, "Sreehari S Kartha").bank).toBeNull();
+    expect(readSupportConfig({ ...bankEnv, SUPPORT_BANK_ACCOUNT: "" }, "Sreehari S Kartha").bank).toBeNull();
   });
 });
 

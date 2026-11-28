@@ -490,7 +490,7 @@ export const uiEn = {
     footerLink: "Buy me a coffee",
     creatorTitle: "Who makes this",
     role: "Creator of Kshetra Sannidhi",
-    portraitAlt: "Portrait of Sreehari S. Kartha",
+    portraitAlt: "Portrait of Sreehari S Kartha",
     aboutLine: "Kshetra Sannidhi is an independent project. If it is useful to you, you can support its upkeep.",
     helpsTitle: "What your support helps with",
     helpsLead: "Contributions go towards the platform itself.",
