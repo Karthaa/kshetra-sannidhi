@@ -111,6 +111,38 @@ test("visitors cannot promote a statement to verified", async () => {
   assert.equal(again.json[0].status, one.json[0].status);
 });
 
+test("every photograph a visitor can see names its author, licence and source file", async () => {
+  const r = await rest("media_assets?select=url,source_page_url,author,licence,moderation,alt_text");
+  assert.equal(r.status, 200);
+  const open = /^(CC0|Public domain|CC BY(-SA)? [1-4]\.0)$/;
+  for (const m of r.json) {
+    assert.ok(m.author && m.author.trim(), `author missing: ${m.url}`);
+    assert.match(m.licence, open, `licence not on the open list: ${m.url}`);
+    assert.match(m.url, /^https:\/\/upload\.wikimedia\.org\//, `not a Wikimedia Commons file: ${m.url}`);
+    assert.match(m.source_page_url, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/, `no file page: ${m.url}`);
+    assert.ok(m.alt_text && m.alt_text.trim(), `no description for screen readers: ${m.url}`);
+    assert.notEqual(m.moderation, "rejected");
+  }
+  const cards = await rest("site_cards?select=slug,image_url,image_author,image_licence&image_url=not.is.null");
+  for (const c of cards.json) assert.ok(c.image_author && c.image_licence, `card photo without credit: ${c.slug}`);
+});
+
+test("visitors cannot add, approve or remove a photograph", async () => {
+  const site = (await rest("sacred_sites?select=id&limit=1")).json[0].id;
+  const add = await rest("media_assets", { method: "POST", body: { site_id: site, url: "https://example.org/x.jpg", source_page_url: "https://example.org/x", author: "test", licence: "CC0" } });
+  assert.ok(denied(add), `insert: HTTP ${add.status}`);
+  const before = await rest("media_assets?select=id,moderation&limit=1");
+  if (before.json.length) {
+    const id = before.json[0].id;
+    const approve = await rest(`media_assets?id=eq.${id}`, { method: "PATCH", body: { moderation: "approved" }, prefer: "return=representation" });
+    assert.ok(denied(approve) || (approve.json ?? []).length === 0, `update: HTTP ${approve.status}`);
+    const del = await rest(`media_assets?id=eq.${id}`, { method: "DELETE", prefer: "return=representation" });
+    assert.ok(denied(del) || (del.json ?? []).length === 0, `delete: HTTP ${del.status}`);
+    const after = await rest(`media_assets?select=id,moderation&id=eq.${id}`);
+    assert.deepEqual(after.json, [before.json[0]], "the photograph must be unchanged");
+  }
+});
+
 test("privileged functions are not callable", async () => {
   for (const [fn, args] of [["_deploy_apply", { p_label: "x", p_sha256: "x" }], ["find_duplicate_candidates", {}], ["has_role", { min_role: "admin" }]]) {
     const r = await rest(`rpc/${fn}`, { method: "POST", body: args });
@@ -145,6 +177,20 @@ test("search works in English and in Malayalam script", async () => {
   assert.ok(ml.json.length > 0, "expected at least one record with a Malayalam name");
   const none = await rest("rpc/search_sites", { method: "POST", body: { q: "zzzzqqqqxxxx" } });
   assert.deepEqual(none.json, []);
+});
+
+// The site tells readers that small spelling differences are usually matched. These are the cases that claim rests on.
+// It is not a claim about typing Malayalam in Latin letters, which is not built.
+test("search forgives common misspellings of English names", async () => {
+  const cases = [
+    ["Padmanabaswamy", /Padmanabhaswamy/], ["Vadakunathan", /Vadakkumnathan/], ["Chotanikara", /Chottanikkara/],
+    ["Mannarshala", /Mannarasala/], ["Ambalapuzha", /Ambalapuzha/], ["bagavathi", /Bhagavathy/], ["padmanabha swami", /Padmanabhaswamy/],
+  ];
+  for (const [typed, expected] of cases) {
+    const r = await rest("rpc/search_sites", { method: "POST", body: { q: typed } });
+    assert.equal(r.status, 200);
+    assert.ok(r.json.some((s) => expected.test(s.name_en)), `"${typed}" should find ${expected}`);
+  }
 });
 
 test("coverage reports counts for all 14 districts without exposing leads", async () => {

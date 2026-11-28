@@ -1,7 +1,10 @@
 import { expect, test } from "@playwright/test";
 import { horizontalOverflow, locales, watchConsole } from "./helpers";
 
-const routes = ["", "/temples", "/districts", "/districts/kannur", "/festivals", "/traditions", "/sources", "/about", "/contribute", "/map"];
+const routes = [
+  "", "/explore", "/temples", "/districts", "/districts/kannur", "/deities", "/deities/shiva", "/festivals", "/heritage", "/stories",
+  "/traditions", "/sources", "/about", "/about/methodology", "/about/policies", "/contribute", "/map",
+];
 
 for (const locale of locales) {
   for (const route of routes) {
@@ -31,7 +34,7 @@ test("a Malayalam browser is sent to the Malayalam site", async ({ request }) =>
 });
 
 test("unknown addresses return a real 404", async ({ request }) => {
-  for (const path of ["/en/temples/this-record-does-not-exist", "/en/districts/atlantis", "/en/nothing-here", "/ml/temples/this-record-does-not-exist"]) {
+  for (const path of ["/en/temples/this-record-does-not-exist", "/en/districts/atlantis", "/en/deities/nobody-here", "/en/nothing-here", "/ml/temples/this-record-does-not-exist"]) {
     const res = await request.get(path);
     expect(res.status(), path).toBe(404);
   }
