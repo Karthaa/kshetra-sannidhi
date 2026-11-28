@@ -39,12 +39,11 @@ export async function resilientFetch(input: RequestInfo | URL, init?: RequestIni
 }
 
 /**
- * Read-only public client. It uses the publishable (client-side) key, so the
- * database's row level security decides what it can see. Never give this
- * module a secret or service-role key.
+ * Where the database is and the publishable key that names this site to it. The site holds
+ * no other key: what a request may see or change is decided in the database, for the public
+ * and for signed-in staff alike. Never give this module a secret or service-role key.
  */
-export function publicClient(): SupabaseClient {
-  if (client) return client;
+export function supabaseSettings(): { url: string; key: string } {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
   if (!url || !key) {
@@ -53,6 +52,16 @@ export function publicClient(): SupabaseClient {
   if (key.startsWith("sb_secret_") || key.includes("service_role")) {
     throw new Error("Refusing to start: a secret key was supplied where the publishable key belongs.");
   }
+  return { url: url.replace(/\/+$/, ""), key };
+}
+
+/**
+ * Read-only public client. It uses the publishable (client-side) key, so the
+ * database's row level security decides what it can see.
+ */
+export function publicClient(): SupabaseClient {
+  if (client) return client;
+  const { url, key } = supabaseSettings();
   client = createClient(url, key, {
     auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
     global: { fetch: resilientFetch },

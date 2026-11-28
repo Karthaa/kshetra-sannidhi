@@ -1,0 +1,176 @@
+// The editor's desk: the rules that do not depend on a request. Who may do what, what a
+// decision must contain, how long a session lasts and how sign-in attempts are slowed.
+// Plain functions, so they are tested without a database or a browser.
+//
+// None of this grants anything. The database decides what a signed-in person may read or
+// change; these rules only keep the desk from asking for what would be refused, and keep
+// malformed input away from the database.
+
+/** The states a public submission moves through. The database knows the same five names. */
+export const SUBMISSION_STATUSES = ["new", "triaged", "accepted", "rejected", "spam"] as const;
+export type SubmissionStatus = (typeof SUBMISSION_STATUSES)[number];
+
+export function isSubmissionStatus(value: unknown): value is SubmissionStatus {
+  return typeof value === "string" && (SUBMISSION_STATUSES as readonly string[]).includes(value);
+}
+
+/** Staff roles, lowest first. A role includes everything the roles before it may do. */
+export const STAFF_ROLES = ["contributor", "researcher", "reviewer", "editor", "admin"] as const;
+export type StaffRole = (typeof STAFF_ROLES)[number];
+
+export function isStaffRole(value: unknown): value is StaffRole {
+  return typeof value === "string" && (STAFF_ROLES as readonly string[]).includes(value);
+}
+
+export function roleAtLeast(role: StaffRole, least: StaffRole): boolean {
+  return STAFF_ROLES.indexOf(role) >= STAFF_ROLES.indexOf(least);
+}
+
+/** The desk opens for researchers and above. An account without a staff role is turned away. */
+export const DESK_ROLE: StaffRole = "researcher";
+/** Reading the submissions and deciding on them needs a reviewer. The database draws the same line. */
+export const MODERATOR_ROLE: StaffRole = "reviewer";
+
+export const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+/** Longest note a moderator may leave. The database has the same limit. */
+export const NOTE_MAX = 2000;
+/** How many submissions one view of the queue shows. */
+export const QUEUE_PAGE = 50;
+
+// ---------------------------------------------------------------------------
+// Sign-in
+// ---------------------------------------------------------------------------
+
+export interface Credentials {
+  email: string;
+  password: string;
+}
+
+/**
+ * The shape of what was typed, and nothing about whether it is right. The address is
+ * lower-cased; the password is passed on exactly as typed, spaces included.
+ */
+export function readCredentials(email: unknown, password: unknown): Credentials | null {
+  if (typeof email !== "string" || typeof password !== "string") return null;
+  const address = email.trim().toLowerCase();
+  if (address.length > 254 || !EMAIL.test(address)) return null;
+  if (password.length < 1 || password.length > 1024) return null;
+  return { email: address, password };
+}
+
+/** Counts recent failures for a key, such as an email address, and says when to stop trying. */
+export interface Throttle {
+  blocked(key: string, now: number): boolean;
+  fail(key: string, now: number): void;
+  clear(key: string): void;
+}
+
+/**
+ * At most `limit` failures for one key inside `windowMs`. It lives in the memory of one
+ * server, so a restart forgets it and two servers do not share it: it slows guessing and
+ * is not a substitute for the sign-in service's own limits.
+ */
+export function createThrottle(limit: number, windowMs: number, maxKeys = 2000): Throttle {
+  const failures = new Map<string, number[]>();
+  const recent = (key: string, now: number) => (failures.get(key) ?? []).filter((t) => now - t < windowMs);
+  return {
+    blocked: (key, now) => recent(key, now).length >= limit,
+    fail(key, now) {
+      const times = [...recent(key, now), now];
+      failures.delete(key); // so the newest key is always last
+      failures.set(key, times);
+      // Many different addresses must not be able to fill the server's memory.
+      while (failures.size > maxKeys) failures.delete(failures.keys().next().value as string);
+    },
+    clear: (key) => void failures.delete(key),
+  };
+}
+
+// ---------------------------------------------------------------------------
+// The session
+// ---------------------------------------------------------------------------
+
+export const ACCESS_COOKIE = "ks_desk_at";
+export const REFRESH_COOKIE = "ks_desk_rt";
+/** A member of staff signs in again after this long, however active they were. */
+export const SESSION_HOURS = 12;
+
+/** Kept from scripts, sent only on requests that start on this site, and only over HTTPS where the site has it. */
+export function cookieOptions(secure: boolean, maxAgeSeconds: number) {
+  return { httpOnly: true, sameSite: "strict" as const, secure, path: "/", maxAge: Math.max(0, Math.floor(maxAgeSeconds)) };
+}
+
+export interface TokenClaims {
+  /** The user the token was issued to. */
+  sub: string;
+  /** When the token stops working, in seconds since 1970. */
+  exp: number;
+  /** When the person typed their password, where the token says so. */
+  signedInAt: number | null;
+}
+
+/**
+ * Reads who a session token is for and when it runs out. This proves nothing about the
+ * token: the database checks its signature on every request. It is read here only to know
+ * whose profile to ask for and when to renew.
+ */
+export function readClaims(token: string | undefined | null): TokenClaims | null {
+  if (!token || token.length > 8192) return null;
+  const parts = token.split(".");
+  if (parts.length !== 3) return null;
+  try {
+    const base64 = parts[1].replace(/-/g, "+").replace(/_/g, "/");
+    const bytes = Uint8Array.from(atob(base64.padEnd(Math.ceil(base64.length / 4) * 4, "=")), (c) => c.charCodeAt(0));
+    const payload: unknown = JSON.parse(new TextDecoder().decode(bytes));
+    if (!payload || typeof payload !== "object") return null;
+    const { sub, exp, amr } = payload as { sub?: unknown; exp?: unknown; amr?: unknown };
+    if (typeof sub !== "string" || !UUID.test(sub) || typeof exp !== "number" || !Number.isFinite(exp)) return null;
+    const times = Array.isArray(amr)
+      ? amr.map((m) => (m && typeof m === "object" ? (m as { timestamp?: unknown }).timestamp : null)).filter((t): t is number => typeof t === "number" && Number.isFinite(t))
+      : [];
+    return { sub, exp, signedInAt: times.length ? Math.min(...times) : null };
+  } catch {
+    return null;
+  }
+}
+
+/** True while the token has more than `marginSeconds` left. */
+export function isFresh(claims: TokenClaims, nowMs: number, marginSeconds = 60): boolean {
+  return claims.exp - nowMs / 1000 > marginSeconds;
+}
+
+/** True once the sign-in is older than a working session may be. */
+export function isOverdue(claims: TokenClaims, nowMs: number): boolean {
+  return claims.signedInAt !== null && nowMs / 1000 - claims.signedInAt > SESSION_HOURS * 3600;
+}
+
+// ---------------------------------------------------------------------------
+// A decision on a submission
+// ---------------------------------------------------------------------------
+
+export interface Decision {
+  id: string;
+  /** The status the moderator was looking at. The change is made only if it still holds. */
+  from: SubmissionStatus;
+  status: SubmissionStatus;
+  note: string | null;
+}
+
+export type DecisionProblem = "invalid" | "note_required" | "note_long";
+
+/**
+ * Checks what the browser sent before anything reaches the database. Declining needs a
+ * reason, so that whoever reads the queue later can see why.
+ */
+export function readDecision(input: unknown): { ok: true; decision: Decision } | { ok: false; problem: DecisionProblem } {
+  if (!input || typeof input !== "object") return { ok: false, problem: "invalid" };
+  const { id, from, status, note } = input as Record<string, unknown>;
+  if (typeof id !== "string" || !UUID.test(id) || !isSubmissionStatus(from) || !isSubmissionStatus(status)) return { ok: false, problem: "invalid" };
+  if (note !== null && note !== undefined && typeof note !== "string") return { ok: false, problem: "invalid" };
+  const text = typeof note === "string" ? note.trim() : "";
+  if (text.length > NOTE_MAX) return { ok: false, problem: "note_long" };
+  if (status === "rejected" && text.length < 3) return { ok: false, problem: "note_required" };
+  return { ok: true, decision: { id: id.toLowerCase(), from, status, note: text || null } };
+}
