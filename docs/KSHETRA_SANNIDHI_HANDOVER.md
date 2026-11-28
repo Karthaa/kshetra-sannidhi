@@ -59,6 +59,8 @@ npm run test:e2e     # browser tests: desktop and phone, both languages
 - `test:db` must point at staging, never production. One test stores a marked row and runs only with `KS_TEST_WRITE=1`.
 - `test:e2e` covers page rendering, the home page order, search, filters, the record page order, photograph credits, the four labels in both languages, the menu, accessibility (axe, WCAG 2.2 AA tags) and the nine design widths.
 - The founder chose to run full test suites and long builds on their PC. Short runs and re-runs of failing tests can happen anywhere.
+- Search matching lives in `apps/web/src/lib/search.ts`. A firm match is the word itself or its simplified spelling from the start; anything looser is used only when nothing matches firmly. Keep the search hint in the interface no stronger than what the tests prove.
+- The data client (`apps/web/src/lib/supabase.ts`) retries reads only. If a new database function that only reads is added, list it in `READ_FUNCTIONS` there; anything not listed is treated as a write and is never repeated.
 
 ## 5. Changing staging data
 
@@ -108,4 +110,4 @@ Each statement carries its own status and evidence. The reader sees one of four 
 
 ## 9. Next task
 
-Phase 1B, in this order: dedicated search page, festival pages and month data, contribution reference numbers and rate limit, contact and methodology pages, search-engine and sharing foundations (kept switched off), a minimal editor sign-in and review queue. Details are in the sprint status file and the gap report.
+Phase 1B, in this order: dedicated search page (done, at `/search`), festival pages and month data, contribution reference numbers and rate limit, contact and methodology pages, search-engine and sharing foundations (kept switched off), a minimal editor sign-in and review queue. Details are in the sprint status file and the gap report.

@@ -1,6 +1,6 @@
 # Kshetra Sannidhi sprint status
 
-Updated: 28 November 2026, end of Phase 1A.
+Updated: 28 November 2026, Phase 1B in progress (search page done).
 This is a research preview on staging. It is a prototype, not a production-ready system, and nothing in it has been reviewed by a human editor.
 
 Related: the full inspection and gap report (49 areas compared with the founder's master prompt) is the Claude Doc "Kshetra Sannidhi inspection and gap report". This file is the short running status.
@@ -44,6 +44,16 @@ Goal: bring the existing prototype into line with the founder's master prompt of
 9. Narrow-phone defects fixed: no page scrolls sideways at 320, 360, 375, 390, 430, 768, 1024, 1280 or 1440 px, in either language.
 10. The search hint now claims only what is tested (small spelling differences), not transliteration.
 
+### Phase 1B so far
+
+1. A dedicated search page at `/search`. It looks across temples and sacred places, festivals, deities and districts, groups what it finds by kind, and offers a tab for each kind. Every search box on the site now leads to it. The temple list keeps its own filter form.
+2. Festivals are part of the search suggestions. A festival leads to the festivals section of the record that documents it, because there are no separate festival pages yet.
+3. Spelling variants are matched through a simplified spelling of each name (for example Etumanur, Chotanikara, Padmanabaswamy). Loose matches are used only when nothing matches firmly, so a word that merely sits inside a longer name is not offered. Transliteration between scripts is still not claimed.
+4. The link to the other language keeps the reader on the same page from the first moment, then adds the filters.
+5. The app now gives each staging read a time limit and tries a failed read up to three times. A write, such as a contribution, is never repeated. This follows one build on the founder's PC that timed out on a slow staging read and passed when run again.
+
+No database change has been made in Phase 1B so far.
+
 ## 4. Database changes in Phase 1A (staging only)
 
 No table, column, view, function or security rule was changed.
@@ -70,6 +80,17 @@ Only what actually ran is listed.
 | Type check, lint and database rules again on the final state | Passed, passed, and 16 passed with 1 skipped |
 | Manual screenshots | Home, temple list, record, festivals, heritage on desktop and phone, English and Malayalam |
 
+Phase 1B checks so far (cloud workspace, same day). The whole browser suite has not been run again since Phase 1A; these are the parts that the changes touch.
+
+| Check | Result |
+|---|---|
+| Type check and lint after each change | Passed |
+| Flow tests (46 tests, each run twice: 92 runs) | First run of the new tests: 5 failed. 4 were a test locator that matched two status lines, and 1 was a timing-dependent failure in the language link test on the phone project. After fixing both: 88 passed, 0 failed, 4 skipped by design |
+| Search page rendering and accessibility (18 tests, desktop and phone, both languages) | 18 passed |
+| Nine design widths, now including the search page (desktop project) | 2 passed, 2 skipped by design on the phone project |
+| Page rendering on desktop after the data-read change (42 tests) | 42 passed |
+| Retry behaviour of the data client, with a stand-in network (8 cases) | As designed: reads retried up to three times, writes never retried |
+
 Not tested: a person using a screen reader or keyboard only; real phones; slow networks; load; the contribution form storing a real row (the write test is skipped by default).
 
 ## 6. Security and editorial notes
@@ -85,7 +106,7 @@ Not tested: a person using a screen reader or keyboard only; real phones; slow n
 ## 7. What remains
 
 ### Phase 1B: finish the public foundation
-1. A dedicated search page across temples, deities, festivals and districts.
+1. Done: a dedicated search page across temples, deities, festivals and districts.
 2. Festival pages, a district filter, and Malayalam months stored as data (0 of 84 festival rows have a month set).
 3. Reference numbers, more paths and a rate limit for contributions; the change-log privacy fix.
 4. Methodology additions, a contact page (needs the founder's details), footer per the master prompt.
@@ -109,6 +130,19 @@ Deeper knowledge (deity profiles, stories, trails, learning pages), optional acc
 
 Decided on 28 November 2026: four evidence labels plus a "Tradition or belief" marker; long test runs and builds go to the founder's PC.
 
-## 9. Full-suite result on the founder's PC
+## 9. Results on the founder's PC
 
-Not run yet. The founder chose to run long test runs on their PC. On the first attempt the PC found one local change made by npm (two lines in `apps/web/package-lock.json`) and asked for the founder's own approval before setting it aside. The results in section 5 therefore come from the cloud workspace, run against the final build and the staging database. When the PC run happens, its numbers belong here.
+Run on 28 November 2026 on KarthaPC, on the Phase 1A code (commit `f15811a`), after the founder approved setting aside one npm-made change to `apps/web/package-lock.json`. That change is kept in a git stash named "npm lockfile rename before Phase 1A".
+
+| Step | Result |
+|---|---|
+| Update and push | Fast-forwarded to `f15811a` and pushed to GitHub (`claude/kerala-foundation`) |
+| `npm ci` | 380 packages, 0 vulnerabilities reported. It needed the old prototype server stopped first, because that server held a file open |
+| Build | The first build timed out while pre-rendering the Malayalam home page, in a staging read. The second, with nothing changed, passed in 25 seconds. The retry described in section 3 is the response |
+| Prototype | Running at `http://localhost:3000` |
+| Type check | Passed |
+| Lint | Passed |
+| Database security rules | 16 passed, 0 failed, 1 skipped by design |
+| Browser tests | Not run. The test browser was not installed on the PC. The founder approved installing it later the same day |
+
+The browser test numbers in section 5 therefore come from the cloud workspace. When the suite runs on the PC, its numbers belong here.
