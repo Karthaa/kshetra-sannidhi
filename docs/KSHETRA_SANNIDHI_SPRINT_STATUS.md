@@ -256,7 +256,22 @@ Later the same day, after the founder approved installing the test browser on th
 | Database security rules | 16 passed, 0 failed, 1 skipped by design |
 | Browser tests on `6fdd6db` | 210 tests: 206 passed, 0 failed, 4 skipped by design, in 1.9 minutes |
 
-The support page has not yet been run on the PC.
+After the research import, on 28 November 2026, on the code of commit `7c00a79`:
+
+| Step | Result |
+|---|---|
+| Update | Bundle size and SHA-256 matched, `git bundle verify` passed, clean fast-forward from `f1dbf94` to `7c00a79` |
+| Push to GitHub | The first try failed on a network error (connection reset); the retry worked. No force |
+| Packages | Lockfile unchanged, so nothing was reinstalled |
+| Build | Fetch cache deleted first. Passed, 741 pages, in 77 seconds |
+| Type check | Passed |
+| Lint | Passed |
+| Database security rules | 22 tests: 21 passed, 0 failed, 1 skipped by design (the write test, which needs `KS_TEST_WRITE`) |
+| Complete browser suite, both screen sizes | 384 tests: 372 passed, 0 failed, 12 skipped by design, in 4.7 minutes. The same result as the cloud run in section 10 |
+
+The twelve skipped browser tests: in the desktop project, the contribution write test and the mobile menu test; in the mobile project, the contribution write test, the main navigation test, four desk request tests (wrong address and password, a made-up session cookie, a request from another site, every action without a session), the copy-link test and the three width tests. Each is skipped because it applies to the other screen size, is a plain request that one run covers, or needs `KS_TEST_WRITE`.
+
+The support page's own tests ran in that suite.
 
 ## 10. Research import of 28 November 2026 (staging only)
 
@@ -305,4 +320,4 @@ Found and fixed:
 1. **The row of page numbers was too wide for a phone.** With 126 records the temples list has 11 pages, and the row pushed the page sideways at every width from 320 to 430 px. The row now shows the first, current and last page between two arrows below 768 px, and adds the neighbours and the words from 768 px. Measured on one line at thirteen widths in both languages.
 2. **The layout test could measure too early.** A list that depends on the address is sent after the rest of its page and is put in place about a third of a second later. The test measured as soon as the page reported that it had loaded, so on those pages it sometimes measured a page without its list. It now waits for every part (`settled` in `e2e/helpers.ts`), a new test proves the wait on a long list, and the middle pages of the two long lists were added to the pages it checks.
 
-The complete suite on the founder's PC against this content is recorded in section 9 once it has run.
+The complete suite on the founder's PC against this content is recorded in section 9: the same counts.

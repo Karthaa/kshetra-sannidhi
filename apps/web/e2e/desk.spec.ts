@@ -1,11 +1,13 @@
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { expect, test } from "@playwright/test";
+import { expect, test, type APIRequestContext } from "@playwright/test";
 import { deskEn } from "../src/i18n/desk.en";
 import { deskMl } from "../src/i18n/desk.ml";
 import {
-  ACCESS_COOKIE, NOTE_MAX, REFRESH_COOKIE, SESSION_HOURS, cookieOptions, createThrottle, isFresh, isOverdue,
-  readClaims, readCredentials, readDecision, roleAtLeast,
+  ACCESS_COOKIE, NOTE_MAX, PKCE_COOKIE, PKCE_MINUTES, REFRESH_COOKIE, SESSION_HOURS, cookieOptions, createThrottle, isFresh, isOverdue,
+  isVerifier, pkceCookieOptions, readClaims, readCredentials, readDecision, readGoogleReturn, readSignInOptions, roleAtLeast,
+  type SignInOptions,
 } from "../src/lib/desk/rules";
 import { STATIC_PATHS, sitemapEntries } from "../src/lib/seo";
 import { locales, watchConsole } from "./helpers";
@@ -78,6 +80,34 @@ test.describe("the rules of the editor's desk", () => {
     expect(ACCESS_COOKIE).not.toBe(REFRESH_COOKIE);
   });
 
+  test("coming back from Google, only a well-formed one-time code is taken, and any refusal is told apart from an outage", () => {
+    expect(readGoogleReturn("")).toBeNull();
+    expect(readGoogleReturn("?lang=en")).toBeNull();
+    expect(readGoogleReturn("?code=8f14e45f-ceea-467f-a0e6-1d7c0f0c2a51")).toEqual({ kind: "code", code: "8f14e45f-ceea-467f-a0e6-1d7c0f0c2a51" });
+    expect(readGoogleReturn("?error=access_denied&error_code=signup_disabled&error_description=Signups+not+allowed")).toEqual({ kind: "refused" });
+    expect(readGoogleReturn("?error=server_error")).toEqual({ kind: "failed" });
+    // An error wins over a code sent alongside it, and a code of the wrong shape is refused, not passed on.
+    expect(readGoogleReturn("?code=8f14e45f-ceea-467f&error=access_denied")).toEqual({ kind: "refused" });
+    for (const bad of ["?code=", "?code=short", "?code=has%20space", `?code=${"a".repeat(513)}`, "?code=%3Cscript%3E"]) expect(readGoogleReturn(bad)).toEqual({ kind: "refused" });
+  });
+
+  test("the secret a Google sign-in leaves in the browser has the method's shape and lives ten minutes", () => {
+    expect(isVerifier("a".repeat(43))).toBe(true);
+    expect(isVerifier("A-b_c.d~".repeat(16))).toBe(true);
+    for (const bad of [undefined, null, 5, "a".repeat(42), "a".repeat(129), `${"a".repeat(42)} `, `${"a".repeat(42)}=`]) expect(isVerifier(bad)).toBe(false);
+    expect(PKCE_MINUTES).toBe(10);
+    // It must come back on the visit from Google, so it is "lax", and it is still kept from scripts.
+    expect(pkceCookieOptions(true, 600)).toEqual({ httpOnly: true, sameSite: "lax", secure: true, path: "/", maxAge: 600 });
+    expect(PKCE_COOKIE).not.toBe(ACCESS_COOKIE);
+  });
+
+  test("only the ways of signing in that the sign-in service plainly switches on are offered", () => {
+    expect(readSignInOptions({ external: { google: true, email: false, phone: true } })).toEqual({ google: true, password: false });
+    expect(readSignInOptions({ external: { email: true } })).toEqual({ google: false, password: true });
+    expect(readSignInOptions({ external: { google: "true", email: 1 } })).toEqual({ google: false, password: false });
+    for (const bad of [null, "x", {}, { external: null }, { external: "google" }]) expect(readSignInOptions(bad)).toBeNull();
+  });
+
   test("a decision is checked before it reaches the database, and declining needs a reason", () => {
     expect(readDecision({ id: SUB, from: "new", status: "accepted", note: "  " })).toEqual({ ok: true, decision: { id: SUB, from: "new", status: "accepted", note: null } });
     expect(readDecision({ id: SUB.toUpperCase(), from: "triaged", status: "rejected", note: " No source could be found. " })).toEqual({
@@ -109,19 +139,41 @@ test.describe("the rules of the editor's desk", () => {
   });
 });
 
+/** What the sign-in service offers, asked through the desk's own action. Null when the build's list of actions is not beside the tests. */
+async function offered(request: APIRequestContext): Promise<SignInOptions | null> {
+  const ids = deskActions();
+  if (!ids?.deskSignInOptions) return null;
+  const answer = await request.post("/en/desk", { headers: actionHeaders(ids.deskSignInOptions), data: "[]" });
+  const found = /(^|\n)[0-9a-f]+:(\{"google":(true|false),"password":(true|false)\})(\n|$)/.exec(await answer.text());
+  return found ? (JSON.parse(found[2]) as SignInOptions) : null;
+}
+
 test.describe("the editor's desk, signed out", () => {
   for (const locale of locales) {
     const t = strings[locale];
 
-    test(`${locale}: the desk opens on its sign-in form, tells search engines to stay away, and sets no cookie`, async ({ page, context }) => {
+    test(`${locale}: the desk opens on the ways of signing in that are switched on, tells search engines to stay away, and sets no cookie`, async ({ page, context, request }) => {
       const errors = watchConsole(page);
+      const options = await offered(request);
       await page.goto(`/${locale}/desk`);
       await expect(page.getByRole("heading", { level: 1 })).toHaveText(t.title);
-      const form = page.getByRole("form", { name: t.signIn.title });
-      await expect(form.getByRole("button", { name: t.signIn.submit })).toBeEnabled();
-      await expect(form.getByLabel(t.signIn.email)).toHaveAttribute("autocomplete", "username");
-      await expect(form.getByLabel(t.signIn.password)).toHaveAttribute("type", "password");
-      await expect(form.getByLabel(t.signIn.password)).toHaveAttribute("autocomplete", "current-password");
+      const signIn = page.getByRole("region", { name: t.signIn.title });
+      await expect(signIn.getByText(t.signIn.help)).toBeVisible();
+      await expect(signIn.getByRole("status")).toHaveCount(0);
+      const google = signIn.getByRole("button", { name: t.signIn.google });
+      const form = signIn.getByRole("form", { name: t.signIn.passwordForm });
+      if (options) {
+        await expect(google).toHaveCount(options.google ? 1 : 0);
+        await expect(form).toHaveCount(options.password ? 1 : 0);
+        await expect(signIn.getByText(t.signIn.none)).toHaveCount(options.google || options.password ? 0 : 1);
+      }
+      if ((await form.count()) > 0) {
+        await expect(form.getByRole("button", { name: t.signIn.submit })).toBeEnabled();
+        await expect(form.getByLabel(t.signIn.email)).toHaveAttribute("autocomplete", "username");
+        await expect(form.getByLabel(t.signIn.password)).toHaveAttribute("type", "password");
+        await expect(form.getByLabel(t.signIn.password)).toHaveAttribute("autocomplete", "current-password");
+      }
+      if ((await google.count()) > 0) await expect(google).toBeEnabled();
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex, nofollow");
       // Nothing of the queue is on the page, and looking at the page starts no session.
       await expect(page.getByRole("heading", { name: t.queue.title })).toHaveCount(0);
@@ -129,7 +181,46 @@ test.describe("the editor's desk, signed out", () => {
       expect(await context.cookies()).toEqual([]);
       expect(errors).toEqual([]);
     });
+
+    test(`${locale}: a made-up code in the address opens nothing, says to try again, and is taken out of the address`, async ({ page, context }) => {
+      await page.goto(`/${locale}/desk?code=8f14e45f-ceea-467f-a0e6-1d7c0f0c2a51`);
+      const signIn = page.getByRole("region", { name: t.signIn.title });
+      // This browser never started a Google sign-in, so it holds no secret, and the code is not even sent on.
+      await expect(signIn.getByRole("alert")).toHaveText(t.signIn.errors.google_expired);
+      await expect(page).toHaveURL(new RegExp(`/${locale}/desk$`));
+      await expect(page.getByRole("heading", { name: t.queue.title })).toHaveCount(0);
+      expect((await context.cookies()).filter((c) => c.value !== "")).toEqual([]);
+    });
   }
+
+  test("a refusal sent back by the sign-in service is told plainly and opens nothing", async ({ page, context }) => {
+    await page.goto("/en/desk?error=access_denied&error_code=signup_disabled&error_description=Signups+not+allowed+for+this+instance");
+    const signIn = page.getByRole("region", { name: deskEn.signIn.title });
+    await expect(signIn.getByRole("alert")).toHaveText(deskEn.signIn.errors.google_refused);
+    await expect(page).toHaveURL(/\/en\/desk$/);
+    // The service's own words are not shown: only the desk's.
+    await expect(page.getByText("Signups not allowed")).toHaveCount(0);
+    expect((await context.cookies()).filter((c) => c.value !== "")).toEqual([]);
+  });
+
+  test("the Google button sends the browser to the sign-in service, asking it to come back to this desk", async ({ page, request, baseURL, isMobile }) => {
+    test.skip(isMobile, "the same button is checked in the desktop browser");
+    const options = await offered(request);
+    test.skip(!options?.google, "Google sign-in is not switched on in the sign-in service");
+    let asked: URL | null = null;
+    // The trip is stopped at the sign-in service's door, so Google is never reached and no account is touched.
+    await page.route("**/auth/v1/authorize?**", async (route) => {
+      asked = new URL(route.request().url());
+      await route.abort();
+    });
+    await page.goto("/en/desk");
+    await page.getByRole("button", { name: deskEn.signIn.google }).click();
+    await expect.poll(() => asked?.searchParams.get("provider") ?? null).toBe("google");
+    expect(asked!.searchParams.get("code_challenge_method")).toBe("s256");
+    expect(asked!.searchParams.get("code_challenge")).toMatch(/^[A-Za-z0-9_-]{43}$/);
+    expect(new URL(asked!.searchParams.get("redirect_to")!).pathname).toBe("/en/desk");
+    expect(new URL(asked!.searchParams.get("redirect_to")!).host).toBe(new URL(baseURL!).host);
+  });
 
   test("no public page links to the desk", async ({ page }) => {
     for (const path of ["/en", "/ml", "/en/about", "/en/contribute", "/en/about/contact"]) {
@@ -138,16 +229,19 @@ test.describe("the editor's desk, signed out", () => {
     }
   });
 
-  test("a wrong address and password get one answer that names neither, and no session is started", async ({ page, context, isMobile }) => {
+  test("a wrong address and password get one answer that names neither, and no session is started", async ({ page, context, request, isMobile }) => {
     // This asks the real sign-in service about an address that cannot exist. Once per run is enough.
     test.skip(isMobile, "the same refusal is checked in the desktop browser");
+    const options = await offered(request);
+    test.skip(options?.password === false, "address and password sign-in is switched off in the sign-in service");
     await page.goto("/en/desk");
-    const form = page.getByRole("form", { name: deskEn.signIn.title });
+    const signIn = page.getByRole("region", { name: deskEn.signIn.title });
+    const form = signIn.getByRole("form", { name: deskEn.signIn.passwordForm });
     const address = `nobody-${Date.now()}@example.invalid`;
     await form.getByLabel(deskEn.signIn.email).fill(address);
     await form.getByLabel(deskEn.signIn.password).fill("not-a-real-password");
     await form.getByRole("button", { name: deskEn.signIn.submit }).click();
-    await expect(form.getByRole("alert")).toHaveText(deskEn.signIn.errors.invalid);
+    await expect(signIn.getByRole("alert")).toHaveText(deskEn.signIn.errors.invalid);
     // The address stays for correcting; the password field is emptied.
     await expect(form.getByLabel(deskEn.signIn.email)).toHaveValue(address);
     await expect(form.getByLabel(deskEn.signIn.password)).toHaveValue("");
@@ -174,8 +268,10 @@ const REFUSED = /(^|\n)[0-9a-f]+:\{"ok":false,"error":"signed_out"\}(\n|$)/;
 /** A reference number, or any of the names a submission's private fields travel under. */
 const LEAK = /KS-[0-9A-F]{5}-[0-9A-F]{5}|"(senderEmail|senderName|moderatorNote|handledByName|rightsConfirmed)"/;
 
+const actionHeaders = (id: string) => ({ "Next-Action": id, "Content-Type": "text/plain;charset=UTF-8", Accept: "text/x-component" });
+
 test.describe("the desk's actions, called by an outsider", () => {
-  const headers = (id: string) => ({ "Next-Action": id, "Content-Type": "text/plain;charset=UTF-8", Accept: "text/x-component" });
+  const headers = actionHeaders;
   const calls: [string, string, RegExp][] = [
     ["deskStatus", "[]", NOBODY],
     ["deskQueue", '["new"]', REFUSED],
@@ -214,6 +310,49 @@ test.describe("the desk's actions, called by an outsider", () => {
     const cleared = answer.headersArray().filter((h) => h.name.toLowerCase() === "set-cookie").map((h) => h.value);
     expect(cleared.some((c) => c.startsWith(`${ACCESS_COOKIE}=;`) && /Max-Age=0/i.test(c))).toBe(true);
     await outsider.dispose();
+  });
+
+  test("starting a Google sign-in leaves a secret only this browser holds, and sends only its fingerprint", async ({ request, baseURL, isMobile }) => {
+    test.skip(isMobile, "these are plain requests, so one run is enough");
+    const ids = deskActions();
+    test.skip(!ids, "the build's list of actions is not beside the tests, so they cannot be called directly");
+    const answer = await request.post("/ml/desk", { headers: headers(ids!.deskGoogleStart), data: '["ml"]' });
+    expect(answer.status()).toBe(200);
+    const found = /(^|\n)[0-9a-f]+:(\{"ok":true,"url":"[^"]+"\})(\n|$)/.exec(await answer.text());
+    expect(found, "the action gives an address to go to").not.toBeNull();
+    const to = new URL((JSON.parse(found![2]) as { url: string }).url);
+    expect(to.pathname).toBe("/auth/v1/authorize");
+    expect(to.searchParams.get("provider")).toBe("google");
+    expect(to.searchParams.get("code_challenge_method")).toBe("s256");
+    const back = new URL(to.searchParams.get("redirect_to")!);
+    expect(back.pathname).toBe("/ml/desk");
+    expect(back.host).toBe(new URL(baseURL!).host);
+    const set = answer.headersArray().filter((h) => h.name.toLowerCase() === "set-cookie").map((h) => h.value);
+    const secret = set.find((c) => c.includes(`${PKCE_COOKIE}=`));
+    expect(secret, "a secret is left in a cookie").toBeTruthy();
+    expect(secret).toMatch(/HttpOnly/i);
+    expect(secret).toMatch(/SameSite=Lax/i);
+    expect(secret).toMatch(/Max-Age=600/i);
+    const verifier = /=([^;]+)/.exec(secret!)![1];
+    expect(isVerifier(verifier)).toBe(true);
+    // The address carries the secret's fingerprint, never the secret itself.
+    expect(to.href.includes(verifier)).toBe(false);
+    expect(to.searchParams.get("code_challenge")).toBe(createHash("sha256").update(verifier).digest("base64url"));
+    // No session cookie is set by starting.
+    expect(set.some((c) => c.startsWith(`${ACCESS_COOKIE}=`) || c.startsWith(`${REFRESH_COOKIE}=`))).toBe(false);
+  });
+
+  test("the way back from Google cannot be pointed anywhere else, and a code without the secret opens nothing", async ({ request, isMobile }) => {
+    test.skip(isMobile, "these are plain requests, so one run is enough");
+    const ids = deskActions();
+    test.skip(!ids, "the build's list of actions is not beside the tests, so they cannot be called directly");
+    for (const body of ['["https://elsewhere.example"]', '["/en/../x"]', "[null]", "[]"]) {
+      const text = await (await request.post("/en/desk", { headers: headers(ids!.deskGoogleStart), data: body })).text();
+      expect(/(^|\n)[0-9a-f]+:\{"ok":false,"error":"unavailable"\}(\n|$)/.test(text), body).toBe(true);
+    }
+    const text = await (await request.post("/en/desk", { headers: headers(ids!.deskGoogleFinish), data: '["?code=8f14e45f-ceea-467f-a0e6-1d7c0f0c2a51"]' })).text();
+    expect(/(^|\n)[0-9a-f]+:\{"error":"google_expired"\}(\n|$)/.test(text)).toBe(true);
+    expect(LEAK.test(text)).toBe(false);
   });
 
   test("a request sent from another site is refused before any action runs", async ({ request, isMobile }) => {

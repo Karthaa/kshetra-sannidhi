@@ -9,13 +9,15 @@
 // Cookies can be written only while a form or a button press is being handled (a server
 // action), so this module is used from src/app/[lang]/desk/actions.ts and nowhere else.
 
+import { createHash, randomBytes } from "node:crypto";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
 import { siteUrl } from "@/lib/meta";
 import { resilientFetch, supabaseSettings } from "@/lib/supabase";
 import {
-  ACCESS_COOKIE, DESK_ROLE, MODERATOR_ROLE, REFRESH_COOKIE, SESSION_HOURS,
-  cookieOptions, isFresh, isOverdue, isStaffRole, readClaims, roleAtLeast, type Credentials,
+  ACCESS_COOKIE, DESK_ROLE, MODERATOR_ROLE, PKCE_COOKIE, PKCE_MINUTES, REFRESH_COOKIE, SESSION_HOURS,
+  cookieOptions, isFresh, isOverdue, isStaffRole, isVerifier, pkceCookieOptions, readClaims, readSignInOptions, roleAtLeast,
+  type Credentials, type SignInOptions,
 } from "./rules";
 import type { DeskUser } from "./types";
 
@@ -25,6 +27,7 @@ type Jar = Awaited<ReturnType<typeof cookies>>;
 const SECURE = siteUrl.startsWith("https://");
 const ACCESS = `${SECURE ? "__Host-" : ""}${ACCESS_COOKIE}`;
 const REFRESH = `${SECURE ? "__Host-" : ""}${REFRESH_COOKIE}`;
+const PKCE = `${SECURE ? "__Host-" : ""}${PKCE_COOKIE}`;
 
 interface Tokens {
   access: string;
@@ -195,7 +198,22 @@ export async function deskSession(): Promise<DeskSession> {
 // Signing in and out
 // ---------------------------------------------------------------------------
 
-export type SignInOutcome = { result: "ok"; user: DeskUser } | { result: "invalid" | "busy" | "unavailable" };
+export type SignInOutcome = { result: "ok"; user: DeskUser } | { result: "invalid" | "busy" | "unavailable" | "expired" };
+
+/**
+ * Lets a new session in only if its owner is an active member of staff. Anyone else's session is
+ * ended at once and gets the same answer as a wrong password.
+ */
+async function admit(tokens: Tokens): Promise<SignInOutcome> {
+  const who = await lookUp(tokens.access);
+  if (who.found !== "staff") {
+    await endSession(tokens.access);
+    if (who.found === "not_staff") console.error("desk: sign-in refused: the account has no staff role");
+    return { result: who.found === "unavailable" ? "unavailable" : "invalid" };
+  }
+  store(await cookies(), tokens);
+  return { result: "ok", user: who.user };
+}
 
 /**
  * Checks an address and password with the sign-in service. An account that exists and has
@@ -214,14 +232,61 @@ export async function signIn({ email, password }: Credentials): Promise<SignInOu
     console.error("desk: the sign-in service answered without a usable session");
     return { result: "unavailable" };
   }
-  const who = await lookUp(tokens.access);
-  if (who.found !== "staff") {
-    await endSession(tokens.access);
-    if (who.found === "not_staff") console.error("desk: sign-in refused: the account has no staff role");
-    return { result: who.found === "unavailable" ? "unavailable" : "invalid" };
+  return admit(tokens);
+}
+
+/** Which ways of signing in the sign-in service offers right now. Null when it could not be asked. */
+export async function signInOptions(): Promise<SignInOptions | null> {
+  const { url, key } = supabaseSettings();
+  try {
+    const res = await resilientFetch(`${url}/auth/v1/settings`, { headers: { apikey: key }, cache: "no-store" });
+    return res.ok ? readSignInOptions(await res.json()) : null;
+  } catch {
+    return null;
   }
-  store(await cookies(), tokens);
-  return { result: "ok", user: who.user };
+}
+
+/**
+ * Starts a Google sign-in: keeps a new secret in this browser's cookie, and gives the address of
+ * the sign-in service's Google page, which carries only a fingerprint of the secret. The sign-in
+ * service sends the browser back to `returnTo` with a one-time code.
+ */
+export async function startGoogle(returnTo: string): Promise<string> {
+  const verifier = randomBytes(48).toString("base64url");
+  const challenge = createHash("sha256").update(verifier).digest("base64url");
+  (await cookies()).set(PKCE, verifier, pkceCookieOptions(SECURE, PKCE_MINUTES * 60));
+  const { url } = supabaseSettings();
+  const query = new URLSearchParams({ provider: "google", redirect_to: returnTo, code_challenge: challenge, code_challenge_method: "s256" });
+  return `${url}/auth/v1/authorize?${query}`;
+}
+
+/** Forgets a Google sign-in that did not come back with a code. */
+export async function abandonGoogle(): Promise<void> {
+  (await cookies()).set(PKCE, "", pkceCookieOptions(SECURE, 0));
+}
+
+/**
+ * Finishes a Google sign-in: trades the one-time code, with the secret this browser kept, for a
+ * session. The secret is used once and forgotten whatever the answer.
+ */
+export async function finishGoogle(code: string): Promise<SignInOutcome> {
+  const jar = await cookies();
+  const verifier = jar.get(PKCE)?.value;
+  jar.set(PKCE, "", pkceCookieOptions(SECURE, 0));
+  if (!isVerifier(verifier)) return { result: "expired" };
+  const answer = await askAuth("token?grant_type=pkce", { auth_code: code, code_verifier: verifier });
+  if (!answer || answer.status >= 500) return { result: "unavailable" };
+  if (answer.status === 429) return { result: "busy" };
+  if (answer.status !== 200) {
+    console.error("desk: Google sign-in refused:", answer.status, refusalCode(answer.body));
+    return { result: "invalid" };
+  }
+  const tokens = readTokens(answer.body);
+  if (!tokens) {
+    console.error("desk: the sign-in service answered without a usable session");
+    return { result: "unavailable" };
+  }
+  return admit(tokens);
 }
 
 /** Ends the session at the sign-in service and removes the cookies. The cookies go even if the service cannot be reached. */

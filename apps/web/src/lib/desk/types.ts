@@ -16,7 +16,12 @@ export interface DeskUser {
  */
 export type DeskStatus = { state: "signed_out" } | { state: "unavailable" } | { state: "signed_in"; user: DeskUser };
 
-export type SignInError = "invalid" | "busy" | "unavailable";
+/**
+ * Why a sign-in did not open the desk. "google_refused": Google sign-in was cancelled, or the
+ * Google account is not a staff account. "google_expired": the browser came back without the
+ * secret it left, because it took too long or started in another browser.
+ */
+export type SignInError = "invalid" | "busy" | "unavailable" | "google_refused" | "google_expired";
 export interface SignInState {
   status?: DeskStatus;
   error?: SignInError;
@@ -52,6 +57,9 @@ export interface DeskQueue {
   /** True when there are more in this list than one view shows. */
   more: boolean;
 }
+
+/** Where to send the browser to sign in with Google. */
+export type GoogleStartResult = { ok: true; url: string } | { ok: false; error: "unavailable" };
 
 export type DeskRefusal = "signed_out" | "forbidden" | "unavailable";
 export type QueueResult = { ok: true; queue: DeskQueue } | { ok: false; error: DeskRefusal };

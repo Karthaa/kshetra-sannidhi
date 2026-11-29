@@ -2,11 +2,11 @@
 
 import { ExternalLink, LogOut, RefreshCw } from "lucide-react";
 import { useActionState, useCallback, useEffect, useId, useRef, useState } from "react";
-import { deskDecide, deskQueue, deskSignIn, deskSignOut, deskStatus } from "@/app/[lang]/desk/actions";
+import { deskDecide, deskGoogleFinish, deskGoogleStart, deskQueue, deskSignIn, deskSignInOptions, deskSignOut, deskStatus } from "@/app/[lang]/desk/actions";
 import type { Locale } from "@/i18n/config";
 import type { DeskStrings } from "@/i18n/desk";
-import { NOTE_MAX, SUBMISSION_STATUSES, readDecision, type SubmissionStatus } from "@/lib/desk/rules";
-import type { DecideResult, DeskQueue, DeskStatus, DeskSubmission, DeskUser, QueueResult, SignInState } from "@/lib/desk/types";
+import { NOTE_MAX, SUBMISSION_STATUSES, readDecision, readGoogleReturn, type SignInOptions, type SubmissionStatus } from "@/lib/desk/rules";
+import type { DecideResult, DeskQueue, DeskStatus, DeskSubmission, DeskUser, QueueResult, SignInError, SignInState } from "@/lib/desk/types";
 import { safeHttpUrl, siteName } from "@/lib/format";
 
 // The editor's desk in the browser. The page it sits on is the same for everyone and holds
@@ -24,11 +24,31 @@ const label = "mb-1.5 block text-[0.94rem] font-semibold text-ink";
 const alertBox = "rounded-[var(--radius-control)] bg-st-disputed-bg px-4 py-3 text-[0.96rem] font-semibold text-st-disputed";
 const noteBox = "rounded-[var(--radius-control)] bg-brand-soft px-4 py-3 text-[0.96rem] text-ink";
 
+// A Google sign-in comes back to the desk once, with a one-time code in the address. The code is
+// taken out of the address at once, so it is not kept in the history or shared by accident, and it
+// is sent to the server once, even when React opens the desk twice while developing.
+let pendingGoogle: Promise<SignInState> | null = null;
+
+function googleAnswer(): Promise<SignInState> | null {
+  const search = window.location.search;
+  if (readGoogleReturn(search)) {
+    window.history.replaceState(window.history.state, "", window.location.pathname);
+    const answer = deskGoogleFinish(search).catch((): SignInState => ({ error: "unavailable" }));
+    pendingGoogle = answer;
+    answer.finally(() => {
+      if (pendingGoogle === answer) pendingGoogle = null;
+    });
+  }
+  return pendingGoogle;
+}
+
 export function DeskApp({ locale, t, topics }: Common) {
   // Null until the server has said whether anyone is signed in.
   const [status, setStatus] = useState<DeskStatus | null>(null);
   // True when a session ended while someone was working, so the form can say why it is back.
   const [ended, setEnded] = useState(false);
+  // Why the last Google sign-in did not open the desk.
+  const [refused, setRefused] = useState<SignInError | null>(null);
 
   // Asked once when the page opens, and again when someone presses "Try again".
   const ask = useCallback(() => {
@@ -36,11 +56,24 @@ export function DeskApp({ locale, t, topics }: Common) {
   }, []);
 
   useEffect(() => {
+    const google = googleAnswer();
+    if (google) {
+      google.then((next) => {
+        if (next.status) {
+          setStatus(next.status);
+        } else {
+          setRefused(next.error ?? "unavailable");
+          setStatus({ state: "signed_out" });
+        }
+      });
+      return;
+    }
     deskStatus().then(setStatus, () => setStatus({ state: "unavailable" }));
   }, []);
 
   const signedIn = useCallback((next: DeskStatus) => {
     setEnded(false);
+    setRefused(null);
     setStatus(next);
   }, []);
   const signedOut = useCallback((sessionEnded: boolean) => {
@@ -70,7 +103,7 @@ export function DeskApp({ locale, t, topics }: Common) {
       </div>
     );
   }
-  if (status.state === "signed_out") return <SignIn t={t} notice={ended ? t.signIn.ended : null} onDone={signedIn} />;
+  if (status.state === "signed_out") return <SignIn locale={locale} t={t} notice={ended ? t.signIn.ended : null} refused={refused} onDone={signedIn} />;
   return <Desk locale={locale} t={t} topics={topics} user={status.user} onSignedOut={signedOut} />;
 }
 
@@ -78,10 +111,19 @@ export function DeskApp({ locale, t, topics }: Common) {
 // Sign-in
 // ---------------------------------------------------------------------------
 
-function SignIn({ t, notice, onDone }: { t: DeskStrings; notice: string | null; onDone: (status: DeskStatus) => void }) {
+/**
+ * The ways of signing in that the sign-in service offers, and nothing else: a Google button, the
+ * address and password form, or both. Which ones are on is set in the sign-in service, not here.
+ */
+function SignIn({ locale, t, notice, refused, onDone }: { locale: Locale; t: DeskStrings; notice: string | null; refused: SignInError | null; onDone: (status: DeskStatus) => void }) {
+  // Undefined while asking; null when the sign-in service could not be asked.
+  const [options, setOptions] = useState<SignInOptions | null | undefined>(undefined);
+  const [leaving, setLeaving] = useState(false);
+  const [googleError, setGoogleError] = useState<SignInError | null>(null);
   // The address is kept as typed after a refusal. The password field is emptied every time.
   const [email, setEmail] = useState("");
   const [state, action, pending] = useActionState(async (previous: SignInState, form: FormData): Promise<SignInState> => {
+    setGoogleError(null);
     try {
       const next = await deskSignIn(previous, form);
       if (next.status?.state === "signed_in") onDone(next.status);
@@ -90,29 +132,82 @@ function SignIn({ t, notice, onDone }: { t: DeskStrings; notice: string | null; 
       return { error: "unavailable" };
     }
   }, {});
-  const error = state.error ? t.signIn.errors[state.error] : null;
+
+  const load = useCallback(() => {
+    deskSignInOptions().then(setOptions, () => setOptions(null));
+  }, []);
+  useEffect(() => {
+    deskSignInOptions().then(setOptions, () => setOptions(null));
+  }, []);
+
+  async function google() {
+    setLeaving(true);
+    setGoogleError(null);
+    try {
+      const start = await deskGoogleStart(locale);
+      if (start.ok) {
+        window.location.assign(start.url);
+        return;
+      }
+    } catch {
+      // Said below.
+    }
+    setLeaving(false);
+    setGoogleError("unavailable");
+  }
+
+  const shown = state.error ?? googleError ?? refused;
+  const error = shown ? t.signIn.errors[shown] : null;
 
   return (
-    <form action={action} className="max-w-md space-y-5" aria-labelledby="desk-sign-in">
+    <section className="max-w-md space-y-5" aria-labelledby="desk-sign-in">
       <h2 id="desk-sign-in" className="h-section">{t.signIn.title}</h2>
       {notice && !error && <p role="status" className={noteBox}>{notice}</p>}
       {error && <p role="alert" className={alertBox}>{error}</p>}
-      <div>
-        <label htmlFor="desk-email" className={label}>{t.signIn.email}</label>
-        <input
-          id="desk-email" name="email" type="email" required maxLength={254} autoComplete="username" autoCapitalize="none" spellCheck={false}
-          className="field" value={email} onChange={(e) => setEmail(e.target.value)} aria-invalid={state.error === "invalid" || undefined}
-        />
-      </div>
-      <div>
-        <label htmlFor="desk-password" className={label}>{t.signIn.password}</label>
-        <input id="desk-password" name="password" type="password" required maxLength={1024} autoComplete="current-password" className="field" aria-invalid={state.error === "invalid" || undefined} />
-      </div>
-      <button type="submit" className="btn btn-primary" disabled={pending} aria-busy={pending}>
-        {pending ? t.signIn.sending : t.signIn.submit}
-      </button>
+      {options === undefined && <p role="status" className="skeleton rounded-[var(--radius-card)] px-4 py-4 text-ink-soft">{t.signIn.loading}</p>}
+      {options === null && (
+        <div className="space-y-3">
+          <p className="text-ink-soft">{t.signIn.errors.unavailable}</p>
+          <button
+            type="button"
+            className="btn btn-secondary"
+            onClick={() => {
+              setOptions(undefined);
+              load();
+            }}
+          >
+            <RefreshCw size={17} aria-hidden="true" />
+            {t.retry}
+          </button>
+        </div>
+      )}
+      {options?.google && (
+        <button type="button" className="btn btn-primary w-full justify-center" onClick={google} disabled={leaving} aria-busy={leaving}>
+          {leaving ? t.signIn.googleSending : t.signIn.google}
+        </button>
+      )}
+      {options?.google && options.password && <p className="text-center text-[0.94rem] text-ink-mute">{t.signIn.or}</p>}
+      {options?.password && (
+        <form action={action} className="space-y-5" aria-label={t.signIn.passwordForm}>
+          <div>
+            <label htmlFor="desk-email" className={label}>{t.signIn.email}</label>
+            <input
+              id="desk-email" name="email" type="email" required maxLength={254} autoComplete="username" autoCapitalize="none" spellCheck={false}
+              className="field" value={email} onChange={(e) => setEmail(e.target.value)} aria-invalid={state.error === "invalid" || undefined}
+            />
+          </div>
+          <div>
+            <label htmlFor="desk-password" className={label}>{t.signIn.password}</label>
+            <input id="desk-password" name="password" type="password" required maxLength={1024} autoComplete="current-password" className="field" aria-invalid={state.error === "invalid" || undefined} />
+          </div>
+          <button type="submit" className={`btn ${options.google ? "btn-secondary" : "btn-primary"}`} disabled={pending} aria-busy={pending}>
+            {pending ? t.signIn.sending : t.signIn.submit}
+          </button>
+        </form>
+      )}
+      {options && !options.google && !options.password && <p className="text-ink-soft">{t.signIn.none}</p>}
       <p className="text-[0.9rem] text-ink-mute">{t.signIn.help}</p>
-    </form>
+    </section>
   );
 }
 

@@ -102,6 +102,63 @@ export function cookieOptions(secure: boolean, maxAgeSeconds: number) {
   return { httpOnly: true, sameSite: "strict" as const, secure, path: "/", maxAge: Math.max(0, Math.floor(maxAgeSeconds)) };
 }
 
+// ---------------------------------------------------------------------------
+// Signing in with Google
+// ---------------------------------------------------------------------------
+//
+// The desk never sees a Google password. The browser goes to the sign-in service, which sends it
+// to Google and back to the desk with a one-time code. The code opens a session only together with
+// a secret kept in a cookie by the browser that started, so a code that was stolen, or sent by
+// another site, is useless (the "PKCE" method).
+
+export const PKCE_COOKIE = "ks_desk_pkce";
+/** How long a Google sign-in may take, from pressing the button to coming back. */
+export const PKCE_MINUTES = 10;
+
+/**
+ * The secret's cookie. Unlike the session cookies it has to come back on the visit from Google, which
+ * starts on another site, so it is "Lax": sent when the browser opens a page here, never with a
+ * request another site makes in the background.
+ */
+export function pkceCookieOptions(secure: boolean, maxAgeSeconds: number) {
+  return { ...cookieOptions(secure, maxAgeSeconds), sameSite: "lax" as const };
+}
+
+/** Which ways of signing in the sign-in service offers. */
+export interface SignInOptions {
+  google: boolean;
+  password: boolean;
+}
+
+/** Reads the sign-in service's public settings. Anything it does not plainly switch on counts as off. */
+export function readSignInOptions(body: unknown): SignInOptions | null {
+  if (!body || typeof body !== "object") return null;
+  const external = (body as { external?: unknown }).external;
+  if (!external || typeof external !== "object") return null;
+  const { google, email } = external as Record<string, unknown>;
+  return { google: google === true, password: email === true };
+}
+
+export type GoogleReturn = { kind: "code"; code: string } | { kind: "refused" } | { kind: "failed" };
+
+/**
+ * What the address says when the browser comes back from Google: a one-time code, or a refusal.
+ * Null when it is an ordinary visit to the desk.
+ */
+export function readGoogleReturn(search: string): GoogleReturn | null {
+  const params = new URLSearchParams(search);
+  const error = params.get("error");
+  if (error !== null) return error === "server_error" || error === "temporarily_unavailable" ? { kind: "failed" } : { kind: "refused" };
+  const code = params.get("code");
+  if (code === null) return null;
+  return /^[A-Za-z0-9._~-]{8,512}$/.test(code) ? { kind: "code", code } : { kind: "refused" };
+}
+
+/** The secret's shape: 43 to 128 letters, digits and the four marks the method allows. */
+export function isVerifier(value: unknown): value is string {
+  return typeof value === "string" && /^[A-Za-z0-9._~-]{43,128}$/.test(value);
+}
+
 export interface TokenClaims {
   /** The user the token was issued to. */
   sub: string;

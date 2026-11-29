@@ -7,9 +7,14 @@
 // privileged key: a request is made to the database as the signed-in person, and the
 // database's own rules decide what they may read or change.
 
-import { QUEUE_PAGE, SUBMISSION_STATUSES, createThrottle, isSubmissionStatus, readCredentials, readDecision, type SubmissionStatus } from "@/lib/desk/rules";
-import { deskSession, signIn, signOut } from "@/lib/desk/session";
-import type { DecideResult, DeskStatus, DeskSubmission, QueueResult, SignInState } from "@/lib/desk/types";
+import { isLocale } from "@/i18n/config";
+import { siteUrl } from "@/lib/meta";
+import {
+  QUEUE_PAGE, SUBMISSION_STATUSES, createThrottle, isSubmissionStatus, readCredentials, readDecision, readGoogleReturn,
+  type SignInOptions, type SubmissionStatus,
+} from "@/lib/desk/rules";
+import { abandonGoogle, deskSession, finishGoogle, signIn, signInOptions, signOut, startGoogle } from "@/lib/desk/session";
+import type { DecideResult, DeskStatus, DeskSubmission, GoogleStartResult, QueueResult, SignInState } from "@/lib/desk/types";
 import { publicClient } from "@/lib/supabase";
 
 /** Five wrong passwords for one address in fifteen minutes, and sixty across all addresses, then a pause. */
@@ -41,6 +46,47 @@ export async function deskSignIn(_prev: SignInState, form: FormData): Promise<Si
     perAddress.fail(credentials.email, now);
     siteWide.fail(ALL, now);
   }
+  return { error: outcome.result === "expired" ? "unavailable" : outcome.result };
+}
+
+/** Which ways of signing in to offer, as the sign-in service reports them. Null when it could not be asked. */
+export async function deskSignInOptions(): Promise<SignInOptions | null> {
+  return signInOptions();
+}
+
+/**
+ * Starts a Google sign-in from the desk in this language. The way back is always this site's own
+ * desk, so nobody can use the button to send a sign-in somewhere else.
+ */
+export async function deskGoogleStart(locale: unknown): Promise<GoogleStartResult> {
+  if (typeof locale !== "string" || !isLocale(locale)) return { ok: false, error: "unavailable" };
+  try {
+    return { ok: true, url: await startGoogle(`${siteUrl}/${locale}/desk`) };
+  } catch {
+    return { ok: false, error: "unavailable" };
+  }
+}
+
+/**
+ * Finishes a Google sign-in when the browser comes back to the desk. It is sent what the address
+ * said, and reads it itself. A code that does not open a session counts towards the site-wide pause.
+ */
+export async function deskGoogleFinish(search: unknown): Promise<SignInState> {
+  const back = typeof search === "string" && search.length <= 4096 ? readGoogleReturn(search) : null;
+  if (!back) return { error: "google_expired" };
+  if (back.kind !== "code") {
+    await abandonGoogle();
+    return { error: back.kind === "failed" ? "unavailable" : "google_refused" };
+  }
+  const now = Date.now();
+  if (siteWide.blocked(ALL, now)) return { error: "busy" };
+  const outcome = await finishGoogle(back.code);
+  if (outcome.result === "ok") return { status: { state: "signed_in", user: outcome.user } };
+  if (outcome.result === "invalid") {
+    siteWide.fail(ALL, now);
+    return { error: "google_refused" };
+  }
+  if (outcome.result === "expired") return { error: "google_expired" };
   return { error: outcome.result };
 }
 
