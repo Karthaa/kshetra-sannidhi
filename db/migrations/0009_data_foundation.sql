@@ -340,4 +340,6 @@ create view public.record_coverage with (security_invoker = true) as
    where (select public.is_staff());
 comment on view public.record_coverage is 'Staff only: which basic fields each record still lacks, to plan research by gap rather than by record count.';
 
+-- Supabase gives new objects in public to anon by default, so take that away first.
+revoke all on public.review_due, public.record_coverage from anon, authenticated;
 grant select on public.review_due, public.record_coverage to authenticated;
