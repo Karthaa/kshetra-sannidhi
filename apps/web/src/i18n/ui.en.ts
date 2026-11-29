@@ -296,6 +296,8 @@ export const uiEn = {
     heritageBody: "Sacred groves, rock-cut shrines and protected monuments.",
     storiesBody: "Origin stories and histories, each tied to its record.",
     mapBody: "An optional map of places that have a stated position.",
+    calendarBody: "Each day's Malayalam date, star and tithi, calculated for a place in Kerala.",
+    sourcesBody: "Every book, paper and website the record cites, with how far each is relied on.",
   },
   contribute: {
     chooseTitle: "What would you like to send?",

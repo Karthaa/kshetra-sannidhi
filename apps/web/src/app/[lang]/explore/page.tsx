@@ -1,4 +1,4 @@
-import { BookOpen, CalendarDays, ChevronRight, HandHeart, Map as MapIcon, MapPinned, Trees, type LucideIcon } from "lucide-react";
+import { BookOpen, CalendarDays, ChevronRight, HandHeart, Library, Map as MapIcon, MapPinned, Sunrise, Trees, type LucideIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageIntro } from "@/components/Section";
@@ -34,6 +34,8 @@ export default async function ExplorePage() {
     { href: `${p}/heritage`, title: n.heritage, body: u.heritageBody, count: heritage, icon: Trees },
     { href: `${p}/stories`, title: n.stories, body: u.storiesBody, icon: BookOpen },
     { href: `${p}/map`, title: n.map, body: u.mapBody, count: located, icon: MapIcon },
+    { href: `${p}/calendar`, title: n.calendar, body: u.calendarBody, icon: Sunrise },
+    { href: `${p}/sources`, title: n.sources, body: u.sourcesBody, icon: Library },
   ];
 
   return (

@@ -213,7 +213,8 @@ export default async function HomePage() {
           </div>
           <div>
             <ul className="flex flex-wrap gap-x-7 gap-y-1.5">
-              {deities.map((d) => {
+              {/* Deities with more than one recorded place; the rest are a click away under "All deities". */}
+              {deities.filter((d) => d.site_count > 1).map((d) => {
                 const primary = localText(d.name_en, d.name_local, locale);
                 const secondary = locale === "ml" ? (d.name_local.ml ? d.name_en : null) : d.name_local.ml;
                 return (
