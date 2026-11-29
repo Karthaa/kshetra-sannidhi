@@ -4,7 +4,7 @@ attukal-bhagavathy-temple-thiruvananthapuram,source_supported,temple,Thiruvanant
 sarkara-devi-temple-chirayinkeezhu,source_supported,temple,Thiruvananthapuram,Chirayinkeezhu,Sarkara Devi Temple,,Bhadrakali,,8.654033,76.786034,10,3,4
 madavoorpara-rock-cut-shiva-temple-thiruvananthapuram,source_supported,cave_temple,Thiruvananthapuram,Madavoorpara,Madavoorpara,,Shiva,,,,11,5,5
 ambalappuzha-sree-krishna-swamy-temple,source_supported,temple,Alappuzha,Ambalappuzha,Ambalapuzha Sree Krishna Swamy Temple,അമ്പലപ്പുഴ ശ്രീകൃഷ്ണ ക്ഷേത്രം,Krishna,Travancore Devaswom Board,9.383286,76.367314,11,8,4
-mannarasala-sree-nagaraja-temple-haripad,source_supported,temple,Alappuzha,"Mannarasala, Haripad",Mannarasala Sree Nagaraja Temple,,Nagaraja,,,,15,10,5
+mannarasala-sree-nagaraja-temple-haripad,source_supported,temple,Alappuzha,"Mannarasala, Haripad",Mannarasala Sree Nagaraja Temple,മണ്ണാറശ്ശാല ശ്രീ നാഗരാജ ക്ഷേത്രം,Nagaraja,,,,15,10,5
 chettikulangara-bhagavathy-temple-mavelikkara,source_supported,temple,Alappuzha,"Chettikulangara, Mavelikkara taluk",Chettikulangara Bhagavathy Temple,,Bhadrakali,,9.22759,76.515027,11,5,6
 chottanikkara-bhagavathy-temple-chottanikkara,source_supported,temple,Ernakulam,Chottanikkara,Chottanikkara Bhagavathy Temple,,Bhagavathy,Cochin Devaswom Board,9.933105,76.391165,10,6,5
 thrikkakara-vamanamoorthy-temple-thrikkakara,source_supported,temple,Ernakulam,"Thrikkakara, Kochi",Thrikkakara Vamanamoorthy Temple,,Vishnu,,10.035415,76.329477,11,4,6
@@ -26,9 +26,9 @@ pisharikavu-temple-kollam-koyilandy,source_supported,kavu,Kozhikode,"Kollam, nea
 valliyoorkavu-bhagavathy-temple-mananthavady,source_supported,kavu,Wayanad,"Valliyoorkavu, Mananthavady",Valliyoorkavu Bhagavathy Temple,,Durga,,11.804459,76.030037,9,2,5
 thirunelli-temple-wayanad,source_supported,temple,Wayanad,Thirunelli,Tirunelli Temple,,Vishnu,,11.911714,75.995842,11,3,6
 bathery-jain-temple-sulthan-bathery,source_supported,temple,Wayanad,Sulthan Bathery,Bathery Jain Temple,,,Archaeological Survey of India,,,8,2,5
-parassinikadavu-muthappan-madappura-kannur,source_supported,shrine,Kannur,Parassinikadavu (Anthoor),Parassinikadavu Sri Muthappan Temple,,Muthappan,,11.98247,75.39992,13,4,5
+parassinikadavu-muthappan-madappura-kannur,source_supported,shrine,Kannur,Parassinikadavu (Anthoor),Parassinikadavu Sri Muthappan Temple,പറശ്ശിനിക്കടവ് ശ്രീ മുത്തപ്പന്‍ ക്ഷേത്രം,Muthappan,,11.98247,75.39992,13,4,5
 rajarajeswara-temple-taliparamba,source_supported,temple,Kannur,Taliparamba,"Rajarajeswara Temple, Taliparamba",,Shiva,TTK Devaswom,12.048354,75.355751,12,5,6
-kottiyoor-mahadeva-temple-akkare-ikkare-kottiyoor,source_supported,temple_complex,Kannur,Kottiyoor,Sree Kottiyoor Mahadeva Temple,,Shiva,Sree Thricherumanna alias Kottiyoor Devaswom,11.874299,75.86166,12,5,5
+kottiyoor-mahadeva-temple-akkare-ikkare-kottiyoor,source_supported,temple_complex,Kannur,Kottiyoor,Sree Kottiyoor Mahadeva Temple,കൊട്ടിയൂര്‍ അമ്പലം,Shiva,Sree Thricherumanna alias Kottiyoor Devaswom,11.874299,75.86166,12,5,5
 thodeekulam-shiva-temple-kannavam,source_supported,temple,Kannur,"Thodeekulam, near Kannavam",Thodeekulam Shiva Temple,,Shiva,,11.853486,75.655278,5,1,5
 mridanga-saileswari-temple-muzhakkunnu,source_supported,temple,Kannur,Muzhakkunnu,Sree Mridanga Saileswari Temple,,Durga,,11.921721,75.691205,6,1,4
 ananthapura-lake-temple-kasaragod,source_supported,temple,Kasaragod,Ananthapura,Ananthapura Lake Temple,അനന്തപുര തടാക ക്ഷേത്രം,Vishnu,,,,8,2,4
@@ -36,12 +36,12 @@ oachira-parabrahma-temple-oachira,source_supported,temple,Kollam,Oachira,Oachira
 kottukal-rock-cut-cave-temple-ittiva,source_supported,cave_temple,Kollam,"Kottukal (Kottukkal), Ittiva panchayat",Kottukal Rock-cut Cave Temple,Kaltrikkovil,Shiva,Travancore Devaswom Board,8.889589,76.902895,9,3,5
 achankovil-sastha-temple-achankovil,source_supported,temple,Kollam,Achankovil (Achencoil),Achankovil Sastha Temple,അച്ചൻകോവിൽ ശാസ്താക്ഷേത്രം,Sastha,,,,13,5,5
 kottarakkara-sree-mahaganapathi-temple-kottarakkara,source_supported,temple,Kollam,Kottarakkara,Kottarakkara Sree Mahaganapathi Temple,,Shiva,,9.000909,76.770042,10,6,5
-sabarimala-ayyappa-temple-sabarimala,source_supported,temple,Pathanamthitta,Sabarimala,Sabarimala,,Ayyappa,,9.434561,77.081313,15,6,4
-aranmula-parthasarathy-temple-aranmula,source_supported,temple,Pathanamthitta,Aranmula,Aranmula Parthasarathy Temple,,Krishna,,9.328,76.687614,16,4,4
+sabarimala-ayyappa-temple-sabarimala,source_supported,temple,Pathanamthitta,Sabarimala,Sabarimala,ശബരിമല,Ayyappa,,9.434561,77.081313,15,6,4
+aranmula-parthasarathy-temple-aranmula,source_supported,temple,Pathanamthitta,Aranmula,Aranmula Parthasarathy Temple,ആറന്മുള പാർത്ഥസാരഥി ക്ഷേത്രം,Krishna,,9.328,76.687614,16,4,4
 thrikkakkudi-rock-cut-cave-temple-kaviyoor,source_supported,cave_temple,Pathanamthitta,Kaviyoor,Thrikkakkudi Cave Temple,,Shiva,,,,12,5,5
-kodumon-chilanthiyambalam-palliyara-bhagavathy-temple,source_supported,temple,Pathanamthitta,Kodumon,Kodumon Chilanthiyambalam,,Bhagavathy,,,,11,4,4
+kodumon-chilanthiyambalam-palliyara-bhagavathy-temple,source_supported,temple,Pathanamthitta,Kodumon,Kodumon Chilanthiyambalam,കൊടുമണ്‍ ചിലന്തിയമ്പലം,Bhagavathy,,,,11,4,4
 ettumanoor-mahadeva-temple-kottayam,source_supported,temple,Kottayam,Ettumanoor,Ettumanoor Mahadeva Temple,ഏറ്റുമാനൂർ മഹാദേവ ക്ഷേത്രം,Shiva,,9.673733,76.558885,10,8,7
-vaikom-mahadeva-temple-kottayam,source_supported,temple,Kottayam,Vaikom,Vaikom Mahadeva Temple,,Shiva,,9.749963,76.395945,9,4,6
+vaikom-mahadeva-temple-kottayam,source_supported,temple,Kottayam,Vaikom,Vaikom Mahadeva Temple,വൈക്കം മഹാദേവക്ഷേത്രം,Shiva,,9.749963,76.395945,9,4,6
 thirunakkara-mahadeva-temple-kottayam,source_supported,temple,Kottayam,Kottayam town,"Thirunakkara Mahadeva Temple, Kottayam",,Shiva,,9.590424,76.518795,12,5,5
 panachikkadu-saraswathi-temple-dakshina-mookambika-kottayam,source_supported,temple,Kottayam,Panachikkadu (Panachikkad),Panachikkadu Saraswathi Temple,,Saraswati,,,,8,3,7
 mangala-devi-kannagi-temple-periyar-idukki,source_supported,shrine,Idukki,"Vannathiparai, Periyar Tiger Reserve (on the Idukki and Theni border)",Mangala Devi Kannagi Temple,,Kannagi,,9.597647,77.219786,14,7,4
@@ -49,9 +49,9 @@ karikkode-bhagavathy-temple-thodupuzha-idukki,source_supported,temple,Idukki,"Ka
 amaramkavu-devi-temple-kolani-thodupuzha-idukki,source_supported,temple,Idukki,"Kolani, Thodupuzha",Amaramkavu Devi Temple,,Vana Durga,,,,6,2,6
 koodalmanikyam-temple-irinjalakuda,source_supported,temple,Thrissur,Irinjalakuda,Sree Koodalmanikyam Temple,,Bharata,Koodalmanikyam Devaswom,10.346601,76.202125,9,4,7
 guruvayur-sree-krishna-temple-guruvayur,source_supported,temple,Thrissur,Guruvayur,Guruvayoor Sree Krishna Swamy Temple,ഗുരുവായൂര്‍ ശ്രീകൃഷ്ണക്ഷേത്രം,Krishna,,10.594557,76.03717,10,5,6
-sree-kurumba-bhagavathy-temple-kodungallur,source_supported,temple,Thrissur,Kodungallur,"Sree Kurumba Bhagavathy Temple, Kodungalloor",,Kali,Cochin Devaswom Board,10.22686,76.196157,11,8,7
+sree-kurumba-bhagavathy-temple-kodungallur,source_supported,temple,Thrissur,Kodungallur,"Sree Kurumba Bhagavathy Temple, Kodungalloor",കൊടുങ്ങല്ലൂര്‍ ശ്രീ കുരുംബ ഭഗവതി ക്ഷേത്രം,Kali,Cochin Devaswom Board,10.22686,76.196157,11,8,7
 vilwadrinatha-temple-thiruvilwamala,source_supported,temple,Thrissur,Thiruvilwamala,Thiruvilwamala Vilwadrinatha Temple,,Rama,Cochin Devaswom Board,10.740679,76.430931,11,5,6
-arattupuzha-sree-sastha-temple-arattupuzha,source_supported,temple,Thrissur,Arattupuzha,Arattupuzha Sree Sastha Temple,,Sastha,Cochin Devaswom Board,10.418381,76.227805,10,4,7
+arattupuzha-sree-sastha-temple-arattupuzha,source_supported,temple,Thrissur,Arattupuzha,Arattupuzha Sree Sastha Temple,ആറാട്ടുപുഴ ശ്രീ ശാസ്താ ക്ഷേത്രം,Sastha,Cochin Devaswom Board,10.418381,76.227805,10,4,7
 madhur-madanantheswara-siddhivinayaka-temple-kasaragod,source_supported,temple,Kasaragod,Madhur,Madhur Sri Madanantheswara Siddhi Vinayaka Temple,,Shiva,,12.5535,75.010196,9,3,6
 kammadam-kavu-bheemanadi-kasaragod,source_supported,kavu,Kasaragod,Bheemanadi,Kammadam Kavu,,,,,,6,2,8
 triprangode-shiva-temple-tirur-malappuram,source_supported,temple,Malappuram,"Triprangode, near Tirur",Triprangode Shiva Temple,,Shiva,,10.855565,75.9478,7,3,5
@@ -114,7 +114,7 @@ sasthamkotta-sree-dharmasastha-temple,source_supported,temple,Kollam,"Sasthamkot
 mukhathala-sreekrishnaswamy-temple,source_supported,temple,Kollam,Mukhathala,Mukhathala Sreekrishnaswamy Temple,,Vishnu,,8.898817,76.664756,1,1,5
 chengannur-mahadeva-temple,source_supported,temple,Alappuzha,"Chengannur, near the railway station",Chengannur Mahadeva Temple,,Shiva,,9.324255,76.611462,4,3,2
 mullakkal-rajarajeswari-temple-alappuzha,source_supported,temple,Alappuzha,Alappuzha town,Mullakkal Rajarajeswari Temple,,Rajarajeswari,,9.496992,76.342567,6,3,2
-chakkulathukavu-sree-bhagavathy-temple,source_supported,temple,Alappuzha,"Between the Pamba and Manimala rivers, near the Alappuzha-Pathanamthitta border",Chakkulathukavu Sree Bhagavathi Temple,,,,,,2,2,6
+chakkulathukavu-sree-bhagavathy-temple,source_supported,temple,Alappuzha,"Between the Pamba and Manimala rivers, near the Alappuzha-Pathanamthitta border",Chakkulathukavu Sree Bhagavathi Temple,ചക്കുളത്തുകാവ് ശ്രീ ഭഗവതി ക്ഷേത്രം,,,,,2,2,6
 kaviyoor-mahadeva-temple,source_supported,temple,Pathanamthitta,Kaviyoor,Kaviyoor Mahadeva Temple,,Shiva,,,,4,2,4
 sree-vallabha-temple-thiruvalla,source_supported,temple,Pathanamthitta,"Thiruvalla, on the Manimala river","Sree Vallabha Temple, Thiruvalla",,Vallabha,,9.373712,76.562769,3,2,3
 malayalapuzha-bhagavathy-temple,source_supported,temple,Pathanamthitta,"Malayalapuzha, about 8 km from Pathanamthitta",Malayalapuzha Bhagavathy Temple,,Bhadrakali,,,,4,1,4

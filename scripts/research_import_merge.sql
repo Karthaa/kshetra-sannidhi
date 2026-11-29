@@ -119,6 +119,8 @@ update pg_temp._i_site_deities t set source_id = m.actual_id from pg_temp._src m
  where t.source_id = m.import_id and m.actual_id <> m.import_id;
 update pg_temp._i_festivals t set source_id = m.actual_id from pg_temp._src m
  where t.source_id = m.import_id and m.actual_id <> m.import_id;
+update pg_temp._i_occurrences t set source_id = m.actual_id from pg_temp._src m
+ where t.source_id = m.import_id and m.actual_id <> m.import_id;
 update pg_temp._i_evidence t set source_id = m.actual_id from pg_temp._src m
  where t.source_id = m.import_id and m.actual_id <> m.import_id;
 update pg_temp._i_media t set source_id = m.actual_id from pg_temp._src m
@@ -417,6 +419,45 @@ with x as (
    where not exists (select 1 from public.site_festivals f where f.id = d.id)
   returning 1)
 insert into pg_temp._log select 'festivals added', count(*) from x;
+
+-- ---------------------------------------------------------------------------
+-- 8b. Festival dates for a year (festival_occurrences)
+-- Only added to or brought up to date, never deleted. A date a person has touched, reviewed or
+-- confirmed is left alone, and the import never writes "confirmed by the authority".
+-- ---------------------------------------------------------------------------
+with x as (
+  update public.festival_occurrences o
+     set starts_on = d.starts_on, ends_on = d.ends_on, date_text = d.date_text,
+         status = d.status::public.occurrence_status, basis = d.basis::public.occurrence_basis,
+         source_id = d.source_id, status_note = d.status_note, last_checked_on = d.last_checked_on
+    from pg_temp._i_occurrences d join pg_temp._scope c on c.site_id = d.site_id
+   where o.id = d.id and o.site_id = d.site_id
+     and o.created_by is null and o.reviewed_by is null and o.status <> 'authority_confirmed'
+     and not exists (select 1 from public.audit_log a
+                      where a.table_name = 'festival_occurrences' and a.row_pk = o.id::text and a.actor is not null)
+     and (o.starts_on, o.ends_on, o.date_text, o.status::text, o.basis::text, o.source_id, o.status_note, o.last_checked_on)
+         is distinct from (d.starts_on, d.ends_on, d.date_text, d.status, d.basis, d.source_id, d.status_note, d.last_checked_on)
+  returning 1)
+insert into pg_temp._log select 'festival dates changed', count(*) from x;
+
+with x as (
+  insert into public.festival_occurrences (id, site_festival_id, site_id, year, starts_on, ends_on, date_text, status, basis,
+                                           source_id, status_note, last_checked_on, created_by)
+  select d.id, d.site_festival_id, d.site_id, d.year, d.starts_on, d.ends_on, d.date_text,
+         d.status::public.occurrence_status, d.basis::public.occurrence_basis, d.source_id, d.status_note, d.last_checked_on, null
+    from pg_temp._i_occurrences d join pg_temp._scope c on c.site_id = d.site_id
+   where exists (select 1 from public.site_festivals f where f.id = d.site_festival_id and f.site_id = d.site_id)
+     and not exists (select 1 from public.festival_occurrences o where o.id = d.id)
+  on conflict do nothing
+  returning 1)
+insert into pg_temp._log select 'festival dates added', count(*) from x;
+
+insert into pg_temp._log (step, n, is_change)
+select 'festival dates left alone (a person changed them, or the record is held)', count(*), false
+  from pg_temp._i_occurrences d
+ where not exists (select 1 from public.festival_occurrences o
+                    where o.id = d.id and o.starts_on is not distinct from d.starts_on
+                      and o.date_text is not distinct from d.date_text and o.status::text = d.status);
 
 -- ---------------------------------------------------------------------------
 -- 9. Statements
@@ -817,6 +858,7 @@ select 'last_research_import',
            'sources', (select count(*) from public.sources),
            'resources', (select count(*) from public.external_resources),
            'links', (select count(*) from public.site_resources),
+           'festival_dates', (select count(*) from public.festival_occurrences),
            'records_by_status', (select jsonb_object_agg(x.status, x.n)
                                    from (select s.status::text as status, count(*) as n
                                            from public.sacred_sites s group by s.status) x),

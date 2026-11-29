@@ -4,6 +4,7 @@
 Input   research/raw/*.json                first round: records and leads (research/RESEARCH_BRIEF.md)
         research/leads-round/out/*.json    second round: the first round's leads looked at again
         research/media-round/out/*.json    media round: more sources, and outside resources, for existing records
+        research/dates-round/out/*.json    dates round: Malayalam names, and festival dates for 2026-27
 Output  db/seed/research_import.sql        the state the files describe, then scripts/research_import_merge.sql
         research/export/*                  datasets, and import_report.md saying what was changed or held and why
         research/source_codes.json         public source codes (only ever added to)
@@ -13,7 +14,7 @@ The SQL replaces nothing wholesale. It loads the wanted state into temporary tab
 half then changes only what differs. It never deletes a record, a source or an outside resource, and
 it leaves alone whatever a signed-in person has worked on. Run twice, the second run changes nothing.
 
-  --rounds 1|2|3   how many rounds to read (default 3). --rounds 1 reproduces the first import exactly.
+  --rounds 1|2|3|4 how many rounds to read (default 4). --rounds 1 reproduces the first import exactly.
   --out DIR        write research_import.sql and research_import_preview.sql into DIR and touch nothing else.
                    The preview ends by raising an error that carries the counts, so it undoes itself.
 
@@ -33,7 +34,7 @@ from urllib.parse import urlparse
 from collections import Counter, defaultdict
 
 ap = argparse.ArgumentParser(description="Build the research import for staging from the research files.")
-ap.add_argument("--rounds", type=int, choices=(1, 2, 3), default=3, help="how many research rounds to read (default 3)")
+ap.add_argument("--rounds", type=int, choices=(1, 2, 3, 4), default=4, help="how many research rounds to read (default 4)")
 ap.add_argument("--out", metavar="DIR", help="write only research_import.sql and research_import_preview.sql into DIR")
 args = ap.parse_args()
 ROUNDS = args.rounds
@@ -42,6 +43,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "research", "raw")
 LEADS = os.path.join(ROOT, "research", "leads-round", "out")
 MEDIA = os.path.join(ROOT, "research", "media-round", "out")
+DATES = os.path.join(ROOT, "research", "dates-round", "out")
 CLAIM_REFS_FILE = os.path.join(ROOT, "research", "media-round", "round1_claim_refs.json")
 EXPORT = os.path.join(ROOT, "research", "export")
 OUT_SQL = os.path.join(ROOT, "db", "seed", "research_import.sql")
@@ -176,6 +178,8 @@ if ROUNDS >= 2:
     round_files += [(2, "leads-round/" + os.path.basename(p), p) for p in sorted(glob.glob(os.path.join(LEADS, "group_*.json")))]
 if ROUNDS >= 3:
     round_files += [(3, "media-round/" + os.path.basename(p), p) for p in sorted(glob.glob(os.path.join(MEDIA, "*.json")))]
+if ROUNDS >= 4:
+    round_files += [(4, "dates-round/" + os.path.basename(p), p) for p in sorted(glob.glob(os.path.join(DATES, "*.json")))]
 files = [fid for _, fid, _ in round_files]
 
 sources: dict[str, dict] = {}          # key -> merged source
@@ -1322,12 +1326,101 @@ if ROUNDS >= 3:
     if unused:
         stop(f"GAP_EDITS names lines the lists no longer contain: {unused}")
 
+
+# ---- dates round: Malayalam names and festival dates for records that already exist
+# Names and festival names join the record's own lists, so later runs keep them. Festival dates
+# go to festival_occurrences, which the merge only adds to or updates; it never deletes a date.
+OCC_STATUSES = {"expected", "source_documented", "awaiting_verification"}   # never authority_confirmed: that needs a person
+OCC_BASES = {"published_source", "estimated_from_previous_year"}
+occurrences: list[dict] = []
+dates_log = {"names": 0, "names_normalised": 0, "festival_names": 0, "festivals_added": 0, "occurrences": Counter()}
+for fname, data in raw.items():
+    if round_of[fname] != 4:
+        continue
+    when = clean(data.get("researched_on")) or stop(f"{fname}: no researched_on date")
+    def key4(ref, where):
+        k = ref_to_key.get((fname, ref)) if ref else None
+        if not k:
+            stop(f"{fname}: {where}: source {ref!r} is not in the file's source list")
+        if not sources[k]["was_fetched"]:
+            stop(f"{fname}: {where}: source {ref!r} was not opened")
+        if sources[k]["use_policy"] == "lead_only" or sources[k]["reliability"] not in {"high", "medium"}:
+            stop(f"{fname}: {where}: source {ref!r} is not an accountable source")
+        return k
+    def site4(slug, where):
+        site = site_by_slug.get(slug)
+        if not site:
+            stop(f"{fname}: {where}: {slug!r} is not a record")
+        return site
+    def fest4(site, name, where):
+        f = next((f for f in site["festivals"] if f["name_en"] == name), None)
+        if not f:
+            stop(f"{fname}: {where}: {site['slug']} has no festival named {name!r}")
+        return f
+    for n in data.get("names") or []:
+        site, name = site4(n["slug"], "name"), clean(n.get("name"))
+        if n.get("lang") != "ml" or not name or not re.search("[ഀ-ൿ]", name):
+            stop(f"{fname}: {n['slug']}: only Malayalam names in Malayalam script are read from this round")
+        if any(x["lang"] == "ml" and x["kind"] == "primary" for x in site["names"]):
+            stop(f"{fname}: {n['slug']} already has a Malayalam name")
+        site["names"].append({"lang": "ml", "script": "Mlym", "name": name, "kind": "primary",
+                              "found": bool(n.get("as_found_in_source")), "source": key4(n.get("source"), n["slug"])})
+        dates_log["names"] += 1
+        dates_log["names_normalised"] += 0 if n.get("as_found_in_source") else 1
+        if 4 not in site["rounds"]:
+            site["rounds"].append(4)
+    for n in data.get("festival_names") or []:
+        site = site4(n["slug"], "festival name")
+        f = fest4(site, n["festival"], "festival name")
+        name = clean(n.get("name_ml"))
+        if f["name_ml"] and f["name_ml"] != name:
+            stop(f"{fname}: {n['slug']}: {n['festival']!r} already has the Malayalam name {f['name_ml']!r}")
+        key4(n.get("source"), n["slug"])
+        if not f["name_ml"]:
+            f["name_ml"] = name
+            dates_log["festival_names"] += 1
+    for n in data.get("new_festivals") or []:
+        site = site4(n["slug"], "new festival")
+        if any(f["name_en"] == n["name_en"] for f in site["festivals"]):
+            stop(f"{fname}: {n['slug']} already has a festival named {n['name_en']!r}")
+        site["festivals"].append({"id": uid("festival", site["slug"], "dates-round", n["name_en"]), "name_en": clean(n["name_en"]),
+                                  "name_ml": clean(n.get("name_ml")), "timing": clean(n.get("timing")), "timing_note": None,
+                                  "ml_month": None, "source": key4(n.get("source"), n["slug"])})
+        dates_log["festivals_added"] += 1
+    for o in data.get("occurrences") or []:
+        where = f"{o['slug']} {o['festival']} {o['year']}"
+        site = site4(o["slug"], where)
+        f = fest4(site, o["festival"], where)
+        status, basis = o.get("status"), o.get("basis")
+        if status not in OCC_STATUSES or basis not in OCC_BASES:
+            stop(f"{fname}: {where}: status {status!r} with basis {basis!r} is not accepted from research")
+        if basis != "published_source" and status != "expected":
+            stop(f"{fname}: {where}: an estimate can only be expected")
+        for d in ("starts_on", "ends_on"):
+            if o.get(d) and not DATE.match(o[d]):
+                stop(f"{fname}: {where}: {d} {o[d]!r} is not a date")
+        if not o.get("starts_on") and not clean(o.get("date_text")):
+            stop(f"{fname}: {where}: no date and no wording")
+        if o.get("ends_on") and (not o.get("starts_on") or o["ends_on"] < o["starts_on"]):
+            stop(f"{fname}: {where}: the end is before the start")
+        if o.get("starts_on") and not (o["year"] - 1 <= int(o["starts_on"][:4]) <= o["year"]):
+            stop(f"{fname}: {where}: the start date is not in the festival year")
+        occurrences.append({"id": uid("occurrence", site["slug"], f["id"], str(o["year"]), o.get("starts_on") or ""),
+                            "festival": f["id"], "site": site["id"], "slug": site["slug"], "festival_name": f["name_en"],
+                            "year": int(o["year"]), "starts_on": o.get("starts_on"), "ends_on": o.get("ends_on"),
+                            "date_text": clean(o.get("date_text")), "status": status, "basis": basis,
+                            "source": key4(o.get("source"), where), "note": clean(o.get("note")), "checked": when})
+        dates_log["occurrences"][status] += 1
+        if 4 not in site["rounds"]:
+            site["rounds"].append(4)
+
 # ---------------------------------------------------------------- last checks before anything is written
 everything = sites + candidates
 for what, values in (("slug", [x["slug"] for x in everything]), ("record id", [x["id"] for x in everything]),
                      ("statement id", [c["id"] for s in sites for c in s["claims"]]),
                      ("festival id", [f["id"] for s in sites for f in s["festivals"]]),
-                     ("resource id", [r["id"] for r in resources])):
+                     ("resource id", [r["id"] for r in resources]),
+                     ("festival date id", [o["id"] for o in occurrences])):
     twice = [v for v, n in Counter(values).items() if n > 1]
     if twice:
         stop(f"the same {what} would be used twice: {twice[:5]}")
@@ -1472,6 +1565,15 @@ stage("_i_festivals",
       "id uuid primary key, site_id uuid not null, name_en text not null, name_local jsonb not null, timing_text text, "
       "ml_month smallint, source_id uuid",
       ["id", "site_id", "name_en", "name_local", "timing_text", "ml_month", "source_id"], fest_rows)
+stage("_i_occurrences",
+      "id uuid primary key, site_festival_id uuid not null, site_id uuid not null, year smallint not null, starts_on date, "
+      "ends_on date, date_text text, status text not null check (status in ('expected', 'source_documented', 'awaiting_verification')), "
+      "basis text not null check (basis in ('published_source', 'estimated_from_previous_year')), source_id uuid not null, "
+      "status_note text, last_checked_on date not null",
+      ["id", "site_festival_id", "site_id", "year", "starts_on", "ends_on", "date_text", "status", "basis", "source_id",
+       "status_note", "last_checked_on"],
+      [[q(o["id"]), q(o["festival"]), q(o["site"]), q(o["year"]), q(o["starts_on"]), q(o["ends_on"]), q(o["date_text"]),
+        q(o["status"]), q(o["basis"]), sid(o["source"]), q(o["note"]), q(o["checked"])] for o in occurrences])
 stage("_i_claims",
       "id uuid primary key, site_id uuid not null, claim_type text not null, statement text not null, "
       "status text not null check (status in ('multi_source', 'single_source', 'traditional_account', 'disputed', 'unverified')), "
@@ -1711,6 +1813,13 @@ lines += ["", "## Festivals and Malayalam months", "",
           f"{sum(1 for _, f in all_festivals if f['timing'] is None)} rows have no timing stored, because the source gives none. The research note for each is shown in brackets.", "",
           "| Site | Festival | Month stored | Source wording |", "|---|---|---|---|"]
 lines += [f"| {s['slug']} | {f['name_en']} | {ML_MONTHS[f['ml_month'] - 1][0] if f['ml_month'] else ''} | {(f['timing'] or '[no timing: ' + (f['timing_note'] or 'none given') + ']').replace('|', '/')} |" for s, f in all_festivals]
+if occurrences or dates_log["names"]:
+    lines += ["", "## Dates round: Malayalam names and festival dates", "",
+              f"- Malayalam names added: {dates_log['names']} ({dates_log['names_normalised']} turned from an inflected form on the page into the plain name, so stored as not exactly as found).",
+              f"- Festival names in Malayalam added: {dates_log['festival_names']}. Festivals added: {dates_log['festivals_added']}.",
+              f"- Festival dates: {len(occurrences)} ({', '.join(f'{k} {v}' for k, v in sorted(dates_log['occurrences'].items()))}). None is confirmed by the authority; that takes a reviewer.", "",
+              "| Site | Festival | Year | Dates | Status | Source |", "|---|---|---|---|---|---|"]
+    lines += [f"| {o['slug']} | {o['festival_name']} | {o['year']} | {(o['starts_on'] or '') + ('–' + o['ends_on'] if o['ends_on'] else '')}{' (' + o['date_text'] + ')' if o['date_text'] else ''} | {o['status']} | {sources[o['source']]['code']} |".replace('|  (', '| (') for o in occurrences]
 lines += ["", "## Automatic corrections and flags", ""] + ([f"- {r}" for r in report] or ["- None."])
 open(os.path.join(EXPORT, "import_report.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 print("\n".join(lines[:head_n]))

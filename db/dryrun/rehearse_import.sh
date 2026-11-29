@@ -14,12 +14,17 @@
 #   4. rebuilds, lets a pretend editor edit a statement, rewrite a research note, hold a resource and
 #      register a source by hand, applies the full merge and checks each of those was left alone;
 #   5. lets the editor remove a link, applies the merge again and checks the link stays removed.
+# Part C, the dates round, from what staging holds since 2026-11-28 (the baseline, then the merge file of APPLIED):
+#   6. previews and applies the round-4 merge, checks the Malayalam names and festival dates, applies it again
+#      expecting no change;
+#   7. lets an editor change one festival date, applies again and checks the date was left alone.
 # The script stops at the first check that fails.
 set -e
 HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(dirname "$(dirname "$HERE")")"
 DB=ksdry
 BASELINE=f1dbf94    # the commit whose db/seed/research_import.sql is the last full-replace import
+APPLIED=bad834f     # the commit whose db/seed/research_import.sql was applied to staging on 2026-11-28
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 EDITOR_ID=00000000-0000-4000-8000-00000000000e
@@ -68,6 +73,7 @@ SQL
 cd "$REPO"
 python3 scripts/build_research_import.py --rounds 1 --out "$WORK/r1" > /dev/null
 python3 scripts/build_research_import.py --rounds 3 --out "$WORK/r3" | sed 's/^/  /'
+python3 scripts/build_research_import.py --rounds 4 --out "$WORK/r4" | sed 's/^/  /'
 
 echo "== Part A: a clean run =="
 fresh
@@ -159,5 +165,49 @@ check "second run beside people: applied" "$(apply "$WORK/r3/research_import.sql
 check "second run beside people: changes" "$(summary changes)" "{}"
 check "second run beside people: nothing moved" "$(print_of)" "$P2"
 check "the removed link stayed removed" "$(one "select count(*) from public.site_resources where site_id = '${LINK% *}' and resource_id = '${LINK#* }'")" "0"
+echo "  left alone $(summary not_touched)"
+echo "== Part C: the dates round =="
+fresh
+git -C "$REPO" show "$APPLIED:db/seed/research_import.sql" > "$WORK/applied.sql"
+check "staging's current import: applied" "$(apply "$WORK/applied.sql" | grep -c '^applied')" "1"
+echo "  start   $(counts)"
+check "start is what staging holds" "$(one "select (select count(*) from public.sacred_sites) || ' records, ' || (select count(*) from public.claims) || ' statements, ' || (select count(*) from public.sources) || ' sources, ' || (select count(*) from public.site_festivals) || ' festivals'")" "154 records, 848 statements, 360 sources, 152 festivals"
+ML0="$(one "select count(distinct site_id) from public.site_names where language_code = 'ml'")"
+F0="$(one "select count(*) from public.site_festivals where name_local ? 'ml'")"
+OUT="$(apply "$WORK/r4/research_import_preview.sql" || true)"
+check "dates preview: stops with its report" "$(echo "$OUT" | grep -c 'KSIMPORT')" "1"
+check "dates preview: nothing moved" "$(one "select count(*) from public.festival_occurrences")" "0"
+echo "  preview $(echo "$OUT" | grep -o 'KSIMPORT.*' | cut -c1-2400)"
+check "dates merge: applied" "$(apply "$WORK/r4/research_import.sql" | grep -c '^applied')" "1"
+echo "  after   $(counts)"
+echo "  changes $(summary changes)"
+check "dates merge: left alone" "$(summary not_touched)" "{}"
+check "records with a Malayalam name" "$(one "select count(distinct site_id) from public.site_names where language_code = 'ml'")" "$(( ML0 + 10 ))"
+check "no record has two main names in one language" "$(one "select count(*) from (select site_id, language_code from public.site_names where kind = 'primary' group by 1, 2 having count(*) > 1) q")" "0"
+check "Malayalam names kept their joiners" "$(one "select count(*) from public.site_names n join public.sacred_sites s on s.id = n.site_id where n.language_code = 'ml' and strpos(n.name, chr(8205)) > 0 and s.slug in ('parassinikadavu-muthappan-madappura-kannur', 'kodumon-chilanthiyambalam-palliyara-bhagavathy-temple', 'kottiyoor-mahadeva-temple-akkare-ikkare-kottiyoor', 'sree-kurumba-bhagavathy-temple-kodungallur')")" "4"
+check "festival dates by status" "$(one "select string_agg(status || ' ' || n, ', ' order by status) from (select status::text, count(*) n from public.festival_occurrences group by 1) q")" "expected 15, source_documented 8"
+check "no festival date is marked confirmed" "$(one "select count(*) from public.festival_occurrences where status = 'authority_confirmed' or reviewed_by is not null")" "0"
+check "every expected date names its approximate calendar" "$(one "select count(*) from public.festival_occurrences o join public.sources s on s.id = o.source_id where o.status = 'expected' and s.url not like '%digital-event-calendar-2026-27%'")" "0"
+check "festivals given a Malayalam name" "$(one "select count(*) from public.site_festivals where name_local ? 'ml'")" "$(( F0 + 8 ))"
+check "festival added at Thirunavaya" "$(one "select count(*) from public.site_festivals where name_en = 'Kerala Kumbh Mela'")" "1"
+echo "  festival dates: $(one "select count(*) from public.festival_occurrences") rows, $(one "select count(*) from public.festival_occurrences where starts_on is not null") with a day"
+P3="$(print_of)"; O3="$(one "select md5(string_agg(o.id::text || coalesce(o.starts_on::text, '') || coalesce(o.date_text, '') || o.status || o.updated_at::text, ',' order by o.id)) from public.festival_occurrences o")"; A3="$(log_rows)"
+check "dates second run: applied" "$(apply "$WORK/r4/research_import.sql" | grep -c '^applied')" "1"
+check "dates second run: changes" "$(summary changes)" "{}"
+check "dates second run: nothing moved" "$(print_of)" "$P3"
+check "dates second run: festival dates unchanged" "$(one "select md5(string_agg(o.id::text || coalesce(o.starts_on::text, '') || coalesce(o.date_text, '') || o.status || o.updated_at::text, ',' order by o.id)) from public.festival_occurrences o")" "$O3"
+check "dates second run: change-log rows written" "$(( $(log_rows) - A3 ))" "0"
+
+sql > /dev/null <<SQL
+insert into auth.users (id, email) values ('$EDITOR_ID', 'editor@example.test');
+update public.profiles set role = 'editor' where id = '$EDITOR_ID';
+select set_config('request.jwt.claim.sub', '$EDITOR_ID', false);
+update public.festival_occurrences set starts_on = '2026-12-02', status_note = 'Moved by hand'
+ where site_id = (select id from public.sacred_sites where slug = 'vaikom-mahadeva-temple-kottayam');
+select set_config('request.jwt.claim.sub', '', false);
+SQL
+check "dates beside people: applied" "$(apply "$WORK/r4/research_import.sql" | grep -c '^applied')" "1"
+check "the hand-moved date was left alone" "$(one "select starts_on || ' / ' || status_note from public.festival_occurrences where site_id = (select id from public.sacred_sites where slug = 'vaikom-mahadeva-temple-kottayam')")" "2026-12-02 / Moved by hand"
+check "the import made no second copy of that date" "$(one "select count(*) from public.festival_occurrences where site_id = (select id from public.sacred_sites where slug = 'vaikom-mahadeva-temple-kottayam')")" "1"
 echo "  left alone $(summary not_touched)"
 echo "== all checks passed =="
