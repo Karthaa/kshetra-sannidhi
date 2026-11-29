@@ -1,10 +1,12 @@
-import { BookOpen, CalendarDays, ChevronRight, HandHeart, Library, Map as MapIcon, MapPinned, Sunrise, Trees, type LucideIcon } from "lucide-react";
+import { BookOpen, CalendarDays, ChevronRight, Compass, HandHeart, Library, Map as MapIcon, MapPinned, Sunrise, Trees, type LucideIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageIntro } from "@/components/Section";
 import { LampMark, TempleMark } from "@/components/icons";
 import { getDictionary } from "@/i18n";
 import { getCoverage, getDeityFacets, getFestivals, getSiteCards } from "@/lib/data";
+import { listedStrings } from "@/i18n/listed";
+import { listedMeta } from "@/lib/listed";
 import { getLocale } from "@/lib/locale";
 import { pageMeta } from "@/lib/meta";
 
@@ -19,6 +21,7 @@ export default async function ExplorePage() {
   const dict = getDictionary(locale);
   const u = dict.ui.explore;
   const n = dict.ui.nav;
+  const listed = listedStrings(locale);
   const [cards, coverage, deities, festivals] = await Promise.all([getSiteCards(), getCoverage(), getDeityFacets(), getFestivals()]);
   const p = `/${locale}`;
   const located = cards.filter((c) => c.lat != null).length;
@@ -34,6 +37,7 @@ export default async function ExplorePage() {
     { href: `${p}/heritage`, title: n.heritage, body: u.heritageBody, count: heritage, icon: Trees },
     { href: `${p}/stories`, title: n.stories, body: u.storiesBody, icon: BookOpen },
     { href: `${p}/map`, title: n.map, body: u.mapBody, count: located, icon: MapIcon },
+    { href: `${p}/listed`, title: listed.short, body: listed.exploreBody, count: listedMeta.counts.listed, icon: Compass },
     { href: `${p}/calendar`, title: n.calendar, body: u.calendarBody, icon: Sunrise },
     { href: `${p}/sources`, title: n.sources, body: u.sourcesBody, icon: Library },
   ];

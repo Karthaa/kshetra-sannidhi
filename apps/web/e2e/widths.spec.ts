@@ -3,7 +3,7 @@ import { FESTIVAL, firstRecordPath, horizontalOverflow, locales, settled, widths
 
 // Every key page, in both languages, at each of the nine design widths: nothing may push the page sideways.
 // The two addresses with "page=" open the middle of a long list, where the row of page numbers is at its widest.
-const routes = ["", "/temples", "/temples?page=5", "/temples?q=bhagavathy&sort=sources", "/districts/thrissur", "/deities", "/festivals", "/calendar", "/calendar/pirannal", "/calendar/2026-11-21", "/heritage", "/stories", "/contribute", "/about/methodology", "/about/contact", "/search?q=bhagavathy", "/search?q=temple&kind=site&page=4", "/support", "/desk", `/festivals/${FESTIVAL}`];
+const routes = ["", "/temples", "/temples?page=5", "/temples?q=bhagavathy&sort=sources", "/districts/thrissur", "/deities", "/festivals", "/calendar", "/calendar/pirannal", "/calendar/2026-11-21", "/listed", "/listed?district=kannur&page=3", "/heritage", "/stories", "/contribute", "/about/methodology", "/about/contact", "/search?q=bhagavathy", "/search?q=temple&kind=site&page=4", "/support", "/desk", `/festivals/${FESTIVAL}`];
 
 test.describe("nine design widths", () => {
   test.skip(({ isMobile }) => isMobile, "the widths are set here, so one browser is enough");

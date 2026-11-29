@@ -4,7 +4,7 @@ import { List, LocateFixed, Map as MapIcon, Navigation } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { distanceKm, roundKm } from "@/lib/geo";
-import { MapView, type MapPoint } from "./MapView";
+import { MapView, type ListedPoint, type MapPoint } from "./MapView";
 
 export interface MapStrings {
   title: string;
@@ -22,6 +22,7 @@ export interface MapStrings {
   nearSorted: string;
   nearReset: string;
   group: string;
+  listed: { toggle: string; note: string; loading: string; failed: string; chip: string; add: string; addHref: string; osm: string; group: string };
   away: string;
   directions: string;
   external: string;
@@ -37,6 +38,20 @@ type Near = { state: "idle" } | { state: "asking" } | { state: "locating" } | { 
 export function MapExplorer({ points, t }: { points: MapPoint[]; t: MapStrings }) {
   const [view, setView] = useState<"map" | "list">("map");
   const [near, setNear] = useState<Near>({ state: "idle" });
+  // Places listed in OpenStreetMap are many; they are fetched only when the reader asks for them.
+  const [listed, setListed] = useState<{ state: "off" | "loading" | "failed" } | { state: "on"; points: ListedPoint[] }>({ state: "off" });
+
+  async function toggleListed(on: boolean) {
+    if (!on) return setListed({ state: "off" });
+    setListed({ state: "loading" });
+    try {
+      const res = await fetch("/data/osm-listed-points.json");
+      if (!res.ok) throw new Error(String(res.status));
+      setListed({ state: "on", points: (await res.json()) as ListedPoint[] });
+    } catch {
+      setListed({ state: "failed" });
+    }
+  }
 
   const origin = near.state === "sorted" ? near : null;
   const rows = useMemo(() => {
@@ -77,6 +92,11 @@ export function MapExplorer({ points, t }: { points: MapPoint[]; t: MapStrings }
             {t.nearMe}
           </button>
         )}
+        <label className="inline-flex min-h-11 cursor-pointer items-center gap-2.5 text-[0.95rem] font-semibold">
+          <input type="checkbox" className="size-5 accent-[var(--color-accent)]" checked={listed.state === "on" || listed.state === "loading"} onChange={(e) => toggleListed(e.target.checked)} aria-describedby="map-listed-note" />
+          {t.listed.toggle}
+        </label>
+        <span id="map-listed-note" className="text-[0.86rem] text-ink-mute">{listed.state === "loading" ? t.listed.loading : listed.state === "failed" ? t.listed.failed : t.listed.note}</span>
         <p role="status" className="text-[0.9rem] text-ink-mute">
           {near.state === "sorted" ? t.nearSorted : near.state === "failed" ? near.message : ""}
         </p>
@@ -94,7 +114,7 @@ export function MapExplorer({ points, t }: { points: MapPoint[]; t: MapStrings }
 
       <div className="mt-5 grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem]">
         <div className={view === "map" ? "" : "hidden lg:block"}>
-          <MapView points={points} label={t.title} attribution={t.attribution} origin={origin} groupLabel={t.group} />
+          <MapView points={points} label={t.title} attribution={t.attribution} origin={origin} groupLabel={t.group} listed={listed.state === "on" ? listed.points : null} listedText={t.listed} />
         </div>
         <section aria-labelledby="map-list" className={view === "list" ? "" : "hidden lg:block"}>
           <h2 id="map-list" className="h-sub">{t.list}</h2>

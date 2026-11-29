@@ -18,3 +18,13 @@
 .map-frame .map-group:hover { transform: scale(1.08); }
 .map-frame .map-group:focus-visible { outline: 3px solid var(--color-accent-bright); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .map-frame .map-group { transition: none; } .map-frame .map-group:hover { transform: none; } }
+.map-frame .map-group-listed {
+  display: grid; place-items: center; border-radius: 999px;
+  background: color-mix(in srgb, var(--color-surface) 92%, transparent); color: var(--color-accent);
+  border: 2px solid var(--color-accent); font-weight: 700; font-size: 0.78rem; font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.map-frame .map-group-listed:focus-visible { outline: 3px solid var(--color-accent-bright); outline-offset: 3px; }
+.map-frame .map-popup-plain { text-decoration: none; color: var(--color-ink); }
+.map-frame .map-popup-chip { display: inline-block; margin-top: 0.3rem; padding: 0 0.45rem; border: 1px solid var(--color-line-strong); border-radius: 999px; font-size: 0.76rem; font-weight: 600; color: var(--color-ink-soft); }
+.map-frame .map-popup-link { display: block; margin-top: 0.35rem; font-weight: 600; color: var(--color-brand); }

@@ -493,6 +493,7 @@ export const uiMl: UiDictionary = {
     nearSorted: "നിങ്ങളിൽനിന്നുള്ള നേർരേഖാ ദൂരം അനുസരിച്ച് ക്രമീകരിച്ചു.",
     nearReset: "ഒഴിവാക്കുക",
     group: "ഇവിടെ {n} സ്ഥലങ്ങൾ. കാണാൻ ഭൂപടം വലുതാക്കുക.",
+    groupListed: "ഇവിടെ പട്ടികയിലെ {n} സ്ഥലങ്ങൾ. കാണാൻ ഭൂപടം വലുതാക്കുക.",
     away: (km: string) => `ഏകദേശം ${km} കി.മീ. അകലെ`,
     directions: "വഴി കാണുക",
     positions: (shown: number, total: number) => `${total} രേഖകളിൽ ${shown} എണ്ണത്തിന് സ്ഥാനം രേഖപ്പെടുത്തിയിട്ടുണ്ട്.`,

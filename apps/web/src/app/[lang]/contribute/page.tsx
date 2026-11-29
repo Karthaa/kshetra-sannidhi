@@ -5,9 +5,11 @@ import { ContributeForm, type ContributeStrings } from "@/components/ContributeF
 import { PageIntro } from "@/components/Section";
 import { getDictionary, type Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
+import { listedStrings } from "@/i18n/listed";
 import { isTopic } from "@/lib/contribute";
 import { getSiteCards } from "@/lib/data";
 import { localText, siteName } from "@/lib/format";
+import { listedById, listedName, osmRef, osmUrl } from "@/lib/listed";
 import { getLocale } from "@/lib/locale";
 import { pageMeta } from "@/lib/meta";
 
@@ -62,7 +64,11 @@ async function FormWithSelection({ searchParams, locale, dict }: { searchParams:
   const topicParam = Array.isArray(sp.topic) ? sp.topic[0] : sp.topic;
   const topic = isTopic(topicParam) ? topicParam : undefined;
   const site = slug ? sites.find((s) => s.slug === slug) : undefined;
+  // A place OpenStreetMap lists that this site has not documented: named in the subject, not chosen as a record.
+  const listed = site ? undefined : listedById(Array.isArray(sp.listed) ? sp.listed[0] : sp.listed);
+  const listedLabel = listed ? listedName(listed, locale) : undefined;
   const u = dict.ui.contribute;
+  const l = listedStrings(locale);
   return (
     <div className="min-w-0">
       {site && (
@@ -74,7 +80,23 @@ async function FormWithSelection({ searchParams, locale, dict }: { searchParams:
           <p className="mt-1 text-[0.9rem] text-ink-soft">{u.aboutPlaceNote}</p>
         </div>
       )}
-      <ContributeForm locale={locale} t={strings(dict)} sites={sites.map(({ id, label }) => ({ id, label }))} defaultSiteId={site?.id} defaultTopic={topic} />
+      {listed && listedLabel && (
+        <div className="mb-8 rounded-[var(--radius-card)] border border-line bg-surface px-5 py-4 shadow-card">
+          <p className="text-[0.86rem] font-semibold text-ink-mute">{l.contributeBanner}</p>
+          <p className="mt-0.5 font-display text-[1.25rem] leading-snug" lang={listedLabel.lang}>{listedLabel.text}</p>
+          {listedLabel.other && <p className="text-[0.95rem] text-ink-soft" lang={listedLabel.other.lang}>{listedLabel.other.text}</p>}
+          <p className="mt-1 text-[0.9rem] text-ink-soft">{l.contributeBannerNote}</p>
+          <p className="mt-1.5 text-[0.9rem]"><a href={osmUrl(listed.id)} target="_blank" rel="noopener noreferrer" className="link-quiet font-semibold">{l.osm}<span className="sr-only"> ({l.external})</span></a></p>
+        </div>
+      )}
+      <ContributeForm
+        locale={locale}
+        t={strings(dict)}
+        sites={sites.map(({ id, label }) => ({ id, label }))}
+        defaultSiteId={site?.id}
+        defaultTopic={topic ?? (listed ? "new_site" : undefined)}
+        defaultSubject={listed && listedLabel ? `${listedLabel.text} (OpenStreetMap ${osmRef(listed.id)})` : undefined}
+      />
     </div>
   );
 }

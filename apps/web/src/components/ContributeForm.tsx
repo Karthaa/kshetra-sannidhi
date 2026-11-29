@@ -59,7 +59,7 @@ function Label({ htmlFor, children, hint }: { htmlFor: string; children: React.R
   );
 }
 
-export function ContributeForm({ locale, t, sites, defaultSiteId, defaultTopic }: { locale: Locale; t: ContributeStrings; sites: { id: string; label: string }[]; defaultSiteId?: string; defaultTopic?: Topic }) {
+export function ContributeForm({ locale, t, sites, defaultSiteId, defaultTopic, defaultSubject }: { locale: Locale; t: ContributeStrings; sites: { id: string; label: string }[]; defaultSiteId?: string; defaultTopic?: Topic; defaultSubject?: string }) {
   const [state, action, pending] = useActionState(submitContribution, INITIAL);
   const [topic, setTopic] = useState<Topic>(defaultTopic ?? (defaultSiteId ? "correction" : "new_information"));
 
@@ -145,7 +145,7 @@ export function ContributeForm({ locale, t, sites, defaultSiteId, defaultTopic }
         </div>
         <div>
           <Label htmlFor="subject">{t.subject}</Label>
-          <input id="subject" name="subject" type="text" maxLength={300} className="field" autoComplete="off" />
+          <input id="subject" name="subject" type="text" maxLength={300} className="field" autoComplete="off" defaultValue={defaultSubject} />
         </div>
       </div>
 

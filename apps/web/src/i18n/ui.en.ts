@@ -491,6 +491,7 @@ export const uiEn = {
     nearSorted: "Sorted by straight-line distance from you.",
     nearReset: "Clear",
     group: "{n} places here. Zoom in to see them.",
+    groupListed: "{n} listed places here. Zoom in to see them.",
     away: (km: string) => `about ${km} km away`,
     directions: "Directions",
     positions: (shown: number, total: number) => `${shown} of ${total} records have a stated position.`,

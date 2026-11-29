@@ -2,7 +2,7 @@
 
 import "leaflet/dist/leaflet.css";
 import "./map.css";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export interface MapPoint {
   slug: string;
@@ -34,11 +34,11 @@ function popup(p: MapPoint): string {
  * CLUSTER_PX apart, so the numbered circles (at most 44px wide) do not cover each other.
  * Simple and fast enough for a few thousand places, with no extra library.
  */
-function groups(points: MapPoint[], project: (p: MapPoint) => { x: number; y: number }): MapPoint[][] {
-  const found: { x: number; y: number; members: MapPoint[] }[] = [];
+function groups<T>(points: readonly T[], project: (p: T) => { x: number; y: number }, within = CLUSTER_PX): T[][] {
+  const found: { x: number; y: number; members: T[] }[] = [];
   for (const p of points) {
     const { x, y } = project(p);
-    const near = found.find((g) => Math.hypot(g.x - x, g.y - y) < CLUSTER_PX);
+    const near = found.find((g) => Math.hypot(g.x - x, g.y - y) < within);
     if (!near) {
       found.push({ x, y, members: [p] });
       continue;
@@ -52,8 +52,63 @@ function groups(points: MapPoint[], project: (p: MapPoint) => { x: number; y: nu
 }
 
 /** A secondary way to browse. The list beside it carries the same records for people who cannot use a map. */
-export function MapView({ points, label, attribution, origin, groupLabel }: { points: MapPoint[]; label: string; attribution: string; origin?: { lat: number; lng: number } | null; groupLabel: string }) {
+/** A place OpenStreetMap lists that this site has not documented: id, name, latitude, longitude. */
+export type ListedPoint = [string, string, number, number];
+
+export interface ListedText {
+  chip: string;
+  add: string;
+  addHref: string;
+  osm: string;
+  group: string;
+}
+
+const OSM_KIND = { n: "node", w: "way", r: "relation" } as const;
+
+/** Listed places are many, so only those where the map looks are grouped and drawn. */
+function listedLayer(L: typeof import("leaflet"), map: import("leaflet").Map, points: ListedPoint[], t: ListedText) {
+  const renderer = L.canvas({ padding: 0.3 });
+  const layer = L.layerGroup().addTo(map);
+  const draw = () => {
+    layer.clearLayers();
+    const zoom = map.getZoom();
+    const view = map.getBounds().pad(0.2);
+    const here = points.filter((p) => view.contains([p[2], p[3]]));
+    const sets = zoom >= SPREAD_ZOOM ? here.map((p) => [p]) : groups(here, (p) => map.project([p[2], p[3]], zoom), 40);
+    for (const set of sets) {
+      if (set.length === 1) {
+        const [id, name, lat, lng] = set[0];
+        const osm = `https://www.openstreetmap.org/${OSM_KIND[id[0] as "n" | "w" | "r"]}/${id.slice(1)}`;
+        L.circleMarker([lat, lng], { renderer, radius: 4.5, color: "#7a5c14", weight: 1.5, fillColor: "#fbf8f1", fillOpacity: 0.9 })
+          .bindPopup(`<span class="map-popup-name map-popup-plain">${escapeHtml(name)}</span><span class="map-popup-chip">${escapeHtml(t.chip)}</span><a href="${escapeHtml(t.addHref.replace("{id}", id))}" class="map-popup-link">${escapeHtml(t.add)}</a><a href="${escapeHtml(osm)}" target="_blank" rel="noopener noreferrer" class="map-popup-link">${escapeHtml(t.osm)}</a>`)
+          .addTo(layer);
+        continue;
+      }
+      const lat = set.reduce((a, p) => a + p[2], 0) / set.length;
+      const lng = set.reduce((a, p) => a + p[3], 0) / set.length;
+      const size = set.length < 10 ? 24 : set.length < 100 ? 30 : 36;
+      const text = t.group.replace("{n}", String(set.length));
+      L.marker([lat, lng], {
+        icon: L.divIcon({ className: "map-group-listed", html: `<span aria-hidden="true">${set.length}</span><span class="sr-only">${escapeHtml(text)}</span>`, iconSize: [size, size] }),
+        title: text,
+        keyboard: true,
+        zIndexOffset: -1000,
+      })
+        .on("click", () => map.setView([lat, lng], Math.min(map.getZoom() + 2, SPREAD_ZOOM)))
+        .addTo(layer);
+    }
+  };
+  draw();
+  map.on("moveend", draw);
+  return () => {
+    map.off("moveend", draw);
+    layer.remove();
+  };
+}
+
+export function MapView({ points, label, attribution, origin, groupLabel, listed, listedText }: { points: MapPoint[]; label: string; attribution: string; origin?: { lat: number; lng: number } | null; groupLabel: string; listed?: ListedPoint[] | null; listedText?: ListedText }) {
   const el = useRef<HTMLDivElement>(null);
+  const [ready, setReady] = useState<{ L: typeof import("leaflet"); map: import("leaflet").Map } | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -96,13 +151,23 @@ export function MapView({ points, label, attribution, origin, groupLabel }: { po
       else map.setView([10.3, 76.4], 7);
       draw();
       map.on("zoomend", draw);
-      dispose = () => map.remove();
+      setReady({ L, map });
+      dispose = () => {
+        setReady(null);
+        map.remove();
+      };
     })();
     return () => {
       cancelled = true;
       dispose?.();
     };
   }, [points, attribution, origin, groupLabel]);
+
+  // Places listed in OpenStreetMap, drawn beneath the documented ones only while the reader asks for them.
+  useEffect(() => {
+    if (!ready || !listed?.length || !listedText) return;
+    return listedLayer(ready.L, ready.map, listed, listedText);
+  }, [ready, listed, listedText]);
 
   // `isolate` keeps Leaflet's own stacking (its panes sit at z-index 400 to 1000) inside the map,
   // so the map no longer draws over the sticky header and its menus while the page scrolls.

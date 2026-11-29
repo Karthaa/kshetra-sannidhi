@@ -7,7 +7,9 @@ import { EmptyState, MoreLink, PageIntro, ShareRow } from "@/components/Section"
 import { TempleMark } from "@/components/icons";
 import { getDictionary } from "@/i18n";
 import { getCoverage, getDeityFacets, getFestivals, getSiteCards } from "@/lib/data";
-import { localText, siteName } from "@/lib/format";
+import { listedStrings } from "@/i18n/listed";
+import { formatNumber, localText, siteName } from "@/lib/format";
+import { listedMeta } from "@/lib/listed";
 import { getLocale } from "@/lib/locale";
 import { absoluteUrl, pageMeta } from "@/lib/meta";
 
@@ -28,6 +30,7 @@ export default async function DistrictPage({ params }: PageProps<"/[lang]/distri
   const [{ slug }, locale] = await Promise.all([params, getLocale()]);
   const dict = getDictionary(locale);
   const u = dict.ui.districts;
+  const listed = listedStrings(locale);
   const [coverage, cards, festivals, facets] = await Promise.all([getCoverage(), getSiteCards(), getFestivals(), getDeityFacets()]);
   const d = coverage.find((x) => x.district_slug === slug);
   if (!d) notFound();
@@ -84,6 +87,13 @@ export default async function DistrictPage({ params }: PageProps<"/[lang]/distri
         )}
 
         {leads > 0 && <p className="mt-8 text-[0.95rem] text-ink-mute">{u.leadsNote(leads)}</p>}
+
+        {(listedMeta.by_district[slug] ?? 0) > 0 && (
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-3 rounded-[var(--radius-card)] border border-line bg-sunken/50 px-5 py-4">
+            <p className="text-[0.96rem] text-ink-soft">{listed.districtNote(formatNumber(listedMeta.by_district[slug]), name)}</p>
+            <Link href={`/${locale}/listed?district=${slug}`} className="btn btn-secondary btn-sm">{listed.districtLink}</Link>
+          </div>
+        )}
 
         {(deities.length > 0 || here.length > 0) && (
           <div className="mt-16 grid gap-x-14 gap-y-12 lg:grid-cols-[0.8fr_1.2fr]">

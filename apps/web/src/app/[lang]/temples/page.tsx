@@ -9,7 +9,9 @@ import { getDictionary, type Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
 import { collectionKeys, inCollection, isCollectionKey } from "@/lib/collections";
 import { getCoverage, getDeityFacets, searchSites } from "@/lib/data";
-import { localText, siteName } from "@/lib/format";
+import { listedStrings } from "@/i18n/listed";
+import { formatNumber, localText, siteName } from "@/lib/format";
+import { listedMeta } from "@/lib/listed";
 import { getLocale } from "@/lib/locale";
 import { pageMeta } from "@/lib/meta";
 import type { SiteCard, SiteType } from "@/lib/types";
@@ -173,6 +175,7 @@ async function Results({ searchParams, locale, dict }: { searchParams: PageProps
             hrefFor={(p) => hrefWith({ page: p > 1 ? String(p) : undefined })}
             labels={{ nav: u.pagination, previous: u.previous, next: u.next, page: u.page }}
           />
+          <ListedNote locale={locale} q={q} district={district} />
         </>
       ) : (
         <div className="mt-5">
@@ -182,9 +185,25 @@ async function Results({ searchParams, locale, dict }: { searchParams: PageProps
             <Link href={`/${locale}/deities`} className="btn btn-secondary">{u.tryDeities}</Link>
             <Link href={`/${locale}/contribute?topic=new_site`} className="btn btn-quiet">{dict.home.contributeButton}</Link>
           </EmptyState>
+          <ListedNote locale={locale} q={q} district={district} />
         </div>
       )}
     </>
+  );
+}
+
+/** Points to the places OpenStreetMap lists that are not documented here, carrying the search across. */
+function ListedNote({ locale, q, district }: { locale: Locale; q?: string; district?: string }) {
+  const t = listedStrings(locale);
+  const params = new URLSearchParams();
+  if (q) params.set("q", q);
+  if (district) params.set("district", district);
+  const qs = params.toString();
+  return (
+    <p className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 rounded-[var(--radius-card)] border border-line bg-sunken/50 px-5 py-4 text-[0.96rem] text-ink-soft">
+      {t.templesNote(formatNumber(listedMeta.counts.listed))}
+      <Link href={`/${locale}/listed${qs ? `?${qs}` : ""}`} className="link-quiet font-semibold">{t.districtLink}</Link>
+    </p>
   );
 }
 
