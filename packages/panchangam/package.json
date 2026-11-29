@@ -1,0 +1,21 @@
+{
+  "name": "@kshetra-sannidhi/panchangam",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Malayalam calendar and Kerala Panchangam calculations for Kshetra Sannidhi (convention KS-Drik-Lahiri v1).",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "calibrate": "node scripts/calibrate.ts"
+  },
+  "dependencies": {
+    "astronomy-engine": "2.1.19"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "5.9.3"
+  },
+  "engines": { "node": ">=22.18" }
+}
