@@ -1,0 +1,54 @@
+== 0008 ==
+P1 editor added convention and place: 1, 1
+P2 editor tries to edit a convention (expect: permission denied; the trigger refuses it for any other writer)
+ERROR:  permission denied for table pc_conventions
+P3 a second default place (expect: duplicate key)
+ERROR:  duplicate key value violates unique constraint "pc_locations_one_default"
+P4 researcher tries to add a convention (expect: row-level security)
+ERROR:  new row violates row-level security policy for table "pc_conventions"
+P5 run stored as: unvalidated
+P6 researcher tries to store a run as already compared (expect: permission denied for the column)
+ERROR:  permission denied for table pc_generation_runs
+P7 a nakshatra numbered 28 (expect: check violation)
+ERROR:  new row for relation "pc_spans" violates check constraint "span_number_in_range"
+P8 observance dates stored as: pending, pending
+P9 researcher tries to approve a date directly (expect: permission denied for the column)
+ERROR:  permission denied for table pc_observance_dates
+P10 a computed date without a run (expect: check violation computed_needs_run)
+ERROR:  new row for relation "pc_observance_dates" violates check constraint "computed_needs_run"
+P11 researcher tries to record a review (expect: row-level security)
+ERROR:  new row violates row-level security policy for table "pc_reviews"
+P12 anon reads days, spans, runs: 1, 1, 1
+P13 anon reads pending observance dates: 0
+P14 anon reads unreviewed observance types: 0
+P15 a comparison marked explained with no reason (expect: check violation)
+ERROR:  new row for relation "pc_comparisons" violates check constraint "explained_needs_reason"
+P16 researcher reads printed values and comparisons: 1, 1
+P17 anon reads editions: 1
+P18 anon reads printed values (expect: permission denied)
+ERROR:  permission denied for table pc_published_values
+P19 anon reads comparisons (expect: permission denied)
+ERROR:  permission denied for table pc_comparisons
+P20 contributor reads printed values and comparisons: 0, 0
+P21 after review: date approved by the reviewer true, run compared
+P22 a review with a decision that does not fit (expect: check violation)
+ERROR:  new row for relation "pc_reviews" violates check constraint "decision_fits_target"
+P23 a review naming someone else (expect: permission denied for the column)
+ERROR:  permission denied for table pc_reviews
+P24 reviewer tries to edit a review (expect: permission denied)
+ERROR:  permission denied for table pc_reviews
+P25 researcher moves an approved date to another day (expect: a reviewed observance date cannot be changed)
+ERROR:  a reviewed observance date cannot be changed; add a new row and review it
+P25b the SQL editor edits a convention (expect: a convention is never edited)
+ERROR:  a convention is never edited; add a new convention
+P26 an import that arrives approved (expect: an observance date starts as pending)
+ERROR:  an observance date starts as pending
+P27 an import that approves without a review (expect: changes only by recording a review)
+ERROR:  the state of an observance date changes only by recording a review
+P28 a review written in the SQL editor naming a researcher (expect: only a reviewer can record)
+ERROR:  only a reviewer can record a calendar decision
+P29 anon reads approved observance dates: 2026-11-21 arunodaya
+P30 log rows: pc_comparisons 1, pc_conventions 1, pc_editions 1, pc_generation_runs 2, pc_locations 1, pc_observance_dates 3, pc_observance_types 1, pc_publications 1, pc_published_values 1, pc_reviews 2
+P31 log rows with no row label: 0
+P32 no calendar table refers to claims: true
+P33 every calendar table has row level security: true (12 tables)
