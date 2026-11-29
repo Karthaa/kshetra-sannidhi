@@ -437,6 +437,7 @@ export default async function TemplePage({ params }: PageProps<"/[lang]/temples/
               <ul className="mt-4 max-w-[68ch] list-disc space-y-1.5 pl-5 text-[0.98rem] text-ink-soft marker:text-accent-bright" lang="en">
                 {card.known_gaps.map((g) => (<li key={g}>{g}</li>))}
               </ul>
+              <p className="mt-4"><Link href={`${correctHref}&topic=new_information`} className="link-quiet inline-flex min-h-8 items-center gap-1.5 font-semibold"><PencilLine size={16} aria-hidden="true" />{u.gapsHelp}</Link></p>
             </section>
           )}
 
@@ -480,6 +481,22 @@ export default async function TemplePage({ params }: PageProps<"/[lang]/temples/
               <Fact label={dict.site.recordStage}>{dict.recordStatus[card.status]}</Fact>
               <Fact label={dict.site.recordOrigin}>{card.origin === "ai_assisted" ? dict.site.recordOriginAi : dict.site.recordOriginHuman}</Fact>
             </dl>
+          </section>
+
+          {/* Ways to add to this record. Each opens the contribution form with this place already chosen. */}
+          <section aria-labelledby="add" className="rounded-[var(--radius-card)] border border-accent-soft bg-accent-soft/40 p-5">
+            <h2 id="add" className="font-sans text-[0.95rem] font-semibold tracking-normal text-ink">{u.addTitle}</h2>
+            <p className="mt-1.5 text-[0.9rem] text-ink-soft">{u.addLead}</p>
+            <ul className="mt-3 border-t border-line text-[0.95rem]">
+              {(["history", "ritual", "story", "source", "image", "new_information"] as const).map((k) => (
+                <li key={k} className="border-b border-line last:border-b-0">
+                  <Link href={`${correctHref}&topic=${k}`} className="group flex min-h-11 items-center justify-between gap-3 py-2 font-semibold no-underline hover:text-brand">
+                    {k === "new_information" ? u.addOther : dict.ui.contribute.topics[k].title}
+                    <ArrowRight size={15} aria-hidden="true" className="shrink-0 text-ink-mute transition-transform duration-[var(--duration-fast)] group-hover:translate-x-0.5" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </section>
 
           {/* 17. Related discoveries: links that follow recorded relationships only. */}

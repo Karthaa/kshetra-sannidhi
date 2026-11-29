@@ -185,6 +185,10 @@ export const uiEn = {
     actionsTitle: "Help improve this record",
     actionsBody: "If something here is wrong, out of date or missing, tell the editors. Every suggestion is reviewed before anything changes.",
     seeDeity: "See other places recorded under this deity",
+    addTitle: "Know more about this place?",
+    addLead: "Send what you know. The place is filled in for you, and an editor checks every contribution before anything changes.",
+    addOther: "Something else",
+    gapsHelp: "Help fill these gaps",
   },
   districts: {
     orderNote: "Listed south to north, the way the coast runs.",
@@ -295,6 +299,8 @@ export const uiEn = {
   },
   contribute: {
     chooseTitle: "What would you like to send?",
+    aboutPlace: "You are adding to",
+    aboutPlaceNote: "This is filled in below. Choose another place there if you meant a different one.",
     topics: {
       new_site: { title: "A place we have not recorded", body: "A temple, kavu or shrine that is missing." },
       new_information: { title: "Something else about a recorded place", body: "Festivals, deities, visiting details." },

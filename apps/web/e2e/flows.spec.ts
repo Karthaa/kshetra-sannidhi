@@ -283,6 +283,33 @@ test("the contribute form preselects the record it was opened from", async ({ pa
   await expect(page.getByLabel("Which record? (optional)")).not.toHaveValue("");
 });
 
+for (const locale of ["en", "ml"] as const) {
+  test(`${locale}: a record offers ways to add to it, each opening the form with that place and kind already chosen`, async ({ page }) => {
+    const path = await firstRecordPath(page, locale);
+    await page.goto(path);
+    const name = (await page.locator("main h1").first().innerText()).trim();
+    const add = page.getByRole("region", { name: locale === "en" ? "Know more about this place?" : "ഈ സ്ഥലത്തെക്കുറിച്ച് കൂടുതൽ അറിയാമോ?" });
+    await expect(add.getByRole("link")).toHaveCount(6);
+    const story = add.getByRole("link").nth(2); // history, ritual, story, source, photograph, something else
+    if (locale === "en") await expect(story).toHaveText("A story or legend");
+    await story.click();
+    await expect(page).toHaveURL(new RegExp(`/${locale}/contribute\\?site=[^&]+&topic=story$`));
+    // The place is named above the form, links back to the record, and is chosen in the form.
+    const banner = page.getByText(locale === "en" ? "You are adding to" : "നിങ്ങൾ ചേർക്കുന്നത് ഇതിലേക്ക്").locator("..");
+    await expect(banner.getByRole("link")).toHaveAttribute("href", path);
+    await expect(banner.getByRole("link")).toContainText(name);
+    await expect(page.locator("#site_id")).not.toHaveValue("");
+    expect(await page.locator("#site_id option:checked").innerText()).toContain(name);
+    await expect(page.locator('input[name="topic"][value="story"]')).toBeChecked();
+  });
+}
+
+test("without a place, the contribute form names none and chooses none", async ({ page }) => {
+  await page.goto("/en/contribute?site=no-such-place");
+  await expect(page.getByText("You are adding to")).toHaveCount(0);
+  await expect(page.locator("#site_id")).toHaveValue("");
+});
+
 test("the main navigation offers the agreed sections", async ({ page, isMobile }) => {
   test.skip(isMobile, "phones use the menu, tested below");
   await page.goto("/en");

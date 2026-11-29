@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Suspense } from "react";
 import { ContributeForm, type ContributeStrings } from "@/components/ContributeForm";
 import { PageIntro } from "@/components/Section";
@@ -60,8 +61,22 @@ async function FormWithSelection({ searchParams, locale, dict }: { searchParams:
   const slug = Array.isArray(sp.site) ? sp.site[0] : sp.site;
   const topicParam = Array.isArray(sp.topic) ? sp.topic[0] : sp.topic;
   const topic = isTopic(topicParam) ? topicParam : undefined;
-  const selected = slug ? sites.find((s) => s.slug === slug)?.id : undefined;
-  return <ContributeForm locale={locale} t={strings(dict)} sites={sites.map(({ id, label }) => ({ id, label }))} defaultSiteId={selected} defaultTopic={topic} />;
+  const site = slug ? sites.find((s) => s.slug === slug) : undefined;
+  const u = dict.ui.contribute;
+  return (
+    <div className="min-w-0">
+      {site && (
+        <div className="mb-8 rounded-[var(--radius-card)] border border-line bg-surface px-5 py-4 shadow-card">
+          <p className="text-[0.86rem] font-semibold text-ink-mute">{u.aboutPlace}</p>
+          <p className="mt-0.5 font-display text-[1.25rem] leading-snug">
+            <Link href={`/${locale}/temples/${site.slug}`} className="link-quiet">{site.label}</Link>
+          </p>
+          <p className="mt-1 text-[0.9rem] text-ink-soft">{u.aboutPlaceNote}</p>
+        </div>
+      )}
+      <ContributeForm locale={locale} t={strings(dict)} sites={sites.map(({ id, label }) => ({ id, label }))} defaultSiteId={site?.id} defaultTopic={topic} />
+    </div>
+  );
 }
 
 export default async function ContributePage({ searchParams }: PageProps<"/[lang]/contribute">) {
