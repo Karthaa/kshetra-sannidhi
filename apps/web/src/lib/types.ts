@@ -107,6 +107,31 @@ export interface SiteDetail {
   /** The main photograph's description (English) and whether an editor has approved the photograph. */
   photo: { alt_text: string | null; moderation: "pending" | "approved" | "rejected" } | null;
   claims: ClaimRow[];
+  /** Outside material an editor approved for this record. Never evidence for its statements. */
+  resources: PublicResource[];
+}
+
+/** An outside resource as readers see it: only after an editor approved it, and only beside a record readers can see. */
+export interface PublicResource {
+  id: string;
+  kind: "video" | "article" | "photograph" | "archive" | "official" | "other";
+  url: string;
+  provider: "youtube" | "vimeo" | "internet_archive" | "wikimedia_commons" | "web";
+  provider_ref: string | null;
+  title: string;
+  title_language: string | null;
+  creator_name: string | null;
+  creator_url: string | null;
+  publisher_name: string | null;
+  publisher_type: string;
+  published_on: string | null;
+  published_precision: "day" | "month" | "year" | null;
+  language_codes: string[];
+  duration_seconds: number | null;
+  nature: string;
+  embed_allowed: boolean | null;
+  licence: string | null;
+  relevance: "main_subject" | "covers_in_part";
 }
 
 export interface DistrictCoverage {

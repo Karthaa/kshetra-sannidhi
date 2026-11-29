@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
-// What the reader's browser may load. The site's own files, photographs from Wikimedia Commons
-// and map tiles from OpenStreetMap; nothing else. Inline scripts are allowed because the framework
+// What the reader's browser may load. The site's own files, photographs from Wikimedia Commons,
+// map tiles from OpenStreetMap and, when a reader presses play, a YouTube player; nothing else. Inline scripts are allowed because the framework
 // writes them into every page; a stricter, per-request policy is a later step.
 const contentSecurityPolicy = [
   "default-src 'self'",
@@ -10,6 +10,8 @@ const contentSecurityPolicy = [
   "img-src 'self' data: https://upload.wikimedia.org https://tile.openstreetmap.org",
   "font-src 'self'",
   "connect-src 'self'",
+  // A video an editor approved is played only when the reader asks, from YouTube's no-cookie address.
+  "frame-src https://www.youtube-nocookie.com",
   "manifest-src 'self'",
   "worker-src 'self'",
   "object-src 'none'",

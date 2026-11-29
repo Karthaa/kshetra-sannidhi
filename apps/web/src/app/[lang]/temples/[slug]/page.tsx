@@ -8,6 +8,7 @@ import { RecordRow } from "@/components/RecordCard";
 import { Breadcrumbs } from "@/components/Section";
 import { SectionNav, type SectionLink } from "@/components/SectionNav";
 import { ShareBar } from "@/components/ShareBar";
+import { ExploreFurther } from "@/components/ExploreFurther";
 import { EVIDENCE_LABELS, EvidenceChip, evidenceLabel, type EvidenceLabel } from "@/components/StatusChip";
 import { TypeMark } from "@/components/icons";
 import { getDictionary, type Dictionary } from "@/i18n";
@@ -180,6 +181,7 @@ export default async function TemplePage({ params }: PageProps<"/[lang]/temples/
     ...(summary ? [{ id: "overview", label: u.overview }] : []),
     ...sections.map((s) => ({ id: s.key, label: navTitle[s.key] ?? sectionTitle[s.key] })),
     ...(nearby.length ? [{ id: "nearby", label: u.nearby }] : []),
+    ...(detail.resources.length ? [{ id: "explore", label: u.explore }] : []),
     ...(sources.length ? [{ id: "sources", label: u.sources }] : []),
   ];
 
@@ -437,6 +439,9 @@ export default async function TemplePage({ params }: PageProps<"/[lang]/temples/
               </ul>
             </section>
           )}
+
+          {/* Outside material an editor approved. Kept apart from the statements, and never their evidence. */}
+          <ExploreFurther resources={detail.resources} locale={locale} dict={dict} headingClass={h2} />
 
           {/* 15. Sources and evidence. */}
           {sources.length > 0 && (

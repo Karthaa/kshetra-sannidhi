@@ -167,7 +167,7 @@ export const deskMl: DeskStrings = {
     },
     natures: { educational: "വിദ്യാഭ്യാസപരം", documentary: "ഡോക്യുമെന്ററി", promotional: "പ്രചാരണം", devotional: "ഭക്തിപരം", news: "വാർത്ത", unclassified: "തരംതിരിച്ചിട്ടില്ല" },
     topicNames: {
-      history: "ചരിത്രം", architecture: "വാസ്തുവിദ്യ", deity: "പ്രതിഷ്ഠ", festival: "ഉത്സവം", ritual: "ആചാരം", legend: "ഐതിഹ്യം", art_form: "കലാരൂപം",
+      history: "ചരിത്രം", architecture: "വാസ്തുവിദ്യ", deity: "ദേവത", festival: "ഉത്സവം", ritual: "ആചാരം", legend: "ഐതിഹ്യം", art_form: "കലാരൂപം",
       visitor_information: "സന്ദർശക വിവരം", conservation: "സംരക്ഷണം", inscription: "ലിഖിതം", interview: "അഭിമുഖം", general: "പൊതുവായത്",
     },
     contentSeen: {

@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { STATIC_PATHS, robotsRules, sitemapEntries } from "../src/lib/seo";
-import { FESTIVAL } from "./helpers";
+import { FESTIVAL, firstRecordPath } from "./helpers";
 
 // Search engines, link previews, sharing, the install manifest and the security headers.
 // The site under test is a research preview, so everything that would invite indexing must be off.
@@ -187,10 +187,12 @@ test.describe("installing and protecting the site", () => {
       for (const rule of ["default-src 'self'", "object-src 'none'", "base-uri 'self'", "form-action 'self'", "frame-ancestors 'none'", "connect-src 'self'"]) {
         expect(csp, rule).toContain(rule);
       }
+      // The one other site a page may show inside itself: YouTube's no-cookie player, after the reader presses play.
+      expect(/frame-src https:\/\/www\.youtube-nocookie\.com(;|$)/.test(csp), "frame-src").toBe(true);
     }
   });
 
-  test("a page contacts only this site, Wikimedia for photographs and OpenStreetMap for map tiles", async ({ page }) => {
+  test("a page contacts only this site, Wikimedia for photographs and OpenStreetMap for map tiles, and never YouTube by itself", async ({ page }) => {
     const allowed = new Set([new URL(process.env.E2E_BASE_URL || "http://localhost:3000").host, "upload.wikimedia.org", "tile.openstreetmap.org"]);
     const others = new Set<string>();
     page.on("request", (r) => {
@@ -200,6 +202,8 @@ test.describe("installing and protecting the site", () => {
     for (const path of ["/en", "/en/map", "/en/support", `/en/festivals/${FESTIVAL}`]) {
       await page.goto(path, { waitUntil: "networkidle" });
     }
+    // A record page too: an approved video there loads nothing from YouTube until the reader presses play.
+    await page.goto(await firstRecordPath(page, "en"), { waitUntil: "networkidle" });
     expect([...others]).toEqual([]);
   });
 });

@@ -4,7 +4,7 @@ import { publicClient } from "./supabase";
 import type { SearchEntry } from "./search";
 import type {
   ClaimListing, ClaimRow, ClaimType, DeityFacet, DistrictCoverage, FestivalListing,
-  SiteCard, SiteConfig, SiteDetail, SourceRow,
+  PublicResource, SiteCard, SiteConfig, SiteDetail, SourceRow,
 } from "./types";
 
 // All reads go through the public role. Row level security in the database is
@@ -75,7 +75,7 @@ export async function getSiteDetail(slug: string): Promise<SiteDetail | null> {
   if (!card) return null;
   const id = (card as SiteCard).id;
 
-  const [names, deities, festivals, photo, claims] = await Promise.all([
+  const [names, deities, festivals, photo, claims, resources] = await Promise.all([
     db.from("site_names").select("language_code,script,name,kind,as_found_in_source").eq("site_id", id).order("kind"),
     db.from("site_deities").select("role,local_name,local_name_local,note,deities(slug,name_en,name_local)").eq("site_id", id).order("role"),
     db.from("site_festivals").select("id,name_en,name_local,timing_text").eq("site_id", id).order("created_at"),
@@ -85,8 +85,13 @@ export async function getSiteDetail(slug: string): Promise<SiteDetail | null> {
       .select("id,claim_type,statement,language_code,status,conflict_note,origin,sort_order,review,claim_evidence(id,locator,summary,supports,quote,quote_language,sources(id,code,title,publisher,url,reliability,category)),claim_translations(language_code,statement,origin,review)")
       .eq("site_id", id)
       .order("sort_order"),
+    // Readers are given only links to approved, unrestricted resources; the database decides that.
+    db.from("site_resources")
+      .select("relevance,sort_order,external_resources(id,kind,url,provider,provider_ref,title,title_language,creator_name,creator_url,publisher_name,publisher_type,published_on,published_precision,language_codes,duration_seconds,nature,embed_allowed,licence)")
+      .eq("site_id", id)
+      .order("sort_order"),
   ]);
-  for (const r of [names, deities, festivals, photo, claims]) {
+  for (const r of [names, deities, festivals, photo, claims, resources]) {
     if (r.error) fail("the record", r.error.message);
   }
   return {
@@ -96,6 +101,9 @@ export async function getSiteDetail(slug: string): Promise<SiteDetail | null> {
     festivals: (festivals.data ?? []) as SiteDetail["festivals"],
     photo: (photo.data ?? null) as SiteDetail["photo"],
     claims: (claims.data ?? []) as unknown as ClaimRow[],
+    resources: ((resources.data ?? []) as unknown as { relevance: PublicResource["relevance"]; external_resources: Omit<PublicResource, "relevance"> | null }[])
+      .filter((l) => l.external_resources)
+      .map((l) => ({ ...l.external_resources!, language_codes: l.external_resources!.language_codes ?? [], relevance: l.relevance })),
   };
 }
 
