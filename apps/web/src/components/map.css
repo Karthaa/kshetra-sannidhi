@@ -1,0 +1,20 @@
+/* The map's look. Imported after Leaflet's stylesheet; every rule names .map-frame as well,
+   so it wins over Leaflet's whatever order the two load in. */
+.map-frame.leaflet-container { font-family: var(--font-sans); font-size: 0.92rem; background: var(--color-sunken); }
+.map-frame .map-tiles { filter: saturate(0.55) sepia(0.12) contrast(0.96); }
+.map-frame .leaflet-control-zoom a { color: var(--color-brand); }
+.map-frame .leaflet-control-attribution { font-size: 0.72rem; background: color-mix(in srgb, var(--color-surface) 88%, transparent); }
+.map-frame .leaflet-popup-content-wrapper { border-radius: var(--radius-card); box-shadow: var(--shadow-float); }
+.map-frame .leaflet-popup-content { margin: 0.75rem 1rem; line-height: 1.45; }
+.map-frame .map-popup-name { display: block; font-weight: 600; color: var(--color-brand); text-decoration: underline; text-underline-offset: 0.18em; }
+.map-frame .map-popup-place { display: block; margin-top: 0.15rem; color: var(--color-ink-soft); }
+.map-frame .map-group {
+  display: grid; place-items: center; border-radius: 999px;
+  background: var(--color-brand); color: var(--color-inverse);
+  font-weight: 700; font-size: 0.86rem; font-variant-numeric: tabular-nums;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-brand) 28%, transparent), 0 2px 6px rgb(20 42 32 / 0.3);
+  cursor: pointer; transition: transform var(--duration-fast) ease;
+}
+.map-frame .map-group:hover { transform: scale(1.08); }
+.map-frame .map-group:focus-visible { outline: 3px solid var(--color-accent-bright); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .map-frame .map-group { transition: none; } .map-frame .map-group:hover { transform: none; } }

@@ -51,7 +51,7 @@ export default async function MapPage() {
               title: dict.map.title, list: dict.map.list, attribution: dict.map.attribution,
               viewLabel: u.viewLabel, viewMap: u.viewMap, viewList: u.viewList,
               nearMe: u.nearMe, nearExplain: u.nearExplain, nearAllow: u.nearAllow, nearCancel: u.nearCancel,
-              nearDenied: u.nearDenied, nearUnsupported: u.nearUnsupported, nearSorted: u.nearSorted, nearReset: u.nearReset,
+              nearDenied: u.nearDenied, nearUnsupported: u.nearUnsupported, nearSorted: u.nearSorted, nearReset: u.nearReset, group: u.group,
               away: u.away("{km}"), directions: u.directions, external: dict.common.external,
             }}
           />

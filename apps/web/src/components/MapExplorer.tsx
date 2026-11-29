@@ -21,6 +21,7 @@ export interface MapStrings {
   nearUnsupported: string;
   nearSorted: string;
   nearReset: string;
+  group: string;
   away: string;
   directions: string;
   external: string;
@@ -93,11 +94,11 @@ export function MapExplorer({ points, t }: { points: MapPoint[]; t: MapStrings }
 
       <div className="mt-5 grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem]">
         <div className={view === "map" ? "" : "hidden lg:block"}>
-          <MapView points={points} label={t.title} attribution={t.attribution} origin={origin} />
+          <MapView points={points} label={t.title} attribution={t.attribution} origin={origin} groupLabel={t.group} />
         </div>
         <section aria-labelledby="map-list" className={view === "list" ? "" : "hidden lg:block"}>
           <h2 id="map-list" className="h-sub">{t.list}</h2>
-          <ul className="mt-3 max-h-[33rem] overflow-y-auto overscroll-contain border-y border-line pr-1">
+          <ul className="mt-3 max-h-[36rem] overflow-y-auto overscroll-contain border-y border-line pr-1">
             {rows.map(({ point: p, km }) => (
               <li key={p.slug} className="flex items-start gap-3 border-t border-line py-3 first:border-t-0">
                 <div className="min-w-0 flex-1">
