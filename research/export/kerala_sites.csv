@@ -11,7 +11,7 @@ thrikkakara-vamanamoorthy-temple-thrikkakara,source_supported,temple,Ernakulam,"
 iringole-kavu-perumbavoor,source_supported,kavu,Ernakulam,"Iringole, Perumbavoor",Iringole Kavu,,Durga,,10.108842,76.498258,7,2,5
 kallil-bhagavathy-cave-temple-methala,source_supported,cave_temple,Ernakulam,"Methala, Asamannoor (near Perumbavoor)",Kallil Bhagavati Temple,,Bhagavathy,,,,11,5,4
 thiruvairanikulam-mahadeva-temple,source_supported,temple,Ernakulam,,Thiruvairanikulam Mahadeva Temple,,Shiva,,10.11991,76.416693,8,2,3
-vadakkumnathan-temple-thrissur,source_supported,temple,Thrissur,Thrissur town,Vadakkumnathan Temple,,Shiva,Cochin Devaswom Board,10.524511,76.214526,9,4,6
+vadakkumnathan-temple-thrissur,source_supported,temple,Thrissur,Thrissur town,Vadakkumnathan Temple,വടക്കുന്നാഥൻ ക്ഷേത്രം,Shiva,Cochin Devaswom Board,10.524511,76.214526,9,4,6
 kalpathy-viswanatha-swamy-temple-palakkad,source_supported,temple,Palakkad,"Kalpathy, Palakkad",Visalakshi Sametha Viswanatha Swamy Temple,,Shiva,,,,11,4,6
 jainimedu-jain-temple-palakkad,source_supported,temple,Palakkad,"Jainmedu, Palakkad",Jainmedu Jain Temple,,Jain Tirthankaras and Yakshinis,,,,7,2,6
 manapullikavu-temple-east-yakkara-palakkad,source_supported,kavu,Palakkad,"East Yakkara, Palakkad",Manapullikaavu Temple,,,,,,7,2,4
@@ -47,7 +47,7 @@ panachikkadu-saraswathi-temple-dakshina-mookambika-kottayam,source_supported,tem
 mangala-devi-kannagi-temple-periyar-idukki,source_supported,shrine,Idukki,"Vannathiparai, Periyar Tiger Reserve (on the Idukki and Theni border)",Mangala Devi Kannagi Temple,,Kannagi,,9.597647,77.219786,14,7,4
 karikkode-bhagavathy-temple-thodupuzha-idukki,source_supported,temple,Idukki,"Karikkode, near Thodupuzha",Karikodu Bhagavathy Temple,,Bhadrakali,,,,7,2,7
 amaramkavu-devi-temple-kolani-thodupuzha-idukki,source_supported,temple,Idukki,"Kolani, Thodupuzha",Amaramkavu Devi Temple,,Vana Durga,,,,6,2,6
-koodalmanikyam-temple-irinjalakuda,source_supported,temple,Thrissur,Irinjalakuda,Sree Koodalmanikyam Temple,,Bharata,Koodalmanikyam Devaswom,10.346601,76.202125,9,4,7
+koodalmanikyam-temple-irinjalakuda,source_supported,temple,Thrissur,Irinjalakuda,Sree Koodalmanikyam Temple,ശ്രീ കൂടൽമാണിക്യം ക്ഷേത്രം,Bharata,Koodalmanikyam Devaswom,10.346601,76.202125,9,4,7
 guruvayur-sree-krishna-temple-guruvayur,source_supported,temple,Thrissur,Guruvayur,Guruvayoor Sree Krishna Swamy Temple,ഗുരുവായൂര്‍ ശ്രീകൃഷ്ണക്ഷേത്രം,Krishna,,10.594557,76.03717,10,5,6
 sree-kurumba-bhagavathy-temple-kodungallur,source_supported,temple,Thrissur,Kodungallur,"Sree Kurumba Bhagavathy Temple, Kodungalloor",കൊടുങ്ങല്ലൂര്‍ ശ്രീ കുരുംബ ഭഗവതി ക്ഷേത്രം,Kali,Cochin Devaswom Board,10.22686,76.196157,11,8,7
 vilwadrinatha-temple-thiruvilwamala,source_supported,temple,Thrissur,Thiruvilwamala,Thiruvilwamala Vilwadrinatha Temple,,Rama,Cochin Devaswom Board,10.740679,76.430931,11,5,6
@@ -88,14 +88,14 @@ mammiyur-mahadeva-temple-guruvayur-thrissur,source_supported,temple,Thrissur,"Ma
 thrikkayyil-balarama-swamy-temple-nandipulam-thrissur,source_supported,temple,Thrissur,"Nandipulam, near Varandarappilly","Thrikkayyil Balarama Swamy Temple, Nandipulam",,Balarama,,10.394524,76.317623,2,1,5
 thayankavu-sastha-temple-choondal-thrissur,source_supported,temple,Thrissur,Choondal,Thayankavu Sastha Temple,,Ayyappa,Cochin Devaswom Board,10.616088,76.095681,4,2,4
 triprayar-sree-rama-temple-thrissur,source_supported,temple,Thrissur,Triprayar (Valapad PO),Triprayar Sree Ramaswamy Temple,,Rama,Cochin Devaswom Board,,,7,3,4
-thiruvanchikulam-mahadeva-temple-kodungallur-thrissur,source_supported,temple,Thrissur,"Thiruvanchikulam, Kodungallur",Thiruvanchikkulam Mahadeva Temple,,Shiva,Cochin Devaswom Board,,,5,1,4
+thiruvanchikulam-mahadeva-temple-kodungallur-thrissur,source_supported,temple,Thrissur,"Thiruvanchikulam, Kodungallur",Thiruvanchikkulam Mahadeva Temple,തിരുവഞ്ചിക്കുളം മഹാദേവ ക്ഷേത്രം,Shiva,Cochin Devaswom Board,,,5,1,4
 peruvanam-mahadeva-temple-cherpu-thrissur,source_supported,temple,Thrissur,"Peruvanam, Cherpu","Mahadeva Temple, Peruvanam",,Shiva,Cochin Devaswom Board,,,4,1,4
 medamkulangara-sastha-temple-kodakara-thrissur,source_supported,temple,Thrissur,Kodakara,Medamkulangara Sastha Temple,,Sastha,,10.437388,76.29403,3,1,3
 chakkamkulangara-dharmasastha-temple-thalore-thrissur,source_supported,temple,Thrissur,Thalore,Chakkamkulangara Sree Dharmasastha Temple,,Sastha,,10.451053,76.251064,5,1,3
 chengamanad-mahadeva-temple-aluva-ernakulam,source_supported,temple,Ernakulam,"Chengamanad, on the Mala-Aluva road","Chengamanad Mahadeva Temple, Aluva",,Shiva,,10.157682,76.341852,4,1,4
 chelamattom-sreekrishnaswamy-temple-ernakulam,source_supported,temple,Ernakulam,"Chelamattom, between Kalady and Perumbavoor",Chelamattom Sreekrishnaswamy Temple,,Krishna,,10.138133,76.454184,2,1,5
-ernakulathappan-shiva-temple-ernakulam,source_supported,temple,Ernakulam,Ernakulam town,Ernakulathappan Temple,,Shiva,Cochin Devaswom Board,9.968531,76.282266,5,2,2
-sree-poornathrayeesa-temple-tripunithura-ernakulam,source_supported,temple,Ernakulam,Tripunithura,Sree Poornathrayeesa Temple,,Vishnu,Cochin Devaswom Board,9.945198,76.342088,5,3,2
+ernakulathappan-shiva-temple-ernakulam,source_supported,temple,Ernakulam,Ernakulam town,Ernakulathappan Temple,എറണാകുളം മഹാശിവക്ഷേത്രം,Shiva,Cochin Devaswom Board,9.968531,76.282266,5,2,2
+sree-poornathrayeesa-temple-tripunithura-ernakulam,source_supported,temple,Ernakulam,Tripunithura,Sree Poornathrayeesa Temple,ശ്രീ പൂർണ്ണത്രയീശ ക്ഷേത്രം,Vishnu,Cochin Devaswom Board,9.945198,76.342088,5,3,2
 uliyannoor-mahadeva-temple-aluva-ernakulam,source_supported,temple,Ernakulam,"Uliyannoor, Aluva",Uliyannoor Sree Mahadeva Temple,,Shiva,,10.099169,76.342608,3,1,4
 valliyankavu-devi-temple-peruvanthanam-idukki,in_research,temple,Idukki,"Peruvanthanam (address on Paloorkavu Road, Mundakayam)",Peruvanthanam Valliyankavu Devi Temple,,Bhagavathy,,,,3,1,5
 sree-krishna-swamy-temple-thodupuzha-idukki,source_supported,temple,Idukki,Thodupuzha,"Sree Krishna Swamy Temple, Thodupuzha",,Krishna,,,,3,1,4

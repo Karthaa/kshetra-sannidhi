@@ -14,7 +14,7 @@
 #   4. rebuilds, lets a pretend editor edit a statement, rewrite a research note, hold a resource and
 #      register a source by hand, applies the full merge and checks each of those was left alone;
 #   5. lets the editor remove a link, applies the merge again and checks the link stays removed.
-# Part C, the dates round, from what staging holds since 2026-11-28 (the baseline, then the merge file of APPLIED):
+# Part C, the next round, from what staging holds (the baseline, then the merge file of APPLIED):
 #   6. previews and applies the round-4 merge, checks the Malayalam names and festival dates, applies it again
 #      expecting no change;
 #   7. lets an editor change one festival date, applies again and checks the date was left alone.
@@ -24,7 +24,7 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(dirname "$(dirname "$HERE")")"
 DB=ksdry
 BASELINE=f1dbf94    # the commit whose db/seed/research_import.sql is the last full-replace import
-APPLIED=bad834f     # the commit whose db/seed/research_import.sql was applied to staging on 2026-11-28
+APPLIED=e28eff2     # the commit whose db/seed/research_import.sql staging holds (applied 2026-11-29 12:46Z)
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 EDITOR_ID=00000000-0000-4000-8000-00000000000e
@@ -171,24 +171,24 @@ fresh
 git -C "$REPO" show "$APPLIED:db/seed/research_import.sql" > "$WORK/applied.sql"
 check "staging's current import: applied" "$(apply "$WORK/applied.sql" | grep -c '^applied')" "1"
 echo "  start   $(counts)"
-check "start is what staging holds" "$(one "select (select count(*) from public.sacred_sites) || ' records, ' || (select count(*) from public.claims) || ' statements, ' || (select count(*) from public.sources) || ' sources, ' || (select count(*) from public.site_festivals) || ' festivals'")" "154 records, 848 statements, 360 sources, 152 festivals"
+check "start is what staging holds" "$(one "select (select count(*) from public.sacred_sites) || ' records, ' || (select count(*) from public.claims) || ' statements, ' || (select count(*) from public.sources) || ' sources, ' || (select count(*) from public.site_festivals) || ' festivals'")" "154 records, 848 statements, 377 sources, 153 festivals"
 ML0="$(one "select count(distinct site_id) from public.site_names where language_code = 'ml'")"
 F0="$(one "select count(*) from public.site_festivals where name_local ? 'ml'")"
 OUT="$(apply "$WORK/r4/research_import_preview.sql" || true)"
 check "dates preview: stops with its report" "$(echo "$OUT" | grep -c 'KSIMPORT')" "1"
-check "dates preview: nothing moved" "$(one "select count(*) from public.festival_occurrences")" "0"
+check "dates preview: nothing moved" "$(one "select count(*) from public.festival_occurrences")" "23"
 echo "  preview $(echo "$OUT" | grep -o 'KSIMPORT.*' | cut -c1-2400)"
 check "dates merge: applied" "$(apply "$WORK/r4/research_import.sql" | grep -c '^applied')" "1"
 echo "  after   $(counts)"
 echo "  changes $(summary changes)"
 check "dates merge: left alone" "$(summary not_touched)" "{}"
-check "records with a Malayalam name" "$(one "select count(distinct site_id) from public.site_names where language_code = 'ml'")" "$(( ML0 + 10 ))"
+check "records with a Malayalam name" "$(one "select count(distinct site_id) from public.site_names where language_code = 'ml'")" "$(( ML0 + 5 ))"
 check "no record has two main names in one language" "$(one "select count(*) from (select site_id, language_code from public.site_names where kind = 'primary' group by 1, 2 having count(*) > 1) q")" "0"
 check "Malayalam names kept their joiners" "$(one "select count(*) from public.site_names n join public.sacred_sites s on s.id = n.site_id where n.language_code = 'ml' and strpos(n.name, chr(8205)) > 0 and s.slug in ('parassinikadavu-muthappan-madappura-kannur', 'kodumon-chilanthiyambalam-palliyara-bhagavathy-temple', 'kottiyoor-mahadeva-temple-akkare-ikkare-kottiyoor', 'sree-kurumba-bhagavathy-temple-kodungallur')")" "4"
 check "festival dates by status" "$(one "select string_agg(status || ' ' || n, ', ' order by status) from (select status::text, count(*) n from public.festival_occurrences group by 1) q")" "expected 15, source_documented 8"
 check "no festival date is marked confirmed" "$(one "select count(*) from public.festival_occurrences where status = 'authority_confirmed' or reviewed_by is not null")" "0"
 check "every expected date names its approximate calendar" "$(one "select count(*) from public.festival_occurrences o join public.sources s on s.id = o.source_id where o.status = 'expected' and s.url not like '%digital-event-calendar-2026-27%'")" "0"
-check "festivals given a Malayalam name" "$(one "select count(*) from public.site_festivals where name_local ? 'ml'")" "$(( F0 + 8 ))"
+check "festivals given a Malayalam name" "$(one "select count(*) from public.site_festivals where name_local ? 'ml'")" "$F0"
 check "festival added at Thirunavaya" "$(one "select count(*) from public.site_festivals where name_en = 'Kerala Kumbh Mela'")" "1"
 echo "  festival dates: $(one "select count(*) from public.festival_occurrences") rows, $(one "select count(*) from public.festival_occurrences where starts_on is not null") with a day"
 P3="$(print_of)"; O3="$(one "select md5(string_agg(o.id::text || coalesce(o.starts_on::text, '') || coalesce(o.date_text, '') || o.status || o.updated_at::text, ',' order by o.id)) from public.festival_occurrences o")"; A3="$(log_rows)"
