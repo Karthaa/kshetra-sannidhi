@@ -1,4 +1,9 @@
+import path from "node:path";
 import type { NextConfig } from "next";
+
+// The calendar engine lives in packages/panchangam, outside this app, so the build looks from the
+// repository root. The engine's own import of the astronomy library resolves to this app's copy.
+const repoRoot = path.join(__dirname, "..", "..");
 
 // What the reader's browser may load. The site's own files, photographs from Wikimedia Commons,
 // map tiles from OpenStreetMap and, when a reader presses play, a YouTube player; nothing else. Inline scripts are allowed because the framework
@@ -38,7 +43,12 @@ const nextConfig: NextConfig = {
   // Off on purpose: with it on, an unknown record address is answered with a
   // 200 shell before the lookup finishes. Off, it gets a real 404.
   partialPrefetching: false,
+  outputFileTracingRoot: repoRoot,
   turbopack: {
+    root: repoRoot,
+    resolveAlias: {
+      "astronomy-engine": "./apps/web/node_modules/astronomy-engine",
+    },
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],

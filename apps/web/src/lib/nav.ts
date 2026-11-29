@@ -5,6 +5,8 @@ export interface NavLink {
   href: string;
   label: string;
   hint?: string;
+  /** A shorter label for the crowded bar across the top; the menu and footer keep the full one. */
+  short?: string;
 }
 export interface NavGroup extends NavLink {
   children?: NavLink[];
@@ -30,6 +32,7 @@ export function navModel(locale: Locale, dict: Dictionary): NavGroup[] {
     },
     { href: `${p}/temples`, label: t.temples },
     { href: `${p}/festivals`, label: t.festivals },
+    { href: `${p}/calendar`, label: t.calendar, short: t.calendarShort },
     { href: `${p}/heritage`, label: t.heritage },
     { href: `${p}/stories`, label: t.stories },
     {

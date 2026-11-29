@@ -280,7 +280,7 @@
 
   /* Malayalam words run wider than English ones, so the primary navigation is set a little tighter. */
   .nav-item { font-size: 0.97rem; padding-inline: 0.75rem; }
-  .nav-item:lang(ml) { font-size: 0.9rem; padding-inline: 0.45rem; }
+  .nav-item:lang(ml) { font-size: 0.9rem; padding-inline: 0.38rem; }
 
   /* Icon-only control with a full-size hit area */
   .icon-btn {

@@ -9,6 +9,8 @@ export const uiMl: UiDictionary = {
     explore: "കണ്ടെത്തുക",
     temples: "ക്ഷേത്രങ്ങൾ",
     festivals: "ഉത്സവങ്ങൾ",
+    calendar: "മലയാളം കലണ്ടർ",
+    calendarShort: "കലണ്ടർ",
     heritage: "പൈതൃകം",
     stories: "കഥകൾ",
     about: "പദ്ധതി",

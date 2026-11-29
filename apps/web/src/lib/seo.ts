@@ -7,7 +7,7 @@ const LOCALES = ["en", "ml"] as const;
 
 /** Pages that exist once, whatever the data holds. Search results and the support page are left out on purpose. */
 export const STATIC_PATHS = [
-  "", "/explore", "/temples", "/districts", "/deities", "/festivals", "/heritage", "/stories", "/traditions",
+  "", "/explore", "/temples", "/districts", "/deities", "/festivals", "/calendar", "/calendar/pirannal", "/heritage", "/stories", "/traditions",
   "/sources", "/map", "/about", "/about/methodology", "/about/policies", "/about/contact", "/contribute",
 ];
 

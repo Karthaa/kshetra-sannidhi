@@ -7,6 +7,8 @@ export const uiEn = {
     explore: "Explore",
     temples: "Temples",
     festivals: "Festivals",
+    calendar: "Malayalam Calendar",
+    calendarShort: "Calendar",
     heritage: "Heritage",
     stories: "Stories",
     about: "About",

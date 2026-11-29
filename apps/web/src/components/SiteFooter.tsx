@@ -15,6 +15,7 @@ export function SiteFooter({ locale, dict, preview }: { locale: Locale; dict: Di
         { href: `${p}/districts`, label: t.districts },
         { href: `${p}/deities`, label: t.deities },
         { href: `${p}/festivals`, label: t.festivals },
+        { href: `${p}/calendar`, label: t.calendar },
         { href: `${p}/map`, label: t.map },
       ],
     },

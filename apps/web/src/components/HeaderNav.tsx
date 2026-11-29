@@ -57,7 +57,7 @@ export function DesktopNav({ groups, label }: { groups: NavGroup[]; label: strin
         if (!g.children) {
           return (
             <Link key={g.href} href={g.href} aria-current={on ? "page" : undefined} className={`${item} ${mark(on)}`}>
-              {g.label}
+              {g.short ?? g.label}
             </Link>
           );
         }
