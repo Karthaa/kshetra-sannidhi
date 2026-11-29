@@ -15,7 +15,7 @@ import { cookies } from "next/headers";
 import { siteUrl } from "@/lib/meta";
 import { resilientFetch, supabaseSettings } from "@/lib/supabase";
 import {
-  ACCESS_COOKIE, DESK_ROLE, MODERATOR_ROLE, PKCE_COOKIE, PKCE_MINUTES, REFRESH_COOKIE, SESSION_HOURS,
+  ACCESS_COOKIE, DESK_ROLE, MODERATOR_ROLE, PKCE_COOKIE, RESOURCE_EDITOR_ROLE, PKCE_MINUTES, REFRESH_COOKIE, SESSION_HOURS,
   cookieOptions, isFresh, isOverdue, isStaffRole, isVerifier, pkceCookieOptions, readClaims, readSignInOptions, roleAtLeast,
   type Credentials, type SignInOptions,
 } from "./rules";
@@ -144,7 +144,7 @@ async function lookUp(access: string): Promise<Lookup> {
     const role = data?.role;
     if (!data || data.is_active !== true || !isStaffRole(role) || !roleAtLeast(role, DESK_ROLE)) return { found: "not_staff" };
     const name = typeof data.display_name === "string" && data.display_name.trim() ? data.display_name.trim() : null;
-    return { found: "staff", id: claims.sub, db, user: { name, role, canModerate: roleAtLeast(role, MODERATOR_ROLE) } };
+    return { found: "staff", id: claims.sub, db, user: { name, role, canModerate: roleAtLeast(role, MODERATOR_ROLE), canDecideResources: roleAtLeast(role, RESOURCE_EDITOR_ROLE) } };
   } catch {
     return { found: "unavailable" };
   }

@@ -8,6 +8,8 @@ import type { DeskStrings } from "@/i18n/desk";
 import { NOTE_MAX, SUBMISSION_STATUSES, readDecision, readGoogleReturn, type SignInOptions, type SubmissionStatus } from "@/lib/desk/rules";
 import type { DecideResult, DeskQueue, DeskStatus, DeskSubmission, DeskUser, QueueResult, SignInError, SignInState } from "@/lib/desk/types";
 import { safeHttpUrl, siteName } from "@/lib/format";
+import { Fact, alertBox, label, noteBox, when } from "./parts";
+import { ResourceQueue } from "./ResourceQueue";
 
 // The editor's desk in the browser. The page it sits on is the same for everyone and holds
 // nothing private: who is signed in, and everything they may see, is asked of the server
@@ -20,9 +22,6 @@ interface Common {
   topics: Record<string, string>;
 }
 
-const label = "mb-1.5 block text-[0.94rem] font-semibold text-ink";
-const alertBox = "rounded-[var(--radius-control)] bg-st-disputed-bg px-4 py-3 text-[0.96rem] font-semibold text-st-disputed";
-const noteBox = "rounded-[var(--radius-control)] bg-brand-soft px-4 py-3 text-[0.96rem] text-ink";
 
 // A Google sign-in comes back to the desk once, with a one-time code in the address. The code is
 // taken out of the address at once, so it is not kept in the history or shared by accident, and it
@@ -249,6 +248,10 @@ function Desk({ locale, t, topics, user, onSignedOut }: Common & { user: DeskUse
         <h2 id="desk-queue" className="h-section">{t.queue.title}</h2>
         {user.canModerate ? <Queue locale={locale} t={t} topics={topics} onSignedOut={onSignedOut} /> : <p className="measure mt-3 text-ink-soft">{t.queue.noAccess}</p>}
       </section>
+      <section aria-labelledby="desk-resources" className="mt-14 border-t border-line pt-8">
+        <h2 id="desk-resources" className="h-section">{t.resources.title}</h2>
+        <ResourceQueue locale={locale} t={t} user={user} onSignedOut={onSignedOut} />
+      </section>
     </div>
   );
 }
@@ -358,23 +361,6 @@ function Queue({ locale, t, topics, onSignedOut }: Common & { onSignedOut: (sess
           {queue.more && <p className="mt-4 text-[0.9rem] text-ink-mute">{t.queue.more}</p>}
         </>
       )}
-    </div>
-  );
-}
-
-function when(iso: string, locale: Locale): string {
-  const d = new Date(iso);
-  if (Number.isNaN(d.getTime())) return "";
-  return new Intl.DateTimeFormat(locale === "ml" ? "ml-IN" : "en-IN", {
-    day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata", timeZoneName: "short",
-  }).format(d);
-}
-
-function Fact({ name, children }: { name: string; children: React.ReactNode }) {
-  return (
-    <div className="grid gap-x-4 gap-y-0.5 py-2 sm:grid-cols-[11rem_minmax(0,1fr)]">
-      <dt className="text-[0.9rem] font-semibold text-ink-mute">{name}</dt>
-      <dd className="min-w-0 break-words text-ink">{children}</dd>
     </div>
   );
 }

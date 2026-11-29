@@ -231,3 +231,69 @@ export function readDecision(input: unknown): { ok: true; decision: Decision } |
   if (status === "rejected" && text.length < 3) return { ok: false, problem: "note_required" };
   return { ok: true, decision: { id: id.toLowerCase(), from, status, note: text || null } };
 }
+
+// ---------------------------------------------------------------------------
+// Outside resources: videos, articles, photographs and other material elsewhere
+// ---------------------------------------------------------------------------
+//
+// A resource is shown to readers only after an editor approves it, and it is never evidence:
+// a video can be worth watching without every claim in it being true. These rules mirror the
+// database's (migration 0007), which decides in the end.
+
+export const RESOURCE_STATES = ["pending", "on_hold", "approved", "rejected"] as const;
+export type ResourceState = (typeof RESOURCE_STATES)[number];
+
+export function isResourceState(value: unknown): value is ResourceState {
+  return typeof value === "string" && (RESOURCE_STATES as readonly string[]).includes(value);
+}
+
+export const RESOURCE_KINDS = ["video", "article", "photograph", "archive", "official", "other"] as const;
+export const PUBLISHER_TYPES = ["temple_or_devaswom", "government", "university", "cultural_institution", "news_media", "independent_creator", "commercial", "unknown"] as const;
+export const RESOURCE_NATURES = ["educational", "documentary", "promotional", "devotional", "news", "unclassified"] as const;
+export const RESOURCE_TOPICS = ["history", "architecture", "deity", "festival", "ritual", "legend", "art_form", "visitor_information", "conservation", "inscription", "interview", "general"] as const;
+export const CLAIMS_SUPPORT = ["not_assessed", "independent_support", "partial_support", "no_independent_support"] as const;
+export const CONTENT_SEEN = ["not_recorded", "provider_data_only", "title_only", "title_and_description", "seen_in_part", "seen_in_full"] as const;
+
+export type ClaimsSupport = (typeof CLAIMS_SUPPORT)[number];
+
+/** Editors and the owner decide on resources; researchers prepare them. */
+export const RESOURCE_EDITOR_ROLE: StaffRole = "editor";
+
+/** The database's limits on a reason. */
+export const REASON_MIN = 3;
+export const REASON_MAX = 2000;
+
+export interface ResourceDecision {
+  id: string;
+  /** The state the editor was looking at. The decision is recorded only if it still holds. */
+  from: ResourceState;
+  /** "pending" sends the resource back to the queue. */
+  decision: ResourceState;
+  reason: string;
+  /** The editor says they watched, listened to or read the resource themselves. Approval needs it. */
+  seen: boolean;
+}
+
+export type ResourceDecisionProblem = "invalid" | "same" | "reason_required" | "reason_long" | "needs_viewing";
+
+/** Checks an editor's decision on a resource before anything reaches the database. Every decision needs a reason. */
+export function readResourceDecision(input: unknown): { ok: true; decision: ResourceDecision } | { ok: false; problem: ResourceDecisionProblem } {
+  if (!input || typeof input !== "object") return { ok: false, problem: "invalid" };
+  const { id, from, decision, reason, seen } = input as Record<string, unknown>;
+  if (typeof id !== "string" || !UUID.test(id) || !isResourceState(from) || !isResourceState(decision)) return { ok: false, problem: "invalid" };
+  if (typeof reason !== "string" || typeof seen !== "boolean") return { ok: false, problem: "invalid" };
+  if (decision === from) return { ok: false, problem: "same" };
+  const text = reason.trim();
+  if (text.length > REASON_MAX) return { ok: false, problem: "reason_long" };
+  if (text.length < REASON_MIN) return { ok: false, problem: "reason_required" };
+  if (decision === "approved" && !seen) return { ok: false, problem: "needs_viewing" };
+  return { ok: true, decision: { id: id.toLowerCase(), from, decision, reason: text, seen } };
+}
+
+/** Checks a change to whether a resource's claims have independent support. */
+export function readClaimsSupport(input: unknown): { id: string; support: ClaimsSupport } | null {
+  if (!input || typeof input !== "object") return null;
+  const { id, support } = input as Record<string, unknown>;
+  if (typeof id !== "string" || !UUID.test(id) || typeof support !== "string" || !(CLAIMS_SUPPORT as readonly string[]).includes(support)) return null;
+  return { id: id.toLowerCase(), support: support as ClaimsSupport };
+}

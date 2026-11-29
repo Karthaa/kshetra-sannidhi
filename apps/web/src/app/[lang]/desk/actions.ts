@@ -10,11 +10,15 @@
 import { isLocale } from "@/i18n/config";
 import { siteUrl } from "@/lib/meta";
 import {
-  QUEUE_PAGE, SUBMISSION_STATUSES, createThrottle, isSubmissionStatus, readCredentials, readDecision, readGoogleReturn,
-  type SignInOptions, type SubmissionStatus,
+  QUEUE_PAGE, RESOURCE_STATES, SUBMISSION_STATUSES, createThrottle, isResourceState, isSubmissionStatus, readClaimsSupport,
+  readCredentials, readDecision, readGoogleReturn, readResourceDecision,
+  type ClaimsSupport, type ResourceState, type SignInOptions, type SubmissionStatus,
 } from "@/lib/desk/rules";
 import { abandonGoogle, deskSession, finishGoogle, signIn, signInOptions, signOut, startGoogle } from "@/lib/desk/session";
-import type { DecideResult, DeskStatus, DeskSubmission, GoogleStartResult, QueueResult, SignInState } from "@/lib/desk/types";
+import type {
+  ClaimsSupportResult, DecideResult, DeskResource, DeskStatus, DeskSubmission, GoogleStartResult, QueueResult, ResourceDecideResult,
+  ResourceDecisionEntry, ResourceQueueResult, ResourceSite, SignInState,
+} from "@/lib/desk/types";
 import { publicClient } from "@/lib/supabase";
 
 /** Five wrong passwords for one address in fifteen minutes, and sixty across all addresses, then a pause. */
@@ -215,6 +219,239 @@ export async function deskDecide(input: unknown): Promise<DecideResult> {
     return data?.length ? { ok: true } : { ok: false, error: "stale" };
   } catch (e) {
     console.error("desk: recording a decision failed:", e instanceof Error ? e.name : "unknown");
+    return { ok: false, error: "unavailable" };
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Outside resources
+// ---------------------------------------------------------------------------
+
+const RESOURCE_COLUMNS =
+  "id, kind, url, provider, provider_ref, title, title_language, creator_name, creator_url, publisher_name, publisher_type, published_on, published_precision, language_codes, duration_seconds, nature, topics, embed_allowed, licence, sensitivity, review_state, created_at";
+
+interface ResourceRow {
+  id: string;
+  kind: string;
+  url: string;
+  provider: string;
+  provider_ref: string | null;
+  title: string;
+  title_language: string | null;
+  creator_name: string | null;
+  creator_url: string | null;
+  publisher_name: string | null;
+  publisher_type: string;
+  published_on: string | null;
+  published_precision: "day" | "month" | "year" | null;
+  language_codes: string[] | null;
+  duration_seconds: number | null;
+  nature: string;
+  topics: string[] | null;
+  embed_allowed: boolean | null;
+  licence: string | null;
+  sensitivity: "public" | "restricted";
+  review_state: ResourceState;
+  created_at: string;
+}
+
+/**
+ * One list of outside resources, oldest first so the longest-waiting come first, with how
+ * many are in each list. Every member of staff may read them. Reading changes nothing.
+ */
+export async function deskResources(state: unknown): Promise<ResourceQueueResult> {
+  const session = await deskSession();
+  if (session.state !== "signed_in") return { ok: false, error: session.state };
+  const { db } = session;
+  const shown: ResourceState = isResourceState(state) ? state : "pending";
+
+  try {
+    const [list, ...tallies] = await Promise.all([
+      db.from("external_resources").select(RESOURCE_COLUMNS).eq("review_state", shown).order("created_at", { ascending: true }).order("id").limit(QUEUE_PAGE + 1),
+      ...RESOURCE_STATES.map((s) => db.from("external_resources").select("id", { count: "exact", head: true }).eq("review_state", s)),
+    ]);
+    const failed = list.error ?? tallies.find((t) => t.error)?.error;
+    if (failed) {
+      console.error("desk: reading the resources failed:", failed.code, failed.message);
+      return { ok: false, error: "unavailable" };
+    }
+    const rows = (list.data ?? []) as unknown as ResourceRow[];
+    const page = rows.slice(0, QUEUE_PAGE);
+    const ids = page.map((r) => r.id);
+
+    const [links, notes, decisions] = ids.length
+      ? await Promise.all([
+          db.from("site_resources").select("resource_id, site_id, relevance, sort_order").in("resource_id", ids).order("sort_order"),
+          db.from("resource_notes").select("resource_id, claims_to_check, claims_support, content_seen, rights_note, sensitivity_note, research_notes").in("resource_id", ids),
+          db.from("resource_decisions").select("id, resource_id, decision, reason, seen_by_editor, decided_by, decided_at").in("resource_id", ids).order("id", { ascending: false }),
+        ])
+      : [null, null, null];
+    const second = links?.error ?? notes?.error ?? decisions?.error;
+    if (second) {
+      console.error("desk: reading the resources failed:", second.code, second.message);
+      return { ok: false, error: "unavailable" };
+    }
+
+    const siteIds = [...new Set((links?.data ?? []).map((l) => l.site_id as string))];
+    const staffIds = [...new Set((decisions?.data ?? []).map((d) => d.decided_by as string))];
+    const [sites, open, staff] = await Promise.all([
+      siteIds.length ? db.from("site_cards").select("id, slug, name_en, name_ml").in("id", siteIds) : null,
+      siteIds.length ? publicClient().from("site_cards").select("id").in("id", siteIds) : null,
+      staffIds.length ? db.from("profiles").select("id, display_name").in("id", staffIds) : null,
+    ]);
+    const siteById = new Map((sites?.data ?? []).map((s) => [s.id as string, s]));
+    const openIds = new Set((open?.data ?? []).map((s) => s.id as string));
+    const nameById = new Map((staff?.data ?? []).map((p) => [p.id as string, (p.display_name as string | null) ?? null]));
+
+    const linksBy = new Map<string, ResourceSite[]>();
+    for (const l of links?.data ?? []) {
+      const site = siteById.get(l.site_id as string);
+      const entry: ResourceSite = {
+        nameEn: (site?.name_en as string | null) ?? null,
+        nameMl: (site?.name_ml as string | null) ?? null,
+        slug: (site?.slug as string | null) ?? null,
+        isPublic: openIds.has(l.site_id as string),
+        relevance: l.relevance === "covers_in_part" ? "covers_in_part" : "main_subject",
+      };
+      linksBy.set(l.resource_id as string, [...(linksBy.get(l.resource_id as string) ?? []), entry]);
+    }
+    const notesBy = new Map((notes?.data ?? []).map((n) => [n.resource_id as string, n]));
+    const decisionsBy = new Map<string, ResourceDecisionEntry[]>();
+    for (const d of decisions?.data ?? []) {
+      const entry: ResourceDecisionEntry = {
+        decision: d.decision as ResourceState,
+        reason: d.reason as string,
+        seenByEditor: d.seen_by_editor === true,
+        decidedByName: nameById.get(d.decided_by as string) ?? null,
+        decidedAt: d.decided_at as string,
+      };
+      decisionsBy.set(d.resource_id as string, [...(decisionsBy.get(d.resource_id as string) ?? []), entry]);
+    }
+
+    const items: DeskResource[] = page.map((r) => {
+      const n = notesBy.get(r.id);
+      return {
+        id: r.id,
+        kind: r.kind,
+        url: r.url,
+        provider: r.provider,
+        providerRef: r.provider_ref,
+        title: r.title,
+        titleLanguage: r.title_language,
+        creatorName: r.creator_name,
+        creatorUrl: r.creator_url,
+        publisherName: r.publisher_name,
+        publisherType: r.publisher_type,
+        publishedOn: r.published_on,
+        publishedPrecision: r.published_precision,
+        languageCodes: r.language_codes ?? [],
+        durationSeconds: r.duration_seconds,
+        nature: r.nature,
+        topics: r.topics ?? [],
+        embedAllowed: r.embed_allowed,
+        licence: r.licence,
+        restricted: r.sensitivity === "restricted",
+        state: r.review_state,
+        createdAt: r.created_at,
+        sites: linksBy.get(r.id) ?? [],
+        notes: n
+          ? {
+              claimsToCheck: (n.claims_to_check as string | null) ?? null,
+              claimsSupport: n.claims_support as ClaimsSupport,
+              contentSeen: n.content_seen as string,
+              rightsNote: (n.rights_note as string | null) ?? null,
+              sensitivityNote: (n.sensitivity_note as string | null) ?? null,
+              researchNotes: (n.research_notes as string | null) ?? null,
+            }
+          : null,
+        decisions: decisionsBy.get(r.id) ?? [],
+      };
+    });
+
+    const counts = Object.fromEntries(RESOURCE_STATES.map((s, i) => [s, tallies[i].count ?? 0])) as Record<ResourceState, number>;
+    return { ok: true, queue: { shown, counts, items, more: rows.length > QUEUE_PAGE } };
+  } catch (e) {
+    console.error("desk: reading the resources failed:", e instanceof Error ? e.name : "unknown");
+    return { ok: false, error: "unavailable" };
+  }
+}
+
+/**
+ * Records an editor's decision on an outside resource, with its reason. The decision is a new
+ * row in the resource's history, which nobody can edit or delete; the database then sets the
+ * resource's state from it and checks that the person is an editor. An approval also needs the
+ * editor's word that they saw the resource themselves, a named creator or publisher, and a
+ * resource that is not restricted.
+ *
+ * The decision is recorded only if the resource is still in the list the editor was looking at.
+ */
+export async function deskResourceDecide(input: unknown): Promise<ResourceDecideResult> {
+  const read = readResourceDecision(input);
+  if (!read.ok) return { ok: false, error: read.problem };
+  const { id, from, decision, reason, seen } = read.decision;
+
+  const session = await deskSession();
+  if (session.state !== "signed_in") return { ok: false, error: session.state };
+  if (!session.user.canDecideResources) return { ok: false, error: "forbidden" };
+  const { db } = session;
+
+  try {
+    const { data: now, error: readError } = await db.from("external_resources").select("review_state, sensitivity, creator_name, publisher_name").eq("id", id).maybeSingle();
+    if (readError) {
+      console.error("desk: reading a resource failed:", readError.code, readError.message);
+      return { ok: false, error: "unavailable" };
+    }
+    if (!now || now.review_state !== from) return { ok: false, error: "stale" };
+    if (decision === "approved") {
+      if (now.sensitivity === "restricted") return { ok: false, error: "restricted" };
+      const credit = [now.creator_name, now.publisher_name].some((v) => typeof v === "string" && v.trim());
+      if (!credit) return { ok: false, error: "needs_credit" };
+    }
+    const { error } = await db.from("resource_decisions").insert({ resource_id: id, decision, reason, seen_by_editor: seen });
+    if (error) {
+      console.error("desk: recording a resource decision failed:", error.code, error.message);
+      if (error.code === "42501") return { ok: false, error: "forbidden" };
+      return { ok: false, error: "unavailable" };
+    }
+    return { ok: true };
+  } catch (e) {
+    console.error("desk: recording a resource decision failed:", e instanceof Error ? e.name : "unknown");
+    return { ok: false, error: "unavailable" };
+  }
+}
+
+/**
+ * Records whether a resource's claims have support from independent sources. This is a
+ * researcher's working note, never shown to readers and never evidence for a statement. A
+ * researcher may change it until the resource is approved; after that, only an editor.
+ */
+export async function deskResourceSupport(input: unknown): Promise<ClaimsSupportResult> {
+  const read = readClaimsSupport(input);
+  if (!read) return { ok: false, error: "invalid" };
+
+  const session = await deskSession();
+  if (session.state !== "signed_in") return { ok: false, error: session.state };
+  const { db } = session;
+
+  try {
+    const { data, error } = await db.from("resource_notes").update({ claims_support: read.support }).eq("resource_id", read.id).select("resource_id");
+    if (error) {
+      console.error("desk: recording claims support failed:", error.code, error.message);
+      return { ok: false, error: error.code === "42501" ? "forbidden" : "unavailable" };
+    }
+    if (data?.length) return { ok: true };
+    // No notes yet for this resource: start them. The database refuses if this person may not edit it.
+    const { error: insertError } = await db.from("resource_notes").insert({ resource_id: read.id, claims_support: read.support });
+    if (insertError) {
+      console.error("desk: recording claims support failed:", insertError.code, insertError.message);
+      // A duplicate means someone else started the notes at the same moment; a refusal means this person may not edit it.
+      // A missing resource means it was removed meanwhile.
+      if (insertError.code === "23505" || insertError.code === "23503") return { ok: false, error: "stale" };
+      return { ok: false, error: insertError.code === "42501" ? "forbidden" : "unavailable" };
+    }
+    return { ok: true };
+  } catch (e) {
+    console.error("desk: recording claims support failed:", e instanceof Error ? e.name : "unknown");
     return { ok: false, error: "unavailable" };
   }
 }

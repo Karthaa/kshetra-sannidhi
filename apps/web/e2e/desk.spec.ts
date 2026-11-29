@@ -6,7 +6,8 @@ import { deskEn } from "../src/i18n/desk.en";
 import { deskMl } from "../src/i18n/desk.ml";
 import {
   ACCESS_COOKIE, NOTE_MAX, PKCE_COOKIE, PKCE_MINUTES, REFRESH_COOKIE, SESSION_HOURS, cookieOptions, createThrottle, isFresh, isOverdue,
-  isVerifier, pkceCookieOptions, readClaims, readCredentials, readDecision, readGoogleReturn, readSignInOptions, roleAtLeast,
+  REASON_MAX, isVerifier, pkceCookieOptions, readClaims, readClaimsSupport, readCredentials, readDecision, readGoogleReturn, readResourceDecision,
+  readSignInOptions, roleAtLeast,
   type SignInOptions,
 } from "../src/lib/desk/rules";
 import { STATIC_PATHS, sitemapEntries } from "../src/lib/seo";
@@ -122,6 +123,29 @@ test.describe("the rules of the editor's desk", () => {
       { id: SUB, from: "new", status: "accepted", note: 5 }, { id: SUB, from: "new", status: "accepted", note: { $ne: "" } }, { id: [SUB], from: "new", status: "accepted" },
     ];
     for (const bad of malformed) expect(readDecision(bad)).toEqual({ ok: false, problem: "invalid" });
+  });
+
+  test("a decision on an outside resource always needs a reason, and approval needs the editor to have seen it", () => {
+    const base = { id: SUB, from: "pending", decision: "on_hold", reason: " Date to be checked. ", seen: false };
+    expect(readResourceDecision(base)).toEqual({ ok: true, decision: { id: SUB, from: "pending", decision: "on_hold", reason: "Date to be checked.", seen: false } });
+    expect(readResourceDecision({ ...base, reason: "  " })).toEqual({ ok: false, problem: "reason_required" });
+    expect(readResourceDecision({ ...base, reason: "ok" })).toEqual({ ok: false, problem: "reason_required" });
+    expect(readResourceDecision({ ...base, reason: "x".repeat(REASON_MAX + 1) })).toEqual({ ok: false, problem: "reason_long" });
+    expect(readResourceDecision({ ...base, decision: "approved" })).toEqual({ ok: false, problem: "needs_viewing" });
+    expect(readResourceDecision({ ...base, decision: "approved", seen: true })).toMatchObject({ ok: true });
+    // Sending a resource back to the queue is a decision too, and needs a reason like any other.
+    expect(readResourceDecision({ ...base, from: "on_hold", decision: "pending" })).toMatchObject({ ok: true });
+    expect(readResourceDecision({ ...base, decision: "pending" })).toEqual({ ok: false, problem: "same" });
+    const malformed = [
+      null, "x", {}, { ...base, id: "1" }, { ...base, from: "verified" }, { ...base, decision: "published" }, { ...base, reason: 5 },
+      { ...base, seen: "true" }, { ...base, reason: undefined }, { ...base, decision: ["approved"] },
+    ];
+    for (const bad of malformed) expect(readResourceDecision(bad)).toEqual({ ok: false, problem: "invalid" });
+  });
+
+  test("whether a resource's claims have independent support is one of four fixed answers", () => {
+    expect(readClaimsSupport({ id: SUB.toUpperCase(), support: "partial_support" })).toEqual({ id: SUB, support: "partial_support" });
+    for (const bad of [null, { id: SUB }, { id: SUB, support: "verified" }, { id: "x", support: "not_assessed" }, { id: SUB, support: ["not_assessed"] }]) expect(readClaimsSupport(bad)).toBeNull();
   });
 
   test("a role includes the roles below it and none above", () => {
@@ -265,8 +289,8 @@ function deskActions(): Record<string, string> | null {
 // carries the page again as well, so the answer is looked for exactly and never by a loose word.
 const NOBODY = /(^|\n)[0-9a-f]+:\{"state":"signed_out"\}(\n|$)/;
 const REFUSED = /(^|\n)[0-9a-f]+:\{"ok":false,"error":"signed_out"\}(\n|$)/;
-/** A reference number, or any of the names a submission's private fields travel under. */
-const LEAK = /KS-[0-9A-F]{5}-[0-9A-F]{5}|"(senderEmail|senderName|moderatorNote|handledByName|rightsConfirmed)"/;
+/** A reference number, or any of the names a submission's or a resource's private fields travel under. */
+const LEAK = /KS-[0-9A-F]{5}-[0-9A-F]{5}|"(senderEmail|senderName|moderatorNote|handledByName|rightsConfirmed|claimsToCheck|researchNotes|sensitivityNote|decidedByName)"/;
 
 const actionHeaders = (id: string) => ({ "Next-Action": id, "Content-Type": "text/plain;charset=UTF-8", Accept: "text/x-component" });
 
@@ -277,6 +301,10 @@ test.describe("the desk's actions, called by an outsider", () => {
     ["deskQueue", '["new"]', REFUSED],
     ["deskQueue", '["accepted"]', REFUSED],
     ["deskDecide", JSON.stringify([{ id: SUB, from: "new", status: "spam", note: "" }]), REFUSED],
+    ["deskResources", '["pending"]', REFUSED],
+    ["deskResources", '["approved"]', REFUSED],
+    ["deskResourceDecide", JSON.stringify([{ id: SUB, from: "pending", decision: "approved", reason: "Looks fine.", seen: true }]), REFUSED],
+    ["deskResourceSupport", JSON.stringify([{ id: SUB, support: "independent_support" }]), REFUSED],
     ["deskSignOut", "[]", NOBODY],
   ];
 

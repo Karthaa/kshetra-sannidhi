@@ -1,6 +1,6 @@
 // What the editor's desk passes between the server and the browser. Plain data only.
 
-import type { DecisionProblem, StaffRole, SubmissionStatus } from "./rules";
+import type { ClaimsSupport, DecisionProblem, ResourceDecisionProblem, ResourceState, StaffRole, SubmissionStatus } from "./rules";
 
 /** The signed-in member of staff, as the desk shows them. */
 export interface DeskUser {
@@ -8,6 +8,8 @@ export interface DeskUser {
   role: StaffRole;
   /** True for a reviewer and above: the people who may read the submissions and decide on them. */
   canModerate: boolean;
+  /** True for an editor and above: the people who may approve, hold or reject outside resources. */
+  canDecideResources: boolean;
 }
 
 /**
@@ -64,3 +66,70 @@ export type GoogleStartResult = { ok: true; url: string } | { ok: false; error: 
 export type DeskRefusal = "signed_out" | "forbidden" | "unavailable";
 export type QueueResult = { ok: true; queue: DeskQueue } | { ok: false; error: DeskRefusal };
 export type DecideResult = { ok: true } | { ok: false; error: DeskRefusal | DecisionProblem | "stale" };
+
+/** A record an outside resource is linked to. */
+export interface ResourceSite {
+  nameEn: string | null;
+  nameMl: string | null;
+  slug: string | null;
+  /** True only when readers can open that record. */
+  isPublic: boolean;
+  relevance: "main_subject" | "covers_in_part";
+}
+
+export interface ResourceDecisionEntry {
+  decision: ResourceState;
+  reason: string;
+  seenByEditor: boolean;
+  decidedByName: string | null;
+  decidedAt: string;
+}
+
+/** One outside resource, as staff read it. */
+export interface DeskResource {
+  id: string;
+  kind: string;
+  url: string;
+  provider: string;
+  providerRef: string | null;
+  title: string;
+  titleLanguage: string | null;
+  creatorName: string | null;
+  creatorUrl: string | null;
+  publisherName: string | null;
+  publisherType: string;
+  publishedOn: string | null;
+  publishedPrecision: "day" | "month" | "year" | null;
+  languageCodes: string[];
+  durationSeconds: number | null;
+  nature: string;
+  topics: string[];
+  embedAllowed: boolean | null;
+  licence: string | null;
+  restricted: boolean;
+  state: ResourceState;
+  createdAt: string;
+  sites: ResourceSite[];
+  /** The researchers' working notes. Null when none were written. */
+  notes: {
+    claimsToCheck: string | null;
+    claimsSupport: ClaimsSupport;
+    contentSeen: string;
+    rightsNote: string | null;
+    sensitivityNote: string | null;
+    researchNotes: string | null;
+  } | null;
+  /** Newest first. */
+  decisions: ResourceDecisionEntry[];
+}
+
+export interface ResourceQueue {
+  shown: ResourceState;
+  counts: Record<ResourceState, number>;
+  items: DeskResource[];
+  more: boolean;
+}
+
+export type ResourceQueueResult = { ok: true; queue: ResourceQueue } | { ok: false; error: DeskRefusal };
+export type ResourceDecideResult = { ok: true } | { ok: false; error: DeskRefusal | ResourceDecisionProblem | "stale" | "restricted" | "needs_credit" };
+export type ClaimsSupportResult = { ok: true } | { ok: false; error: DeskRefusal | "invalid" | "stale" };
