@@ -26,13 +26,14 @@ s = re.sub(r"  geog       extensions\.geography\(Point, 4326\) generated always 
 s = s.replace("create index site_locations_geog_idx on public.site_locations using gist (geog);", "")
 sys.stdout.write(s)
 PY
-for m in 0002_security 0004_reference_data 0005_contributions 0006_editor_desk 0007_external_resources 0008_panchangam; do
+for m in 0002_security 0004_reference_data 0005_contributions 0006_editor_desk 0007_external_resources 0008_panchangam 0009_data_foundation; do
   run -d $DB < "$REPO/db/migrations/$m.sql" > /dev/null 2>&1
 done
-echo "schema built from migrations 0001, 0002, 0004, 0005, 0006, 0007 and 0008"
+echo "schema built from migrations 0001, 0002, 0004, 0005, 0006, 0007, 0008 and 0009"
 # db/dryrun/rehearse_import.sh wants the empty schema only, without the access checks' test rows.
 [ -n "$KS_DRY_SCHEMA_ONLY" ] && exit 0
 
 # The checks print what happened. Refusals are expected and are part of the result.
 runuser -u postgres -- psql -X -q -d $DB < "$HERE/check_0006_0007.sql" 2>&1 | grep -v -E '^[tf]$'
 runuser -u postgres -- psql -X -q -d $DB < "$HERE/check_0008.sql" 2>&1 | grep -v -E '^[tf]$'
+runuser -u postgres -- psql -X -q -d $DB < "$HERE/check_0009.sql" 2>&1 | grep -v -E '^[tf]$'
