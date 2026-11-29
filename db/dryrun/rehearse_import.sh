@@ -24,7 +24,7 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="$(dirname "$(dirname "$HERE")")"
 DB=ksdry
 BASELINE=f1dbf94    # the commit whose db/seed/research_import.sql is the last full-replace import
-APPLIED=e28eff2     # the commit whose db/seed/research_import.sql staging holds (applied 2026-11-29 12:46Z)
+APPLIED=e9b860f     # the commit whose db/seed/research_import.sql staging holds (applied 2026-11-29 13:4xZ)
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 EDITOR_ID=00000000-0000-4000-8000-00000000000e
