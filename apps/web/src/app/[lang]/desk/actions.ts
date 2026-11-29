@@ -11,12 +11,12 @@ import { isLocale } from "@/i18n/config";
 import { siteUrl } from "@/lib/meta";
 import {
   QUEUE_PAGE, RESOURCE_STATES, SUBMISSION_STATUSES, createThrottle, isResourceState, isSubmissionStatus, readClaimsSupport,
-  readCredentials, readDecision, readGoogleReturn, readResourceDecision,
+  readCredentials, readDecision, readGoogleReturn, readNewResource, readRecordQuery, readResourceDecision,
   type ClaimsSupport, type ResourceState, type SignInOptions, type SubmissionStatus,
 } from "@/lib/desk/rules";
 import { abandonGoogle, deskSession, finishGoogle, signIn, signInOptions, signOut, startGoogle } from "@/lib/desk/session";
 import type {
-  ClaimsSupportResult, DecideResult, DeskResource, DeskStatus, DeskSubmission, GoogleStartResult, QueueResult, ResourceDecideResult,
+  AddResourceResult, ClaimsSupportResult, DecideResult, RecordMatch, RecordSearchResult, DeskResource, DeskStatus, DeskSubmission, GoogleStartResult, QueueResult, ResourceDecideResult,
   ResourceDecisionEntry, ResourceQueueResult, ResourceSite, SignInState,
 } from "@/lib/desk/types";
 import { publicClient } from "@/lib/supabase";
@@ -452,6 +452,97 @@ export async function deskResourceSupport(input: unknown): Promise<ClaimsSupport
     return { ok: true };
   } catch (e) {
     console.error("desk: recording claims support failed:", e instanceof Error ? e.name : "unknown");
+    return { ok: false, error: "unavailable" };
+  }
+}
+
+/**
+ * Records to link a new resource to, looked up by name. Staff see every record, including the
+ * ones readers cannot open yet, and each match says which it is.
+ */
+export async function deskRecordSearch(query: unknown): Promise<RecordSearchResult> {
+  const session = await deskSession();
+  if (session.state !== "signed_in") return { ok: false, error: session.state };
+  const q = readRecordQuery(query);
+  if (!q) return { ok: true, matches: [] };
+  try {
+    const like = `%${q}%`;
+    const [mine, open] = await Promise.all([
+      session.db.from("site_cards").select("id, slug, name_en, name_ml, district_name_en").or(`name_en.ilike.${like},name_ml.ilike.${like},slug.ilike.${like}`).order("name_en").limit(20),
+      publicClient().from("site_cards").select("id").or(`name_en.ilike.${like},name_ml.ilike.${like},slug.ilike.${like}`).limit(50),
+    ]);
+    if (mine.error) {
+      console.error("desk: looking up records failed:", mine.error.code, mine.error.message);
+      return { ok: false, error: "unavailable" };
+    }
+    const openIds = new Set((open.data ?? []).map((r) => r.id as string));
+    const matches: RecordMatch[] = (mine.data ?? []).map((r) => ({
+      id: r.id as string,
+      nameEn: (r.name_en as string | null) ?? null,
+      nameMl: (r.name_ml as string | null) ?? null,
+      district: (r.district_name_en as string | null) ?? null,
+      isPublic: openIds.has(r.id as string),
+    }));
+    return { ok: true, matches };
+  } catch (e) {
+    console.error("desk: looking up records failed:", e instanceof Error ? e.name : "unknown");
+    return { ok: false, error: "unavailable" };
+  }
+}
+
+/**
+ * Adds an outside resource, waiting for an editor, with its links to records and the
+ * researcher's notes. It always starts in the queue: nobody can add a resource as approved.
+ *
+ * The three parts are written one after another. If a later part fails, the resource is
+ * already in the queue, and the answer says exactly which part is missing so it can be added
+ * in the review, never silently.
+ */
+export async function deskResourceAdd(input: unknown): Promise<AddResourceResult> {
+  const read = readNewResource(input);
+  if (!read.ok) return { ok: false, error: read.problem };
+  const r = read.resource;
+
+  const session = await deskSession();
+  if (session.state !== "signed_in") return { ok: false, error: session.state };
+  const { db } = session;
+
+  try {
+    const { data, error } = await db
+      .from("external_resources")
+      .insert({
+        kind: r.kind, url: r.url, provider: r.provider, provider_ref: r.providerRef, title: r.title, title_language: r.titleLanguage,
+        creator_name: r.creatorName, creator_url: r.creatorUrl, publisher_name: r.publisherName, publisher_type: r.publisherType,
+        published_on: r.published?.on ?? null, published_precision: r.published?.precision ?? null, language_codes: r.languageCodes,
+        duration_seconds: r.durationSeconds, nature: r.nature, topics: r.topics, embed_allowed: r.embedAllowed, licence: r.licence,
+        sensitivity: r.restricted ? "restricted" : "public", origin: "human_research",
+      })
+      .select("id")
+      .single();
+    if (error || !data) {
+      console.error("desk: adding a resource failed:", error?.code, error?.message);
+      if (error?.code === "23505") return { ok: false, error: "duplicate" };
+      if (error?.code === "42501") return { ok: false, error: "forbidden" };
+      return { ok: false, error: "unavailable" };
+    }
+    const id = data.id as string;
+
+    const links = await db.from("site_resources").insert(r.sites.map((s, i) => ({ site_id: s.id, resource_id: id, relevance: s.relevance, sort_order: 100 + i })));
+    if (links.error) {
+      console.error("desk: linking a new resource failed:", links.error.code, links.error.message);
+      return { ok: true, id, missing: "links" };
+    }
+    const notes = await db.from("resource_notes").insert({
+      resource_id: id, claims_to_check: r.claimsToCheck, content_seen: r.contentSeen, rights_note: r.rightsNote,
+      sensitivity_note: r.sensitivityNote, research_notes: r.researchNotes,
+    });
+    if (notes.error) {
+      console.error("desk: saving a new resource's notes failed:", notes.error.code, notes.error.message);
+      return { ok: true, id, missing: "notes" };
+    }
+    return { ok: true, id, missing: null };
+  } catch (e) {
+    console.error("desk: adding a resource failed:", e instanceof Error ? e.name : "unknown");
     return { ok: false, error: "unavailable" };
   }
 }

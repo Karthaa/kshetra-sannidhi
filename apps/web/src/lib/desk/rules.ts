@@ -297,3 +297,191 @@ export function readClaimsSupport(input: unknown): { id: string; support: Claims
   if (typeof id !== "string" || !UUID.test(id) || typeof support !== "string" || !(CLAIMS_SUPPORT as readonly string[]).includes(support)) return null;
   return { id: id.toLowerCase(), support: support as ClaimsSupport };
 }
+
+// ---------------------------------------------------------------------------
+// Adding an outside resource
+// ---------------------------------------------------------------------------
+
+export const RESOURCE_LANGUAGES = ["ml", "en", "sa", "ta", "hi", "kn"] as const;
+export const MAX_LINKED_RECORDS = 20;
+
+export type ResourceProvider = "youtube" | "vimeo" | "internet_archive" | "wikimedia_commons" | "web";
+
+/** Which service an address belongs to, and the video's own id where the service has one. */
+export function detectProvider(url: string): { provider: ResourceProvider; ref: string | null } {
+  let u: URL;
+  try {
+    u = new URL(url);
+  } catch {
+    return { provider: "web", ref: null };
+  }
+  const host = u.hostname.toLowerCase().replace(/^(www\.|m\.)/, "");
+  const id = /^[A-Za-z0-9_-]{11}$/;
+  if (host === "youtube.com" || host === "youtube-nocookie.com" || host === "music.youtube.com") {
+    const v = u.searchParams.get("v");
+    if (u.pathname === "/watch" && v && id.test(v)) return { provider: "youtube", ref: v };
+    const m = /^\/(?:shorts|embed|live)\/([A-Za-z0-9_-]{11})(?:[/?]|$)/.exec(u.pathname);
+    if (m) return { provider: "youtube", ref: m[1] };
+    return { provider: "web", ref: null };
+  }
+  if (host === "youtu.be") {
+    const ref = u.pathname.slice(1).split("/")[0];
+    return id.test(ref) ? { provider: "youtube", ref } : { provider: "web", ref: null };
+  }
+  if (host === "vimeo.com") {
+    const m = /^\/(\d{4,12})(?:\/|$)/.exec(u.pathname);
+    return { provider: "vimeo", ref: m ? m[1] : null };
+  }
+  if (host === "archive.org") {
+    const m = /^\/details\/([A-Za-z0-9._-]{1,100})/.exec(u.pathname);
+    return { provider: "internet_archive", ref: m ? m[1] : null };
+  }
+  if (host === "commons.wikimedia.org") return { provider: "wikimedia_commons", ref: null };
+  return { provider: "web", ref: null };
+}
+
+/** "754", "12:34" or "1:02:03" to seconds. Null for anything else. */
+export function readDuration(text: string): number | null {
+  const t = text.trim();
+  if (/^\d{1,6}$/.test(t)) return Number(t) || null;
+  const m = /^(?:(\d{1,2}):)?(\d{1,3}):([0-5]\d)$/.exec(t);
+  if (!m) return null;
+  const seconds = Number(m[1] ?? 0) * 3600 + Number(m[2]) * 60 + Number(m[3]);
+  return seconds >= 1 && seconds <= 172800 ? seconds : null;
+}
+
+/** "2021", "2021-03" or "2021-03-07" to a date and how precise it is. */
+export function readPublished(text: string): { on: string; precision: "day" | "month" | "year" } | null {
+  const m = /^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(text.trim());
+  if (!m) return null;
+  const [, y, mo, d] = m;
+  const year = Number(y);
+  if (year < 1800 || year > 2100) return null;
+  if (mo && (Number(mo) < 1 || Number(mo) > 12)) return null;
+  if (d) {
+    const date = new Date(Date.UTC(year, Number(mo) - 1, Number(d)));
+    if (date.getUTCDate() !== Number(d)) return null;
+    return { on: `${y}-${mo}-${d}`, precision: "day" };
+  }
+  return mo ? { on: `${y}-${mo}-01`, precision: "month" } : { on: `${y}-01-01`, precision: "year" };
+}
+
+export interface NewResource {
+  url: string;
+  provider: ResourceProvider;
+  providerRef: string | null;
+  kind: (typeof RESOURCE_KINDS)[number];
+  title: string;
+  titleLanguage: "en" | "ml" | null;
+  creatorName: string | null;
+  creatorUrl: string | null;
+  publisherName: string | null;
+  publisherType: (typeof PUBLISHER_TYPES)[number];
+  published: { on: string; precision: "day" | "month" | "year" } | null;
+  languageCodes: string[];
+  durationSeconds: number | null;
+  nature: (typeof RESOURCE_NATURES)[number];
+  topics: string[];
+  licence: string | null;
+  embedAllowed: boolean | null;
+  restricted: boolean;
+  sites: { id: string; relevance: "main_subject" | "covers_in_part" }[];
+  claimsToCheck: string | null;
+  contentSeen: (typeof CONTENT_SEEN)[number];
+  rightsNote: string | null;
+  sensitivityNote: string | null;
+  researchNotes: string | null;
+}
+
+export type NewResourceProblem = "invalid" | "url" | "title" | "date" | "duration" | "records" | "sensitivity_note" | "too_long";
+
+function isOneOf<T extends string>(list: readonly T[], value: unknown): value is T {
+  return typeof value === "string" && (list as readonly string[]).includes(value);
+}
+
+/** Optional text: trimmed, empty becomes null, and too long is a problem. Anything that is not text is malformed. */
+const BAD = Symbol("bad");
+const LONG = Symbol("long");
+
+/** Optional text: null when empty, a marker (never a string a person could type) when wrong. */
+function optional(value: unknown, max: number): string | null | typeof LONG | typeof BAD {
+  if (value === null || value === undefined) return null;
+  if (typeof value !== "string") return BAD;
+  const t = value.trim();
+  if (!t) return null;
+  return t.length > max ? LONG : t;
+}
+
+function httpUrl(text: string): boolean {
+  try {
+    const u = new URL(text);
+    return (u.protocol === "https:" || u.protocol === "http:") && text.length <= 1000;
+  } catch {
+    return false;
+  }
+}
+
+/** Checks a new outside resource as an editor or researcher typed it, before anything reaches the database. */
+export function readNewResource(input: unknown): { ok: true; resource: NewResource } | { ok: false; problem: NewResourceProblem } {
+  if (!input || typeof input !== "object") return { ok: false, problem: "invalid" };
+  const i = input as Record<string, unknown>;
+  if (typeof i.url !== "string" || typeof i.title !== "string" || typeof i.restricted !== "boolean") return { ok: false, problem: "invalid" };
+  if (!isOneOf(RESOURCE_KINDS, i.kind) || !isOneOf(PUBLISHER_TYPES, i.publisherType) || !isOneOf(RESOURCE_NATURES, i.nature) || !isOneOf(CONTENT_SEEN, i.contentSeen)) return { ok: false, problem: "invalid" };
+  if (i.titleLanguage !== null && i.titleLanguage !== "en" && i.titleLanguage !== "ml") return { ok: false, problem: "invalid" };
+  if (i.embedAllowed !== null && typeof i.embedAllowed !== "boolean") return { ok: false, problem: "invalid" };
+  if (!Array.isArray(i.languageCodes) || !i.languageCodes.every((c) => isOneOf(RESOURCE_LANGUAGES, c))) return { ok: false, problem: "invalid" };
+  if (!Array.isArray(i.topics) || !i.topics.every((c) => isOneOf(RESOURCE_TOPICS, c))) return { ok: false, problem: "invalid" };
+  if (!Array.isArray(i.sites)) return { ok: false, problem: "invalid" };
+
+  const url = i.url.trim();
+  if (!httpUrl(url)) return { ok: false, problem: "url" };
+  const title = i.title.trim();
+  if (!title) return { ok: false, problem: "title" };
+  if (title.length > 300) return { ok: false, problem: "too_long" };
+
+  const texts = {
+    creatorName: optional(i.creatorName, 200), creatorUrl: optional(i.creatorUrl, 1000), publisherName: optional(i.publisherName, 200), licence: optional(i.licence, 200),
+    claimsToCheck: optional(i.claimsToCheck, 4000), rightsNote: optional(i.rightsNote, 1000), sensitivityNote: optional(i.sensitivityNote, 1000), researchNotes: optional(i.researchNotes, 4000),
+    published: optional(i.published, 10), duration: optional(i.duration, 10),
+  };
+  const values = Object.values(texts);
+  if (values.includes(BAD)) return { ok: false, problem: "invalid" };
+  if (values.includes(LONG)) return { ok: false, problem: "too_long" };
+  const t = texts as Record<keyof typeof texts, string | null>;
+  if (t.creatorUrl && !httpUrl(t.creatorUrl)) return { ok: false, problem: "url" };
+
+  const published = t.published ? readPublished(t.published) : null;
+  if (t.published && !published) return { ok: false, problem: "date" };
+  const durationSeconds = t.duration ? readDuration(t.duration) : null;
+  if (t.duration && !durationSeconds) return { ok: false, problem: "duration" };
+
+  const sites: NewResource["sites"] = [];
+  for (const s of i.sites) {
+    if (!s || typeof s !== "object") return { ok: false, problem: "invalid" };
+    const { id, relevance } = s as Record<string, unknown>;
+    if (typeof id !== "string" || !UUID.test(id) || (relevance !== "main_subject" && relevance !== "covers_in_part")) return { ok: false, problem: "invalid" };
+    if (!sites.some((x) => x.id === id.toLowerCase())) sites.push({ id: id.toLowerCase(), relevance });
+  }
+  if (sites.length < 1 || sites.length > MAX_LINKED_RECORDS) return { ok: false, problem: "records" };
+  // Whoever marks something restricted says why, so the editor who reads it later knows what to protect.
+  if (i.restricted && !t.sensitivityNote) return { ok: false, problem: "sensitivity_note" };
+
+  const { provider, ref } = detectProvider(url);
+  return {
+    ok: true,
+    resource: {
+      url, provider, providerRef: ref, kind: i.kind, title, titleLanguage: i.titleLanguage as "en" | "ml" | null,
+      creatorName: t.creatorName, creatorUrl: t.creatorUrl, publisherName: t.publisherName, publisherType: i.publisherType,
+      published, languageCodes: [...new Set(i.languageCodes as string[])], durationSeconds, nature: i.nature,
+      topics: [...new Set(i.topics as string[])], licence: t.licence, embedAllowed: i.embedAllowed as boolean | null, restricted: i.restricted,
+      sites, claimsToCheck: t.claimsToCheck, contentSeen: i.contentSeen, rightsNote: t.rightsNote, sensitivityNote: t.sensitivityNote, researchNotes: t.researchNotes,
+    },
+  };
+}
+
+/** A name to look records up by: letters of any script, digits, spaces and hyphens, nothing that could change the query. */
+export function readRecordQuery(input: unknown): string | null {
+  if (typeof input !== "string") return null;
+  const q = input.normalize("NFC").replace(/[^\p{L}\p{M}\p{N} -]/gu, " ").replace(/\s+/g, " ").trim();
+  return q.length >= 2 && q.length <= 60 ? q : null;
+}

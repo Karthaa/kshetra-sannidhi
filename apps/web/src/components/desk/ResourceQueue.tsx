@@ -8,6 +8,7 @@ import type { DeskStrings } from "@/i18n/desk";
 import { CLAIMS_SUPPORT, REASON_MAX, RESOURCE_STATES, readResourceDecision, type ClaimsSupport, type ResourceState } from "@/lib/desk/rules";
 import type { ClaimsSupportResult, DeskResource, DeskUser, ResourceDecideResult, ResourceQueue as Queue, ResourceQueueResult } from "@/lib/desk/types";
 import { safeHttpUrl, siteName } from "@/lib/format";
+import { AddResource } from "./AddResource";
 import { Fact, alertBox, label, noteBox, when } from "./parts";
 
 // Outside resources in the editor's desk: videos, articles, photographs and other material found
@@ -58,6 +59,8 @@ export function ResourceQueue({ locale, t, user, onSignedOut }: { locale: Locale
   const noticeLine = useRef<HTMLParagraphElement>(null);
   // Each request has a number, so an answer that arrives after a newer request is dropped.
   const latest = useRef(0);
+  // A new form after each complete addition, so the same resource is not added twice by accident.
+  const [form, setForm] = useState(0);
 
   const take = useCallback(
     (mine: number, result: ResourceQueueResult) => {
@@ -105,10 +108,20 @@ export function ResourceQueue({ locale, t, user, onSignedOut }: { locale: Locale
     noticeLine.current?.focus();
   }
 
+  async function added(message: string, complete: boolean) {
+    if (complete) setForm((n) => n + 1);
+    setShown("pending");
+    setPhase("loading");
+    await fetchList("pending");
+    setNotice(message);
+    noticeLine.current?.focus();
+  }
+
   return (
     <div>
       <p className="measure mt-3 text-ink-soft">{r.standing}</p>
       {!user.canDecideResources && <p className="measure mt-3 text-ink-soft">{r.decide.noRights}</p>}
+      <AddResource key={form} locale={locale} t={t} onAdded={added} onSignedOut={onSignedOut} />
 
       <div role="group" aria-label={r.listsLabel} className="mt-6 flex flex-wrap gap-2">
         {RESOURCE_STATES.map((s) => (

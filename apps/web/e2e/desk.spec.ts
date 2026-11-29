@@ -6,7 +6,7 @@ import { deskEn } from "../src/i18n/desk.en";
 import { deskMl } from "../src/i18n/desk.ml";
 import {
   ACCESS_COOKIE, NOTE_MAX, PKCE_COOKIE, PKCE_MINUTES, REFRESH_COOKIE, SESSION_HOURS, cookieOptions, createThrottle, isFresh, isOverdue,
-  REASON_MAX, isVerifier, pkceCookieOptions, readClaims, readClaimsSupport, readCredentials, readDecision, readGoogleReturn, readResourceDecision,
+  REASON_MAX, detectProvider, isVerifier, readDuration, readNewResource, readPublished, readRecordQuery, pkceCookieOptions, readClaims, readClaimsSupport, readCredentials, readDecision, readGoogleReturn, readResourceDecision,
   readSignInOptions, roleAtLeast,
   type SignInOptions,
 } from "../src/lib/desk/rules";
@@ -146,6 +146,70 @@ test.describe("the rules of the editor's desk", () => {
   test("whether a resource's claims have independent support is one of four fixed answers", () => {
     expect(readClaimsSupport({ id: SUB.toUpperCase(), support: "partial_support" })).toEqual({ id: SUB, support: "partial_support" });
     for (const bad of [null, { id: SUB }, { id: SUB, support: "verified" }, { id: "x", support: "not_assessed" }, { id: SUB, support: ["not_assessed"] }]) expect(readClaimsSupport(bad)).toBeNull();
+  });
+
+  test("an address is recognised by its service, and a YouTube address only with a real video id", () => {
+    expect(detectProvider("https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=10")).toEqual({ provider: "youtube", ref: "dQw4w9WgXcQ" });
+    expect(detectProvider("https://youtu.be/dQw4w9WgXcQ?si=x")).toEqual({ provider: "youtube", ref: "dQw4w9WgXcQ" });
+    expect(detectProvider("https://m.youtube.com/shorts/dQw4w9WgXcQ")).toEqual({ provider: "youtube", ref: "dQw4w9WgXcQ" });
+    // A channel page is a web page, not a video.
+    expect(detectProvider("https://www.youtube.com/@SomeChannel")).toEqual({ provider: "web", ref: null });
+    expect(detectProvider("https://www.youtube.com/watch?v=short")).toEqual({ provider: "web", ref: null });
+    // A look-alike host is not YouTube.
+    expect(detectProvider("https://youtube.com.example.invalid/watch?v=dQw4w9WgXcQ")).toEqual({ provider: "web", ref: null });
+    expect(detectProvider("https://vimeo.com/123456789")).toEqual({ provider: "vimeo", ref: "123456789" });
+    expect(detectProvider("https://archive.org/details/some-item_1")).toEqual({ provider: "internet_archive", ref: "some-item_1" });
+    expect(detectProvider("https://commons.wikimedia.org/wiki/File:X.jpg")).toEqual({ provider: "wikimedia_commons", ref: null });
+    expect(detectProvider("not a url")).toEqual({ provider: "web", ref: null });
+  });
+
+  test("a length and a publication date are read only as precisely as they were written", () => {
+    expect(readDuration("12:34")).toBe(754);
+    expect(readDuration("1:02:03")).toBe(3723);
+    expect(readDuration("90")).toBe(90);
+    for (const bad of ["", "12:60", "abc", "0", "1:2", "99:00:00"]) expect(readDuration(bad), bad).toBeNull();
+    expect(readPublished("2021")).toEqual({ on: "2021-01-01", precision: "year" });
+    expect(readPublished("2021-03")).toEqual({ on: "2021-03-01", precision: "month" });
+    expect(readPublished("2024-02-29")).toEqual({ on: "2024-02-29", precision: "day" });
+    for (const bad of ["2023-02-29", "2021-13", "21", "March 2021", "1700", "2021-3-7"]) expect(readPublished(bad), bad).toBeNull();
+  });
+
+  test("a new outside resource is checked in full before it is sent, and a restricted one needs its reason", () => {
+    const good = {
+      url: " https://youtu.be/dQw4w9WgXcQ ", kind: "video", title: " A title ", titleLanguage: "en", creatorName: "A channel", creatorUrl: "", publisherName: null,
+      publisherType: "independent_creator", published: "2021-03", duration: "12:34", nature: "documentary", licence: "", embedAllowed: true, restricted: false,
+      contentSeen: "seen_in_full", claimsToCheck: "", rightsNote: "", sensitivityNote: "", researchNotes: "", languageCodes: ["ml", "ml"], topics: ["festival"],
+      sites: [{ id: SUB, relevance: "main_subject" }, { id: SUB.toUpperCase(), relevance: "covers_in_part" }],
+    };
+    const read = readNewResource(good);
+    expect(read.ok).toBe(true);
+    if (read.ok) {
+      expect(read.resource).toMatchObject({ url: "https://youtu.be/dQw4w9WgXcQ", provider: "youtube", providerRef: "dQw4w9WgXcQ", title: "A title", creatorUrl: null, durationSeconds: 754, languageCodes: ["ml"] });
+      expect(read.resource.published).toEqual({ on: "2021-03-01", precision: "month" });
+      // The same record twice is linked once.
+      expect(read.resource.sites).toEqual([{ id: SUB, relevance: "main_subject" }]);
+    }
+    expect(readNewResource({ ...good, url: "javascript:alert(1)" })).toEqual({ ok: false, problem: "url" });
+    expect(readNewResource({ ...good, creatorUrl: "ftp://x" })).toEqual({ ok: false, problem: "url" });
+    expect(readNewResource({ ...good, title: "  " })).toEqual({ ok: false, problem: "title" });
+    expect(readNewResource({ ...good, published: "last year" })).toEqual({ ok: false, problem: "date" });
+    expect(readNewResource({ ...good, duration: "long" })).toEqual({ ok: false, problem: "duration" });
+    // Words that happen to look like internal markers are ordinary text.
+    expect(readNewResource({ ...good, creatorName: "long", licence: "bad" })).toMatchObject({ ok: true });
+    expect(readNewResource({ ...good, sites: [] })).toEqual({ ok: false, problem: "records" });
+    expect(readNewResource({ ...good, restricted: true })).toEqual({ ok: false, problem: "sensitivity_note" });
+    expect(readNewResource({ ...good, restricted: true, sensitivityNote: "Shows an inner shrine." })).toMatchObject({ ok: true });
+    expect(readNewResource({ ...good, researchNotes: "x".repeat(4001) })).toEqual({ ok: false, problem: "too_long" });
+    for (const bad of [null, { ...good, kind: "podcast" }, { ...good, topics: ["gossip"] }, { ...good, languageCodes: ["xx"] }, { ...good, embedAllowed: "yes" }, { ...good, sites: [{ id: "x", relevance: "main_subject" }] }, { ...good, creatorName: 5 }]) {
+      expect(readNewResource(bad)).toEqual({ ok: false, problem: "invalid" });
+    }
+  });
+
+  test("a record name to look up keeps letters of any script and drops everything that could change the query", () => {
+    expect(readRecordQuery("  Sree  Krishna ")).toBe("Sree Krishna");
+    expect(readRecordQuery("ശ്രീകൃഷ്ണ")).toBe("ശ്രീകൃഷ്ണ");
+    expect(readRecordQuery("a,b.c(d)e:f%g")).toBe("a b c d e f g");
+    for (const bad of [null, 5, "", "a", "%%", "x".repeat(61)]) expect(readRecordQuery(bad)).toBeNull();
   });
 
   test("a role includes the roles below it and none above", () => {
@@ -305,6 +369,8 @@ test.describe("the desk's actions, called by an outsider", () => {
     ["deskResources", '["approved"]', REFUSED],
     ["deskResourceDecide", JSON.stringify([{ id: SUB, from: "pending", decision: "approved", reason: "Looks fine.", seen: true }]), REFUSED],
     ["deskResourceSupport", JSON.stringify([{ id: SUB, support: "independent_support" }]), REFUSED],
+    ["deskRecordSearch", '["krishna"]', REFUSED],
+    ["deskResourceAdd", JSON.stringify([{ url: "https://youtu.be/dQw4w9WgXcQ", kind: "video", title: "A title", titleLanguage: null, creatorName: null, creatorUrl: null, publisherName: null, publisherType: "unknown", published: null, duration: null, nature: "unclassified", licence: null, embedAllowed: null, restricted: false, contentSeen: "not_recorded", claimsToCheck: null, rightsNote: null, sensitivityNote: null, researchNotes: null, languageCodes: [], topics: [], sites: [{ id: SUB, relevance: "main_subject" }] }]), REFUSED],
     ["deskSignOut", "[]", NOBODY],
   ];
 

@@ -1,6 +1,6 @@
 // What the editor's desk passes between the server and the browser. Plain data only.
 
-import type { ClaimsSupport, DecisionProblem, ResourceDecisionProblem, ResourceState, StaffRole, SubmissionStatus } from "./rules";
+import type { ClaimsSupport, DecisionProblem, NewResourceProblem, ResourceDecisionProblem, ResourceState, StaffRole, SubmissionStatus } from "./rules";
 
 /** The signed-in member of staff, as the desk shows them. */
 export interface DeskUser {
@@ -133,3 +133,18 @@ export interface ResourceQueue {
 export type ResourceQueueResult = { ok: true; queue: ResourceQueue } | { ok: false; error: DeskRefusal };
 export type ResourceDecideResult = { ok: true } | { ok: false; error: DeskRefusal | ResourceDecisionProblem | "stale" | "restricted" | "needs_credit" };
 export type ClaimsSupportResult = { ok: true } | { ok: false; error: DeskRefusal | "invalid" | "stale" };
+
+/** A record a resource can be linked to, as the record finder lists it. */
+export interface RecordMatch {
+  id: string;
+  nameEn: string | null;
+  nameMl: string | null;
+  district: string | null;
+  isPublic: boolean;
+}
+
+export type RecordSearchResult = { ok: true; matches: RecordMatch[] } | { ok: false; error: DeskRefusal };
+/** `missing` names the part that could not be written after the resource itself was added. */
+export type AddResourceResult =
+  | { ok: true; id: string; missing: null | "links" | "notes" }
+  | { ok: false; error: DeskRefusal | NewResourceProblem | "duplicate" };
