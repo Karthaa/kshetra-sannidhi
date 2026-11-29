@@ -23,18 +23,23 @@ function publicStaging(): { url: string; key: string } | null {
   }
 }
 
-async function rows(page: Page) {
+async function dates(page: Page) {
   await settled(page);
-  return page.locator('section[aria-labelledby="calendar-month"] ol > li');
+  return page.locator('[role="grid"] button');
 }
+
+const explained = (page: Page) => page.locator('section[aria-labelledby="calendar-explained"]');
 
 test.describe("the Malayalam Calendar", () => {
   for (const locale of locales) {
     test(`${locale}: the month opens with today, labels every group of values as calculated, and passes the accessibility audit`, async ({ page }) => {
       await page.goto(`/${locale}/calendar`, { waitUntil: "domcontentloaded" });
       await expect(page.getByRole("heading", { level: 1 })).toHaveText(locale === "ml" ? "മലയാളം കലണ്ടർ" : "Malayalam Calendar");
-      const list = await rows(page);
+      const list = await dates(page);
       expect(await list.count()).toBeGreaterThanOrEqual(28);
+      // Today is chosen at first and explained in plain words beside the month.
+      await expect(page.locator('[role="grid"] [aria-selected="true"] button')).toHaveAttribute("aria-current", "date");
+      await expect(explained(page)).toContainText(locale === "ml" ? "നക്ഷത്രങ്ങളിൽ ഒന്ന്" : "one of the 27 stars");
       await expect(page.locator('[aria-current="date"]')).toHaveCount(1);
       // The today panel and the month each carry the label.
       await expect(page.getByText(CALCULATED[locale], { exact: true })).toHaveCount(2);
@@ -55,24 +60,28 @@ test.describe("the Malayalam Calendar", () => {
     expect(stored.length).toBe(30);
 
     await page.goto("/en/calendar?month=2026-11", { waitUntil: "domcontentloaded" });
-    const list = await rows(page);
+    const list = await dates(page);
     await expect(list).toHaveCount(30);
     for (const [i, day] of stored.entries()) {
-      const row = list.nth(i);
-      const text = (await row.innerText()).replace(/\s+/g, " ");
+      const cell = list.nth(i);
+      const label = await cell.locator(".sr-only").textContent();
       const month = MALAYALAM_MONTHS[day.ml_month - 1].en;
-      expect(text, day.civil_date).toContain(day.ml_day === 1 ? `${month} begins` : `${month} ${day.ml_day}`);
-      expect(text, day.civil_date).toContain(NAKSHATRAS[day.nakshatra_at_sunrise - 1].en);
+      expect(label, day.civil_date).toContain(`${month} ${day.ml_day}, `);
+      expect(label, day.civil_date).toContain(NAKSHATRAS[day.nakshatra_at_sunrise - 1].en);
+      // Choosing the date explains it, with the stored sunrise.
+      await cell.click();
       const sunrise = new Date(Math.round((Date.parse(day.sunrise) + 330 * 60_000) / 60_000) * 60_000).toISOString().slice(11, 16);
-      expect(text, day.civil_date).toContain(sunrise);
+      await expect(explained(page), day.civil_date).toContainText(`The Sun rises at ${sunrise}`);
     }
   });
 
   test("the place changes sunrise, and a month outside 1900 to 2100 falls back with a note", async ({ page }) => {
     await page.goto("/en/calendar?month=2026-11", { waitUntil: "domcontentloaded" });
-    const thrissur = await (await rows(page)).first().innerText();
+    await (await dates(page)).first().click();
+    const thrissur = await explained(page).innerText();
     await page.goto("/en/calendar?month=2026-11&place=kasaragod", { waitUntil: "domcontentloaded" });
-    const kasaragod = await (await rows(page)).first().innerText();
+    await (await dates(page)).first().click();
+    const kasaragod = await explained(page).innerText();
     expect(kasaragod).not.toBe(thrissur);
     await expect(page.locator("#calendar-place")).toHaveValue("kasaragod");
 
