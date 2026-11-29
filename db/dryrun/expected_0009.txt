@@ -1,0 +1,43 @@
+== 0009 ==
+F1 researcher stored a documented occurrence: source_documented
+F2 an estimate from last year stored as documented (expect: check violation estimate_is_only_expected)
+ERROR:  new row for relation "festival_occurrences" violates check constraint "estimate_is_only_expected"
+F3 estimate stored as: expected
+F4 researcher marks dates confirmed by the authority (expect: only reviewers)
+ERROR:  only reviewers can mark dates as confirmed by the authority
+F5 researcher sets the reviewer columns directly (expect: permission denied)
+ERROR:  permission denied for table festival_occurrences
+F6 site_id that is not the festivals site (expect: site_id must be the site of the festival)
+ERROR:  site_id must be the site of the festival
+F7 end before start (expect: check violation occurrence_dates_in_order)
+ERROR:  new row for relation "festival_occurrences" violates check constraint "occurrence_dates_in_order"
+F8 reviewer confirms using a news report (expect: authority confirmation needs a temple, Devaswom or government source)
+ERROR:  authority confirmation needs a temple, Devaswom or government source
+F9 confirmed by the reviewer: authority_confirmed, reviewer stamped: true, time stamped: true
+H1 hours stored: 3
+H2 hours without times and not closed (expect: check violation hours_have_times)
+ERROR:  new row for relation "visiting_hours" violates check constraint "hours_have_times"
+H3 hours backed by another sites statement (expect: the supporting statement must belong to the same site)
+ERROR:  the supporting statement must belong to the same site
+H4 weekday 8 (expect: check violation)
+ERROR:  new row for relation "visiting_hours" violates check constraint "visiting_hours_weekdays_check"
+H5 a visitor fact with no statement (expect: refused by the statement check)
+ERROR:  the supporting statement must belong to the same site
+H6 an address with no supporting statement (expect: check violation address_needs_statement)
+ERROR:  new row for relation "sacred_sites" violates check constraint "address_needs_statement"
+V0 researcher changes the dates of a confirmed festival (expect: only reviewers can change confirmed dates)
+ERROR:  only reviewers can change confirmed dates
+V1 contributor adds an occurrence (expect: row-level security)
+ERROR:  new row violates row-level security policy for table "festival_occurrences"
+V2 contributor changes a confirmed date (no row is visible to change, so nothing happens)
+V3 anon sees occurrences: authority_confirmed, expected
+V4 anon sees hours: 2, facts: 1
+V5 anon reads the staff views (expect: permission denied)
+ERROR:  permission denied for view review_due
+V6 anon writes an occurrence (expect: permission denied)
+ERROR:  permission denied for table festival_occurrences
+V7 anon adds a taluk (expect: permission denied)
+ERROR:  permission denied for table admin_areas
+R1 review_due for staff: statement (visitor information read more than a year ago)
+R2 coverage of the visible record: ml name false, hours true, statements 2
+R3 change log rows for the new tables: 8
