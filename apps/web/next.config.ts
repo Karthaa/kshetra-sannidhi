@@ -2,7 +2,8 @@ import path from "node:path";
 import type { NextConfig } from "next";
 
 // The calendar engine lives in packages/panchangam, outside this app, so the build looks from the
-// repository root. The engine's own import of the astronomy library resolves to this app's copy.
+// repository root. The engine's own import of the astronomy library resolves to this app's copy
+// (the alias is relative to this app's folder), so packages/panchangam needs no install of its own.
 const repoRoot = path.join(__dirname, "..", "..");
 
 // What the reader's browser may load. The site's own files, photographs from Wikimedia Commons,
@@ -47,7 +48,7 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: repoRoot,
     resolveAlias: {
-      "astronomy-engine": "./apps/web/node_modules/astronomy-engine",
+      "astronomy-engine": "./node_modules/astronomy-engine",
     },
     rules: {
       "*.css": {
