@@ -1,5 +1,6 @@
 import { cacheLife, cacheTag } from "next/cache";
 import { malayalamMonthKey, slugify } from "./format";
+import { isReadOnlyCopy } from "./snapshot";
 import { publicClient } from "./supabase";
 import type { SearchEntry } from "./search";
 import type {
@@ -10,13 +11,17 @@ import type {
 // All reads go through the public role. Row level security in the database is
 // the access boundary; nothing here filters for safety.
 
+/** From the saved copy nothing changes, so nothing is ever looked up again. */
+// The second is Next.js's "minutes" profile, written out so that the two can be chosen between.
+const LIFE = isReadOnlyCopy() ? { stale: 300, revalidate: 31_536_000, expire: 31_536_000 } : { stale: 300, revalidate: 60, expire: 3600 };
+
 function fail(what: string, message: string): never {
   throw new Error(`Could not load ${what}: ${message}`);
 }
 
 export async function getSiteConfig(): Promise<SiteConfig> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("config");
   const { data, error } = await publicClient().from("app_settings").select("key,value");
   if (error) fail("site settings", error.message);
@@ -30,7 +35,7 @@ export async function getSiteConfig(): Promise<SiteConfig> {
 
 export async function getSiteCards(): Promise<SiteCard[]> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sites");
   const { data, error } = await publicClient()
     .from("site_cards")
@@ -51,7 +56,7 @@ export interface SearchParams {
 
 export async function searchSites(params: SearchParams): Promise<SiteCard[]> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sites");
   const { data, error } = await publicClient().rpc("search_sites", {
     q: params.q?.trim() || null,
@@ -67,7 +72,7 @@ export async function searchSites(params: SearchParams): Promise<SiteCard[]> {
 
 export async function getSiteDetail(slug: string): Promise<SiteDetail | null> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sites", `site:${slug}`);
   const db = publicClient();
   const { data: card, error } = await db.from("site_cards").select("*").eq("slug", slug).maybeSingle();
@@ -109,7 +114,7 @@ export async function getSiteDetail(slug: string): Promise<SiteDetail | null> {
 
 export async function getCoverage(): Promise<DistrictCoverage[]> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sites");
   const { data, error } = await publicClient().rpc("research_coverage");
   if (error) fail("coverage", error.message);
@@ -118,7 +123,7 @@ export async function getCoverage(): Promise<DistrictCoverage[]> {
 
 export async function getDeityFacets(): Promise<DeityFacet[]> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sites");
   const { data, error } = await publicClient()
     .from("deity_facets")
@@ -131,7 +136,7 @@ export async function getDeityFacets(): Promise<DeityFacet[]> {
 
 export async function getFestivals(): Promise<FestivalListing[]> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sites");
   const [fest, cards] = await Promise.all([
     publicClient().from("site_festivals").select("id,site_id,name_en,name_local,timing_text,ml_month,source_id,created_at").order("id").limit(2000),
@@ -171,7 +176,7 @@ export async function getFestivals(): Promise<FestivalListing[]> {
 
 export async function getClaimsByType(types: ClaimType[]): Promise<ClaimListing[]> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sites");
   const [claims, cards] = await Promise.all([
     publicClient()
@@ -206,7 +211,7 @@ export async function getClaimsByType(types: ClaimType[]): Promise<ClaimListing[
 
 export async function getSources(): Promise<SourceRow[]> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sources");
   const { data, error } = await publicClient()
     .from("sources")
@@ -226,7 +231,7 @@ export interface Stats {
 
 export async function getStats(): Promise<Stats> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sites");
   const db = publicClient();
   const [cards, claims, sources] = await Promise.all([
@@ -247,7 +252,7 @@ export async function getStats(): Promise<Stats> {
 /** Names for search: every visible place, each district, each presiding deity and each recorded festival. */
 export async function getSearchIndex(): Promise<SearchEntry[]> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sites");
   const [cards, coverage, deities, festivals, names] = await Promise.all([
     getSiteCards(),
@@ -314,7 +319,7 @@ export interface DeityLink {
 /** Which deity is recorded at which place, in either role. */
 export async function getDeityLinks(): Promise<DeityLink[]> {
   "use cache";
-  cacheLife("minutes");
+  cacheLife(LIFE);
   cacheTag("sites");
   const { data, error } = await publicClient().from("site_deities").select("site_id,role,local_name,deities(slug)").limit(5000);
   if (error) fail("deities", error.message);
