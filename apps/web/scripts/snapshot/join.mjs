@@ -1,5 +1,6 @@
 // Joins the recorded reads (snapshot/entries/) and the search tables (snapshot/search.json)
-// into snapshot/data.json, the saved copy the site reads with KS_SNAPSHOT=replay.
+// into src/data/snapshot.json, the saved copy the site reads with KS_SNAPSHOT=replay, and
+// src/data/snapshot-meta.json, which says when it was saved.
 // Usage (from apps/web): node scripts/snapshot/join.mjs "staging, 14 December 2026"
 import fs from "node:fs";
 import path from "node:path";
@@ -16,6 +17,7 @@ const out = {
   entries: Object.fromEntries(Object.entries(entries).sort(([a], [b]) => a.localeCompare(b))),
   search,
 };
-fs.writeFileSync(path.join(dir, "data.json"), JSON.stringify(out));
-const size = fs.statSync(path.join(dir, "data.json")).size;
+fs.writeFileSync(path.join("src", "data", "snapshot.json"), JSON.stringify(out));
+fs.writeFileSync(path.join("src", "data", "snapshot-meta.json"), `${JSON.stringify(out.meta, null, 2)}\n`);
+const size = fs.statSync(path.join("src", "data", "snapshot.json")).size;
 console.log(`Saved copy: ${out.meta.entries} reads, ${search.cards.length} records, ${(size / 1e6).toFixed(1)} MB.`);

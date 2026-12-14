@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { CreatorCard } from "@/components/CreatorCard";
 import { MoreLink, PageIntro } from "@/components/Section";
 import { getDictionary } from "@/i18n";
+import { projectStrings } from "@/i18n/project";
 import { getLocale } from "@/lib/locale";
 import { pageMeta } from "@/lib/meta";
 
@@ -78,6 +79,7 @@ export default async function AboutPage() {
           <div>
             <p className="measure text-ink-soft">{a.nameBody}</p>
             <div className="mt-6 flex flex-wrap gap-x-8 gap-y-1">
+              <MoreLink href={`/${locale}/project`}>{projectStrings(locale).title}</MoreLink>
               <MoreLink href={`/${locale}/about/methodology`}>{u.readMethod}</MoreLink>
               <MoreLink href={`/${locale}/about/policies`}>{u.readPolicies}</MoreLink>
               <MoreLink href={`/${locale}/sources`}>{dict.sources.title}</MoreLink>

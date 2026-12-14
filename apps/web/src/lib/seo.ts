@@ -8,7 +8,7 @@ const LOCALES = ["en", "ml"] as const;
 /** Pages that exist once, whatever the data holds. Search results and the support page are left out on purpose. */
 export const STATIC_PATHS = [
   "", "/explore", "/temples", "/districts", "/deities", "/festivals", "/calendar", "/calendar/pirannal", "/heritage", "/stories", "/traditions",
-  "/sources", "/map", "/listed", "/about", "/about/methodology", "/about/policies", "/about/contact", "/contribute",
+  "/sources", "/map", "/listed", "/about", "/project", "/about/methodology", "/about/policies", "/about/contact", "/contribute",
 ];
 
 export interface SitemapInput {

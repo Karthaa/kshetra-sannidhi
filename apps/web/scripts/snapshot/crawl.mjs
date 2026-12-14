@@ -1,7 +1,7 @@
 // Visits every page of a running copy of the site, so that a recording server stores every read.
 // Usage: node scripts/snapshot/crawl.mjs http://localhost:3000
 const base = new URL(process.argv[2] ?? "http://localhost:3000");
-const LIMIT = 5000;
+const LIMIT = Number(process.env.CRAWL_LIMIT ?? 5000);
 /** Addresses with a query are followed only on these lists, and never their page numbers. */
 const QUERY_PAGES = /\/(temples|festivals|search|sources)$/;
 

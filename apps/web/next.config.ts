@@ -45,8 +45,6 @@ const nextConfig: NextConfig = {
   // 200 shell before the lookup finishes. Off, it gets a real 404.
   partialPrefetching: false,
   outputFileTracingRoot: repoRoot,
-  // The saved copy of the database, read when the site runs without it (KS_SNAPSHOT=replay).
-  outputFileTracingIncludes: { "/**": ["./snapshot/data.json"] },
   turbopack: {
     root: repoRoot,
     resolveAlias: {

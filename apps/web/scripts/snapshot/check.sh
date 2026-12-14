@@ -12,7 +12,7 @@ trap 'kill $server 2>/dev/null || true' EXIT
 for _ in $(seq 60); do curl -fs -o /dev/null http://localhost:3200/en && break; sleep 1; done
 status=0
 node scripts/snapshot/crawl.mjs http://localhost:3200 | tee snapshot/replay-crawl.log || status=1
-missing=$(grep -c "Not in the saved copy" snapshot/replay-build.log snapshot/replay-server.log | awk -F: '{s+=$2} END {print s+0}')
+missing=$(cat snapshot/replay-build.log snapshot/replay-server.log | grep -c "Not in the saved copy" || true)
 echo "Reads missing from the saved copy: $missing"
-grep -h "Not in the saved copy" snapshot/replay-build.log snapshot/replay-server.log | sort -u | head -20
+grep -h "Not in the saved copy" snapshot/replay-build.log snapshot/replay-server.log | sort -u | head -20 || true
 [ "$missing" -eq 0 ] && [ $status -eq 0 ]

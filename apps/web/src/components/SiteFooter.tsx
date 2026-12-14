@@ -1,12 +1,17 @@
 import Link from "next/link";
 import type { Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
+import { projectStrings } from "@/i18n/project";
+import { formatDate } from "@/lib/format";
+import { savedCopyDate } from "@/lib/snapshot";
 import { LanguageSwitch } from "./LanguageSwitch";
 import { Brand } from "./SiteHeader";
 
 export function SiteFooter({ locale, dict, preview }: { locale: Locale; dict: Dictionary; preview: boolean }) {
   const t = dict.ui.nav;
   const p = `/${locale}`;
+  const project = projectStrings(locale);
+  const saved = savedCopyDate();
   const columns = [
     {
       title: dict.ui.footer.explore,
@@ -32,6 +37,7 @@ export function SiteFooter({ locale, dict, preview }: { locale: Locale; dict: Di
       title: dict.ui.footer.project,
       links: [
         { href: `${p}/about`, label: t.project },
+        { href: `${p}/project`, label: project.nav },
         { href: `${p}/about/methodology`, label: t.methodology },
         { href: `${p}/contribute`, label: t.contribute },
         { href: `${p}/support`, label: dict.ui.support.footerLink },
@@ -71,6 +77,11 @@ export function SiteFooter({ locale, dict, preview }: { locale: Locale; dict: Di
           <div className="space-y-1">
             <p>{preview ? dict.footer.disclaimer : dict.home.coverageNote}</p>
             <p>{dict.ui.footer.photos}</p>
+            {saved && (
+              <p>
+                <Link href={`${p}/project#backend`} className="underline decoration-white/30 underline-offset-4 hover:text-inverse">{project.footerNote(formatDate(saved, locale))}</Link>
+              </p>
+            )}
           </div>
           {/* Language access: the same page in the other language, from the foot of every page. */}
           <div className="flex flex-wrap items-center gap-x-2">

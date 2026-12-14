@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import savedMeta from "@/data/snapshot-meta.json";
 
 /**
  * A saved copy of what the site reads from the database, for running the site while the database
@@ -8,8 +9,9 @@ import path from "node:path";
  *
  * KS_SNAPSHOT=record  Every read the site makes is stored, one file per distinct request, in
  *                     snapshot/entries/. Run a build and visit every page this way while the
- *                     database is on, then join the files with scripts/snapshot-join.mjs.
- * KS_SNAPSHOT=replay  The site answers its reads from snapshot/data.json and never contacts the
+ *                     database is on, then join the files with scripts/snapshot/join.mjs.
+ * KS_SNAPSHOT=replay  The site answers its reads from src/data/snapshot.json, bundled with the site
+ *                     so that it also runs where there is no file system, and never contacts the
  *                     database. Sending information (the contribute form, the editor's desk) is
  *                     closed, because there is nothing to store it in.
  * Unset               The site reads the database as usual.
@@ -26,9 +28,7 @@ export function isReadOnlyCopy(): boolean {
   return snapshotMode() === "replay";
 }
 
-const DIR = path.join(process.cwd(), "snapshot");
-const DATA_FILE = path.join(DIR, "data.json");
-const ENTRY_DIR = path.join(DIR, "entries");
+const ENTRY_DIR = path.join(process.cwd(), "snapshot", "entries");
 
 interface Stored {
   key: string;
@@ -102,10 +102,11 @@ export function recordingFetch(inner: typeof fetch): typeof fetch {
   };
 }
 
-let loaded: SnapshotFile | null = null;
+let loaded: Promise<SnapshotFile> | null = null;
 
-function snapshot(): SnapshotFile {
-  if (!loaded) loaded = JSON.parse(fs.readFileSync(DATA_FILE, "utf8")) as SnapshotFile;
+/** Loaded on first use only, so a site reading the database never parses the saved copy. */
+function snapshot(): Promise<SnapshotFile> {
+  loaded ??= import("@/data/snapshot.json").then((m) => (m.default ?? m) as unknown as SnapshotFile);
   return loaded;
 }
 
@@ -122,9 +123,10 @@ export function replayFetch(): typeof fetch {
       return json(503, { message: "This copy of the site is read-only: nothing can be sent or changed." });
     }
     const body = bodyText(init);
-    const hit = snapshot().entries[requestKey(url, method, body)];
+    const saved = await snapshot();
+    const hit = saved.entries[requestKey(url, method, body)];
     if (hit) return new Response(method === "HEAD" ? null : hit.body, { status: hit.status, headers: hit.headers });
-    if (url.pathname.endsWith("/rpc/search_sites") && body) return json(200, searchLocally(JSON.parse(body) as SearchArgs));
+    if (url.pathname.endsWith("/rpc/search_sites") && body) return json(200, searchLocally(saved, JSON.parse(body) as SearchArgs));
     // An address for a record that does not exist: the database would have found nothing.
     if (method === "GET" && /(^|&)slug=eq\./.test(url.search.slice(1))) return json(200, []);
     console.error(`Not in the saved copy: ${requestKey(url, method, body)}`);
@@ -173,8 +175,8 @@ function wordSimilarity(needle: string, name: string): number {
 }
 
 /** The database's search_sites, run over the saved tables, for searches not seen while saving. */
-function searchLocally(args: SearchArgs): Record<string, unknown>[] {
-  const { cards, names, deities } = snapshot().search;
+function searchLocally(saved: SnapshotFile, args: SearchArgs): Record<string, unknown>[] {
+  const { cards, names, deities } = saved.search;
   const needle = (args.q ?? "").trim().toLowerCase() || null;
   const namesBySite = new Map<string, string[]>();
   for (const n of names) namesBySite.set(n.site_id, [...(namesBySite.get(n.site_id) ?? []), n.name.toLowerCase()]);
@@ -210,4 +212,9 @@ function searchLocally(args: SearchArgs): Record<string, unknown>[] {
   const limit = Math.min(Math.max(args.p_limit ?? 24, 1), 200);
   const offset = Math.max(args.p_offset ?? 0, 0);
   return scored.slice(offset, offset + limit).map((s) => s.card);
+}
+
+/** When the saved copy was taken, while the site runs from it; otherwise null. */
+export function savedCopyDate(): string | null {
+  return isReadOnlyCopy() ? savedMeta.saved_at : null;
 }
