@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { ContributeForm, type ContributeStrings } from "@/components/ContributeForm";
+import { ReadOnlyNotice } from "@/components/ReadOnlyNotice";
 import { PageIntro } from "@/components/Section";
 import { getDictionary, type Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
@@ -12,6 +13,7 @@ import { localText, siteName } from "@/lib/format";
 import { listedById, listedName, osmRef, osmUrl } from "@/lib/listed";
 import { getLocale } from "@/lib/locale";
 import { pageMeta } from "@/lib/meta";
+import { isReadOnlyCopy } from "@/lib/snapshot";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
@@ -109,9 +111,13 @@ export default async function ContributePage({ searchParams }: PageProps<"/[lang
     <>
       <PageIntro title={dict.contribute.title} lead={dict.contribute.lead} />
       <div className="container-page grid gap-x-16 gap-y-12 py-10 md:py-12 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start">
-        <Suspense fallback={<div className="skeleton h-[52rem]" role="status" aria-label={dict.common.loading} />}>
-          <FormWithSelection searchParams={searchParams} locale={locale} dict={dict} />
-        </Suspense>
+        {isReadOnlyCopy() ? (
+          <ReadOnlyNotice locale={locale} />
+        ) : (
+          <Suspense fallback={<div className="skeleton h-[52rem]" role="status" aria-label={dict.common.loading} />}>
+            <FormWithSelection searchParams={searchParams} locale={locale} dict={dict} />
+          </Suspense>
+        )}
         <aside aria-labelledby="next" className="lg:sticky lg:top-24">
           <h2 id="next" className="h-sub">{u.whatHappens}</h2>
           <ol className="mt-4 border-b border-line">

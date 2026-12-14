@@ -1,4 +1,5 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
+import { isReadOnlyCopy, recordingFetch, replayFetch, snapshotMode } from "./snapshot";
 
 let client: SupabaseClient | null = null;
 
@@ -44,6 +45,7 @@ export async function resilientFetch(input: RequestInfo | URL, init?: RequestIni
  * and for signed-in staff alike. Never give this module a secret or service-role key.
  */
 export function supabaseSettings(): { url: string; key: string } {
+  if (isReadOnlyCopy()) throw new Error("This copy of the site runs without its database: nothing can be sent or signed in to.");
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
   if (!url || !key) {
@@ -61,10 +63,13 @@ export function supabaseSettings(): { url: string; key: string } {
  */
 export function publicClient(): SupabaseClient {
   if (client) return client;
-  const { url, key } = supabaseSettings();
+  const mode = snapshotMode();
+  // Running from the saved copy, the client never reaches a database: the address is a placeholder.
+  const { url, key } = mode === "replay" ? { url: "https://saved-copy.invalid", key: "saved-copy" } : supabaseSettings();
+  const fetchWith = mode === "replay" ? replayFetch() : mode === "record" ? recordingFetch(resilientFetch) : resilientFetch;
   client = createClient(url, key, {
     auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
-    global: { fetch: resilientFetch },
+    global: { fetch: fetchWith },
   });
   return client;
 }

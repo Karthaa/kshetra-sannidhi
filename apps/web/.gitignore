@@ -46,3 +46,8 @@ next-env.d.ts
 # test output
 /test-results/
 /playwright-report/
+
+# Saved copy of the database: entries are working files; data.json is kept.
+/snapshot/entries/
+/snapshot/*.log
+/snapshot/search.json

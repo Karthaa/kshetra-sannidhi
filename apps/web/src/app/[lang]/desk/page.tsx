@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { DeskApp } from "@/components/desk/DeskApp";
+import { ReadOnlyNotice } from "@/components/ReadOnlyNotice";
 import { PageIntro } from "@/components/Section";
 import { getDictionary } from "@/i18n";
 import { deskStrings } from "@/i18n/desk";
 import { getLocale } from "@/lib/locale";
+import { isReadOnlyCopy } from "@/lib/snapshot";
 
 // The editor's desk. This page is the same for everyone and holds nothing private: it is
 // a frame, and what a signed-in member of staff sees is fetched after it loads.
@@ -25,10 +27,16 @@ export default async function DeskPage() {
     <>
       <PageIntro title={t.title} lead={t.lead} />
       <div className="container-page py-10 md:py-12">
-        <DeskApp locale={locale} t={t} topics={topics} />
-        <noscript>
-          <p className="mt-6 text-ink-soft">{t.needsScript}</p>
-        </noscript>
+        {isReadOnlyCopy() ? (
+          <ReadOnlyNotice locale={locale} />
+        ) : (
+          <>
+            <DeskApp locale={locale} t={t} topics={topics} />
+            <noscript>
+              <p className="mt-6 text-ink-soft">{t.needsScript}</p>
+            </noscript>
+          </>
+        )}
       </div>
     </>
   );
