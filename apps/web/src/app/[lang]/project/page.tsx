@@ -138,7 +138,7 @@ export default async function ProjectPage() {
 
         <section aria-labelledby="creator" className="mt-16 grid gap-x-14 gap-y-5 border-t border-line pt-10 lg:grid-cols-[0.6fr_1.4fr]">
           <h2 id="creator" className="h-sub">{t.creatorTitle}</h2>
-          <CreatorCard dict={dict} />
+          <CreatorCard dict={dict} locale={locale} />
         </section>
       </div>
     </>

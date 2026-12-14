@@ -1,7 +1,8 @@
-import { MapPin } from "lucide-react";
+import { Coffee, MapPin } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { claimText } from "@/components/Claim";
+import { CreatorCard } from "@/components/CreatorCard";
 import { MonthStrip } from "@/components/MonthStrip";
 import { Photo, PhotoCredit, hasPhoto } from "@/components/Photo";
 import { PhotoPlaceholder, RecordRow } from "@/components/RecordCard";
@@ -388,6 +389,23 @@ export default async function HomePage() {
         </div>
       </section>
 
+
+      {/* The founder, with a way to support the work. Never in the hero. */}
+      <section className="container-page pt-16 md:pt-20" aria-labelledby="founder">
+        <div className="grid items-center gap-x-12 gap-y-7 border-y border-line py-10 md:grid-cols-[1.1fr_1fr] md:py-12">
+          <div>
+            <h2 id="founder" className="h-sub text-accent">{dict.ui.support.founderHeading}</h2>
+            <div className="mt-4"><CreatorCard dict={dict} large /></div>
+          </div>
+          <div>
+            <p className="measure text-ink-soft">{dict.ui.support.founderLead}</p>
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              <Link href={`/${locale}/support`} className="btn btn-primary gap-2"><Coffee size={18} aria-hidden="true" />{dict.ui.support.footerLink}</Link>
+              <Link href={`/${locale}/project`} className="btn btn-secondary">{dict.ui.support.founderProject}</Link>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* 8. Contribution invitation: the one green band on the page. */}
       <section className="container-page pt-16 md:pt-20" aria-labelledby="contribute-invite">

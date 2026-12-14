@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
 import { projectStrings } from "@/i18n/project";
+import { creator } from "@/lib/creator";
 import { formatDate } from "@/lib/format";
 import { savedCopyDate } from "@/lib/snapshot";
 import { LanguageSwitch } from "./LanguageSwitch";
@@ -77,6 +78,11 @@ export function SiteFooter({ locale, dict, preview }: { locale: Locale; dict: Di
           <div className="space-y-1">
             <p>{preview ? dict.footer.disclaimer : dict.home.coverageNote}</p>
             <p>{dict.ui.footer.photos}</p>
+            <p>
+              <span lang={locale === "ml" ? "ml" : "en"}>{dict.ui.support.footerFounded(creator.name)}</span>
+              {" · "}<a href={creator.linkedin} target="_blank" rel="me noopener noreferrer" className="underline decoration-white/30 underline-offset-4 hover:text-inverse" lang="en">LinkedIn</a>
+              {" · "}<a href={creator.github} target="_blank" rel="me noopener noreferrer" className="underline decoration-white/30 underline-offset-4 hover:text-inverse" lang="en">GitHub</a>
+            </p>
             {saved && (
               <p>
                 <Link href={`${p}/project#backend`} className="underline decoration-white/30 underline-offset-4 hover:text-inverse">{project.footerNote(formatDate(saved, locale))}</Link>

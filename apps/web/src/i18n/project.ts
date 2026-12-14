@@ -39,7 +39,7 @@ export interface ProjectStrings {
 }
 
 const en: ProjectStrings = {
-  nav: "The project",
+  nav: "Case study",
   kicker: "Project case study",
   title: "Building Kshetra Sannidhi",
   lead: "A bilingual, source-backed reference to Kerala's temples and sacred heritage, built from the ground up as a research preview: the research, the evidence model, the website and the tools behind it.",
@@ -117,7 +117,7 @@ const en: ProjectStrings = {
 };
 
 const ml: ProjectStrings = {
-  nav: "പദ്ധതിയെക്കുറിച്ച്",
+  nav: "പദ്ധതി പഠനം",
   kicker: "പദ്ധതി പഠനം",
   title: "ക്ഷേത്ര സന്നിധി നിർമ്മിച്ച വിധം",
   lead: "കേരളത്തിലെ ക്ഷേത്രങ്ങളെയും പവിത്ര പൈതൃകത്തെയും കുറിച്ച് സ്രോതസ്സുകളുടെ പിൻബലമുള്ള ദ്വിഭാഷാ റഫറൻസ്. ഗവേഷണം, തെളിവുകളുടെ ഘടന, വെബ്സൈറ്റ്, അതിനു പിന്നിലെ ഉപകരണങ്ങൾ എന്നിവയെല്ലാം ആദ്യം മുതൽ നിർമ്മിച്ച ഒരു ഗവേഷണ പ്രിവ്യൂ.",

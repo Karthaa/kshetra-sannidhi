@@ -38,13 +38,14 @@ async function choose(page: import("@playwright/test").Page, label: string) {
 }
 
 test.describe("the creator and the way in", () => {
-  test("the footer carries one discreet link to the support page", async ({ page }) => {
+  test("the footer and the founder section lead to the support page", async ({ page }) => {
     await page.goto("/en");
     const link = page.locator("footer").getByRole("link", { name: "Buy me a coffee" });
     await expect(link).toHaveCount(1);
-    // The home page itself does not ask for support anywhere.
-    await expect(page.locator("main").getByRole("link", { name: "Buy me a coffee" })).toHaveCount(0);
-    await expect(page.locator("main img[src*='/creator/']")).toHaveCount(0);
+    // On the home page, support is asked for once, in the founder section, and never in the hero.
+    await expect(page.locator("main").getByRole("link", { name: "Buy me a coffee" })).toHaveCount(1);
+    await expect(page.locator("main section").first().getByRole("link", { name: "Buy me a coffee" })).toHaveCount(0);
+    await expect(page.locator("main section").first().locator("img[src*='/creator/']")).toHaveCount(0);
     await link.click();
     await expect(page).toHaveURL(/\/en\/support$/);
     await expect(page.getByRole("heading", { level: 1, name: "Buy me a coffee" })).toBeVisible();
@@ -55,8 +56,20 @@ test.describe("the creator and the way in", () => {
     const note = page.locator("section[aria-labelledby='creator']");
     await expect(note.getByRole("heading", { name: "Who makes this" })).toBeVisible();
     await expect(note).toContainText("Sreehari S Kartha");
-    await expect(note).toContainText("Creator of Kshetra Sannidhi");
+    await expect(note).toContainText("Founder of Kshetra Sannidhi");
     await expect(note.getByRole("link", { name: "Buy me a coffee" })).toHaveAttribute("href", "/en/support");
+  });
+
+  test("the home page credits the founder and offers Buy me a coffee, below the hero", async ({ page }) => {
+    await page.goto("/en");
+    const section = page.locator("section[aria-labelledby='founder']");
+    await expect(section.getByRole("heading", { name: "Founded by" })).toBeVisible();
+    await expect(section).toContainText("Sreehari S Kartha");
+    await expect(section).toContainText("Founder of Kshetra Sannidhi");
+    await expect(section.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://www.linkedin.com/in/sreehariskartha/");
+    await expect(section.getByRole("link", { name: "GitHub" })).toHaveAttribute("href", "https://github.com/Karthaa");
+    await expect(section.getByRole("link", { name: "Buy me a coffee" })).toHaveAttribute("href", "/en/support");
+    await expect(page.locator("footer")).toContainText("Founded by Sreehari S Kartha");
   });
 
   for (const path of ["/en/about", "/en/support", "/ml/support"]) {
@@ -64,7 +77,7 @@ test.describe("the creator and the way in", () => {
       await page.goto(path);
       const note = page.locator("section[aria-labelledby='creator']");
       await expect(note).toContainText("Sreehari S Kartha");
-      await expect(note.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://linkedin.com/in/sreehariskartha");
+      await expect(note.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://www.linkedin.com/in/sreehariskartha/");
       await expect(note.getByRole("link", { name: "GitHub" })).toHaveAttribute("href", "https://github.com/Karthaa");
       // The email address is the project's contact address; it is on the contact page, not in the creator note.
       await expect(note.locator("a[href^='mailto:']")).toHaveCount(0);
