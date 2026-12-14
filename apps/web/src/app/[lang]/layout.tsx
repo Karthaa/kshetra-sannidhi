@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Anek_Malayalam, Literata, Noto_Serif_Malayalam, Source_Sans_3 } from "next/font/google";
 import "../globals.css";
-import { PreviewBanner } from "@/components/PreviewBanner";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getDictionary } from "@/i18n";
@@ -49,7 +48,6 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
   return (
     <html lang={locale} className={`${literata.variable} ${body.variable} ${mlSerif.variable} ${mlSans.variable}`}>
       <body className="flex min-h-dvh flex-col antialiased">
-        {config.previewMode && <PreviewBanner locale={locale} dict={dict} />}
         <SiteHeader locale={locale} dict={dict} />
         <main id="main" className="flex-1">{children}</main>
         <SiteFooter locale={locale} dict={dict} preview={config.previewMode} />

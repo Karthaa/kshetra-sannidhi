@@ -42,7 +42,7 @@ test("unknown addresses return a real 404", async ({ request }) => {
 
 test("a research preview is not indexable", async ({ page }) => {
   await page.goto("/en");
-  const banner = page.getByRole("complementary", { name: "Research preview" });
-  if ((await banner.count()) === 0) test.skip(true, "not in preview mode");
+  const note = page.getByText("Not yet reviewed by human editors", { exact: false });
+  if ((await note.count()) === 0) test.skip(true, "not in preview mode");
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
 });
