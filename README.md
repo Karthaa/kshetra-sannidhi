@@ -273,6 +273,7 @@ The import is a merge: it adds and updates in place, never deletes a record or a
 
 I founded Kshetra Sannidhi and built it end to end: the research method, the database, the website, the Malayalam calendar engine and the tests.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-sreehariskartha.vercel.app-10291D)](https://sreehariskartha.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sreehariskartha-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreehariskartha/)
 [![GitHub](https://img.shields.io/badge/GitHub-Karthaa-181717?logo=github&logoColor=white)](https://github.com/Karthaa)
 [![Live site](https://img.shields.io/badge/Live_site-kshetra--sannidhi.vercel.app-1F3D2F)](https://kshetra-sannidhi.vercel.app)
